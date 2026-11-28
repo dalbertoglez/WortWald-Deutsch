@@ -1,4 +1,4 @@
-/* WortWald Deutsch 95. Per-UID cloud snapshots. Local data remains authoritative until a verified remote read. */
+/* WortWald Deutsch 96. Per-UID cloud snapshots. Local data remains authoritative until a verified remote read. */
 (function(root){'use strict';
 const VERSION=1,CHUNK=240000,MAX_CHUNKS=28,MAX_RAW=16000000;
 const sha=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text))),b=>b.toString(16).padStart(2,'0')).join('');
@@ -24,8 +24,8 @@ function schedule(ms=20000){clearTimeout(timer);timer=setTimeout(()=>tick(),ms);
 function changed(){if(!current()||d.blocked())return;dirty=true;if(mode!=='conflict'){display(online()?'Cambios guardados en el dispositivo; copia en nube pendiente.':'Sin conexión: cambios guardados localmente.','pending');schedule();}}
 function ensure(gen){if(gen!==generation||!current()||d.blocked())throw Error('WW95_STALE');}
 function local(){const raw=d.read();return {raw,text:raw===null?d.initialText():raw};}
-async function restore(h,text,l,gen){ensure(gen);if(d.read()!==l.raw)throw Error('WW95_LOCAL_CHANGED');if(!d.canRestore())throw Error('WW95_ACTIVE');const applied=d.apply(text,l.raw);setMarker(h,await sha(applied));last=new Date().toLocaleString('es-ES');dirty=false;display('Copia recuperada de la nube.','saved');d.reload();}
-async function run(gen,choice){ensure(gen);const l=local(),lh=await sha(l.text),m=marker();ensure(gen);if(!api)api=await d.connect(ctx.uid);ensure(gen);const h=await api.head();ensure(gen);if(h&&(!Number.isInteger(h.count)||h.count<1||h.count>MAX_CHUNKS||h.schema!==VERSION||typeof h.revision!=='string'||!/^[a-f0-9]{64}$/.test(h.hash||'')))throw Error('Formato de copia remota no compatible.');
+async function restore(h,text,l,gen){ensure(gen);if(d.read()!==l.raw)throw Error('WW95_LOCAL_CHANGED');if(!d.canRestore())throw Error('WW95_ACTIVE');const applied=d.apply(text,l.raw),appliedHash=await sha(applied);ensure(gen);setMarker(h,appliedHash);last=new Date().toLocaleString('es-ES');dirty=false;display('Copia recuperada de la nube.','saved');d.reload();}
+async function run(gen,choice){ensure(gen);const l=local(),lh=await sha(l.text);ensure(gen);const m=marker();if(!api){const connected=await d.connect(ctx.uid);ensure(gen);api=connected;}ensure(gen);const h=await api.head();ensure(gen);if(h&&(!Number.isInteger(h.count)||h.count<1||h.count>MAX_CHUNKS||h.schema!==VERSION||typeof h.revision!=='string'||!/^[a-f0-9]{64}$/.test(h.hash||'')))throw Error('Formato de copia remota no compatible.');
  if(choice){if(!conflict||h?.revision!==conflict.head.revision||lh!==conflict.localHash)throw Error('WW95_CONFLICT');if(choice==='remote'){const text=await api.read(h);return restore(h,text,l,gen);}if(!d.canRestore())throw Error('WW95_ACTIVE');}
  else if(h){if(lh===h.hash||(m?.revision===h.revision&&m.localHash===lh&&m.remoteHash===h.hash)){if(d.read()!==l.raw)throw Error('WW95_LOCAL_CHANGED');setMarker(h,lh);dirty=false;conflict=null;last=new Date().toLocaleString('es-ES');display('Guardado en la nube confirmado.','saved');return;}
  const localUnchanged=m?.localHash===lh;const remoteUnchanged=m?.revision===h.revision&&m.remoteHash===h.hash;
