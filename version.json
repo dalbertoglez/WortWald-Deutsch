@@ -1,1 +1,24 @@
-{"version": "93", "media": "external", "resources": 555, "edition": "deutsch"}
+{
+  "version": "94",
+  "media": "external",
+  "resources": 555,
+  "edition": "deutsch",
+  "reuseMediaFrom": [
+    "93",
+    "92.1",
+    "92",
+    "91"
+  ],
+  "sha256": {
+    "index.html": "6e00575ff739c51cef82c1e0c3edc7457be84cd911e11ec18c33d776eab65e6a",
+    "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
+    "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
+    "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
+    "media37.json": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
+    "pwa.js": "f27caf3a84d56f5c3bf760ecdcd8d4cccb7c88777ccbe64cd054c897d8a1784d",
+    "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
+    "auth.js": "630d7fbdde1191b19ce7e9883f18d8575766dc6b52727ce4a4e32e02089ab6bc",
+    "wortwald-data.js": "eff2b036d431016717b606d3b7a7e59efd32e063eb7b21252b512f3beabbcfb9",
+    "wortwald-engine.js": "e7b1171188065d8e50d1d5e701c7385bf41a5ddc753d42fce6bb371cc82d6f06"
+  }
+}
