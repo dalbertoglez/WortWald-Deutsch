@@ -1,8 +1,8 @@
 {
-  "apiKey": "",
-  "authDomain": "",
-  "projectId": "",
-  "storageBucket": "",
-  "messagingSenderId": "",
-  "appId": ""
+  "apiKey": "AIzaSyDWTCs260QuYEHtqgbFDoN2z_ZoMPNnOBI",
+  "authDomain": "wortwald-deutsch.firebaseapp.com",
+  "projectId": "wortwald-deutsch",
+  "storageBucket": "wortwald-deutsch.firebasestorage.app",
+  "messagingSenderId": "604764201109",
+  "appId": "1:604764201109:web:24afa044b533066815bb9c"
 }
