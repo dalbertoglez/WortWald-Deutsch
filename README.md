@@ -1,23 +1,40 @@
-# WortWald 89 — publicación y acceso Google
+# WortWald Deutsch 92 — PWA y perfiles Google locales
 
-## Arranque
-Descomprime el ZIP en la raíz del repositorio, no subas el ZIP. `index.html`, `sw.js`, `firebase-config.json`, `.nojekyll` y las carpetas multimedia deben estar en la raíz. En GitHub Desktop, haz commit y Publish repository / Push origin.
+## Actualización directa desde 89 (o 91)
+1. Antes de actualizar, abre la versión antigua y exporta el progreso de cada perfil que quieras conservar desde Perfiles → Exportar progreso. La edición 92 usa el prefijo `wortwald-deutsch:` de la 91 para no mezclar datos con English. No migra automáticamente los datos sin prefijo de la 89; tampoco los borra. La sesión Google de la 89 puede requerir una nueva identificación (nombre interno de Firebase distinto).
+2. Para un repositorio ya publicado con la 89, utiliza el ZIP `WortWald_Deutsch_92_ACTUALIZACION_DESDE_89.zip`, que contiene solo archivos modificados/nuevos. Extrae su contenido en la raíz y confirma los cambios en Git. NO sustituyas `firebase-config.json`, ni las carpetas multimedia ni los iconos. No subas el ZIP comprimido como archivo único.
+3. Sin GitHub Desktop, abre Code → Codespaces → Create codespace on main (o abre uno existente y comprueba la rama). Sube el ZIP reducido a la raíz del repositorio y ejecuta:
 
-## Pages y Codespaces
-Pages: Settings → Pages → Deploy from a branch → main → / (root) → Save. GitHub Free requiere repositorio público para Pages; un repositorio privado no garantiza una web privada. No publiques si no tienes derechos de distribución. Para Codespaces, Code → Codespaces → Create codespace on main; terminal `python3 -m http.server 8000 --bind 0.0.0.0`; Ports → 8000 → Open in Browser. Mantén el puerto privado. El host de la vista previa es distinto de Pages. No es alojamiento permanente; detén el codespace al terminar.
+```bash
+unzip -o WortWald_Deutsch_92_ACTUALIZACION_DESDE_89.zip
+git add index.html manifest.webmanifest sw.js version.json pwa.js auth.js profiles.js README.md
+git commit -m "WortWald Deutsch 92 - perfiles Google y PWA"
+git push
+```
 
-## Firebase
-1. En https://console.firebase.google.com/ crea un proyecto; registra una aplicación Web (icono </>), sin necesidad de Analytics ni Hosting para esta prueba.
-2. En Authentication → Get started → Sign-in method, activa Google, elige correo de asistencia y guarda. En Authentication → Settings → Authorized domains añade el dominio exacto de Pages (`TU-USUARIO.github.io`) y, si vas a probar OAuth en Codespaces, el hostname de la URL del puerto 8000, sin https ni ruta. Para localhost añádelo si no figura.
-3. En Project settings → General → Your apps → SDK setup and configuration, copia los valores del objeto firebaseConfig a `firebase-config.json` (JSON estricto, comillas dobles, sin `const` ni punto y coma). Conserva authDomain que proporciona Firebase, normalmente `PROYECTO.firebaseapp.com`. Estos valores son configuración pública de la aplicación web, no credenciales administrativas. Nunca subas claves de servicio, contraseñas ni secretos OAuth.
-4. Commit y push. Abre Pages en una pestaña normal (no iframe), pantalla principal → Perfiles → Iniciar sesión con Google. Selecciona tu cuenta y comprueba el correo verificado. Comprueba Authentication → Users en Firebase. Cierra sesión y prueba otra cuenta. Se utiliza Google como proveedor; también admite cuentas Google con correo que no sea Gmail.
+4. Espera al despliegue correcto de GitHub Pages (Actions). Cierra todas las pestañas y ventanas instaladas de Deutsch y vuelve a abrir con conexión. Si el service worker está esperando, vuelve a cerrar y abrir para activarlo. No borres los datos de todo el dominio, pues pueden contener el progreso de English. Comprueba el distintivo `WortWald Deutsch 92`.
+5. En Perfiles → Iniciar sesión con Google, identifica tu cuenta. La aplicación guarda el perfil anterior y recarga seleccionando automáticamente el perfil Google asociado al proyecto y UID. Si ya existe, recupera su progreso local. Puedes importar voluntariamente la copia anterior desde Perfiles → Importar progreso: esto sustituye los datos del perfil actual, no fusiona avances. Comprueba el perfil activo antes de importar.
+6. Si necesitas cambiar a otro usuario Google, cierra sesión (vuelve a Invitado) y entra con otra cuenta. Los cinco perfiles manuales y el invitado se mantienen; las cuentas Google no consumen esos cinco puestos. Los perfiles Google no se seleccionan ni eliminan desde el selector manual. Su identificación sigue siendo opcional.
+7. Guarda todos los recursos desde Perfiles para el uso sin conexión: 564 archivos (555 recursos multimedia, 9 archivos base). Una cuenta previamente seleccionada puede seguir estudiando offline; la identidad no se comprueba de nuevo mientras no haya conexión. Si el SDK de Firebase no está disponible offline, vuelve a conectarte para cerrar sesión. La síntesis de voz offline depende de las voces instaladas en el sistema.
+
+## Publicación desde cero
+1. Descomprime el ZIP completo en la raíz de un repositorio. Con GitHub Pages gratuito, el repositorio debe ser público; no publiques contenidos que no tengas derecho a distribuir. Settings → Pages → Deploy from a branch → main → / (root).
+2. En Firebase Console, crea o reutiliza el proyecto Deutsch y registra una aplicación Web. No cambies el proyecto English. Authentication → Sign-in method → Google → Enable; selecciona correo de asistencia y guarda. Authentication → Settings → Authorized domains → añade TU-USUARIO.github.io (sin https ni ruta).
+3. Project settings → General → Your apps → SDK setup and configuration → Config. Copia los valores de la aplicación web en `firebase-config.json` como JSON válido. Mantén el authDomain original. No introduzcas secretos OAuth ni claves privadas de cuentas de servicio. Si Firebase requiere el sitio auxiliar predeterminado para autenticación, créalo, sin publicar allí WortWald.
+4. Commit/push y prueba el inicio de sesión desde Chrome o Edge en la URL publicada. Comprueba Authentication → Users en Firebase. Si el popup falla en la PWA instalada, prueba primero en una pestaña normal del mismo navegador y perfil. La compatibilidad de sesión entre el navegador y la app instalada depende de la plataforma.
+5. Instala desde Perfiles o el menú del navegador y guarda los recursos. Para comprobar los perfiles, identifica una cuenta, realiza una actividad, cierra sesión, identifica otra cuenta y verifica que no comparte ese avance. Regresa a la primera cuenta. Prueba también el cierre y arranque sin conexión.
 
 ## Alcance
-El acceso usa Firebase JS SDK modular 12.11.0, GoogleAuthProvider, signInWithPopup y onAuthStateChanged. El SDK se carga desde la CDN únicamente al abrir Perfiles en una web compatible y configurada. El HTML local sigue funcionando sin Firebase. Se mantiene una sesión Google persistente en el navegador; cierra sesión en equipos compartidos. La identidad Google no se vincula ni sincroniza con los cinco perfiles locales: no hay escritura ni lectura de Firestore en esta versión. Firebase Authentication almacena la identidad, no el aprendizaje. No configures Firestore en modo de prueba ni publiques datos personales. La interfaz de acceso no protege los archivos estáticos públicos. Exporta progreso antes de cambiar de origen (local, Pages o Codespaces).
+- `profiles.js`: registro local y derivación estable de un identificador de perfil a partir del proyecto Firebase y el UID. No almacena credenciales ni tokens propios. Firebase gestiona su sesión.
+- `auth.js`: autenticación, enlace al perfil local, restauración de la sesión y cierre; los cambios guardan antes el progreso del perfil saliente.
+- `index.html`: motor pedagógico, selector y exportación/importación; se elimina la tarjeta del laboratorio de la ruta principal, no sus bancos ni los accesos contextuales y de conversación.
+- No se utiliza Firestore. Identificar un usuario no sincroniza el progreso entre dispositivos ni lo protege de otras personas con acceso al almacenamiento del navegador. Los datos se conservan localmente, incluso tras cerrar sesión. Exporta copias periódicamente.
+- El acceso Google no protege el código estático público. El almacenamiento offline está sujeto al espacio y a las políticas del navegador.
 
-Fuentes oficiales:
-- https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-- https://docs.github.com/en/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository
-- https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace
-- https://firebase.google.com/docs/web/setup
-- https://firebase.google.com/docs/auth/web/google-signin
+## Validación
+Sintaxis JS; pruebas con SDK simulado (alta, reentrada, dos UIDs, cambio de nombre/correo, cierre, sin conexión, conflicto de guardado y cinco manuales); motor real en Node con DOM simulado (251 fascículos, 87 simulaciones, generación de lectura y cambio de perfil guardando invitado); service worker simulado (564 archivos, reanudación, versión de despliegue, aislamiento de caché y configuración Firebase por red). Los 555 archivos multimedia se conservan idénticos. No se ha podido comprobar la autenticación real, la instalación ni la interacción completa: Chromium bloquea la navegación de prueba por política administrativa. No se ha accedido al repositorio ni al proyecto Firebase del usuario.
+
+## Referencias
+- https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+- https://firebase.google.com/docs/auth/web/google-signin?hl=es-419
+- https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/How_to/Trigger_install_prompt
