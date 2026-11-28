@@ -1,3 +1,11 @@
+# Actualización web 92.1 (desde 89, 91 o 92)
+
+Mismos contenidos y lógica que 92. Solo se han extraído los dos scripts grandes de index.html, manteniendo su orden y sus bytes originales. Se ha cambiado la revisión de caché a 92.1. El distintivo dentro de la aplicación sigue mostrando 92; el título de la pestaña y version.json indican 92.1.
+
+En GitHub, abre la raíz del repositorio → Add file → Upload files. Extrae el ZIP en tu equipo y sube los diez archivos juntos en un solo commit a la rama de publicación. No subas el ZIP. No reemplaces firebase-config.json ni los recursos existentes. Todos los archivos de este paquete tienen menos de 25 MB.
+
+Exporta primero el progreso. Si vienes de 89, importa la copia en el perfil deseado; 91/92 usan el mismo almacenamiento diferenciado. Tras el despliegue, cierra las ventanas de Deutsch y vuelve a abrir con conexión. Descarga los recursos offline nuevamente si procede. No borres todos los datos del dominio.
+
 # WortWald Deutsch 92 — PWA y perfiles Google locales
 
 ## Actualización directa desde 89 (o 91)
@@ -15,7 +23,7 @@ git push
 4. Espera al despliegue correcto de GitHub Pages (Actions). Cierra todas las pestañas y ventanas instaladas de Deutsch y vuelve a abrir con conexión. Si el service worker está esperando, vuelve a cerrar y abrir para activarlo. No borres los datos de todo el dominio, pues pueden contener el progreso de English. Comprueba el distintivo `WortWald Deutsch 92`.
 5. En Perfiles → Iniciar sesión con Google, identifica tu cuenta. La aplicación guarda el perfil anterior y recarga seleccionando automáticamente el perfil Google asociado al proyecto y UID. Si ya existe, recupera su progreso local. Puedes importar voluntariamente la copia anterior desde Perfiles → Importar progreso: esto sustituye los datos del perfil actual, no fusiona avances. Comprueba el perfil activo antes de importar.
 6. Si necesitas cambiar a otro usuario Google, cierra sesión (vuelve a Invitado) y entra con otra cuenta. Los cinco perfiles manuales y el invitado se mantienen; las cuentas Google no consumen esos cinco puestos. Los perfiles Google no se seleccionan ni eliminan desde el selector manual. Su identificación sigue siendo opcional.
-7. Guarda todos los recursos desde Perfiles para el uso sin conexión: 564 archivos (555 recursos multimedia, 9 archivos base). Una cuenta previamente seleccionada puede seguir estudiando offline; la identidad no se comprueba de nuevo mientras no haya conexión. Si el SDK de Firebase no está disponible offline, vuelve a conectarte para cerrar sesión. La síntesis de voz offline depende de las voces instaladas en el sistema.
+7. Guarda todos los recursos desde Perfiles para el uso sin conexión: 566 archivos (555 recursos multimedia, 11 archivos base). Una cuenta previamente seleccionada puede seguir estudiando offline; la identidad no se comprueba de nuevo mientras no haya conexión. Si el SDK de Firebase no está disponible offline, vuelve a conectarte para cerrar sesión. La síntesis de voz offline depende de las voces instaladas en el sistema.
 
 ## Publicación desde cero
 1. Descomprime el ZIP completo en la raíz de un repositorio. Con GitHub Pages gratuito, el repositorio debe ser público; no publiques contenidos que no tengas derecho a distribuir. Settings → Pages → Deploy from a branch → main → / (root).
