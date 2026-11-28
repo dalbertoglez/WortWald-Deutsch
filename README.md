@@ -1,34 +1,31 @@
-# WortWald Deutsch 94 · PWA
+# WortWald Deutsch 95 · PWA
 
-Actualización de la versión 93, preparada para GitHub Pages. La configuración Firebase, los perfiles, las claves locales de progreso, el manifiesto y los 555 recursos multimedia siguen intactos. Exportar el progreso antes de cualquier actualización es recomendable.
+Actualización desde la 94. Conserva los 251 fascículos, sus actividades, el almacenamiento local, el proveedor Google y los 555 recursos multimedia existentes. Incorpora 16 portadas temáticas nuevas (571 recursos multimedia en total) y guardado automático por UID mediante Cloud Firestore. No modifica `firebase-config.json`.
 
-## Desde la versión 93
+## Publicar desde la 94
 
-Descomprimir `WortWald_Deutsch_94_ACTUALIZACION_DESDE_93.zip` y subir juntos los seis archivos a la raíz del repositorio mediante Add file → Upload files. No modificar `firebase-config.json`. Realizar un único commit y comprobar el despliegue de Pages.
+Descomprimir el ZIP reducido. Subir los archivos de la raíz y los 16 nuevos `.webp` **dentro de `media69/`**, no en la raíz. Hacer un único commit si es posible. El mayor archivo ocupa menos de 25 MB. No sustituir `firebase-config.json` ni borrar recursos preexistentes. En la aplicación 94, Configuración → Aplicación y mantenimiento → Actualizar WortWald. Cerrar las demás ventanas de Deutsch si se solicita. No borrar datos del navegador. Si aún no tienes copia del progreso local, exportarla antes de actualizar.
 
-- `index.html`: interfaz, estilos y retirada de la insignia global de versión.
-- `wortwald-engine.js`: controles de microlección, audio sin cambio de voz al fallar, avance de flashcards, Configuración, léxico y conversaciones.
-- `pwa.js`: consulta de publicación y actualización explícita.
-- `sw.js`: caché de versión, comprobación SHA-256 de los recursos principales y activación solicitada.
-- `version.json`: versión y huellas de archivos para evitar instalar una publicación incompleta.
-- `README.md`: instrucciones.
+## Activar la nube (una sola vez)
 
-## Primera transición desde 93
+1. En https://console.firebase.google.com/ selecciona el proyecto **WortWald Deutsch** que ya usa Authentication. No modifiques el proyecto English.
+2. En Compilación/Build → Firestore Database, crea una base de datos si no existe. Selecciona la edición Standard y el modo Native de Firestore, base `(default)`, una ubicación europea adecuada para tus usuarios si está disponible y no hay una ya elegida. Comienza en modo de producción. La ubicación no se puede cambiar de forma sencilla. No hace falta activar otro proveedor ni registrar otra aplicación web. No uses el modo de prueba abierto.
+3. En Firestore Database → Reglas, abre `firestore.rules` de este ZIP y copia su contenido completo en la consola si la base es nueva y exclusiva de Deutsch. Si ya hay otras reglas o aplicaciones en ese proyecto, integra únicamente las funciones y el bloque `match /users/{uid}/wortwaldDeutsch/progress` dentro de las reglas existentes, comprobando que ninguna regla general permita acceso a otros usuarios. Pulsa Publicar. Subir el archivo a GitHub **no** publica las reglas en Firebase.
+4. Abre WortWald 95 con conexión, entra con Google y abre Perfiles. Comprueba el apartado Guardado automático en la nube. Pulsa Comprobar y guardar ahora para la primera prueba y espera el mensaje «Guardado en la nube confirmado».
+5. En Firestore → Datos se creará `users/{UID}/wortwaldDeutsch/progress`, con una subcolección `chunks`. No crees los documentos manualmente. Comprueba en un segundo navegador o dispositivo, con la misma cuenta Google, que se recupera el progreso. No borres el almacenamiento del primero para hacer esta prueba.
 
-La versión 93 no contiene el nuevo botón: cierra todas las pestañas de Deutsch y su PWA, abre la aplicación con conexión y permite que el nuevo service worker se instale; vuelve a cerrar y abrir si hace falta. En Chrome, para comprobar o desbloquear la actualización, usa DevTools (F12) → Application → Service Workers, selecciona exclusivamente el registro cuyo scope sea el de Deutsch, pulsa Update y, cuando haya un worker en espera, skipWaiting; recarga. No uses Clear site data, no borres Local Storage ni IndexedDB, ni elimines registros de English. En incógnito puedes comprobar la publicación sin afectar el progreso habitual.
+### Funcionamiento
 
-## Actualizaciones desde 94
+- Las escrituras se agrupan tras aproximadamente 20 segundos de inactividad en los cambios; también hay comprobaciones periódicas, al recuperar conexión, volver al foco y salir de la aplicación cuando el navegador lo permite. Al cerrar sesión se intenta sincronizar antes de salir.
+- Se conserva el progreso local completo. Se guarda una instantánea JSON comprimida si el navegador lo permite, fragmentada y verificada por SHA-256. No se envían contenidos del diccionario, ilustraciones ni contraseñas; las colas de actividades en curso forman parte del progreso si existen.
+- Cuando hay copia remota nueva y el local está vacío o no ha cambiado desde la última sincronización, se recupera automáticamente al estar fuera de una actividad. Si ambos han cambiado, se pausa la sincronización y se muestran dos opciones; la copia descartada se exporta como respaldo antes de sustituirla. No se fusionan automáticamente dos historiales divergentes. No compartir sesión de navegador entre personas sin cerrar sesión.
+- Invitado, perfiles manuales y modo de pruebas no se suben. Los perfiles Google previamente identificados siguen disponibles sin conexión, pero el respaldo remoto requiere autenticación y conexión confirmadas. La copia pendiente no equivale a copia confirmada: comprobar el estado antes de borrar datos o cerrar el navegador. El guardado depende de cuotas, disponibilidad y permisos de Firebase. Un cierre inmediato del navegador puede impedir que se complete la copia pendiente; se reintenta al abrir de nuevo el mismo perfil.
+- Las reglas limitan las lecturas y escrituras al UID autenticado por Google y al espacio Deutsch. Revisar cualquier otra regla más permisiva existente, pues Firestore combina permisos por OR. No publicar secretos de cuentas de servicio ni usar claves de administrador. La configuración web Firebase que ya tienes se conserva.
 
-Configuración → Aplicación y mantenimiento → Actualizar WortWald. El botón consulta `version.json` en red sin utilizar su caché, solicita la actualización del service worker, verifica el conjunto de archivos y activa la versión preparada. Si hay otras ventanas de Deutsch abiertas, pide cerrarlas primero. Se preserva el almacenamiento de usuario. Los recursos multimedia ya almacenados pueden reutilizarse desde cachés compatibles; no se promete retención si el navegador elimina datos. El modo de pruebas debe estar desactivado antes de actualizar.
+## Ilustraciones
 
-Al preparar futuras versiones, cambiar el número en `version.json`, `sw.js`, `pwa.js` y la identificación de Configuración; recalcular las huellas SHA-256 de todos los archivos CORE salvo version.json. `reuseMediaFrom` solo debe incluir versiones con recursos multimedia idénticos. Si se modifican las ilustraciones con el mismo nombre de archivo, no reutilizar la caché multimedia de la versión anterior.
+16 nuevos recursos WebP a partir de una cuadrícula original de escenas de acuarela, asignadas a A1-17, A1-40, A1-41, A2-38, A2-39, A2-42, A2-43, A2-44, A2-45, B1-39, B1-41, B1-42, B1-43, B2-33, B2-34 y B2-42. Son portadas temáticas, no fotografías culturales ni viñetas específicas de cada ejercicio. La imagen de mapa es decorativa, no una referencia cartográfica. Se conservan las imágenes anteriores.
 
-## Cambios de uso
+## Validación
 
-- Aspa de salir sin abandonar; botón circular ↻ a su derecha para abandonar con confirmación y resembrar el intento, no en exámenes.
-- En flashcards, la primera pulsación muestra la traducción, la segunda avanza utilizando el mismo flujo que Continuar.
-- En laboratorio auditivo y dictado se conserva la voz asignada. Si el automático falla, Escuchar permite reintentar sin seleccionar otra voz por el error.
-- El modo de pruebas y la versión solo se muestran como controles en Configuración; el indicador de pruebas activas permanece por seguridad.
-- Enriquecimiento de diccionario y nuevas conversaciones opcionales, sin cambiar el orden de la ruta.
-
-Firebase Authentication y los datos de aprendizaje locales mantienen el comportamiento de 93. No se incorpora sincronización con Firestore.
+Pruebas Node con backend simulado: compresión, integridad, primera subida, cambios posteriores, restauración en dispositivo nuevo, cambios remotos, conflicto, desconexión y reconexión, modo de pruebas y cierre de sesión. Chromium aislado con almacenamiento simulado y scripts reales: arranque, 251 fascículos, 16 rutas nuevas de portada, panel de nube. El entorno bloquea navegación HTTPS real; no se ha probado tu instancia Firebase ni el despliegue de reglas en el emulador. No se garantiza el guardado real hasta que se configure y compruebe el proyecto. El archivo de reglas es una configuración propuesta, no una modificación ejecutada en Firebase.

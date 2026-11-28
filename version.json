@@ -1,24 +1,51 @@
 {
-  "version": "94",
+  "version": "95",
   "media": "external",
-  "resources": 555,
+  "resources": 571,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "94",
     "93",
     "92.1",
     "92",
     "91"
   ],
+  "reuseMediaSha256": {
+    "94": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
+    "93": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
+    "92.1": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
+    "92": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
+    "91": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b"
+  },
   "sha256": {
-    "index.html": "6e00575ff739c51cef82c1e0c3edc7457be84cd911e11ec18c33d776eab65e6a",
+    "index.html": "7e935e5504e1aa4d77db88224774192253607464ca91379e0ec052587859d12d",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
-    "media37.json": "c1b5bf1b763e0712bafddb70d2da836c1fbee6457abc766169d293b0fd4e343b",
-    "pwa.js": "f27caf3a84d56f5c3bf760ecdcd8d4cccb7c88777ccbe64cd054c897d8a1784d",
+    "media37.json": "6837db95ec4580fefa755df39a1fa60eeab5ca473067ce75eab83f4bf0f2676b",
+    "pwa.js": "6a35e455c35c6e8d224eb09780823b1497a40ba42a259a306007605a23488819",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
-    "auth.js": "630d7fbdde1191b19ce7e9883f18d8575766dc6b52727ce4a4e32e02089ab6bc",
+    "auth.js": "0ccddcb3778a5a27ae34dac12a2031a3a1258e447d6231195d07ef7fea4efdf4",
+    "cloud.js": "31f35588d4a09400ce7acbe84e68a3a31ec68e077d2f1f7ed8a7a75c37d41ea8",
     "wortwald-data.js": "eff2b036d431016717b606d3b7a7e59efd32e063eb7b21252b512f3beabbcfb9",
-    "wortwald-engine.js": "e7b1171188065d8e50d1d5e701c7385bf41a5ddc753d42fce6bb371cc82d6f06"
+    "wortwald-engine.js": "94301f551dba1b08ba66e869b57640b8d873a2a90435246d4022928e9b01b67c"
+  },
+  "newArtSha256": {
+    "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",
+    "media69/ww95-A1-40.webp": "027f3f81de538725c52e27495f00a126d2550cfdf2692447e092ca6b0e35efd1",
+    "media69/ww95-A1-41.webp": "53478c6a7945a16b023d069f2aa340f2554a6a0b206f5b1ba763117f7261d009",
+    "media69/ww95-A2-38.webp": "c5e8fe891b24e20e1658de0a13bd7f3b77f3d697049eb24054469bfd55c50eb8",
+    "media69/ww95-A2-39.webp": "786eaaae63f48a239db906735e3d547e9e1ae1f41c75e6f6ff453d1751a6acb9",
+    "media69/ww95-A2-42.webp": "d63123f4ad75a3287f27226a7529ee107690ba4192ecde5bdce79f9ce02e5bd5",
+    "media69/ww95-A2-43.webp": "dfe418168ade3368cc09ba566ed0216b308f1b044f11b22247964f275ca7c450",
+    "media69/ww95-A2-44.webp": "b5326f7fbda513a6a930867d62e83ed2072ecabd719b1a6c5b9d5c9645a157cb",
+    "media69/ww95-A2-45.webp": "7e73b3fccc547e85c2f3247b1dcb8f5fe5425e645c89870b857bcdc5b8ae84b4",
+    "media69/ww95-B1-39.webp": "b255932ebb438654c33f1aafba30d8773177eb584f2e8b56ed5b57daf9a83ce8",
+    "media69/ww95-B1-41.webp": "8cb6c2a5596002bdee7d07034f5ac1c4539dc9d3e7bfe982bc885f0a56baaccc",
+    "media69/ww95-B1-42.webp": "dec64ea982340b443b1687858bbc4f78d61dff831b2975f2cbb9ccbf375e3075",
+    "media69/ww95-B1-43.webp": "b58d9c5f5922126f922a248de0be2c9234db648cff340c8d05f4f64b880181b4",
+    "media69/ww95-B2-33.webp": "53bce530a4d4f5b895e95ae493b5b2cf21d74799a198941b03248043d0111c3b",
+    "media69/ww95-B2-34.webp": "e6c1fe4342830c91bebf100bd949727c492970c15ad3d71f0c57fbe208016aff",
+    "media69/ww95-B2-42.webp": "2ed41e6038762513d143ba97c11241c6836814de7e182b747295348635b3f8db"
   }
 }
