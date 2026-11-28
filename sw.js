@@ -1,12 +1,12 @@
-/* WortWald Deutsch 92 — versioned, scope-isolated offline package. */
-const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',CACHE=PREFIX+'92.1:'+ROOT.href;
+/* WortWald Deutsch 93 — versioned, scope-isolated offline package. */
+const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',CACHE=PREFIX+'93:'+ROOT.href;
 const CORE=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','media37.json','version.json','pwa.js','profiles.js','auth.js','wortwald-data.js','wortwald-engine.js'];
 const url=p=>new URL(p,ROOT).href;
 const core=new Set(CORE.map(url));
 function isMedia(u){return u.origin===ROOT.origin&&u.pathname.startsWith(ROOT.pathname)&&/^media(?:37|391|40|41|69|70|71)\//.test(u.pathname.slice(ROOT.pathname.length));}
 async function store(c,u){const r=await fetch(u,{cache:'reload'});if(!r.ok||r.redirected)throw Error('HTTP '+r.status+' '+u);await c.put(u,r);}
 async function inventory(c){const r=await c.match(url('media37.json'));if(!r)throw Error('Inventario no disponible');const list=await r.json();if(!Array.isArray(list)||list.length!==555||list.some(p=>!isMedia(new URL(p,ROOT))))throw Error('Inventario inválido');return [...new Set([...CORE.map(url),...list.map(url)])];}
-self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.all(CORE.map(p=>store(c,url(p))));await inventory(c);const v=await (await c.match(url('version.json'))).json();if(String(v.version)!=='92.1')throw Error('Versión de despliegue incompleta');})()));
+self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.all(CORE.map(p=>store(c,url(p))));await inventory(c);const v=await (await c.match(url('version.json'))).json();if(String(v.version)!=='93')throw Error('Versión de despliegue incompleta');})()));
 // No forced activation on updates: finish the current learning session first.
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();})()));
 async function status(c,urls){let done=0;for(const u of urls)if(await c.match(u))done++;return {done,total:urls.length,ok:done===urls.length};}
