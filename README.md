@@ -1,3 +1,16 @@
+# WortWald Deutsch 116 — Beta final VI
+
+## Estado de la versión 116
+
+- Rendimiento de búsqueda, acceso por ID y preparación de repaso; cola de síntesis con reintento local, cancelación y contador de escuchas de examen; guardado sin escrituras idénticas y conflicto de pestañas. Se conservan perfiles, progreso y Firebase.
+- «Cómo jugar» se desplaza al final de las actividades, después del teclado cuando corresponda, con un punto discreto. Adaptación móvil y horizontal, foco visible y menú accesible, sin nuevos iconos de casillas ni rediseño.
+- 104 pruebas de layout en Chromium local, consultas equivalentes y pruebas de audio/guardado simuladas; faltan pruebas reales de voces, móviles y Firebase. 251 portadas, 677 recursos multimedia y 11.263 acepciones conservadas. Versión pública 116.
+- Inventario preliminar: 28 notas con imagen, 223 sin imagen; 112 escenas separadas; 7 asignaciones históricas de viñetas sin coincidencia exacta con los 676 paneles de los 251 guiones principales actuales. Consultar `AUDITORIA_116.md` para alcance y criterios; no presentar el trabajo visual como completo.
+- Instalar parche 115→116 o PWA completo, sin borrar `.git` ni `firebase-config.json`. Mantener copias de progreso. Modo de pruebas sin cambios de permisos hasta acordar autenticación de administrador.
+- Próxima prioridad: candidata técnica y pruebas reales, acceso administrador, limpieza planificada, inventario de arte; ampliación cultural y viñetas en entregas específicas.
+
+## Historial anterior
+
 # WortWald Deutsch 115 — Beta final V
 
 ## Estado de la versión 115
