@@ -1,3 +1,26 @@
+# WortWald Deutsch 114 — Beta final IV
+
+## Estado de la versión 114
+
+- Consolidación lingüística: 2.380 registros de ejemplos mejorados, 15 encabezados corregidos y 10 duplicados reales consolidados. 11.263 acepciones visibles, cobertura bilingüe y nivel/tema completos. Se eliminan las familias de relleno identificadas; se mantienen frases compartidas válidas. Véase `AUDITORIA_114.md` para cifras, límites y criterios.
+- Mejora de distractores y variantes contextualizadas de reconocimiento léxico en microlecciones nuevas o renovadas. Se conservan las sesiones guardadas y el banco de 3.344 preguntas editoriales; no se interviene en los 22 minijuegos ni los exámenes en esta fase.
+- 251 fascículos con portada y 677 recursos multimedia intactos. Firebase y progreso compatibles. La configuración activa no se incluye. Título dinámico y metadatos de publicación 114. Pruebas simuladas de motor y caché superadas; navegador real, audio y Firebase publicados pendientes.
+- Instalación: actualización desde 113 (también paquete acumulativo desde 112) o PWA completo. Conservar `.git`, `firebase-config.json` y exportación de progreso.
+- Próxima prioridad 115: auditoría de minijuegos. Después accesibilidad, rendimiento y pruebas reales. Mantener la interfaz libre de referencias internas de desarrollo.
+
+## Historial anterior
+
+# WortWald Deutsch 113 — Beta final III
+
+## Estado de la versión 113
+
+- Se completa la sustitución de los 1.340 ejemplos «Wir sprechen heute …» de B2/C1; 81 correcciones adicionales de frases compartidas. Total: 1.421 pares. El diccionario conserva 11.273 acepciones y cobertura bilingüe completa. Quedan 1.133 acepciones con frases compartidas y 270 con inicio «Wir sollten» para revisión selectiva; no equivalen a errores confirmados. Véase `AUDITORIA_113.md`.
+- Se preservan 251 fascículos con portada, 677 recursos multimedia, el banco de 3.344 preguntas y las mejoras de las versiones anteriores. Versiones públicas coherentes con v113; conservar el esquema de datos y el nombre estable del manifiesto.
+- Instalación: actualización desde v112 o PWA completo. Conservar `.git`, configuración Firebase y exportación de progreso. Prueba real de navegador, audio y Firebase pendiente.
+- Próxima prioridad: terminar los grupos de frases compartidas problemáticas y otras familias de relleno, y auditoría pedagógica. Mantener el lenguaje de la interfaz libre de referencias internas al desarrollo.
+
+## Historial anterior
+
 # WortWald Deutsch 112 — Beta final II
 
 ## Estado de la versión 112
