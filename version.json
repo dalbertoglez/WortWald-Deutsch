@@ -1,9 +1,10 @@
 {
-  "version": "118",
+  "version": "119",
   "media": "external",
-  "resources": 684,
+  "resources": 697,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "118",
     "117",
     "116",
     "115",
@@ -61,22 +62,23 @@
     "114": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "115": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "116": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
-    "117": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383"
+    "117": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
+    "118": "8569d3b7e279525bbca62a53b81a51b6e6fa9e628ce02be45ec36cd8a5a24121"
   },
   "sha256": {
-    "index.html": "86319ae05a9c8ac3b8ab71895b683b872f222b93bb145b969d83ae97c07dc7ff",
+    "index.html": "b59405a9854f17927f0dca6429d8a717c3cbeb3a95ba43ecee2457e88af00a99",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
-    "media37.json": "8569d3b7e279525bbca62a53b81a51b6e6fa9e628ce02be45ec36cd8a5a24121",
-    "pwa.js": "2189c8674dcc31c6e5d8488c3397c6baba7cbdc37014c10504571e46a58637fd",
+    "media37.json": "2842a3ca2ae3d51d1e5c903444d9ca45368dbb13149ae847bfb3ed9d6a99b419",
+    "pwa.js": "4f7cc6bb23a941fc7247403dee811b69d42d197b06b2aade397dd636910fba12",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
     "auth.js": "fecb78cdae50be4061cc73cf454a187b9d0485dec7903263a815ea3786c9ae1f",
     "cloud.js": "5b875c9aea2c44ebf99e66cf7e613c265deb32d03ea421a32056924b1fe75388",
     "wortwald-data.js": "e7bb7ba4e6ccbf41f7e54c35492e7bee02a6c5c7c64b5359936c3e7ad55b79ca",
     "lexicon-examples.js": "ae65955fdeca46c474aae6369bcacb50a3c73070de4d6860bb49a4f5e0d7a8a3",
-    "wortwald-engine.js": "5c0911e524e021551815ac44e6154becd8b63f6581a880bb1124f056098d418e"
+    "wortwald-engine.js": "96c916d4ec039e112ff38b3a7d7e500f240c9f594c6bab5d8b1995113c3f0b0e"
   },
   "newArtSha256": {
     "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",
@@ -207,6 +209,19 @@
     "./media-kultur/kultur-C2-12.webp": "db30958cbbd8ee14022382a1b92ff424780e3563981bf5d1be02b4db642bc479",
     "./media-kultur/kultur-A1-06.webp": "7686946b0289eef2997b2b463ec01ea2a7142ee4b077cfaa3ff6680d0b8eba9e",
     "./media-kultur/kultur-A1-31.webp": "67720754cb36b7bd19ddc4131eec7d301c3deebadd9e46e5bb566324ee067323",
-    "./media-kultur/kultur-B2-10.webp": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9"
+    "./media-kultur/kultur-B2-10.webp": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9",
+    "./media-kultur/kultur-A1-19.webp": "48faadd3296580662a009aa4a9f8b48739a8f85365874643fe4558209448e188",
+    "./media-kultur/kultur-A1-22.webp": "ab086f2412813dcbd552fe13a0fce76e34c1978fd70c1ac9772068e8ade154cd",
+    "./media-kultur/kultur-A1-29.webp": "ab9c0fdb0f14793d19efaafbf2774bb16d484587be05f5cfd2d6fbb1a30f6654",
+    "./media-kultur/kultur-A1-33.webp": "b0c2e8cd2472727e488c563c6c3a6532152ec99b7ad2f86e75ff8201bc254e64",
+    "./media-kultur/kultur-A1-35.webp": "e83a4b6ab8f6e6aae743822f4ded2f252d1667fff083d9aebaa51ee7aa3c1966",
+    "./media-kultur/kultur-A1-36.webp": "7e45fa5740f4748d6cc3326eed2df33b22db95ad21fcf06a2fe60481782613cc",
+    "./media-kultur/kultur-A1-37.webp": "e50fb3ecc4be00edb4373475dcd4097bd15b838b2ee4c8d7d015c11e1e29f014",
+    "./media-kultur/kultur-A1-38.webp": "b8148ed0a18ec88d1755a72122ec4d2be03444f470ac401a1d9848d797f0ffc5",
+    "./media-kultur/kultur-A1-39.webp": "4710edee134caa651164fcf7c04a0ef59cc5caf62a6450b37d95cb92d66556aa",
+    "./media-kultur/kultur-A1-40.webp": "ff1fc9964f0a30c9c4db35e66fc7c9686064e8bd7c98620499e0e38082aefb05",
+    "./media-kultur/kultur-A2-02.webp": "9d2612e200a3c5c2d083fa7fdc283557b4706a6809b10d6e37aff96f0bf76011",
+    "./media-kultur/kultur-A2-03.webp": "86cd5e444e90de07af25013cfbd0aae9386965b4b901d4e89cf589396ebe1ff5",
+    "./media-kultur/kultur-A1-42.webp": "68150417fbc3fbe11fa529dba8ead436a919bcd4ef1eaea70da7c9267aaaefdb"
   }
 }

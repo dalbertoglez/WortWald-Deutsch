@@ -1,3 +1,11 @@
+# WortWald Deutsch 119 — Kultur II
+
+- 55/251 notas con imagen local; 196 pendientes. 12 nuevas recreaciones y un recorte recuperado; 697 recursos multimedia. Ver `AUDITORIA_119.md`, `KULTUR_119.json` e `INVENTARIO_VISUAL_119.json`.
+- Mantener la separación documental/recreación; los enlaces no equivalen a imágenes locales. No utilizar carteles generados con estadísticas inventadas. La descarga de originales no está disponible en este entorno.
+- Continuar con Kultur III; resolución objetivo 800–1000 px cuando sea posible. No modificar Firebase, las rutas previas ni los datos del usuario.
+
+## Historial anterior
+
 # WortWald Deutsch 118 — Kultur I
 
 - 42/251 notas con imagen local; 209 pendientes. Cuatro recreaciones nuevas, diez recursos históricos recuperados; ocho fuentes documentales enlazadas con autor/licencia, no descargadas. Ver `AUDITORIA_118.md`, `KULTUR_118.json` e `INVENTARIO_VISUAL_118.json`.
