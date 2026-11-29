@@ -1,9 +1,10 @@
 {
-  "version": "106",
+  "version": "107",
   "media": "external",
-  "resources": 609,
+  "resources": 617,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "106",
     "105",
     "104",
     "103",
@@ -37,20 +38,21 @@
     "102": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
     "103": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
     "104": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
-    "105": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709"
+    "105": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
+    "106": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709"
   },
   "sha256": {
-    "index.html": "b78b3581a1e1a7621241d57c7f1218db9d2cf6dbd0ea0be555afe95654249f35",
+    "index.html": "46a9d65d3a13dc9b3f616bbf5bd40f4f807d9d48dad274c3671d5fa9352b2f3b",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
-    "media37.json": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
-    "pwa.js": "112571984f020580e8bdae19b57df23d3d131033bcf4d9337f8cae69c06bccf1",
+    "media37.json": "d707a8f6e751917e2819f9786900ddb53bcccd36f9f11de41bd2094901c27ab5",
+    "pwa.js": "1f32241d0f3e697aaf9ac81fb81efe836c71b20edbe5803e0cc236dd48420877",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "auth.js": "4659bd418859bd5088369f55fb097e3bce37f1e07a8b657fb0dad39b394a2443",
     "cloud.js": "4041e2e5cff6118a0c581bd682779e136337f7132f62d0f5556923dc3e9a00cf",
     "wortwald-data.js": "e7bb7ba4e6ccbf41f7e54c35492e7bee02a6c5c7c64b5359936c3e7ad55b79ca",
-    "wortwald-engine.js": "d99e8e988504ec76f93ec616e5b1933cef8aa90a099df8e32c4ce2d601322c41",
+    "wortwald-engine.js": "dc75bbeb90292744bf50dee6b38c3d53aa8ca899dd47d6958426d1a9b78cf7b6",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
     "lexicon-examples.js": "4e7df00b09707780ed3e87b233c84331647373fc24e18cca7f543dddbea2128e"
   },
@@ -108,6 +110,14 @@
     "./media69/ww100-B2-28.webp": "e2d4501cb7ed1ad4c17429135e4988d3a443f6784a9a0c76b27a5741ac688b70",
     "./media69/ww100-B2-29.webp": "d3d340f15ef0752a64666ce4c4b294c35b968f25bedcea2b3ed09d276c35e474",
     "./media69/ww101-C1-01.webp": "4ffbc4f815acbf2b77eac8ef3d6d0c9eb95c93bc03f9441e7553534880c584ce",
-    "./media69/ww102-B2-36.webp": "01f57f8347b02a112d5cf0205f165a4a022b611b99a109e0f752dbcfb27e89e0"
+    "./media69/ww102-B2-36.webp": "01f57f8347b02a112d5cf0205f165a4a022b611b99a109e0f752dbcfb27e89e0",
+    "./media69/ww107-B2-30.webp": "00469e898d3c1ef8b905fc3108b2f09769a77b0a72299fe7c6b1dd263b829d8e",
+    "./media69/ww107-B2-31.webp": "c3eb0e52e887e2af0af2fff6b4d57f0dd4eb1a0d56f11f725acb579c69e20f5f",
+    "./media69/ww107-B2-37.webp": "c67f21767253a47b6a01550b97d264c7c95984af2be97735d50fc4fac5d54aee",
+    "./media69/ww107-B2-38.webp": "0a2b95354aa0a56394155b0abcc802b318302103bf89b8d5d7c95a32eba53235",
+    "./media69/ww107-B2-39.webp": "4aa3134502e7bc1da497e39ab4f4430d209da62ca00749c1eafea118ad75d836",
+    "./media69/ww107-B2-41.webp": "bf437a3db1c6428f2104f8bc165f91a088393988fc73e81457ea876c01adb585",
+    "./media69/ww107-B2-43.webp": "a4a8d9653ea8c46fcfe82b9e0728804e637f357b8fe90c1eb22915565af8eefc",
+    "./media69/ww107-C1-02.webp": "10ad1a1c4daacfc4b78b59d7797e762e1a0ebc5872571dff583a7a3d7458f0f4"
   }
 }
