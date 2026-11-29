@@ -1,3 +1,12 @@
+# WortWald Deutsch 117 — consolidación técnica
+
+- Modo de pruebas oculto salvo sesión Google verificada de la cuenta designada; autorización local de interfaz, no privilegios de servidor. Sin clave de perfil. Se restaura progreso al perder autorización y se conservan reglas Firebase. No publicar datos de identificación en claro ni secretos del cliente.
+- Registros de auditoría encapsulados; estructura histórica y rutas preservadas. No se elimina ningún recurso. Consultar `AUDITORIA_117.md` y `INVENTARIO_VISUAL_117.json` para la siguiente fase.
+- Próxima versión 118: WortWald Kultur, inventario de 223 notas pendientes, lotes específicos por ID, documentación de licencia/autor o etiqueta de recreación y revisión individual. Después, cómics por guion y recursos adicionales justificados. No dar por terminada la fase visual ni las pruebas reales.
+- Actualizar mediante parche 116→117 o PWA completo. Preservar `.git`, configuración Firebase activa y copias de progreso.
+
+## Historial anterior
+
 # WortWald Deutsch 116 — Beta final VI
 
 ## Estado de la versión 116
