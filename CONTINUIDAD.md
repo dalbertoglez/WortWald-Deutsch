@@ -1,3 +1,15 @@
+# WortWald Deutsch 115 — Beta final V
+
+## Estado de la versión 115
+
+- Auditoría de los 26 formatos de Repaso a medida (la antigua referencia a 22 estaba desactualizada). Correcciones de emparejamientos, ortografía, respuesta múltiple, instrucciones y explicaciones; controles y deduplicación semántica en nuevos repasos personalizados. Véase `AUDITORIA_115.md` para alcance y límites.
+- Muestra de 292 candidatos de los 26 formatos; pruebas de interfaz en Chromium sin conexión con almacenamiento simulado. No equivale a partidas completas, audio o sincronización real. Se preservan identificadores, progreso y Firebase.
+- 11.263 acepciones, 251 portadas y 677 recursos multimedia conservados. Título, versión y caché 115. Nombre estable del manifiesto.
+- Instalación: actualización desde 114 o PWA completo. Conservar `.git`, `firebase-config.json` y exportación de progreso.
+- Próxima prioridad 116: experiencia de usuario, accesibilidad, rendimiento, audio y pruebas reales. 117: candidata a lanzamiento. Mantener la interfaz libre de referencias internas de desarrollo.
+
+## Historial anterior
+
 # WortWald Deutsch 114 — Beta final IV
 
 ## Estado de la versión 114

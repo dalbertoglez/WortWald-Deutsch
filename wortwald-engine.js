@@ -1,6 +1,6 @@
 /* WortWald 3 · Aprender jugando. Funciona sin servidor. */
 (()=>{'use strict';
-const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'114';
+const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'115';
 const WW_APP_TITLE='WortWald Deutsch '+WW_APP_RELEASE;
 const ww91Storage={getItem:k=>window.localStorage.getItem('wortwald-deutsch:'+k),setItem:(k,v)=>window.localStorage.setItem('wortwald-deutsch:'+k,v),removeItem:k=>window.localStorage.removeItem('wortwald-deutsch:'+k)};
 const chapters=PACK.chapters,dict=PACK.dict,culture=PACK.culture,extra=PACK.extra;
@@ -168,7 +168,7 @@ function tileUndo(){let a=progress.active;if(!a||a.feedback)return;a.order.pop()
 function submitBank(){let a=progress.active,s=a?.queue[a?.at];if(!a||s?.kind!=='bank'||a.order.length!==s.tiles.length)return;const ordered=a.order.map(i=>s.tiles.find(z=>z.index===i)?.token).join(s.joiner??' ');answerCurrent(ordered);}
 function matchChoose(side,index){let a=progress.active,s=a?.queue[a?.at];if(!a||s?.kind!=='match'||a.feedback)return;let idx=Number(index);if(side==='left'){if(a.matched.includes(idx))return;a.matchLeft=idx;save();render();return;}if(a.matchLeft===null||a.matched.includes(idx))return;
   let right=idx===a.matchLeft;a.attempted++;
-  if(right){a.matched.push(idx);a.firstRight++;progress.right++;progress.answered++;/* XP: veredicto unificado v48 */let c=chapterById(a.cid);recordCard(c,idx,true);noteActivity();}else{a.firstWrong++;progress.answered++;a.retries++;}a.matchLeft=null;
+  if(right){a.matched.push(idx);a.firstRight++;progress.right++;progress.answered++;/* XP: veredicto unificado v48 */let c=chapterById(s.cid||a.cid);recordCard(c,idx,true);noteActivity();}else{a.firstWrong++;progress.answered++;a.retries++;}a.matchLeft=null;
   if(a.matched.length===s.pairs.length)a.feedback={correct:true,answer:'¡Todas las parejas!',explain:''};save();render();if(!right)ping('Prueba con otra pareja.');}
 function finishActive(){const a=progress.active;if(!a)return;const seconds=Math.max(0,Math.round((ww52Millis(a))/1000));let count=a.firstRight+a.firstWrong,accuracy=count?Math.round(a.firstRight/count*100):100;
   let success=true;
@@ -2141,7 +2141,7 @@ answerCurrent=function(value){const a=progress.active,s=a?.queue[a.at],key=s?ww1
  save();
 };
 const ww14OldMatch=matchChoose;
-matchChoose=function(side,index){const a=progress.active,s=a?.queue[a.at],old=a?.firstWrong||0;ww14OldMatch(side,index);if(a&&s&&side==='right'&&a.firstWrong>old){const c=chapterById(s.cid||a.cid);ww14UpdateMastery(c,Number(index),false);save();}};
+matchChoose=function(side,index){const a=progress.active,s=a?.queue[a.at],old=a?.firstWrong||0,left=a?.matchLeft;ww14OldMatch(side,index);if(a&&s&&side==='right'&&a.firstWrong>old&&!s.ww23PairMatch&&Number.isInteger(left)){const c=chapterById(s.cid||a.cid),pair=s.pairs?.find(p=>p.id===left);if(pair&&c?.words?.[left]?.de===pair.de&&c.words[left].es===pair.es)ww14UpdateMastery(c,left,false);save();}};
 ww12StartErrorReview=function(){const all=Array.isArray(progress.ww12ErrorLog)?progress.ww12ErrorLog:[],eligible=all.filter(x=>x?.step?.answer&&chapterById(x.cid));
  if(!eligible.length){ping('¡No hay errores pendientes! Las palabras consolidadas siguen en tu repaso espaciado.');return;}
  if(progress.active?.kind==='lesson')progress.paused=progress.active;
@@ -3208,7 +3208,7 @@ ww17CreateReview=function(){if(ww17ReviewBusy)return;
 };
 // If the user selects a test-mode level, always allow viewing its games.
 const ww18PreviousReviewView=ww16ReviewView;
-ww16ReviewView=function(){ww18PreviousReviewView();if(ww12DevMode){const box=document.querySelector('.ww17-custom');if(box){box.insertAdjacentHTML('afterbegin','<div class="ww18-dev-banner">🧪 Modo de pruebas: los seis niveles y los 22 minijuegos están disponibles; esta sesión no se guarda en el progreso real.</div>');}}
+ww16ReviewView=function(){ww18PreviousReviewView();if(ww12DevMode){const box=document.querySelector('.ww17-custom');if(box){box.insertAdjacentHTML('afterbegin',`<div class="ww18-dev-banner">🧪 Modo de pruebas: los ${LEVELS.length} niveles y los ${new Set([...WW17_GAME_TYPES.map(x=>x[0]),'ww19Multi']).size} minijuegos están disponibles; esta sesión no se guarda en el progreso real.</div>`);}}
 };
 // Individual conversations: situations, openings and speakers rotate, with questions targeting different turns.
 const WW18_CALL_OPENINGS={
@@ -3502,7 +3502,7 @@ playView=function(){const a=progress.active,s=a?.queue?.[a.at];if(s?.kind!=='ww1
  const block=s.options.map((opt,i)=>{const on=selected.includes(i),right=s.correctIndices.includes(i),feedback=a.feedback;
   const cls=feedback?(right?' ww19-right':on?' ww19-wrong':''):on?' ww19-selected':'';
   return `<button type="button" class="ww19-multi-opt${cls}" data-act="ww19-select" data-i="${i}" ${feedback?'disabled':''}><span class="ww19-checkmark">${feedback?(right?'✓':on?'✕':'□'):on?'☑':'□'}</span><span>${esc(opt)}</span></button>`;}).join('');
- root.innerHTML=`<div class="play-shell"><header class="play-head"><button class="close-play" data-act="close" aria-label="Salir de la sesión">✕</button><div class="play-progress"><div style="width:${pct}%"></div></div><span class="play-counter">${a.at+1} / ${a.queue.length}</span></header><main class="play-main"><span class="eyebrow">${esc(s.cat)}</span><h1 class="play-title">${esc(s.prompt)}</h1><p class="ww19-multi-hint">Marca de una a tres opciones. Pueden ser correctas varias respuestas.</p><section class="play-card"><div class="ww19-multi-grid">${block}</div></section></main></div><div class="play-bottom"><div class="bottom-inner">${a.feedback?`<div class="feedback ${a.feedback.correct?'good':'bad'}"><strong>${a.feedback.correct?'✅ ¡Todas correctas!':'💡 Revisa las asociaciones.'}</strong>${!a.feedback.correct?`<span>Combinaciones correctas: ${s.correctIndices.map(i=>String.fromCharCode(65+i)).join(', ')}.</span>`:''}</div><button class="btn btn-green" data-act="next">Continuar ↵</button>`:`<span class="muted small">Opciones seleccionadas: ${selected.length}</span><button class="btn btn-yellow" data-act="ww19-check" ${!selected.length?'disabled':''}>Comprobar ↵</button>`}</div></div>`;
+ root.innerHTML=`<div class="play-shell"><header class="play-head"><button class="close-play" data-act="close" aria-label="Salir de la sesión">✕</button><div class="play-progress"><div style="width:${pct}%"></div></div><span class="play-counter">${a.at+1} / ${a.queue.length}</span></header><main class="play-main"><span class="eyebrow">${esc(s.cat)}</span><h1 class="play-title">${esc(s.prompt)}</h1><p class="ww19-multi-hint">Marca todas las opciones correctas. Puede haber más de una.</p><section class="play-card"><div class="ww19-multi-grid">${block}</div></section></main></div><div class="play-bottom"><div class="bottom-inner">${a.feedback?`<div class="feedback ${a.feedback.correct?'good':'bad'}"><strong>${a.feedback.correct?'✅ ¡Todas correctas!':'💡 Revisa las asociaciones.'}</strong>${!a.feedback.correct?`<span>Respuestas correctas: ${s.correctIndices.map(i=>esc(s.options[i])).join(' · ')}.</span>`:''}</div><button class="btn btn-green" data-act="next">Continuar ↵</button>`:`<span class="muted small">Opciones seleccionadas: ${selected.length}</span><button class="btn btn-yellow" data-act="ww19-check" ${!selected.length?'disabled':''}>Comprobar ↵</button>`}</div></div>`;
 };
 // The correct set is checked as a single first attempt, without inflating the score.
 function ww19Submit(){const a=progress.active,s=a?.queue?.[a.at];if(!a||s?.kind!=='ww19Multi'||a.feedback)return;
@@ -3544,13 +3544,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  if(action==='ww19-review-tab'){e.preventDefault();e.stopImmediatePropagation();ww19ReviewTab=b.dataset.value;ww16ReviewView();return;}
  if(action==='ww19-start-smart'||action==='ww19-start-errors'){e.preventDefault();e.stopImmediatePropagation();ww19ReviewStart(action.endsWith('errors')?'errors':'smart');return;}
  if(action==='ww19-select'){e.preventDefault();e.stopImmediatePropagation();const a=progress.active;if(!a||a.feedback)return;
-  const n=Number(b.dataset.i),selected=ww19CurrentSelections(a),next=selected.includes(n)?selected.filter(x=>x!==n):[...selected,n];
+  const n=Number(b.dataset.i),q=a.queue?.[a.at];if(q?.kind!=='ww19Multi'||!Number.isInteger(n)||n<0||n>=q.options.length)return;const selected=ww19CurrentSelections(a),next=selected.includes(n)?selected.filter(x=>x!==n):[...selected,n];
   a.ww19Selected=next;a.ww19SelectedAt=a.at;save();render();return;}
  if(action==='ww19-check'){e.preventDefault();e.stopImmediatePropagation();ww19Submit();return;}
 },true);
-const ww19OldKeydown=(e)=>{const a=progress.active,s=a?.queue?.[a.at];if(state.view!=='lesson'||s?.kind!=='ww19Multi')return;
+const ww19OldKeydown=(e)=>{const a=progress.active,s=a?.queue?.[a.at];if(state.view!=='lesson'||s?.kind!=='ww19Multi'||e.isComposing||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
  if(e.key==='Enter'&&!e.repeat){e.preventDefault();e.stopImmediatePropagation();if(a.feedback)nextLessonStep();else ww19Submit();}
- if(/^[1-4]$/.test(e.key)&&!a.feedback){e.preventDefault();e.stopImmediatePropagation();const n=Number(e.key)-1,old=ww19CurrentSelections(a);a.ww19Selected=old.includes(n)?old.filter(x=>x!==n):[...old,n];a.ww19SelectedAt=a.at;save();render();}
+ if(/^[1-9]$/.test(e.key)&&!a.feedback&&Number(e.key)<=s.options.length){e.preventDefault();e.stopImmediatePropagation();const n=Number(e.key)-1,old=ww19CurrentSelections(a);a.ww19Selected=old.includes(n)?old.filter(x=>x!==n):[...old,n];a.ww19SelectedAt=a.at;save();render();}
 };
 document.addEventListener('keydown',ww19OldKeydown,true);
 window.__wortwaldAudit19={grammarTotal:WW19_GRAMMAR_TOTAL,grammars:WW19_GRAMMAR_DATA,chapters,buildSteps,state,progress,getProgress:()=>progress,startLesson,
@@ -4934,11 +4934,11 @@ const ww25PrevMatch=matchChoose;
 matchChoose=function(side,index){
  const a=progress.active,s=a?.queue?.[a.at],matchedBefore=a?.matched?.length||0;
  const c=chapterById(s?.cid||a?.cid);
- const target=s?.pairs?.[Number(a?.matchLeft)]?.de;
+ const attemptedPair=s?.pairs?.find(p=>p.id===a?.matchLeft);
  const oldAttempts=a?.attempted||0;
  const result=ww25PrevMatch(side,index);
- if(side==='right'&&s?.kind==='match'&&c&&(a?.attempted||0)>oldAttempts){
-  const i=Number.isInteger(s.wordIdx)?s.wordIdx:c.words.findIndex(w=>ww25Form(w.de)===ww25Form(target));
+ if(side==='right'&&s?.kind==='match'&&!s.ww23PairMatch&&c&&attemptedPair&&(a?.attempted||0)>oldAttempts){
+  const i=c.words[attemptedPair.id]?.de===attemptedPair.de&&c.words[attemptedPair.id]?.es===attemptedPair.es?attemptedPair.id:c.words.findIndex(w=>w.de===attemptedPair.de&&w.es===attemptedPair.es);
   if(i>=0)ww25Observe(c,i,(a?.matched?.length||0)>matchedBefore,'reconocimiento');
   save();
  }
@@ -7471,10 +7471,10 @@ function ww41QuestionKey(q){if(q.kind==='ww34Spell'||q.ww41Call)return q.id;cons
 function ww41ConversationKey(q){return q.ww41Call||(q.kind==='ww12Phone'?`phone:${ww41Hash(JSON.stringify(q.lines))}`:null);}
 function ww41History(now=Date.now()){return (Array.isArray(progress.ww41Recent)?progress.ww41Recent:[]).filter(x=>Number.isFinite(x.time)&&now-x.time<WW41_TTL&&now>=x.time&&Array.isArray(x.keys)&&Array.isArray(x.calls)).slice(-2).map(x=>({time:x.time,keys:x.keys.slice(-120),calls:x.calls.slice(-120)}));}
 const ww41Normalize40=normalizeProgress;normalizeProgress=function(o){const p=ww41Normalize40(o);p.ww41Recent=(Array.isArray(o?.ww41Recent)?o.ww41Recent:[]).filter(x=>Number.isFinite(x.time)&&Array.isArray(x.keys)&&Array.isArray(x.calls)).slice(-2).map(x=>({time:x.time,keys:x.keys.filter(k=>typeof k==='string').slice(-WW41_MAX_RECENT),calls:x.calls.filter(k=>typeof k==='string').slice(-WW41_MAX_RECENT)}));return p;};
-function ww41Select(pools,max,history){const recent=new Set(history.flatMap(x=>x.keys)),recentCalls=new Set(history.flatMap(x=>x.calls));const used=new Set(),calls=new Set(),queue=[];
+function ww41Select(pools,max,history){const recent=new Set(history.flatMap(x=>x.keys)),recentCalls=new Set(history.flatMap(x=>x.calls));const used=new Set(),semantic=new Set(),calls=new Set(),queue=[];
  // Round-robin within each priority tier: fresh conversations first, then repeat old questions only if necessary.
- const all=pools.map(pool=>shuffle(pool).map(q=>({q,key:ww41QuestionKey(q),call:ww41ConversationKey(q)})));
- for(let tier=0;tier<5&&queue.length<max;tier++){let added=true;while(added&&queue.length<max){added=false;for(const pool of all){const index=pool.findIndex(x=>!used.has(x.key)&&(tier>=3||!x.call||!calls.has(x.call))&&(tier===2||tier===4||!recent.has(x.key))&&(tier!==0||!x.call||!recentCalls.has(x.call)));if(index<0)continue;const x=pool.splice(index,1)[0];used.add(x.key);if(x.call)calls.add(x.call);queue.push(x.q);added=true;if(queue.length>=max)break;}}}
+ const all=pools.map(pool=>shuffle(pool).map(q=>({q,key:ww41QuestionKey(q),sem:ww115Semantic(q),call:ww41ConversationKey(q)})));
+ for(let tier=0;tier<5&&queue.length<max;tier++){let added=true;while(added&&queue.length<max){added=false;for(const pool of all){const index=pool.findIndex(x=>!used.has(x.key)&&!semantic.has(x.sem)&&(tier>=3||!x.call||!calls.has(x.call))&&(tier===2||tier===4||!recent.has(x.key))&&(tier!==0||!x.call||!recentCalls.has(x.call)));if(index<0)continue;const x=pool.splice(index,1)[0];used.add(x.key);semantic.add(x.sem);if(x.call)calls.add(x.call);queue.push(x.q);added=true;if(queue.length>=max)break;}}}
  return shuffle(queue);
 }
 // Preserve the original session creation, filters, review progress and UI; change only the selection algorithm.
@@ -10153,7 +10153,7 @@ function ww79LexQ(c,i,kind,old={}){const w=c.words[i],base={cid:c.id,wordIdx:i,u
 const ww79Full78=ww37Full,ww79Split78=ww37Split,ww79Splits=new WeakMap();
 ww37Full=function(c,sub){const q=ww79Full78(c,sub);if(!WW76[c.id])return q;const inds=WW76[c.id].lex,parts=ww79Split78(q,sub).map(p=>p.slice());let n=0;for(const p of parts)for(let j=0;j<p.length;j++){const x=p[j];if(!ww79Allowed(x)){const owner=chapterById(x.cid);const a=WW76[owner.id].lex;p[j]=ww79LexQ(owner,a[n++%a.length],x.kind,x);}}const flat=parts.flat();ww79Splits.set(flat,parts);return flat;};
 ww37Split=function(q,sub){return ww79Splits.get(q)||ww79Split78(q,sub);};
-const ww79Review78=ww36ReviewPool;ww36ReviewPool=function(kind,limit=Infinity){const q=ww79Review78(kind,Infinity).filter(ww79Allowed);return q.slice(0,limit);};
+const ww79Review78=ww36ReviewPool;ww36ReviewPool=function(kind,limit=Infinity){const cap=Number.isFinite(limit)?Math.max(32,limit*3):Infinity;const raw=ww79Review78(kind,cap);let q=raw.filter(ww79Allowed);if(q.length<limit&&Number.isFinite(cap)&&raw.length>=cap)q=ww79Review78(kind,Infinity).filter(ww79Allowed);return q.slice(0,limit);};
 /* Profiles: local only. Existing guest storage remains unchanged. */
 const WW79_PROFILES='wortwald79-profiles',WW79_ACTIVE='wortwald79-active-profile';
 function ww79Profiles(){return ww92Profiles.list();}
@@ -10194,7 +10194,7 @@ function ww80Intro(c,original){const ids=[...ww80Sets.get(c.id)],out=original.fi
 const ww80Full79=ww37Full,ww80Split79=ww37Split,ww80Splits=new WeakMap();
 ww37Full=function(c,sub){const original=ww80Full79(c,sub);if(sub===0&&ww80Sets.has(c.id)){const out=ww80Intro(c,original);ww80Splits.set(out,ww80Split79(out,sub));return out;}const parts=ww80Split79(original,sub).map(p=>{const seen=new Set(),out=[];for(const q of p){const own=!q.cid&&q.kind==='bank'&&ww54Phrases(c).some(p=>p[0]===q.answer)?{...q,cid:c.id}:q;const x=ww80Clean(own);if(!x)continue;const sig=ww36Sig(x);if(sub!==8&&seen.has(sig)&&x.kind!=='flash')continue;seen.add(sig);out.push(x);}return out;}).filter(p=>p.length);const flat=parts.flat();ww80Splits.set(flat,parts);return flat;};
 ww37Split=function(q,sub){return ww80Splits.get(q)||ww80Split79(q,sub);};
-const ww80Review79=ww36ReviewPool;ww36ReviewPool=function(kind,limit=Infinity){const seen=new Set();return ww80Review79(kind,Infinity).map(ww80Clean).filter(q=>{if(!q)return false;const k=ww36Sig(q);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,limit);};
+const ww80Review79=ww36ReviewPool;ww36ReviewPool=function(kind,limit=Infinity){const seen=new Set();const cap=Number.isFinite(limit)?Math.max(32,limit*2):Infinity;return ww80Review79(kind,cap).map(ww80Clean).filter(q=>{if(!q)return false;const k=ww36Sig(q);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,limit);};
 /* Never present a literal question as a demonstrated inference. Keep kind for renderer compatibility. */
 const ww80Read79=ww78Read;ww78Read=function(c,kind='scene'){return ww80Read79(c,kind).map(ww80ReadingLabel);};
 const ww80Reading79=ww43Reading;ww43Reading=function(c,kind,k=0){const q=ww80Reading79(c,kind,k);return q?ww80ReadingLabel(q):q;};
@@ -11114,6 +11114,91 @@ function ww114ImprovePart(part,allKnown=false){const seen=new Set(),knownByCid=n
  const sig=JSON.stringify([q.cid,q.kind,q.wordIdx,q.prompt,q.answer,q.audio]),repeated=seen.has(sig);seen.add(sig);if(q.kind==='flash'&&Number.isInteger(q.wordIdx))known.add(q.wordIdx);return ww114Improve(q,known,repeated);});}
 const ww114Prepare113=ww47Prepare;ww47Prepare=function(c,sub,p){const j=p.index,wasPrepared=p.ww47Prepared?.[j]&&!p.ww47Renew?.[j];const result=ww114Prepare113(c,sub,p);if(!wasPrepared&&sub!==8&&Array.isArray(p.parts[j])){p.parts[j]=ww114ImprovePart(p.parts[j]);p.sizes[j]=p.parts[j].length;}return result;};
 window.__wortwaldAudit114={release:()=>WW_APP_RELEASE,corrected:()=>ww114Corrected.size,headChanges:()=>ww114HeadChanges,merged:()=>ww114Merged,card:(de,es)=>ww85LexCard(ww85BySense.get(ww85Sense(de,es))),coverage:()=>({entries:ww85DictEntries.length,missingLevel:ww85DictEntries.filter(w=>!w.level).length,missingExamples:ww85DictEntries.filter(w=>!w.example||!w.exampleEs).length}),gloss:ww114Gloss,improve:ww114ImprovePart};
+
+
+/* WW115: review-game quality, semantic variety and feedback. Keep old identifiers and saved queues. */
+const ww115GameIds=[...new Set([...WW17_GAME_TYPES.map(x=>x[0]),'ww19Multi'])];
+const ww115Text=x=>String(x??'').normalize('NFC').trim().replace(/\s+/g,' ');
+const ww115Distinct=xs=>Array.isArray(xs)&&xs.every(x=>typeof x==='string'&&ww115Text(x))&&new Set(xs.map(ww115Text)).size===xs.length;
+function ww115Semantic(q){
+ if(q.kind==='ww19Multi'){const good=new Set(q.correctIndices||[]);return JSON.stringify([q.kind,q.prompt,(q.options||[]).map((v,i)=>[ww115Text(v),good.has(i)]).sort((a,b)=>a[0].localeCompare(b[0]))]);}
+ if(q.kind==='match')return JSON.stringify([q.kind,(q.pairs||[]).map(p=>[p.de,p.es]).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)))]);
+ if(q.kind==='ww26Crossword')return JSON.stringify([q.kind,(q.words||[]).map(w=>[w.answer,w.clue]).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)))]);
+ if(q.kind==='ww34Spell')return JSON.stringify([q.kind,q.sentence,q.original]);
+ return JSON.stringify([q.kind,ww115Text(q.prompt),ww115Text(q.answer),q.audio||'',q.scene||'',q.source||'',q.sentence||'',q.opening||'',q.lines||null,q.panels||null,q.parts||null,q.kind==='ww10Sound'?(q.choices||[]).slice().sort():null]);
+}
+function ww115Issue(q){
+ if(!q||!ww115GameIds.includes(q.kind)||!chapterById(q.cid))return 'formato o fascículo';
+ const c=chapterById(q.cid);
+ if(Number.isInteger(q.wordIdx)&&!c.words[q.wordIdx])return 'referencia léxica';
+ if(q.kind==='match'){
+  const p=q.pairs;if(!Array.isArray(p)||p.length<2||!ww115Distinct(p.map(x=>x.de))||!ww115Distinct(p.map(x=>x.es))||new Set(p.map(x=>x.id)).size!==p.length)return 'parejas ambiguas';
+  for(const order of [q.orderLeft,q.orderRight])if(!Array.isArray(order)||order.length!==p.length||new Set(order).size!==p.length||order.some(i=>!p.some(x=>x.id===i)))return 'orden de parejas';
+  return null;
+ }
+ if(q.kind==='ww19Multi'){
+  const a=q.options,idx=q.correctIndices;if(!ww115Distinct(a)||a.length<2||!Array.isArray(idx)||!idx.length||new Set(idx).size!==idx.length||idx.some(i=>!Number.isInteger(i)||i<0||i>=a.length)||idx.length===a.length)return 'selección múltiple inválida';
+  if(ww115Text(q.answer)!==idx.slice().sort((x,y)=>x-y).join(' '))return 'clave múltiple incoherente';
+  // Only for lexical pair questions: an alternate dictionary sense cannot be a wrong pair.
+  for(let i=0;i<a.length;i++){if(idx.includes(i))continue;const parts=a[i].split(/\s{2,}—\s{2,}/);if(parts.length!==2)continue;const [de,es]=parts;const meanings=ww114ByHead.get(ww114Key(de,'de'))||[];if(meanings.some(x=>ww114Overlap(x,es,'es')))return 'distractor con acepción válida';}
+  return null;
+ }
+ if(q.kind==='ww26Crossword'){
+  const g=q.grid,w=q.words;if(!Array.isArray(g)||!g.length||!Array.isArray(w)||w.length<3||g.some(r=>typeof r!=='string'||r.length!==g[0].length))return 'cuadrícula inválida';
+  const covered=new Set();for(const x of w){if(!x.answer||!x.clue||!Number.isInteger(x.r)||!Number.isInteger(x.col))return 'pista inválida';for(const [i,ch] of [...x.answer].entries()){const r=x.r+(x.vertical?i:0),col=x.col+(x.vertical?0:i);if(g[r]?.[col]!==ch)return 'cruce incoherente';covered.add(r+':'+col);}}
+  if(covered.size!==g.join('').replace(/\./g,'').length)return 'casilla sin pista';return null;
+ }
+ if(q.kind==='ww34Spell')return ww47Spec(q)?null:'ortografía no verificable';
+ if(typeof q.answer!=='string'||!ww115Text(q.answer))return 'respuesta vacía';
+ if(Array.isArray(q.choices)){
+  if(!ww115Distinct(q.choices)||!q.choices.includes(q.answer)||q.choices.length<2&&!(q.ww23Write||q.typed))return 'opciones inválidas';
+ }
+ if(q.kind==='bank'){const t=q.tiles;if(!Array.isArray(t)||!t.length||new Set(t.map(x=>x.index)).size!==t.length||t.some(x=>!Number.isInteger(x.index)||typeof x.token!=='string'||!x.token))return 'fichas inválidas';if(ww115Text(t.slice().sort((a,b)=>a.index-b.index).map(x=>x.token).join(q.joiner??' '))!==ww115Text(q.answer))return 'fichas no reconstruyen solución';}
+ if(['listen','dictation','ww10Sound','ww15Radio','ww10OrderAudio'].includes(q.kind)&&!ww115Text(q.audio))return 'audio vacío';
+ if(['dictation','ww10Sound'].includes(q.kind)&&ww115Text(q.audio)!==ww115Text(q.answer))return 'respuesta distinta del audio';
+ if(q.kind==='ww10OrderAudio'&&(!ww115Distinct(q.parts)||q.parts.length<2||ww115Text(q.parts.join(' '))!==ww115Text(q.audio)||ww115Text(q.parts.join(' '))!==ww115Text(q.answer)))return 'relato no reconstruible';
+ if(q.kind==='ww10Detect'&&(!Array.isArray(q.tokens)||!Number.isInteger(q.tokenIndex)||!q.tokens[q.tokenIndex]))return 'token no localizado';
+ if(q.kind==='ww12Phone'&&(!q.lines?.length||q.lines.some(l=>!ww115Text(l.text))))return 'llamada vacía';
+ if(q.kind==='ww12Comic'&&(!q.panels?.length||q.panels.some(l=>!ww115Text(l.text))))return 'viñeta vacía';
+ if(q.kind==='ww12Song'&&(!Array.isArray(q.lines)||!q.lines.length||q.lines.some(l=>!ww115Text(l))))return 'versos vacíos';
+ if(['scene','ww9Infer','ww9Critical'].includes(q.kind)&&!ww115Text(q.scene))return 'lectura sin texto';
+ if(q.kind==='visual'&&q.ww43VisualIcons&&(!Array.isArray(q.choices)||!q.choices.every(x=>q.ww43VisualIcons[x])||new Set(q.choices.map(x=>q.ww43VisualIcons[x])).size!==q.choices.length))return 'imágenes ambiguas';
+ return null;
+}
+// Limit corrections to new customised reviews. Invalid items are skipped, not marked as mistakes.
+const ww115Review114=ww36ReviewPool;
+ww36ReviewPool=function(kind,limit=Infinity){
+ if(limit<=0)return [];const cap=Number.isFinite(limit)?Math.max(24,limit*2):Infinity;
+ const raw=ww115Review114(kind,cap),out=[],seen=new Set();for(let q of raw){if(!q||q.kind!==kind||ww115Issue(q))continue;const key=ww115Semantic(q);if(seen.has(key))continue;seen.add(key);out.push(q);}
+ // Interleave chapters/levels to reduce near-identical consecutive exercises without changing filters.
+ const groups=new Map();for(const q of shuffle(out)){const level=chapterById(q.cid).level;if(!groups.has(level))groups.set(level,new Map());const group=groups.get(level);if(!group.has(q.cid))group.set(q.cid,[]);group.get(q.cid).push(q);}
+ const queues=[...groups.values()].map(g=>{const batches=[...g.values()],a=[];while(batches.some(x=>x.length))for(const b of batches)if(b.length)a.push(b.shift());return a;});
+ const selected=[];while(selected.length<limit&&queues.some(x=>x.length))for(const queue of queues){if(queue.length&&selected.length<limit)selected.push(queue.shift());}return selected;
+};
+// Closed questions must grade the selected alternative, not a diacritic/case-folded lookalike.
+const ww115Eq114=ww11Equivalent;ww11Equivalent=function(q,v,e){if(ww115GameIds.includes(q?.kind)&&Array.isArray(q.choices)&&q.choices.includes(e)&&q.choices.includes(v)&&!q.ww23Write&&!q.typed)return v===e;return ww115Eq114(q,v,e);};
+// Orthography: case is ignored as advertised, but ß and ss are distinct letters in this exercise.
+const ww115SpellLiteral=v=>String(v??'').normalize('NFC').trim().toLocaleLowerCase('de-DE');
+ww47SpellCheck=function(q,v){const spec=ww47Spec(q);if(!spec)return {valid:false,ok:false};try{const d=typeof v==='string'?JSON.parse(v):v;if(!Array.isArray(d?.indices)||!d.entries)return {valid:true,ok:false};const given=d.indices.map(Number).sort((a,b)=>a-b);return {valid:true,ok:given.length===spec.indices.length&&spec.indices.every((i,j)=>i===given[j]&&typeof d.entries[i]==='string'&&ww115SpellLiteral(d.entries[i])===ww115SpellLiteral(spec.correct[i])),indices:given,expected:spec.indices};}catch{return {valid:true,ok:false};}};
+ww34EqWord=(v,e)=>ww115SpellLiteral(v)===ww115SpellLiteral(e);
+// Concise help and evidence after correction, never reveal listening or reading answers beforehand.
+const ww115Tips={flash:'Intenta recordar el significado antes de descubrirlo.',match:'Elige una palabra y su significado; las parejas correctas quedan resueltas.',choice:'Lee todas las opciones y el contexto, si lo hay.',visual:'Elige la imagen que representa la palabra alemana.',listen:'Escucha primero; puedes repetir el audio antes de responder.',type:'Escribe la forma alemana solicitada, con artículo cuando se indique.',bank:'Usa todos los bloques para reconstruir la frase modelo.',dictation:'Escucha la frase completa y escríbela en alemán.',ww10Sound:'Escucha la diferencia entre vocales o consonantes; no te guíes solo por la escritura.',ww10Lab:'Aplica la regla a la frase completa.',ww10Transform:'Mantén el significado y respeta la estructura que se pide.',ww10Detect:'Marca la palabra que contiene el error antes de escribir la corrección.',ww10Talk:'Responde a la intervención del interlocutor teniendo en cuenta la situación.',ww10OrderAudio:'Escucha el relato completo y reconstruye el orden de las intervenciones.',ww12Comic:'Lee las intervenciones de los personajes y responde sobre la escena.',ww12Phone:'Escucha las intervenciones y localiza el dato que pide la pregunta.',ww12Song:'Escucha los versos recitados con acompañamiento y completa la actividad.',ww15Radio:'Escucha el reportaje y distingue los datos de las interpretaciones.',scene:'Busca la información en el texto completo.',ww9Infer:'Deduce lo que se desprende del texto, sin añadir información externa.',ww9Critical:'Distingue hechos, interpretaciones y conclusiones respaldadas por el texto.',gapType:'Completa el hueco con la forma que exige el contexto.',freeTranslate:'Conserva el significado y utiliza la construcción solicitada.',ww26Crossword:'Utiliza las pistas y comprueba que las letras coinciden en los cruces.',ww34Spell:'Corrige todas las palabras incorrectas. Se ignoran las mayúsculas, pero se distinguen ä, ö, ü y ß.',ww19Multi:'Marca todas las opciones válidas, no solo la primera que reconozcas.'};
+const ww115ReviewView114=ww16ReviewView;ww16ReviewView=function(){ww115ReviewView114();const banner=document.querySelector('.ww18-dev-banner');if(banner)banner.textContent=`🧪 Modo de pruebas: los ${LEVELS.length} niveles y los ${document.querySelectorAll('[data-ww17-game]').length} minijuegos están disponibles; esta sesión no se guarda en el progreso real.`;for(const card of document.querySelectorAll('.ww17-gamecard')){const id=card.querySelector('[data-ww17-game]')?.dataset.ww17Game,tip=ww115Tips[id];if(tip){card.title=tip;card.querySelector('input')?.setAttribute('aria-description',tip);}}};
+function ww115Feedback(q){
+ const c=chapterById(q.cid),w=c?.words?.[q.wordIdx];
+ if(q.kind==='ww19Multi')return {title:'Respuestas correctas',items:(q.correctIndices||[]).map(i=>q.options?.[i]).filter(Boolean)};
+ if(q.kind==='ww10OrderAudio')return {title:'Orden del relato',items:q.parts||[]};
+ if(q.kind==='ww34Spell')return {title:'Oración corregida',items:[q.original]};
+ if(['listen','dictation','ww10Sound','ww12Phone','ww15Radio','ww12Comic'].includes(q.kind)){const text=q.ww36Evidence||q.audio;if(typeof text==='string'&&text.trim())return {title:'Fragmento para comprobar la respuesta',items:[text]};}
+ if(w&&['choice','type','visual','flash'].includes(q.kind)&&[w.de,w.es].includes(q.answer)){const e=ww85BySense.get(ww85Sense(w.de,w.es));return {title:'Vocabulario en contexto',items:[w.de+' — '+ww114Gloss(w),e?.example,e?.exampleEs].filter(Boolean)};}
+ if(q.explain&&typeof q.explain==='string')return {title:'Explicación',items:[q.explain]};
+ return null;
+}
+const ww115Play114=playView;playView=function(){ww115Play114();const a=progress.active,q=a?.queue?.[a.at];if(!q||!ww115Tips[q.kind]||state.view!=='lesson')return;const host=document.querySelector('.play-main')||document.querySelector('.ww28-cross-wrap');if(!host||host.querySelector('.ww115-help'))return;
+ const tip=document.createElement('details');tip.className='ww115-help';tip.innerHTML=`<summary>Cómo jugar</summary><p>${esc(q.kind==='bank'&&q.letter?'Ordena todas las letras para formar la palabra solicitada.':ww115Tips[q.kind])}</p>`;const heading=host.querySelector('h1');if(heading)heading.insertAdjacentElement('afterend',tip);else host.prepend(tip);
+ if(a.feedback&&!a.feedback.correct){const f=ww115Feedback(q);if(f&&f.items.length){const el=document.createElement('section');el.className='ww115-feedback';el.setAttribute('aria-label','Revisión de la respuesta');el.innerHTML=`<h3>${esc(f.title)}</h3>${f.items.map(x=>`<p>${esc(x)}</p>`).join('')}`;host.append(el);}}
+};
+window.__wortwaldAudit115={games:()=>ww115GameIds.slice(),issue:ww115Issue,semantic:ww115Semantic,feedback:ww115Feedback,release:()=>WW_APP_RELEASE};
 
 /* WW92: Firebase identity is bound to a separate local learning profile. */
 const ww92Auth=window.WW92Auth.create({profiles:ww92Profiles,currentId:ww79Id,switchProfile:ww79Switch,refreshControls:ww92RefreshProfileControls,onState:s=>ww95Cloud.state(s),beforeForcedLogout:async()=>{if(ww12DevMode)ww12ToggleDev();ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente; exporta tu progreso.');},beforeLogout:async()=>{if(ww12DevMode)throw Error('Sal del modo de pruebas antes de cerrar sesión.');ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente.');const ok=await Promise.race([ww95Cloud.flush(),new Promise(r=>setTimeout(()=>r(false),6000))]);if(!ok&&!confirm('La copia en la nube no se ha confirmado. El progreso está guardado en este dispositivo. ¿Cerrar sesión igualmente?'))throw Error('Cierre de sesión cancelado.');}});

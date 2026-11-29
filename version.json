@@ -1,9 +1,10 @@
 {
-  "version": "114",
+  "version": "115",
   "media": "external",
   "resources": 677,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "114",
     "113",
     "112",
     "111",
@@ -53,22 +54,23 @@
     "110": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "111": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "112": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
-    "113": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383"
+    "113": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
+    "114": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383"
   },
   "sha256": {
-    "index.html": "bd0e5474a3af2a847485dfb9eb75e6f3aa6666416a6c264a50f778d9994a48db",
+    "index.html": "1aed3929d26088bf374f83ba255d57277cb644c8ceb85c23b00f0399a5e93d9d",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
     "media37.json": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
-    "pwa.js": "4a2b02e823f11145fc31f00fcf1a54e1eef73f99fe30e6825912722c2ff17ba3",
+    "pwa.js": "3f1678697c88f602f46bc76a1364d227b3048e604bc0b785956917be3e56b72a",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
     "auth.js": "4659bd418859bd5088369f55fb097e3bce37f1e07a8b657fb0dad39b394a2443",
     "cloud.js": "5b875c9aea2c44ebf99e66cf7e613c265deb32d03ea421a32056924b1fe75388",
     "wortwald-data.js": "e7bb7ba4e6ccbf41f7e54c35492e7bee02a6c5c7c64b5359936c3e7ad55b79ca",
     "lexicon-examples.js": "ae65955fdeca46c474aae6369bcacb50a3c73070de4d6860bb49a4f5e0d7a8a3",
-    "wortwald-engine.js": "8f288ee17e4596b4003e96e69342f7681b3327dd947a6090815da4bbbd736bc4"
+    "wortwald-engine.js": "e289de1331fbe10966a871c69865700d3da05ecdb1b14522e3cfa2a6c2394935"
   },
   "newArtSha256": {
     "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",

@@ -1,5 +1,5 @@
 /* WortWald Deutsch 94 — verified, scope-isolated updates. Preserve local progress. */
-const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',RELEASE='114',CACHE=PREFIX+RELEASE+':'+ROOT.href;
+const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',RELEASE='115',CACHE=PREFIX+RELEASE+':'+ROOT.href;
 const CORE=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','media37.json','version.json','pwa.js','profiles.js','session.js','auth.js','cloud.js','wortwald-data.js','lexicon-examples.js','wortwald-engine.js'];
 const url=p=>new URL(p,ROOT).href,core=new Set(CORE.map(url));
 function isMedia(u){return u.origin===ROOT.origin&&u.pathname.startsWith(ROOT.pathname)&&/^media(?:37|391|40|41|69|70|71)\//.test(u.pathname.slice(ROOT.pathname.length));}
