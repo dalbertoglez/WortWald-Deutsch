@@ -1,15 +1,13 @@
-# WortWald Deutsch 96 — Visual I y léxico esencial
+# WortWald Deutsch 100 — portadas temáticas
 
-Actualización directa desde la 95. Mantiene la PWA, Firebase Authentication, Firestore, perfiles y almacenamiento. No cambia las reglas de Firestore ni el archivo firebase-config.json.
+Versión de cobertura visual sobre la 99. Se incorporan 86 portadas para los fascículos pendientes: 16 recortes originales de una lámina de acuarela y 70 composiciones vectoriales editoriales, de estilo más esquemático. Las 70 vectoriales son una solución visual provisional; queda pendiente la unificación artística. No son fotografías culturales ni viñetas narrativas nuevas. Se conservan todos los 591 recursos anteriores, el vocabulario, las preguntas, la planificación de la 99 y la sincronización de Firebase. El nuevo inventario tiene 677 recursos. 
 
-## Novedades
-- 20 portadas temáticas nuevas de fascículos (11 B2, 5 C1, 4 C2), 591 recursos multimedia totales; 86 portadas pendientes según el motor. Se conservan las 571 anteriores.
-- 257 entradas lexicográficas originales nuevas y 18 fichas ampliadas; 11.005 acepciones consultables. La Biblioteca consulta todas las acepciones, con coincidencias exactas primero, y los catálogos de verbos/adjetivos incluyen fichas de referencia sin inventar paradigmas.
-- La colección personal mantiene sus desbloqueos, y ofrece un enlace al diccionario completo. Los nuevos lemas son complementarios: no se modifican los índices de vocabulario obligatorio, los exámenes ni el progreso.
-- Refuerzo de aislamiento al cambiar de cuenta mientras se establece una conexión de Firestore. Sigue el esquema y las reglas de la 95; no se necesita migración. El guardado real requiere Firestore configurado, conexión y autenticación Google.
+## Actualización acumulada desde 96
 
-## Actualización por GitHub
-Descomprime el ZIP reducido. Sube juntos los archivos de la raíz y los 20 WebP a la carpeta `media69/`. No sobrescribas `firebase-config.json`. No borres recursos ni almacenamiento local. Tras el despliegue, Configuración → Aplicación y mantenimiento → Actualizar WortWald. El manifiesto de versión contiene hashes de los archivos principales y las nuevas portadas; el service worker verifica la publicación antes de activarla.
+1. Exportar progreso y comprobar copia remota. Abrir el repositorio existente en GitHub Desktop, seleccionar su rama publicada y hacer Fetch origin / Pull origin.
+2. Guardar una copia de firebase-config.json fuera del repositorio. La PWA completa contiene una configuración vacía; no sustituir la del sitio publicado. Conservar .git, archivos personalizados, CNAME y flujos de trabajo si existen.
+3. Recomendado: descomprimir el ZIP ACTUALIZACION_ACUMULADA_DESDE_96 en la raíz del repositorio, reemplazando archivos del mismo nombre. Incluye todos los cambios entre las PWA de referencia 96 y 100, sin firebase-config.json. No hay que instalar 97, 98 ni 99 por separado. Alternativamente copiar todos los archivos de la PWA completa sin borrar la carpeta .git y sin sobrescribir firebase-config.json.
+4. Revisar Changes, hacer commit en la rama publicada y Push origin. Comprobar el despliegue de Pages en Actions. En la web, Configuración > Aplicación y mantenimiento > Actualizar WortWald. Cerrar otras ventanas de Deutsch si lo solicita. No limpiar almacenamiento del dominio.
+5. Comprobar versión 100, inicio de sesión, estado del guardado en nube y progreso. Las reglas Firestore no cambian; si ya estaban configuradas no volver a publicarlas.
 
-## Validación
-Motor ejecutado en Chromium con almacenamiento simulado: 251 fascículos, 20 portadas nuevas, 11.005 acepciones y búsqueda exacta de wandern, verärgert, das Mal, ehe, bald. La comparación del vocabulario activo 95→96 conserva las 10.572 asociaciones. Pruebas simuladas de Firestore: primer guardado, guardado incremental, recuperación, conflicto, conexión offline y cambio de UID durante conexión. No se ha accedido al proyecto Firebase real ni probado su despliegue. Los CSV de auditoría se entregan por separado y no necesitan subirse al repositorio.
+El ZIP acumulado se basa en los paquetes de referencia, no en una inspección remota del repositorio del usuario. Mantener archivos personalizados.
