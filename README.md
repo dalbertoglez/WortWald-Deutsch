@@ -1,23 +1,20 @@
-# WortWald 89 — publicación y acceso Google
+# WortWald Deutsch 103 — ejemplos bilingües, controles y sesión única
 
-## Arranque
-Descomprime el ZIP en la raíz del repositorio, no subas el ZIP. `index.html`, `sw.js`, `firebase-config.json`, `.nojekyll` y las carpetas multimedia deben estar en la raíz. En GitHub Desktop, haz commit y Publish repository / Push origin.
+## Política visual obligatoria
+Una portada de fascículo debe ser una ilustración narrativa, de acuarela y personajes de WortWald, coherente con su temática y comprobada antes de asignarla. Si no existe una imagen apropiada, mantener la portada vacía y marcada como pendiente. No utilizar vectores, pictogramas ni composiciones de relleno en sustitución de portadas. Los iconos funcionales de interfaz no están afectados. Se retiran las 70 portadas vectoriales de la versión 100 y se conservan las 16 acuarelas y los 591 recursos anteriores. Se añade una acuarela nueva para C1-01 (Vivir en otro país). Se incorpora una acuarela de B2-36 en v102; quedan 68 portadas pendientes. Las portadas no son fotografías culturales ni viñetas específicas. No se incorpora taller de escritura a la aplicación.
 
-## Pages y Codespaces
-Pages: Settings → Pages → Deploy from a branch → main → / (root) → Save. GitHub Free requiere repositorio público para Pages; un repositorio privado no garantiza una web privada. No publiques si no tienes derechos de distribución. Para Codespaces, Code → Codespaces → Create codespace on main; terminal `python3 -m http.server 8000 --bind 0.0.0.0`; Ports → 8000 → Open in Browser. Mantén el puerto privado. El host de la vista previa es distinto de Pages. No es alojamiento permanente; detén el codespace al terminar.
+## Actualización
+Guardar una copia del progreso y de firebase-config.json. Copiar el ZIP acumulado desde 96 si todavía se usa esa versión, o el ZIP desde 102 si está actualizado. El archivo firebase-config.json y la carpeta .git deben conservarse. El ZIP de actualización NO contiene la configuración de Firebase. Desde v100 se deben borrar exclusivamente las 70 rutas listadas en el archivo de eliminación separado (media69/ww100-*.webp indicadas); no borrar la carpeta completa. Si se omite este borrado, no se muestran ni se descargan las imágenes retiradas, pero seguirán existiendo archivos inactivos en el repositorio. Con GitHub Desktop revisar Changes, Commit y Push. Después del despliegue, Configuración > Aplicación y mantenimiento > Actualizar WortWald.
 
-## Firebase
-1. En https://console.firebase.google.com/ crea un proyecto; registra una aplicación Web (icono </>), sin necesidad de Analytics ni Hosting para esta prueba.
-2. En Authentication → Get started → Sign-in method, activa Google, elige correo de asistencia y guarda. En Authentication → Settings → Authorized domains añade el dominio exacto de Pages (`TU-USUARIO.github.io`) y, si vas a probar OAuth en Codespaces, el hostname de la URL del puerto 8000, sin https ni ruta. Para localhost añádelo si no figura.
-3. En Project settings → General → Your apps → SDK setup and configuration, copia los valores del objeto firebaseConfig a `firebase-config.json` (JSON estricto, comillas dobles, sin `const` ni punto y coma). Conserva authDomain que proporciona Firebase, normalmente `PROYECTO.firebaseapp.com`. Estos valores son configuración pública de la aplicación web, no credenciales administrativas. Nunca subas claves de servicio, contraseñas ni secretos OAuth.
-4. Commit y push. Abre Pages en una pestaña normal (no iframe), pantalla principal → Perfiles → Iniciar sesión con Google. Selecciona tu cuenta y comprueba el correo verificado. Comprueba Authentication → Users en Firebase. Cierra sesión y prueba otra cuenta. Se utiliza Google como proveedor; también admite cuentas Google con correo que no sea Gmail.
+## Revisión editorial
+Revisión selectiva de acepciones, regímenes verbales, colocaciones y ejemplos; nuevas acepciones de consulta sin cambiar asociaciones activas. Alternativas de vocabulario revisadas y preguntas de comprensión reformuladas. Se conserva la planificación pedagógica de la 99, perfiles, nube y progreso. No es una certificación exhaustiva de todas las acepciones o los bancos históricos.
 
-## Alcance
-El acceso usa Firebase JS SDK modular 12.11.0, GoogleAuthProvider, signInWithPopup y onAuthStateChanged. El SDK se carga desde la CDN únicamente al abrir Perfiles en una web compatible y configurada. El HTML local sigue funcionando sin Firebase. Se mantiene una sesión Google persistente en el navegador; cierra sesión en equipos compartidos. La identidad Google no se vincula ni sincroniza con los cinco perfiles locales: no hay escritura ni lectura de Firestore en esta versión. Firebase Authentication almacena la identidad, no el aprendizaje. No configures Firestore en modo de prueba ni publiques datos personales. La interfaz de acceso no protege los archivos estáticos públicos. Exporta progreso antes de cambiar de origen (local, Pages o Codespaces).
+## Cambios 102
+Controles de ruta cada cinco fascículos obligatorios, con al menos cinco fascículos restantes antes del examen final. Historial de controles retirados conservado. Glosario de lectura ampliado con formas explícitas y diccionario completo, sin inventar lemas. Portada propia del fascículo como alternativa de ilustración introductoria cuando no haya escena específica. El guardado local sigue siendo inmediato; la nube agrupa cambios y no consulta periódicamente mientras el progreso está limpio. Se mantienen los conflictos de Firestore. Se elimina el buscador duplicado de acepciones, no la búsqueda principal. Se retiran etiquetas internas y avisos obsoletos. No se incorpora taller de escritura.
 
-Fuentes oficiales:
-- https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-- https://docs.github.com/en/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository
-- https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace
-- https://firebase.google.com/docs/web/setup
-- https://firebase.google.com/docs/auth/web/google-signin
+## Cambios 103
+- Controles cada cinco nuevos fascículos obligatorios, sin control coincidente con el examen de nivel. El resto pendiente pasa al primer control del nivel siguiente; un final siempre evalúa todo su propio nivel. El final C2 cierra la ruta. Los resultados históricos se conservan; una aprobación antigua con ámbito distinto no se presenta como aprobación del nuevo ámbito.
+- 2.063 ejemplos bilingües incorporados a acepciones existentes, en `lexicon-examples.js`. Recuperación de corpus propio, redacción editorial y patrones contextualizados revisables. 519 asociaciones de formas flexionadas al glosario. No es revisión humana exhaustiva.
+- Sesión única cooperativa por UID Google. El nuevo inicio de sesión explícito desplaza al anterior; se cierra por tres horas de inactividad. Guarda localmente antes del cierre; no puede detectar el otro dispositivo sin conexión, ni revoca los tokens globales de Google. El guardado remoto requiere la sesión vigente.
+- **Imprescindible:** exportar el progreso antes de actualizar, desplegar todos los archivos de la 103 y publicar el contenido nuevo de `firestore.rules` en Firebase Console > Firestore Database > Rules. Si el proyecto es compartido con English u otros servicios, integrar estas reglas sin borrar las de los otros servicios. No modificar `firebase-config.json`. Los clientes antiguos dejan de escribir tras crearse el registro de sesión. Actualizar todos los dispositivos y probar la recuperación desde dos dispositivos.
+- No se incorpora taller de escritura ni IA. No se modifican las ilustraciones.
