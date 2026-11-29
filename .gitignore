@@ -1,9 +1,0 @@
-# Do not store credentials, personal backups or service account keys.
-.env
-.env.*
-*service-account*.json
-*serviceAccount*.json
-*progreso*.json
-*progress*.json
-*backup*.json
-*.zip
