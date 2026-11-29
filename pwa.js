@@ -13,7 +13,7 @@ function attach(d){if(d.querySelector('[data-ww91-pwa]'))return;const panel=docu
 window.WW91PWA={attach,download};if(supported())window.addEventListener('load',()=>register().catch(e=>console.warn('PWA:',e.message)));})();
 
 /* WW94: explicit, version-aware, non-destructive update protocol. */
-(()=>{'use strict';const RELEASE='110',scope=new URL('./',location.href).href;let busy=false;
+(()=>{'use strict';const RELEASE='112',scope=new URL('./',location.href).href;let busy=false;
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 async function published(){const u=new URL('version.json',scope);u.searchParams.set('ww94',String(Date.now()));const response=await fetch(u,{cache:'no-store',credentials:'same-origin'});if(!response.ok)throw Error('No se pudo consultar la versión publicada.');const v=await response.json();if(v.edition!=='deutsch'||!/^\d+(?:\.\d+)*$/.test(String(v.version)))throw Error('La versión publicada no es válida.');return String(v.version);}
 function ask(worker,data,ms=8000){return new Promise((resolve,reject)=>{if(!worker){reject(Error('Servicio de actualización no disponible.'));return;}const channel=new MessageChannel(),timer=setTimeout(()=>{channel.port1.close();reject(Error('El servicio no respondió. Cierra las ventanas de Deutsch y vuelve a abrir con conexión.'));},ms);channel.port1.onmessage=e=>{clearTimeout(timer);channel.port1.close();resolve(e.data);};try{worker.postMessage(data,[channel.port2]);}catch(e){clearTimeout(timer);channel.port1.close();reject(e);}});}
@@ -24,4 +24,4 @@ function attach(page,saveProgress){const b=page.querySelector('[data-ww94-update
  const prepared=await prepare(reg,target,show);if(!saveProgress())throw Error('Vuelve a Configuración para completar la actualización.');if(prepared.waiting){show('Activando versión '+target+' sin borrar tu progreso…');changing=true;navigator.serviceWorker.addEventListener('controllerchange',reload,{once:true});const result=await ask(prepared.worker,{type:'WW94_ACTIVATE',expected:target});if(!result.ok)throw Error(result.error||'No se pudo activar la actualización.');const end=Date.now()+20000;while(changing&&Date.now()<end){if(await workerVersion(navigator.serviceWorker.controller)===target){reload();break;}await delay(300);}if(changing)throw Error('La versión está preparada. Cierra y vuelve a abrir WortWald.');}else if(target!==RELEASE||await workerVersion(navigator.serviceWorker.controller)!==RELEASE){changing=true;reload();}else show('Ya tienes la última versión ('+RELEASE+').');
  }catch(e){show('No se pudo actualizar: '+e.message);}finally{changing=false;navigator.serviceWorker.removeEventListener('controllerchange',reload);busy=false;b.disabled=false;}};
 }
-window.WW94Update={attach};})();
+window.WW94Update=Object.freeze({attach,release:RELEASE});})();

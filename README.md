@@ -1,3 +1,26 @@
+# WortWald Deutsch 112 — Beta final II
+
+## Estado de la versión 112
+
+- 550 ejemplos bilingües corregidos por acepción; se eliminan las dos familias de relleno «Hier ist/sind» con personaje y «Wir üben heute das Wort». Revisión inicial de los grupos de frases compartidas más frecuentes. Quedan lotes pendientes, descritos en `AUDITORIA_112.md`.
+- Título de pestaña, mantenimiento y metadatos de publicación coherentes con v112. No introducir números de versión fijos en funciones de renderizado. Mantener los identificadores de migración, progreso y caché compatibles.
+- Se conservan 11.273 acepciones, 251 fascículos con portada, 677 recursos multimedia, las mejoras de v111, y Firebase. No se incluye `firebase-config.json` activo.
+- Instalación: actualización acumulativa desde v110 o PWA completo. Conservar `.git`, configuración Firebase y exportación de progreso. Prueba real de navegador, audio y Firebase pendiente.
+- Próxima prioridad: terminar los ejemplos de relleno B2/C1 y los grupos de frases compartidas que no representen la acepción; auditoría pedagógica posterior. Véase `AUDITORIA_112.md`.
+
+## Historial anterior
+
+# WortWald Deutsch 111 — Beta final I
+
+## Estado de la versión 111
+
+- Auditoría inicial: 125 pares de ejemplos corregidos, 104 niveles C2 restaurados, confirmación de copia en nube y reutilización de caché corregidas.
+- Se conservan 251 fascículos con portada, 677 recursos multimedia y 11.273 acepciones. No se alteran las reglas de Firebase ni los identificadores de progreso.
+- Véase `AUDITORIA_111.md` para alcance, comprobaciones y tareas pendientes. La prueba integral en navegador, Google/Firebase y audio real sigue pendiente.
+- Instalación: utilizar el ZIP incremental correspondiente a la versión publicada (110 o 108), conservar `.git` y `firebase-config.json`, exportar el progreso antes de actualizar.
+
+## Historial anterior
+
 # WortWald Deutsch 110 — WortWald Visual · cierre de la ampliación visual
 
 ## Estado al cierre de v110
