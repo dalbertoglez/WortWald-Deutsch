@@ -1,0 +1,63 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ownGoogle(uid) {
+      return request.auth != null && request.auth.uid == uid
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+    function validRevision(v) {
+      return v is string && v.matches('^[0-9a-f-]{36}$');
+    }
+    function leasePath(uid) { return /databases/$(database)/documents/users/$(uid)/wortwaldDeutsch/session; }
+    function progressPath(uid) { return /databases/$(database)/documents/users/$(uid)/wortwaldDeutsch/progress; }
+    function activeLease(uid, id) {
+      let lease = get(leasePath(uid)).data;
+      return validRevision(id) && lease.id == id && lease.active == true
+        && request.time < lease.updatedAt + duration.value(3, 'h');
+    }
+    function canSave(uid, payload) {
+      return !exists(leasePath(uid)) || (payload.keys().hasAll(['sessionId']) && activeLease(uid,payload.sessionId));
+    }
+    match /users/{uid}/wortwaldDeutsch/session {
+      allow get: if ownGoogle(uid);
+      allow create: if ownGoogle(uid) && validSessionDocument() && request.resource.data.active == true;
+      allow update: if ownGoogle(uid) && validSessionDocument()
+        && (request.resource.data.active == true || request.resource.data.id == resource.data.id);
+      function validSessionDocument() { return request.resource.data.keys().hasOnly(['id','active','updatedAt'])
+        && request.resource.data.keys().hasAll(['id','active','updatedAt'])
+        && validRevision(request.resource.data.id)
+        && request.resource.data.active is bool
+        && request.resource.data.updatedAt == request.time; }
+    }
+    match /users/{uid}/wortwaldDeutsch/progress {
+      allow get: if ownGoogle(uid);
+      allow create, update: if ownGoogle(uid)
+        && request.resource.data.keys().hasOnly(['schema','revision','hash','encoding','count','updatedAt','sessionId'])
+        && canSave(uid, request.resource.data)
+        && request.resource.data.schema == 1
+        && validRevision(request.resource.data.revision)
+        && request.resource.data.hash is string
+        && request.resource.data.hash.matches('^[0-9a-f]{64}$')
+        && request.resource.data.encoding in ['utf8','gzip']
+        && request.resource.data.count is int
+        && request.resource.data.count >= 1 && request.resource.data.count <= 28
+        && request.resource.data.updatedAt == request.time;
+      match /chunks/{chunkId} {
+        allow get: if ownGoogle(uid) && chunkId.matches('^c([0-9]|1[0-9]|2[0-7])$');
+        allow delete: if ownGoogle(uid) && chunkId.matches('^c([0-9]|1[0-9]|2[0-7])$')
+          && canSave(uid,getAfter(progressPath(uid)).data);
+        allow create, update: if ownGoogle(uid) && chunkId.matches('^c([0-9]|1[0-9]|2[0-7])$')
+          && canSave(uid,getAfter(progressPath(uid)).data)
+          && getAfter(progressPath(uid)).data.revision == request.resource.data.revision
+          && request.resource.data.keys().hasOnly(['revision','index','data'])
+          && validRevision(request.resource.data.revision)
+          && request.resource.data.index is int
+          && request.resource.data.index >= 0 && request.resource.data.index < 28
+          && request.resource.data.data is string
+          && request.resource.data.data.size() <= 240000;
+      }
+    }
+    // Any other path is denied by default. In a shared project preserve existing rules.
+  }
+}
