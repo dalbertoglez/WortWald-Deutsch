@@ -1,13 +1,10 @@
-# WortWald Deutsch 100 — portadas temáticas
+# WortWald Deutsch 101 — precisión lingüística
 
-Versión de cobertura visual sobre la 99. Se incorporan 86 portadas para los fascículos pendientes: 16 recortes originales de una lámina de acuarela y 70 composiciones vectoriales editoriales, de estilo más esquemático. Las 70 vectoriales son una solución visual provisional; queda pendiente la unificación artística. No son fotografías culturales ni viñetas narrativas nuevas. Se conservan todos los 591 recursos anteriores, el vocabulario, las preguntas, la planificación de la 99 y la sincronización de Firebase. El nuevo inventario tiene 677 recursos. 
+## Política visual obligatoria
+Una portada de fascículo debe ser una ilustración narrativa, de acuarela y personajes de WortWald, coherente con su temática y comprobada antes de asignarla. Si no existe una imagen apropiada, mantener la portada vacía y marcada como pendiente. No utilizar vectores, pictogramas ni composiciones de relleno en sustitución de portadas. Los iconos funcionales de interfaz no están afectados. Se retiran las 70 portadas vectoriales de la versión 100 y se conservan las 16 acuarelas y los 591 recursos anteriores. Se añade una acuarela nueva para C1-01 (Vivir en otro país). Quedan 69 portadas pendientes. Las portadas no son fotografías culturales ni viñetas específicas. No se incorpora taller de escritura a la aplicación.
 
-## Actualización acumulada desde 96
+## Actualización
+Guardar una copia del progreso y de firebase-config.json. Copiar el ZIP acumulado desde 96 si todavía se usa esa versión, o el ZIP desde 100 si está actualizado. El archivo firebase-config.json y la carpeta .git deben conservarse. El ZIP de actualización NO contiene la configuración de Firebase. Desde v100 se deben borrar exclusivamente las 70 rutas listadas en el archivo de eliminación separado (media69/ww100-*.webp indicadas); no borrar la carpeta completa. Si se omite este borrado, no se muestran ni se descargan las imágenes retiradas, pero seguirán existiendo archivos inactivos en el repositorio. Con GitHub Desktop revisar Changes, Commit y Push. Después del despliegue, Configuración > Aplicación y mantenimiento > Actualizar WortWald.
 
-1. Exportar progreso y comprobar copia remota. Abrir el repositorio existente en GitHub Desktop, seleccionar su rama publicada y hacer Fetch origin / Pull origin.
-2. Guardar una copia de firebase-config.json fuera del repositorio. La PWA completa contiene una configuración vacía; no sustituir la del sitio publicado. Conservar .git, archivos personalizados, CNAME y flujos de trabajo si existen.
-3. Recomendado: descomprimir el ZIP ACTUALIZACION_ACUMULADA_DESDE_96 en la raíz del repositorio, reemplazando archivos del mismo nombre. Incluye todos los cambios entre las PWA de referencia 96 y 100, sin firebase-config.json. No hay que instalar 97, 98 ni 99 por separado. Alternativamente copiar todos los archivos de la PWA completa sin borrar la carpeta .git y sin sobrescribir firebase-config.json.
-4. Revisar Changes, hacer commit en la rama publicada y Push origin. Comprobar el despliegue de Pages en Actions. En la web, Configuración > Aplicación y mantenimiento > Actualizar WortWald. Cerrar otras ventanas de Deutsch si lo solicita. No limpiar almacenamiento del dominio.
-5. Comprobar versión 100, inicio de sesión, estado del guardado en nube y progreso. Las reglas Firestore no cambian; si ya estaban configuradas no volver a publicarlas.
-
-El ZIP acumulado se basa en los paquetes de referencia, no en una inspección remota del repositorio del usuario. Mantener archivos personalizados.
+## Revisión editorial
+Revisión selectiva de acepciones, regímenes verbales, colocaciones y ejemplos; nuevas acepciones de consulta sin cambiar asociaciones activas. Alternativas de vocabulario revisadas y preguntas de comprensión reformuladas. Se conserva la planificación pedagógica de la 99, perfiles, nube y progreso. No es una certificación exhaustiva de todas las acepciones o los bancos históricos.
