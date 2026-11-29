@@ -1,7 +1,81 @@
-# WortWald Deutsch — ficha de continuidad (v107)
+# WortWald Deutsch — ficha de continuidad (v108)
+
+## Instalación de la v108
+Extrae el ZIP incremental correspondiente a la última versión instalada (104, 106 o 107) en la raíz del repositorio. Conserva `.git`, `firebase-config.json` real y copias del progreso. No es necesario cambiar las reglas de Firestore. Tras commit y push, usa Actualizar WortWald.
+
+## Estado al cierre de v108 — segunda entrega visual
+- 28 nuevas portadas temáticas (C1: 17; C2: 11); 219/251 fascículos con portada; 32 pendientes (C1: 18; C2: 14). 645 recursos multimedia. Se descartaron las escenas que no correspondían a los relatos pendientes; no se declara completada la fase visual. Las láminas originales eran verticales; se mantienen las proporciones, sin estirar. La interfaz existente puede recortarlas al mostrar miniaturas.
+- Se mantiene la norma de no mostrar etiquetas internas de desarrollo al alumno; se conservan las mejoras de interfaz, léxico, audio, autenticación y progreso de v107. Firebase activo no incluido.
+- Paquetes completo y acumulativos desde 104, 106 y 107. Próximo objetivo: completar exactamente las portadas pendientes antes de beta. Ver lista de pendientes abajo. Prueba real de navegador/Firebase pendiente.
+
+### Portadas incorporadas
+- C1-03 — Restaurar un edificio histórico: Restauración de fachada con andamios y planos.
+- C1-04 — El alquiler y el barrio: Visita a un barrio residencial con agente inmobiliario.
+- C1-05 — De fábrica a espacio cultural: Nave industrial transformada en espacio cultural.
+- C1-06 — Encuestas y opinión pública: Encuesta de opinión en una plaza.
+- C1-08 — Campañas para reducir el desperdicio: Recuperación y aprovechamiento de alimentos.
+- C1-09 — Ropa usada y consumo responsable: Mercado de prendas usadas.
+- C1-10 — Una novela policíaca: Investigación detectivesca con pistas.
+- C1-12 — La historia de una familia emigrante: Álbum familiar y recuerdos de emigración.
+- C1-13 — Intercambios universitarios en Europa: Estudiantes en un campus universitario.
+- C1-20 — Seguridad en un taller: Trabajo en taller con protección ocular.
+- C1-23 — Recuerdos y silencios familiares: Conversación familiar sobre fotografías antiguas.
+- C1-24 — Interpretación en servicios públicos: Atención administrativa a un grupo de visitantes.
+- C1-25 — Estudiar lejos de casa: Despedida en una estación con equipaje.
+- C1-28 — El archivo de un teatro histórico: Visita a un teatro histórico.
+- C1-37 — Organizar un hospital en invierno: Atención y personal en una sala de hospital.
+- C1-39 — Olas de calor y vida urbana: Calle urbana arbolada y movilidad sostenible.
+- C1-40 — La vida de un electrodoméstico: Reparación de un electrodoméstico para prolongar su vida útil.
+- C2-04 — Organizar una exposición internacional: Exposición en un museo.
+- C2-05 — Una novela sobre una familia: Lectura de una novela y recuerdos de familia.
+- C2-06 — Un accidente de tráfico ante el juez: Consulta de documentos judiciales y balanza de justicia.
+- C2-12 — El comercio en los centros históricos: Comercio y visitantes en una plaza histórica.
+- C2-13 — La pensión y el ahorro a largo plazo: Asesoramiento sobre ahorro y futuro.
+- C2-15 — Cuidar a familiares y cuidar de uno mismo: Grupo de conversación y apoyo.
+- C2-18 — Traducir instrucciones para viajeros: Viajeros internacionales en estación con mapa.
+- C2-19 — Los juegos de palabras en una radio: Estudio de radio y micrófonos.
+- C2-20 — El futuro de una estación de esquí: Senderismo alpino como alternativa de turismo.
+- C2-21 — Decidir sobre un tratamiento médico: Consulta sobre tratamiento y rehabilitación.
+- C2-26 — Una noticia que cambia al recortarla: Entrevista periodística en plaza pública.
+
+### Portadas pendientes
+- C1-14 — Cuando falta un producto
+- C1-15 — Observar el cielo nocturno
+- C1-16 — Agua en tiempos de sequía
+- C1-18 — Puentes que necesitan reparación
+- C1-19 — Seguridad alimentaria y trazabilidad
+- C1-21 — Cabaré y humor político
+- C1-22 — Participar en un estudio médico
+- C1-26 — Cambios de horario en el trabajo
+- C1-27 — Baterías y movilidad eléctrica
+- C1-29 — Información municipal comprensible
+- C1-30 — Cómo cambia el alemán entre generaciones
+- C1-31 — Investigar las corrientes marinas
+- C1-32 — Pronosticar el tiempo
+- C1-34 — Presión de grupo entre compañeros
+- C1-38 — Prevención y detección precoz
+- C1-41 — Transporte en zonas rurales
+- C1-45 — Corregir un artículo científico
+- C1-46 — Atención sanitaria cerca de casa
+- C2-01 — El humor en el trabajo
+- C2-02 — Elegir un seguro
+- C2-03 — La publicidad de alimentos
+- C2-07 — Dormir bien y estudiar mejor
+- C2-08 — El ruido de un barrio
+- C2-09 — La historia de una fábrica familiar
+- C2-11 — Reformar una comunidad de vecinos
+- C2-14 — Un desacuerdo por el reparto de turnos
+- C2-16 — La selección de personal mediante algoritmos
+- C2-17 — Restaurar una pintura antigua
+- C2-23 — Una polémica por la reforma de un colegio
+- C2-24 — Poesía sobre la ciudad y la naturaleza
+- C2-27 — El aniversario de un club deportivo
+- C2-28 — El futuro de un pueblo pequeño
+
+
 
 ## Punto de partida para futuras conversaciones
-El ZIP v107 completo es la nueva entrega; hay ZIP incrementales desde 106 y desde 104. Usa siempre el último ZIP funcional y esta ficha como base. No se ha reconstruido la totalidad de la antigua conversación; esta ficha resume la información verificable del código, los README y la conversación de v104/v105.
+El ZIP v108 completo es la nueva entrega; hay ZIP incrementales desde 107, 106 y 104. Usa siempre el último ZIP funcional y esta ficha como base. No se ha reconstruido la totalidad de la antigua conversación; esta ficha resume la información verificable del código, los README y la conversación de v104/v105.
 
 ## Estado al cierre de v107
 - WortWald Visual, primera entrega: 8 portadas nuevas en acuarela narrativa, las siete pendientes de B2 y C1-02. 617 recursos multimedia; 60 portadas pendientes (35 C1 y 25 C2). No usar portadas genéricas, iconos, fotomontajes ni ilustraciones no vinculadas al fascículo; continuar la fase visual antes de beta. Las generaciones que no correspondan se descartan.
@@ -24,14 +98,14 @@ El ZIP v107 completo es la nueva entrega; hay ZIP incrementales desde 106 y desd
 - Diseño: 609 recursos multimedia. 68 portadas narrativas pendientes; solo acuarelas narrativas temáticas y personajes WortWald, no vectores de relleno; dejar vacías las no aprobadas. Iconos funcionales no afectados. No incorporar taller de escritura ni IA al PWA sin solicitud expresa.
 
 ## Hoja de ruta propuesta
-106 — Lexikon III: primera entrega realizada; seguir ampliando la revisión editorial y bancos de preguntas de forma progresiva. 107 — WortWald Visual: 8 portadas nuevas; quedan 60, que deben cerrarse antes de dar por terminada la fase visual. 108 — Beta final (tras cerrar la fase visual): auditoría lingüística, pedagógica, funcional, rendimiento, audio, Firebase, accesibilidad y pruebas con estudiantes. Ajustar si las pruebas revelan errores prioritarios.
+106 — Lexikon III: primera entrega realizada; seguir ampliando la revisión editorial y bancos de preguntas de forma progresiva. 107 — WortWald Visual: 8 portadas nuevas; quedan 60, que deben cerrarse antes de dar por terminada la fase visual. 108 — segunda entrega visual; completar pendientes en la siguiente entrega. Beta final (tras cerrar la fase visual): auditoría lingüística, pedagógica, funcional, rendimiento, audio, Firebase, accesibilidad y pruebas con estudiantes. Ajustar si las pruebas revelan errores prioritarios.
 
 ## Publicación y seguridad del progreso
 1. Exportar progreso de todos los perfiles. Guardar copia del repositorio y del `firebase-config.json` real por separado, sin publicar credenciales privadas ni cuentas de servicio.
 2. Sustituir archivos en la raíz del mismo repositorio, sin borrar `.git`, ni cambiar dominio/ruta ni configuraciones propias. No usar `firebase-config.example.json` como configuración real. El ZIP no incluye la configuración activa.
 3. Verificar cambios, commit, push, esperar despliegue. Las reglas de Firestore no cambian de 104 a 105. No volver a reemplazarlas si ya funcionan.
 4. Configuración > Aplicación y mantenimiento > Actualizar WortWald. Comprobar perfil, progreso, sesión Google y funcionamiento offline. No desinstalar ni borrar datos para resolver un error de actualización.
-5. Mantener el ZIP v107, la ficha, los archivos de configuración real, exportaciones de progreso y los ZIP/recursos históricos que se quieran conservar antes de eliminar conversaciones anteriores.
+5. Mantener el ZIP v108, la ficha, los archivos de configuración real, exportaciones de progreso y los ZIP/recursos históricos que se quieran conservar antes de eliminar conversaciones anteriores.
 
 ## Mantenimiento técnico y validación
 - Datos: `wortwald-data.js`, `wortwald-engine.js`, `lexicon-examples.js`; los lotes de ejemplos se aplican por `ww85Sense(de,es)` sin reemplazar pares completos. Auditorías `window.__wortwaldAudit104` y `window.__wortwaldAudit105`.

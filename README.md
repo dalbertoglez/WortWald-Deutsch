@@ -1,4 +1,78 @@
-# WortWald Deutsch 107 — WortWald Visual · primera entrega
+# WortWald Deutsch 108 — WortWald Visual · segunda entrega
+
+## Instalación de la v108
+Extrae el ZIP incremental correspondiente a la última versión instalada (104, 106 o 107) en la raíz del repositorio. Conserva `.git`, `firebase-config.json` real y copias del progreso. No es necesario cambiar las reglas de Firestore. Tras commit y push, usa Actualizar WortWald.
+
+## Estado al cierre de v108 — segunda entrega visual
+- 28 nuevas portadas temáticas (C1: 17; C2: 11); 219/251 fascículos con portada; 32 pendientes (C1: 18; C2: 14). 645 recursos multimedia. Se descartaron las escenas que no correspondían a los relatos pendientes; no se declara completada la fase visual. Las láminas originales eran verticales; se mantienen las proporciones, sin estirar. La interfaz existente puede recortarlas al mostrar miniaturas.
+- Se mantiene la norma de no mostrar etiquetas internas de desarrollo al alumno; se conservan las mejoras de interfaz, léxico, audio, autenticación y progreso de v107. Firebase activo no incluido.
+- Paquetes completo y acumulativos desde 104, 106 y 107. Próximo objetivo: completar exactamente las portadas pendientes antes de beta. Ver lista de pendientes abajo. Prueba real de navegador/Firebase pendiente.
+
+### Portadas incorporadas
+- C1-03 — Restaurar un edificio histórico: Restauración de fachada con andamios y planos.
+- C1-04 — El alquiler y el barrio: Visita a un barrio residencial con agente inmobiliario.
+- C1-05 — De fábrica a espacio cultural: Nave industrial transformada en espacio cultural.
+- C1-06 — Encuestas y opinión pública: Encuesta de opinión en una plaza.
+- C1-08 — Campañas para reducir el desperdicio: Recuperación y aprovechamiento de alimentos.
+- C1-09 — Ropa usada y consumo responsable: Mercado de prendas usadas.
+- C1-10 — Una novela policíaca: Investigación detectivesca con pistas.
+- C1-12 — La historia de una familia emigrante: Álbum familiar y recuerdos de emigración.
+- C1-13 — Intercambios universitarios en Europa: Estudiantes en un campus universitario.
+- C1-20 — Seguridad en un taller: Trabajo en taller con protección ocular.
+- C1-23 — Recuerdos y silencios familiares: Conversación familiar sobre fotografías antiguas.
+- C1-24 — Interpretación en servicios públicos: Atención administrativa a un grupo de visitantes.
+- C1-25 — Estudiar lejos de casa: Despedida en una estación con equipaje.
+- C1-28 — El archivo de un teatro histórico: Visita a un teatro histórico.
+- C1-37 — Organizar un hospital en invierno: Atención y personal en una sala de hospital.
+- C1-39 — Olas de calor y vida urbana: Calle urbana arbolada y movilidad sostenible.
+- C1-40 — La vida de un electrodoméstico: Reparación de un electrodoméstico para prolongar su vida útil.
+- C2-04 — Organizar una exposición internacional: Exposición en un museo.
+- C2-05 — Una novela sobre una familia: Lectura de una novela y recuerdos de familia.
+- C2-06 — Un accidente de tráfico ante el juez: Consulta de documentos judiciales y balanza de justicia.
+- C2-12 — El comercio en los centros históricos: Comercio y visitantes en una plaza histórica.
+- C2-13 — La pensión y el ahorro a largo plazo: Asesoramiento sobre ahorro y futuro.
+- C2-15 — Cuidar a familiares y cuidar de uno mismo: Grupo de conversación y apoyo.
+- C2-18 — Traducir instrucciones para viajeros: Viajeros internacionales en estación con mapa.
+- C2-19 — Los juegos de palabras en una radio: Estudio de radio y micrófonos.
+- C2-20 — El futuro de una estación de esquí: Senderismo alpino como alternativa de turismo.
+- C2-21 — Decidir sobre un tratamiento médico: Consulta sobre tratamiento y rehabilitación.
+- C2-26 — Una noticia que cambia al recortarla: Entrevista periodística en plaza pública.
+
+### Portadas pendientes
+- C1-14 — Cuando falta un producto
+- C1-15 — Observar el cielo nocturno
+- C1-16 — Agua en tiempos de sequía
+- C1-18 — Puentes que necesitan reparación
+- C1-19 — Seguridad alimentaria y trazabilidad
+- C1-21 — Cabaré y humor político
+- C1-22 — Participar en un estudio médico
+- C1-26 — Cambios de horario en el trabajo
+- C1-27 — Baterías y movilidad eléctrica
+- C1-29 — Información municipal comprensible
+- C1-30 — Cómo cambia el alemán entre generaciones
+- C1-31 — Investigar las corrientes marinas
+- C1-32 — Pronosticar el tiempo
+- C1-34 — Presión de grupo entre compañeros
+- C1-38 — Prevención y detección precoz
+- C1-41 — Transporte en zonas rurales
+- C1-45 — Corregir un artículo científico
+- C1-46 — Atención sanitaria cerca de casa
+- C2-01 — El humor en el trabajo
+- C2-02 — Elegir un seguro
+- C2-03 — La publicidad de alimentos
+- C2-07 — Dormir bien y estudiar mejor
+- C2-08 — El ruido de un barrio
+- C2-09 — La historia de una fábrica familiar
+- C2-11 — Reformar una comunidad de vecinos
+- C2-14 — Un desacuerdo por el reparto de turnos
+- C2-16 — La selección de personal mediante algoritmos
+- C2-17 — Restaurar una pintura antigua
+- C2-23 — Una polémica por la reforma de un colegio
+- C2-24 — Poesía sobre la ciudad y la naturaleza
+- C2-27 — El aniversario de un club deportivo
+- C2-28 — El futuro de un pueblo pequeño
+
+
 
 ## Política visual obligatoria
 Una portada de fascículo debe ser una ilustración narrativa, de acuarela y personajes de WortWald, coherente con su temática y comprobada antes de asignarla. Si no existe una imagen apropiada, mantener la portada vacía y marcada como pendiente. No utilizar vectores, pictogramas ni composiciones de relleno en sustitución de portadas. Los iconos funcionales de interfaz no están afectados. Se retiran las 70 portadas vectoriales de la versión 100 y se conservan las 16 acuarelas y los 591 recursos anteriores. Se añade una acuarela nueva para C1-01 (Vivir en otro país). Se incorpora una acuarela de B2-36 en v102; se llega a v106 con 68 portadas pendientes. La v107 incorpora ocho más y quedan 60. Las portadas no son fotografías culturales ni viñetas específicas. No se incorpora taller de escritura a la aplicación.

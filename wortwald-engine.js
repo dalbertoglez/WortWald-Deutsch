@@ -10977,6 +10977,17 @@ WW72_POLICY.noCover=[...ww72MissingCover];
 const ww107PriorCover=ww31CoverOf;ww31CoverOf=c=>c?(WW107_ART[c.id]||ww107PriorCover(c)):'';
 window.__wortwaldAudit107={covers:()=>chapters.map(c=>({id:c.id,title:c.title,cover:ww31CoverOf(c),pending:ww72MissingCover.has(c.id)})),newArt:()=>({...WW107_ART}),matchControl:ww106SearchSelect};
 
+/* WW108: verified thematic cover additions; preserve existing scenes and cultural photographs. */
+const WW108_ART={"C1-03":"./media69/ww108-C1-03.webp","C1-04":"./media69/ww108-C1-04.webp","C1-05":"./media69/ww108-C1-05.webp","C1-06":"./media69/ww108-C1-06.webp","C1-08":"./media69/ww108-C1-08.webp","C1-09":"./media69/ww108-C1-09.webp","C1-10":"./media69/ww108-C1-10.webp","C1-12":"./media69/ww108-C1-12.webp","C1-13":"./media69/ww108-C1-13.webp","C1-20":"./media69/ww108-C1-20.webp","C1-23":"./media69/ww108-C1-23.webp","C1-24":"./media69/ww108-C1-24.webp","C1-25":"./media69/ww108-C1-25.webp","C1-28":"./media69/ww108-C1-28.webp","C1-37":"./media69/ww108-C1-37.webp","C1-39":"./media69/ww108-C1-39.webp","C1-40":"./media69/ww108-C1-40.webp","C2-04":"./media69/ww108-C2-04.webp","C2-05":"./media69/ww108-C2-05.webp","C2-06":"./media69/ww108-C2-06.webp","C2-12":"./media69/ww108-C2-12.webp","C2-13":"./media69/ww108-C2-13.webp","C2-15":"./media69/ww108-C2-15.webp","C2-18":"./media69/ww108-C2-18.webp","C2-19":"./media69/ww108-C2-19.webp","C2-20":"./media69/ww108-C2-20.webp","C2-21":"./media69/ww108-C2-21.webp","C2-26":"./media69/ww108-C2-26.webp"};
+Object.assign(WW95_ART,WW108_ART);
+for(const [cid,src] of Object.entries(WW108_ART)){
+ for(const map of [WW34_COVERS,WW33_COVERS,WW31_COVERS,WW24_COVERS,WW22_COVERS,WW19_NEW_COVERS])map[cid]=src;
+ ww72MissingCover.delete(cid);
+}
+WW72_POLICY.noCover=[...ww72MissingCover];
+const ww108PriorCover=ww31CoverOf;ww31CoverOf=c=>c?(WW108_ART[c.id]||ww108PriorCover(c)):'';
+window.__wortwaldAudit108={covers:()=>chapters.map(c=>({id:c.id,title:c.title,cover:ww31CoverOf(c),pending:ww72MissingCover.has(c.id)})),newArt:()=>({...WW108_ART})};
+
 /* WW92: Firebase identity is bound to a separate local learning profile. */
 const ww92Auth=window.WW92Auth.create({profiles:ww92Profiles,currentId:ww79Id,switchProfile:ww79Switch,refreshControls:ww92RefreshProfileControls,onState:s=>ww95Cloud.state(s),beforeForcedLogout:async()=>{if(ww12DevMode)ww12ToggleDev();ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente; exporta tu progreso.');},beforeLogout:async()=>{if(ww12DevMode)throw Error('Sal del modo de pruebas antes de cerrar sesión.');ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente.');const ok=await Promise.race([ww95Cloud.flush(),new Promise(r=>setTimeout(()=>r(false),6000))]);if(!ok&&!confirm('La copia en la nube no se ha confirmado. El progreso está guardado en este dispositivo. ¿Cerrar sesión igualmente?'))throw Error('Cierre de sesión cancelado.');}});
 if(progress.active&&progress.active.at<progress.active.queue.length){state.view='lesson';}if(!progress.active&&progress.placement)state.view=progress.placement.mode==='ww59'?'ww59Exam':'placement';render();
