@@ -13,7 +13,7 @@ function attach(d){if(d.querySelector('[data-ww91-pwa]'))return;const panel=docu
 window.WW91PWA={attach,download};if(supported())window.addEventListener('load',()=>register().catch(e=>console.warn('PWA:',e.message)));})();
 
 /* WW94: explicit, version-aware, non-destructive update protocol. */
-(()=>{'use strict';const RELEASE='108',scope=new URL('./',location.href).href;let busy=false;
+(()=>{'use strict';const RELEASE='110',scope=new URL('./',location.href).href;let busy=false;
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 async function published(){const u=new URL('version.json',scope);u.searchParams.set('ww94',String(Date.now()));const response=await fetch(u,{cache:'no-store',credentials:'same-origin'});if(!response.ok)throw Error('No se pudo consultar la versión publicada.');const v=await response.json();if(v.edition!=='deutsch'||!/^\d+(?:\.\d+)*$/.test(String(v.version)))throw Error('La versión publicada no es válida.');return String(v.version);}
 function ask(worker,data,ms=8000){return new Promise((resolve,reject)=>{if(!worker){reject(Error('Servicio de actualización no disponible.'));return;}const channel=new MessageChannel(),timer=setTimeout(()=>{channel.port1.close();reject(Error('El servicio no respondió. Cierra las ventanas de Deutsch y vuelve a abrir con conexión.'));},ms);channel.port1.onmessage=e=>{clearTimeout(timer);channel.port1.close();resolve(e.data);};try{worker.postMessage(data,[channel.port2]);}catch(e){clearTimeout(timer);channel.port1.close();reject(e);}});}

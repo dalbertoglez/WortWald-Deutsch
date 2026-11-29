@@ -1,4 +1,105 @@
-# WortWald Deutsch — ficha de continuidad (v108)
+# WortWald Deutsch — ficha de continuidad (v110)
+
+## Estado al cierre de v110 — cierre de WortWald Visual
+
+### Resumen verificable
+- Base de trabajo: PWA v109.
+- Objetivo de esta iteración: completar las **24 portadas pendientes**.
+- Resultado: **251 / 251 fascículos con portada**.
+- Cobertura completada en todos los niveles: **A1, A2, B1, B2, C1 y C2**.
+- La configuración activa de Firebase **no** se incluye en los ZIP.
+
+### Portadas añadidas en v110
+- C1-27 — Baterías y movilidad eléctrica
+- C1-29 — Información municipal comprensible
+- C1-30 — Cómo cambia el alemán entre generaciones
+- C1-31 — Investigar las corrientes marinas
+- C1-32 — Pronosticar el tiempo
+- C1-34 — Presión de grupo entre compañeros
+- C1-38 — Prevención y detección precoz
+- C1-41 — Transporte en zonas rurales
+- C1-45 — Corregir un artículo científico
+- C1-46 — Atención sanitaria cerca de casa
+- C2-01 — El humor en el trabajo
+- C2-02 — Elegir un seguro
+- C2-03 — La publicidad de alimentos
+- C2-07 — Dormir bien y estudiar mejor
+- C2-08 — El ruido de un barrio
+- C2-09 — La historia de una fábrica familiar
+- C2-11 — Reformar una comunidad de vecinos
+- C2-14 — Un desacuerdo por el reparto de turnos
+- C2-16 — La selección de personal mediante algoritmos
+- C2-17 — Restaurar una pintura antigua
+- C2-23 — Una polémica por la reforma de un colegio
+- C2-24 — Poesía sobre la ciudad y la naturaleza
+- C2-27 — El aniversario de un club deportivo
+- C2-28 — El futuro de un pueblo pequeño
+
+### Integración técnica
+1. Nuevas imágenes en `media69/ww110-*.webp`.
+2. `media37.json` actualizado para incluir las 24 rutas.
+3. `wortwald-engine.js` amplía el registro con `WW110_ART`, actualiza las tablas de portadas y vacía `ww72MissingCover`.
+4. `pwa.js`, `sw.js`, `manifest.webmanifest`, `index.html` y `version.json` se elevan a la versión 110.
+
+### Recursos y recuento
+- Recursos multimedia registrados: **677**.
+- No quedan portadas pendientes.
+
+### Recomendación para la siguiente fase
+Pasar a una **beta final** centrada en: audio, Firebase, pruebas reales en navegador, revisión pedagógica y lingüística, accesibilidad y rendimiento.
+
+### Validación de actualización
+- Inventario y servicio de actualización coherentes (677 recursos); hashes de todos los archivos CORE conservados.
+- La prueba real en GitHub Pages, navegador y Firebase sigue pendiente.
+
+## Historial y criterios de continuidad hasta v109
+
+# WortWald Deutsch — ficha de continuidad (v109)
+
+## Estado al cierre de v109 — tercera entrega visual
+- 8 nuevas portadas C1, asociadas a sus relatos concretos; 227/251 fascículos con portada (90,44 %). Quedan 24: 10 C1 y 14 C2. 653 recursos multimedia registrados. Se descartaron dos láminas que no respondían al encargo de escenas narrativas.
+- Se preservan las ilustraciones y funcionalidades anteriores, identificadores, progreso y Firebase. No se incluye la configuración activa. Prueba real en navegador y Firebase pendiente.
+- Instalación: extraer el ZIP incremental adecuado en la raíz del repositorio, conservar `.git` y `firebase-config.json`, hacer commit/push y actualizar desde la aplicación. Exportar antes el progreso.
+- Próxima versión: completar las 24 portadas pendientes antes de beta final.
+
+### Nuevas portadas
+- C1-14 — Cuando falta un producto
+- C1-15 — Observar el cielo nocturno
+- C1-16 — Agua en tiempos de sequía
+- C1-18 — Puentes que necesitan reparación
+- C1-19 — Seguridad alimentaria y trazabilidad
+- C1-21 — Cabaré y humor político
+- C1-22 — Participar en un estudio médico
+- C1-26 — Cambios de horario en el trabajo
+
+### Portadas pendientes
+- C1-27 — Baterías y movilidad eléctrica
+- C1-29 — Información municipal comprensible
+- C1-30 — Cómo cambia el alemán entre generaciones
+- C1-31 — Investigar las corrientes marinas
+- C1-32 — Pronosticar el tiempo
+- C1-34 — Presión de grupo entre compañeros
+- C1-38 — Prevención y detección precoz
+- C1-41 — Transporte en zonas rurales
+- C1-45 — Corregir un artículo científico
+- C1-46 — Atención sanitaria cerca de casa
+- C2-01 — El humor en el trabajo
+- C2-02 — Elegir un seguro
+- C2-03 — La publicidad de alimentos
+- C2-07 — Dormir bien y estudiar mejor
+- C2-08 — El ruido de un barrio
+- C2-09 — La historia de una fábrica familiar
+- C2-11 — Reformar una comunidad de vecinos
+- C2-14 — Un desacuerdo por el reparto de turnos
+- C2-16 — La selección de personal mediante algoritmos
+- C2-17 — Restaurar una pintura antigua
+- C2-23 — Una polémica por la reforma de un colegio
+- C2-24 — Poesía sobre la ciudad y la naturaleza
+- C2-27 — El aniversario de un club deportivo
+- C2-28 — El futuro de un pueblo pequeño
+
+
+## Historial de versiones anteriores
 
 ## Instalación de la v108
 Extrae el ZIP incremental correspondiente a la última versión instalada (104, 106 o 107) en la raíz del repositorio. Conserva `.git`, `firebase-config.json` real y copias del progreso. No es necesario cambiar las reglas de Firestore. Tras commit y push, usa Actualizar WortWald.
@@ -75,7 +176,7 @@ Extrae el ZIP incremental correspondiente a la última versión instalada (104, 
 
 
 ## Punto de partida para futuras conversaciones
-El ZIP v108 completo es la nueva entrega; hay ZIP incrementales desde 107, 106 y 104. Usa siempre el último ZIP funcional y esta ficha como base. No se ha reconstruido la totalidad de la antigua conversación; esta ficha resume la información verificable del código, los README y la conversación de v104/v105.
+El ZIP v109 completo es la nueva entrega; hay ZIP incrementales desde 108, 107, 106 y 104. Usa siempre el último ZIP funcional y esta ficha como base. No se ha reconstruido la totalidad de la antigua conversación; esta ficha resume la información verificable del código, los README y la conversación de v104/v105.
 
 ## Estado al cierre de v107
 - WortWald Visual, primera entrega: 8 portadas nuevas en acuarela narrativa, las siete pendientes de B2 y C1-02. 617 recursos multimedia; 60 portadas pendientes (35 C1 y 25 C2). No usar portadas genéricas, iconos, fotomontajes ni ilustraciones no vinculadas al fascículo; continuar la fase visual antes de beta. Las generaciones que no correspondan se descartan.
@@ -105,7 +206,7 @@ El ZIP v108 completo es la nueva entrega; hay ZIP incrementales desde 107, 106 y
 2. Sustituir archivos en la raíz del mismo repositorio, sin borrar `.git`, ni cambiar dominio/ruta ni configuraciones propias. No usar `firebase-config.example.json` como configuración real. El ZIP no incluye la configuración activa.
 3. Verificar cambios, commit, push, esperar despliegue. Las reglas de Firestore no cambian de 104 a 105. No volver a reemplazarlas si ya funcionan.
 4. Configuración > Aplicación y mantenimiento > Actualizar WortWald. Comprobar perfil, progreso, sesión Google y funcionamiento offline. No desinstalar ni borrar datos para resolver un error de actualización.
-5. Mantener el ZIP v108, la ficha, los archivos de configuración real, exportaciones de progreso y los ZIP/recursos históricos que se quieran conservar antes de eliminar conversaciones anteriores.
+5. Mantener el ZIP v109, la ficha, los archivos de configuración real, exportaciones de progreso y los ZIP/recursos históricos que se quieran conservar antes de eliminar conversaciones anteriores.
 
 ## Mantenimiento técnico y validación
 - Datos: `wortwald-data.js`, `wortwald-engine.js`, `lexicon-examples.js`; los lotes de ejemplos se aplican por `ww85Sense(de,es)` sin reemplazar pares completos. Auditorías `window.__wortwaldAudit104` y `window.__wortwaldAudit105`.
