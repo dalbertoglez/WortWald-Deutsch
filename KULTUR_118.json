@@ -1,0 +1,240 @@
+{
+  "local": {
+    "A1-08": {
+      "src": "./media-kultur/kultur-A1-08.webp",
+      "type": "recreacion_generada",
+      "de": "Eine leere Flasche wird in einen Pfandautomaten gesteckt.",
+      "es": "Una botella vacía se introduce en una máquina de devolución.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 505,
+      "height": 248,
+      "sha256": "815f183d18b85b20bfdef56e4d6951cba630afc6c8dac579620fa2d461f2874e"
+    },
+    "A2-41": {
+      "src": "./media-kultur/kultur-A2-41.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Kleingarten mit Laube und Pflanzen.",
+      "es": "Huerto con caseta y plantas; escena representativa, no es el museo de Leipzig.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 407,
+      "height": 296,
+      "sha256": "5760c8a89226c42b048d3faab7a78893ee72a12c4fc6b21a929c87d64af4e31a"
+    },
+    "B1-10": {
+      "src": "./media-kultur/kultur-B1-10.webp",
+      "type": "recreacion_generada",
+      "de": "Verschiedenfarbige Abfallbehälter. Die Zuordnung ist regional unterschiedlich.",
+      "es": "Cubos de distintos colores; su asignación varía según el municipio.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 395,
+      "height": 165,
+      "sha256": "f6329d4c06aa6a072ba22ddb8bfb019a035d5548b67fd3ab8427d6d32e07fd9b"
+    },
+    "C2-12": {
+      "src": "./media-kultur/kultur-C2-12.webp",
+      "type": "recreacion_generada",
+      "de": "Eine historische Altstadt mit Gastronomie und Fußgängern.",
+      "es": "Casco histórico con terrazas y peatones; no representa un lugar documentado.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 360,
+      "height": 360,
+      "sha256": "db30958cbbd8ee14022382a1b92ff424780e3563981bf5d1be02b4db642bc479"
+    },
+    "A1-06": {
+      "src": "./media-kultur/kultur-A1-06.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Familie verbringt Zeit im Park.",
+      "es": "Una familia pasa tiempo en un parque; ejemplo de una de las muchas formas de familia.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/b6877cddb0dea8ee270c8c95.webp",
+      "width": 660,
+      "height": 268,
+      "sha256": "7686946b0289eef2997b2b463ec01ea2a7142ee4b077cfaa3ff6680d0b8eba9e"
+    },
+    "A1-18": {
+      "src": "./media37/89965a0b29a5eda806f078df.webp",
+      "type": "recorte_reutilizado",
+      "de": "Rotes Apotheken-A an einer Fassade.",
+      "es": "A roja de una farmacia en la fachada.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/89965a0b29a5eda806f078df.webp",
+      "width": 309,
+      "height": 310,
+      "sha256": "89965a0b29a5eda806f078df5159378c9d397dfe19f3a4026897c52c32336749"
+    },
+    "A1-31": {
+      "src": "./media-kultur/kultur-A1-31.webp",
+      "type": "recorte_reutilizado",
+      "de": "Zwei Menschen begrüßen einander.",
+      "es": "Dos personas se saludan; la imagen no determina si se tutean.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/44258b8980b22500ea5c0d32.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "67720754cb36b7bd19ddc4131eec7d301c3deebadd9e46e5bb566324ee067323"
+    },
+    "A2-13": {
+      "src": "./media37/868ef702aa19b4139d829ae8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Gespräch unter Erwachsenen im beruflichen Umfeld.",
+      "es": "Conversación entre adultos en un entorno profesional.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/868ef702aa19b4139d829ae8.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "868ef702aa19b4139d829ae87bec52d9e3d035061e0c392aeb8710fd15b61830"
+    },
+    "A2-43": {
+      "src": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Fernzug am Bahnsteig; illustrative Szene.",
+      "es": "Tren de larga distancia en un andén; escena ilustrativa, no es una foto verificada de Fráncfort.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "9c82b78e27bf69d8c206c1f9efea25c4b34904025a4513e513810e38bbb6a36b"
+    },
+    "B1-03": {
+      "src": "./media37/14fe52da3a11d25813930af8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Radfahrer auf einem Weg am Wasser; kein Foto der Promenade in Münster.",
+      "es": "Ciclistas en un camino junto al agua; no es una fotografía de la Promenade de Münster.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/14fe52da3a11d25813930af8.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "14fe52da3a11d25813930af8c84cc4fc786e3e3cc6932147ea6b17683ca16085"
+    },
+    "B1-18": {
+      "src": "./media37/a2978195634c7d268048df81.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Vortrag vor einem Publikum.",
+      "es": "Conferencia ante un público.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/a2978195634c7d268048df81.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "a2978195634c7d268048df818def947350dcf516577dc48f57d5b3871fcdc8b7"
+    },
+    "B2-10": {
+      "src": "./media-kultur/kultur-B2-10.webp",
+      "type": "recorte_reutilizado",
+      "de": "Bücherregale und Leseplätze in einer Bibliothek.",
+      "es": "Estanterías y puestos de lectura de una biblioteca.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/4ec8eed6857f1e668663804b.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9"
+    },
+    "B2-25": {
+      "src": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Bus an einer Haltestelle im Stadtverkehr.",
+      "es": "Autobús en una parada de transporte urbano.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "caf42ff14868222bdfa3f3ca41aee6a1774fb65eb1b5e8d3c0d13124b327afb7"
+    },
+    "C1-35": {
+      "src": "./media37/7ed9c6be736f80169aa53705.webp",
+      "type": "recorte_reutilizado",
+      "de": "Forschende bei der Arbeit in einem Labor.",
+      "es": "Personal investigador trabajando en un laboratorio.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/7ed9c6be736f80169aa53705.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "7ed9c6be736f80169aa53705e05715f6abae4d4aad5e318988ef29e358819c2a"
+    }
+  },
+  "documentaryLinks": {
+    "A1-20": {
+      "author": "User: Bbb at wikivoyage shared",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+      "de": "Chinesischer Turm im Englischen Garten",
+      "es": "Torre China del Jardín Inglés",
+      "url": "https://commons.wikimedia.org/wiki/File:EnglischerGarten_chinesischerTurm.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-23": {
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "de": "Denkmal der Bremer Stadtmusikanten",
+      "es": "Monumento a los músicos de Bremen",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Bremer_Stadtmusikanten_Bremen_2026-02-01_02.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-30": {
+      "author": "Anne Offermanns",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Kölner Dom und Hohenzollernbrücke",
+      "es": "Catedral y puente Hohenzollern de Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hohenzollernbr%C3%BCcke.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-42": {
+      "author": "Wolfgang Gross Bochum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Wattenmeer bei Ebbe",
+      "es": "Mar de Frisia durante la bajamar",
+      "url": "https://commons.wikimedia.org/wiki/File:Wattenmeer_Nordfriesland.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-40": {
+      "author": "Michael Fiegle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Gipfel der Zugspitze",
+      "es": "Cima de la Zugspitze",
+      "url": "https://commons.wikimedia.org/wiki/File:Alpen_Zugspitze.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-41": {
+      "author": "Andreas Wolf 01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Historischer Kleingarten im Museum",
+      "es": "Huerto histórico en el museo de Leipzig",
+      "url": "https://commons.wikimedia.org/wiki/File:Kleingarten_um_1900.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-43": {
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "ICE am Frankfurter Hauptbahnhof",
+      "es": "ICE en la estación central de Fráncfort",
+      "url": "https://commons.wikimedia.org/wiki/File:20230124_ICE_Train_Frankfurt_(Main)_Hauptbahnhof.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "B1-03": {
+      "author": "Felix Hoffmann",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Promenade in Münster",
+      "es": "Promenade de Münster",
+      "url": "https://commons.wikimedia.org/wiki/File:Promenade_M%C3%BCnster.JPG",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    }
+  }
+}

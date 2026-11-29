@@ -1,3 +1,13 @@
+# WortWald Deutsch 118 — Kultur I
+
+- 42/251 notas con imagen local; 209 pendientes. Cuatro recreaciones nuevas, diez recursos históricos recuperados; ocho fuentes documentales enlazadas con autor/licencia, no descargadas. Ver `AUDITORIA_118.md`, `KULTUR_118.json` e `INVENTARIO_VISUAL_118.json`.
+- No confundir las cifras de montajes generados con estadísticas reales del PWA. No usar fotomontajes promocionales como fotografías ni simular lugares específicos. Mantener imágenes identificadas, texto alternativo, procedencia y créditos. La nueva carpeta `media-kultur` no altera rutas antiguas.
+- Próxima versión: Kultur II; procesar imágenes documentales por lotes cuando exista acceso a los binarios, y generar escenas representativas específicas por ID. Conservar configuración Firebase activa y exportaciones. 
+
+- Herramienta opcional `tools/kultur_prepare.py` para preparar lotes de fuentes documentales sin modificar el PWA; revisión visual obligatoria. Pruebas y uso en `AUDITORIA_118.md`.
+
+## Historial anterior
+
 # WortWald Deutsch 117 — consolidación técnica
 
 - Modo de pruebas oculto salvo sesión Google verificada de la cuenta designada; autorización local de interfaz, no privilegios de servidor. Sin clave de perfil. Se restaura progreso al perder autorización y se conservan reglas Firebase. No publicar datos de identificación en claro ni secretos del cliente.

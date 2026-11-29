@@ -1,9 +1,10 @@
 {
-  "version": "117",
+  "version": "118",
   "media": "external",
-  "resources": 677,
+  "resources": 684,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "117",
     "116",
     "115",
     "114",
@@ -59,22 +60,23 @@
     "113": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "114": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
     "115": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
-    "116": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383"
+    "116": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
+    "117": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383"
   },
   "sha256": {
-    "index.html": "4fa5651047aa8b95dea76fbf75e62566c2c3a045d4ab2860d5d009d1fddd98a7",
+    "index.html": "86319ae05a9c8ac3b8ab71895b683b872f222b93bb145b969d83ae97c07dc7ff",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
-    "media37.json": "7f7c2849fc470fc56523288fa47d667eb4f853b69a19d6161ab54671f5111383",
-    "pwa.js": "6cde25a782dd8d28ce06c6ed3d627d83b920548515de48a78859cde1583a083f",
+    "media37.json": "8569d3b7e279525bbca62a53b81a51b6e6fa9e628ce02be45ec36cd8a5a24121",
+    "pwa.js": "2189c8674dcc31c6e5d8488c3397c6baba7cbdc37014c10504571e46a58637fd",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
     "auth.js": "fecb78cdae50be4061cc73cf454a187b9d0485dec7903263a815ea3786c9ae1f",
     "cloud.js": "5b875c9aea2c44ebf99e66cf7e613c265deb32d03ea421a32056924b1fe75388",
     "wortwald-data.js": "e7bb7ba4e6ccbf41f7e54c35492e7bee02a6c5c7c64b5359936c3e7ad55b79ca",
     "lexicon-examples.js": "ae65955fdeca46c474aae6369bcacb50a3c73070de4d6860bb49a4f5e0d7a8a3",
-    "wortwald-engine.js": "7fa2f3a9976997f431d9d18b99ab463c3b9c008cde4d55b14ac659f719377cca"
+    "wortwald-engine.js": "5c0911e524e021551815ac44e6154becd8b63f6581a880bb1124f056098d418e"
   },
   "newArtSha256": {
     "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",
@@ -198,6 +200,13 @@
     "./media69/ww110-C2-23.webp": "17c441157696178a2035af7359d8b551196521246c59ff093e18961d8bf11cca",
     "./media69/ww110-C2-24.webp": "8609fb988d32ccc413cb348b8f70a42821f466bef98af3eff7fdad762b286f72",
     "./media69/ww110-C2-27.webp": "e34ba1a361ff195870c431c4cdb02e2496784fc6ed181ad7c60a074522099348",
-    "./media69/ww110-C2-28.webp": "00b9631a942de5823be157e18d70b3e5fc3b9e48642c391ef0a2c2d8c832577c"
+    "./media69/ww110-C2-28.webp": "00b9631a942de5823be157e18d70b3e5fc3b9e48642c391ef0a2c2d8c832577c",
+    "./media-kultur/kultur-A1-08.webp": "815f183d18b85b20bfdef56e4d6951cba630afc6c8dac579620fa2d461f2874e",
+    "./media-kultur/kultur-A2-41.webp": "5760c8a89226c42b048d3faab7a78893ee72a12c4fc6b21a929c87d64af4e31a",
+    "./media-kultur/kultur-B1-10.webp": "f6329d4c06aa6a072ba22ddb8bfb019a035d5548b67fd3ab8427d6d32e07fd9b",
+    "./media-kultur/kultur-C2-12.webp": "db30958cbbd8ee14022382a1b92ff424780e3563981bf5d1be02b4db642bc479",
+    "./media-kultur/kultur-A1-06.webp": "7686946b0289eef2997b2b463ec01ea2a7142ee4b077cfaa3ff6680d0b8eba9e",
+    "./media-kultur/kultur-A1-31.webp": "67720754cb36b7bd19ddc4131eec7d301c3deebadd9e46e5bb566324ee067323",
+    "./media-kultur/kultur-B2-10.webp": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9"
   }
 }
