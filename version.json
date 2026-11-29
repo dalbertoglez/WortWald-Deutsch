@@ -1,9 +1,10 @@
 {
-  "version": "103",
+  "version": "104",
   "media": "external",
   "resources": 609,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "103",
     "102",
     "101",
     "100",
@@ -31,22 +32,23 @@
     "99": "65ba3fdb20c401354e4066a911f2c4cf1ff43fd637f5c08d0786fabf8470e71a",
     "100": "96b1098916228ad859be0bb77c4751cbcffce3727fd513d5f7f1f57a8f9f5e2e",
     "101": "b129067cc24d683664251a44d3639defc37544ec4e705a853a269ce21c872170",
-    "102": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709"
+    "102": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
+    "103": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709"
   },
   "sha256": {
-    "index.html": "741718fe788fb07d6de90b8592d9d4d10ba52f6748990dd7f83b4f8651b04fe3",
+    "index.html": "c36d0052c8f327f021ccf30b46865a5d854cb8e189d75e6b989c631bb8e518d5",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
     "media37.json": "83e315eb24c024b9691f387d55146a6e483c45f33692ff8fc5a0a5fab6b70709",
-    "pwa.js": "d8d550dc6b9e6e0cd58862e5bba114db647cf272374aa1284b992f63f07cc09c",
+    "pwa.js": "5c0d19f70647df8801965bde045b1b1cd669cb5118c1627e1c512a92afd176ee",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "auth.js": "86c096fe22c8d2a878bc945be86f2b5b7b96ed895d9a854e246897baca86d1e8",
     "cloud.js": "4041e2e5cff6118a0c581bd682779e136337f7132f62d0f5556923dc3e9a00cf",
     "wortwald-data.js": "eff2b036d431016717b606d3b7a7e59efd32e063eb7b21252b512f3beabbcfb9",
-    "wortwald-engine.js": "1bc0157d24b30ece30ac0a00ae67dbf6addad122d20089ac674508077a9d5cac",
+    "wortwald-engine.js": "8f9c1220eaab3e1cbc2ccd157392b6b06f309c77e0e6874681e2e205432a8c42",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
-    "lexicon-examples.js": "0f92e608e9ef4e9cc8b5ee5f3ccba6e576b99cd1e9a2a6a26ba1682c93264bf9"
+    "lexicon-examples.js": "9a2374acebb5a58d64944128c235e2520f7e36fa916197e1e461a81b03312ede"
   },
   "newArtSha256": {
     "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",
