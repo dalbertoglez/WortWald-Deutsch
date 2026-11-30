@@ -1,3 +1,21 @@
+# WortWald Deutsch 121 — WortWald Kultur IV
+
+- 12 recreaciones fotorrealistas nuevas; 117/251 notas con imagen local. A1 completo; A2 41/45.
+- Auditoría comparativa de aleatorización y corrección de semillas en partes exclusivamente editoriales. Optimización de carga de la 120 conservada.
+- PWA completo y parche acumulativo 118→121. Conservar `.git`, configuración Firebase activa y exportaciones de progreso.
+- Consultar AUDITORIA_121.md, PRUEBAS_ALEATORIZACION_121.json, INVENTARIO_VISUAL_121.json y KULTUR_121.json.
+
+---
+
+# WortWald Deutsch 120 — WortWald Kultur III
+
+- 50 recursos culturales nuevos (20 fotorrealistas y 30 mapas/esquemas); A1 completo. 105/251 notas con imagen local.
+- Optimización de arranque, banco gramatical y caché. Los datos del usuario no se modifican.
+- PWA completo o parche acumulativo 118→120. Mantener `.git`, configuración Firebase activa y exportaciones de progreso.
+- Consultar AUDITORIA_120.md, INVENTARIO_VISUAL_120.json y KULTUR_120.json.
+
+---
+
 # WortWald Deutsch 119 — Kultur II
 
 - 55/251 notas con imagen local; 196 pendientes. 12 nuevas recreaciones y un recorte recuperado; 697 recursos multimedia. Ver `AUDITORIA_119.md`, `KULTUR_119.json` e `INVENTARIO_VISUAL_119.json`.

@@ -1,0 +1,1283 @@
+{
+  "local": {
+    "A1-08": {
+      "src": "./media-kultur/kultur-A1-08.webp",
+      "type": "recreacion_generada",
+      "de": "Eine leere Flasche wird in einen Pfandautomaten gesteckt.",
+      "es": "Una botella vacía se introduce en una máquina de devolución.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 505,
+      "height": 248,
+      "sha256": "815f183d18b85b20bfdef56e4d6951cba630afc6c8dac579620fa2d461f2874e"
+    },
+    "A2-41": {
+      "src": "./media-kultur/kultur-A2-41.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Kleingarten mit Laube und Pflanzen.",
+      "es": "Huerto con caseta y plantas; escena representativa, no es el museo de Leipzig.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 407,
+      "height": 296,
+      "sha256": "5760c8a89226c42b048d3faab7a78893ee72a12c4fc6b21a929c87d64af4e31a"
+    },
+    "B1-10": {
+      "src": "./media-kultur/kultur-B1-10.webp",
+      "type": "recreacion_generada",
+      "de": "Verschiedenfarbige Abfallbehälter. Die Zuordnung ist regional unterschiedlich.",
+      "es": "Cubos de distintos colores; su asignación varía según el municipio.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 395,
+      "height": 165,
+      "sha256": "f6329d4c06aa6a072ba22ddb8bfb019a035d5548b67fd3ab8427d6d32e07fd9b"
+    },
+    "C2-12": {
+      "src": "./media-kultur/kultur-C2-12.webp",
+      "type": "recreacion_generada",
+      "de": "Eine historische Altstadt mit Gastronomie und Fußgängern.",
+      "es": "Casco histórico con terrazas y peatones; no representa un lugar documentado.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 360,
+      "height": 360,
+      "sha256": "db30958cbbd8ee14022382a1b92ff424780e3563981bf5d1be02b4db642bc479"
+    },
+    "A1-06": {
+      "src": "./media-kultur/kultur-A1-06.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Familie verbringt Zeit im Park.",
+      "es": "Una familia pasa tiempo en un parque; ejemplo de una de las muchas formas de familia.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/b6877cddb0dea8ee270c8c95.webp",
+      "width": 660,
+      "height": 268,
+      "sha256": "7686946b0289eef2997b2b463ec01ea2a7142ee4b077cfaa3ff6680d0b8eba9e"
+    },
+    "A1-18": {
+      "src": "./media37/89965a0b29a5eda806f078df.webp",
+      "type": "recorte_reutilizado",
+      "de": "Rotes Apotheken-A an einer Fassade.",
+      "es": "A roja de una farmacia en la fachada.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/89965a0b29a5eda806f078df.webp",
+      "width": 309,
+      "height": 310,
+      "sha256": "89965a0b29a5eda806f078df5159378c9d397dfe19f3a4026897c52c32336749"
+    },
+    "A1-31": {
+      "src": "./media-kultur/kultur-A1-31.webp",
+      "type": "recorte_reutilizado",
+      "de": "Zwei Menschen begrüßen einander.",
+      "es": "Dos personas se saludan; la imagen no determina si se tutean.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/44258b8980b22500ea5c0d32.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "67720754cb36b7bd19ddc4131eec7d301c3deebadd9e46e5bb566324ee067323"
+    },
+    "A2-13": {
+      "src": "./media37/868ef702aa19b4139d829ae8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Gespräch unter Erwachsenen im beruflichen Umfeld.",
+      "es": "Conversación entre adultos en un entorno profesional.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/868ef702aa19b4139d829ae8.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "868ef702aa19b4139d829ae87bec52d9e3d035061e0c392aeb8710fd15b61830"
+    },
+    "A2-43": {
+      "src": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Fernzug am Bahnsteig; illustrative Szene.",
+      "es": "Tren de larga distancia en un andén; escena ilustrativa, no es una foto verificada de Fráncfort.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "9c82b78e27bf69d8c206c1f9efea25c4b34904025a4513e513810e38bbb6a36b"
+    },
+    "B1-03": {
+      "src": "./media37/14fe52da3a11d25813930af8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Radfahrer auf einem Weg am Wasser; kein Foto der Promenade in Münster.",
+      "es": "Ciclistas en un camino junto al agua; no es una fotografía de la Promenade de Münster.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/14fe52da3a11d25813930af8.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "14fe52da3a11d25813930af8c84cc4fc786e3e3cc6932147ea6b17683ca16085"
+    },
+    "B1-18": {
+      "src": "./media37/a2978195634c7d268048df81.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Vortrag vor einem Publikum.",
+      "es": "Conferencia ante un público.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/a2978195634c7d268048df81.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "a2978195634c7d268048df818def947350dcf516577dc48f57d5b3871fcdc8b7"
+    },
+    "B2-10": {
+      "src": "./media-kultur/kultur-B2-10.webp",
+      "type": "recorte_reutilizado",
+      "de": "Bücherregale und Leseplätze in einer Bibliothek.",
+      "es": "Estanterías y puestos de lectura de una biblioteca.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/4ec8eed6857f1e668663804b.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9"
+    },
+    "B2-25": {
+      "src": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Bus an einer Haltestelle im Stadtverkehr.",
+      "es": "Autobús en una parada de transporte urbano.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "caf42ff14868222bdfa3f3ca41aee6a1774fb65eb1b5e8d3c0d13124b327afb7"
+    },
+    "C1-35": {
+      "src": "./media37/7ed9c6be736f80169aa53705.webp",
+      "type": "recorte_reutilizado",
+      "de": "Forschende bei der Arbeit in einem Labor.",
+      "es": "Personal investigador trabajando en un laboratorio.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/7ed9c6be736f80169aa53705.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "7ed9c6be736f80169aa53705e05715f6abae4d4aad5e318988ef29e358819c2a"
+    },
+    "A1-19": {
+      "src": "./media-kultur/kultur-A1-19.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Familie feiert einen Geburtstag mit Kuchen und Kerzen.",
+      "es": "Una familia celebra un cumpleaños con tarta y velas.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 1,
+      "width": 348,
+      "height": 348,
+      "sha256": "48faadd3296580662a009aa4a9f8b48739a8f85365874643fe4558209448e188"
+    },
+    "A1-22": {
+      "src": "./media-kultur/kultur-A1-22.webp",
+      "type": "recreacion_generada",
+      "de": "Zuschauer sitzen in einem Kinosaal.",
+      "es": "Espectadores en una sala de cine; la imagen no indica si la película está doblada.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 2,
+      "width": 348,
+      "height": 348,
+      "sha256": "ab086f2412813dcbd552fe13a0fce76e34c1978fd70c1ac9772068e8ade154cd"
+    },
+    "A1-29": {
+      "src": "./media-kultur/kultur-A1-29.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person holt ein Paket an einer automatischen Paketstation ab.",
+      "es": "Una persona recoge un paquete de una estación automática.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 3,
+      "width": 348,
+      "height": 348,
+      "sha256": "ab9c0fdb0f14793d19efaafbf2774bb16d484587be05f5cfd2d6fbb1a30f6654"
+    },
+    "A1-33": {
+      "src": "./media-kultur/kultur-A1-33.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Straßenbahn hält an einer Haltestelle in einer Stadt.",
+      "es": "Un tranvía se detiene en una parada urbana; escena ilustrativa, sin ubicación concreta.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 4,
+      "width": 348,
+      "height": 348,
+      "sha256": "b0c2e8cd2472727e488c563c6c3a6532152ec99b7ad2f86e75ff8201bc254e64"
+    },
+    "A1-35": {
+      "src": "./media-kultur/kultur-A1-35.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Kundin probiert einen Pullover in einem Bekleidungsgeschäft an.",
+      "es": "Una clienta se prueba un jersey en una tienda de ropa.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 5,
+      "width": 348,
+      "height": 348,
+      "sha256": "e83a4b6ab8f6e6aae743822f4ded2f252d1667fff083d9aebaa51ee7aa3c1966"
+    },
+    "A1-36": {
+      "src": "./media-kultur/kultur-A1-36.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Park mit buntem Herbstlaub.",
+      "es": "Un parque con hojas otoñales.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 6,
+      "width": 348,
+      "height": 348,
+      "sha256": "7e45fa5740f4748d6cc3326eed2df33b22db95ad21fcf06a2fe60481782613cc"
+    },
+    "A1-37": {
+      "src": "./media-kultur/kultur-A1-37.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Fahrgast zeigt einen QR-Code auf seinem Handy.",
+      "es": "Un viajero muestra un código QR en su móvil durante un control.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 7,
+      "width": 348,
+      "height": 348,
+      "sha256": "e50fb3ecc4be00edb4373475dcd4097bd15b838b2ee4c8d7d015c11e1e29f014"
+    },
+    "A1-38": {
+      "src": "./media-kultur/kultur-A1-38.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Auszubildende arbeitet mit einem erfahrenen Kollegen in einer Werkstatt.",
+      "es": "Una aprendiz trabaja con un compañero experimentado en un taller.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 8,
+      "width": 348,
+      "height": 348,
+      "sha256": "b8148ed0a18ec88d1755a72122ec4d2be03444f470ac401a1d9848d797f0ffc5"
+    },
+    "A1-39": {
+      "src": "./media-kultur/kultur-A1-39.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Gruppe spielt auf einem Fußballplatz.",
+      "es": "Un grupo juega al fútbol en un campo deportivo.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 9,
+      "width": 348,
+      "height": 348,
+      "sha256": "4710edee134caa651164fcf7c04a0ef59cc5caf62a6450b37d95cb92d66556aa"
+    },
+    "A1-40": {
+      "src": "./media-kultur/kultur-A1-40.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Patient spricht mit einer Ärztin in einer Praxis.",
+      "es": "Un paciente habla con una médica en una consulta.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 10,
+      "width": 348,
+      "height": 348,
+      "sha256": "ff1fc9964f0a30c9c4db35e66fc7c9686064e8bd7c98620499e0e38082aefb05"
+    },
+    "A2-02": {
+      "src": "./media-kultur/kultur-A2-02.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person legt Unterlagen an einem Schalter vor.",
+      "es": "Una persona presenta documentos en una oficina; no es un trámite real documentado.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 11,
+      "width": 348,
+      "height": 348,
+      "sha256": "9d2612e200a3c5c2d083fa7fdc283557b4706a6809b10d6e37aff96f0bf76011"
+    },
+    "A2-03": {
+      "src": "./media-kultur/kultur-A2-03.webp",
+      "type": "recreacion_generada",
+      "de": "Ein aufgeschlagenes Märchenbuch mit Illustrationen.",
+      "es": "Un libro de cuentos abierto con grabados; recreación, no es una edición histórica acreditada.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 12,
+      "width": 348,
+      "height": 348,
+      "sha256": "86cd5e444e90de07af25013cfbd0aae9386965b4b901d4e89cf589396ebe1ff5"
+    },
+    "A1-42": {
+      "src": "./media-kultur/kultur-A1-42.webp",
+      "type": "recorte_reutilizado",
+      "de": "Sandstrand und Küstenlandschaft; illustrative Darstellung ohne bestimmten Ort.",
+      "es": "Playa de arena y paisaje costero; recreación sin localización concreta, no una fotografía del mar de Frisia.",
+      "origin": "recorte de generación 118 no utilizado antes",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 768,
+      "height": 230,
+      "sha256": "68150417fbc3fbe11fa529dba8ead436a919bcd4ef1eaea70da7c9267aaaefdb"
+    },
+    "A1-20": {
+      "src": "./media-kultur/kultur-A1-20.webp",
+      "type": "recreacion_generada",
+      "de": "Eine KI-Rekonstruktion des Chinesischen Turms mit Biergarten im Grünen.",
+      "es": "Recreación de la Torre China y una cervecería al aire libre en un parque; no documenta el lugar real.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_style_release_notes_poster.png [recorte (12, 446, 234, 607)]",
+      "width": 222,
+      "height": 161,
+      "sha256": "af77f666e6cd02fa9a072911b884f51a6bc65608b785e7bc59899ff843b6d87e"
+    },
+    "A1-23": {
+      "src": "./media-kultur/kultur-A1-23.webp",
+      "type": "recreacion_generada",
+      "de": "Die vier Bremer Stadtmusikanten als nachgestellte Bronzefigur.",
+      "es": "Recreación de la figura de bronce de los cuatro músicos de Bremen; no es una fotografía de la obra original.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_style_release_notes_poster.png [recorte (251, 446, 415, 607)]",
+      "width": 164,
+      "height": 161,
+      "sha256": "48841817c20de8b39d71e9820780afe77b532bc2a51155f899ba9c0d33c1aef4"
+    },
+    "A1-30": {
+      "src": "./media-kultur/kultur-A1-30.webp",
+      "type": "recorte_reutilizado",
+      "de": "Menschen auf einem Platz vor einer gotischen Kathedrale; eine frühere Illustration zu Köln.",
+      "es": "Personas en una plaza ante una catedral gótica; recreación anterior relacionada con Colonia, no una toma documental.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/f6d62075c17d0e1b29c9ff81.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "65fc76026e1a56dac18eb6a9f415eeb851a846ea205517a9b22a5af351440138"
+    },
+    "A2-06": {
+      "src": "./media-kultur/kultur-A2-06.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Skulptur in einem Kunstmuseum.",
+      "es": "Una escultura en una sala de museo de arte; escena representativa.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (1259, 20, 1632, 187)]",
+      "width": 373,
+      "height": 167,
+      "sha256": "b72ac1edbe5a495cdddd8fab2937df31203bec19e87c3d5e3727b13b6d4c2c61"
+    },
+    "A2-30": {
+      "src": "./media-kultur/kultur-A2-30.webp",
+      "type": "recorte_reutilizado",
+      "de": "Erwachsene besuchen einen Unterricht in einem Hörsaal.",
+      "es": "Personas adultas asisten a una clase; escena educativa representativa, no una Volkshochschule identificada.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/3d7e572fea00e781ebb95eb6.webp [recorte (3, 3, 408, 397)]",
+      "width": 405,
+      "height": 394,
+      "sha256": "70ac714b72200d7812897c58a6303c0d0c5bfdaacbc3ede327f1ee4c85192d33"
+    },
+    "A2-40": {
+      "src": "./media-kultur/kultur-A2-40.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Alpenlandschaft mit Schloss und Bergen.",
+      "es": "Paisaje alpino recreado con montañas y un castillo; no representa una ruta de senderismo acreditada.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (451, 411, 868, 630)]",
+      "width": 417,
+      "height": 219,
+      "sha256": "b1361ae98eb025a18fab603b384243891ce09886e19c4279463f915fa6d19001"
+    },
+    "B1-09": {
+      "src": "./media-kultur/kultur-B1-09.webp",
+      "type": "recreacion_generada",
+      "de": "Menschen treffen sich an einem Tisch im Freien.",
+      "es": "Personas conversando en una mesa al aire libre; encuentro informal.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (7, 400, 259, 624)]",
+      "width": 252,
+      "height": 224,
+      "sha256": "75a335e608cf70efab3b2612bfa1806e7ce8b53f5a2df509dedffbe503f6093c"
+    },
+    "B1-29": {
+      "src": "./media-kultur/kultur-B1-29.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine öffentliche Gesprächsrunde mit Zuhörenden.",
+      "es": "Debate público con asistentes; recreación de una forma de participación, no una sesión municipal identificada.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-03.webp",
+      "width": 553,
+      "height": 310,
+      "sha256": "a5ac1b494633476379d1038852418453623ce45bc93a80def24cb668e714f64b"
+    },
+    "B1-40": {
+      "src": "./media-kultur/kultur-B1-40.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein historisches Bauwerk mit Säulen, an das Brandenburger Tor angelehnt.",
+      "es": "Edificio monumental histórico inspirado en la Puerta de Brandeburgo; recreación, no fotografía documental.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/4582e45646be6d976248af09.webp",
+      "width": 309,
+      "height": 309,
+      "sha256": "bb30ef6ecf1760adffdff0cf18ae115e44201b54605ea9afd5fad6fe2e012358"
+    },
+    "B2-01": {
+      "src": "./media-kultur/kultur-B2-01.webp",
+      "type": "recreacion_generada",
+      "de": "Ein belebter Stadtplatz mit Gastronomie und Fußgängern.",
+      "es": "Plaza urbana con terrazas, comercio y peatones; escena representativa.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_dashboard_poster_in_warm_cr.png [recorte (376, 562, 679, 702)]",
+      "width": 303,
+      "height": 140,
+      "sha256": "ca360835aa11789be123062f9d6da8db9dd2503814baff3e2d69cb01fa79bdca"
+    },
+    "B2-03": {
+      "src": "./media-kultur/kultur-B2-03.webp",
+      "type": "recreacion_generada",
+      "de": "Ältere Fachwerkhäuser an einer Straße.",
+      "es": "Casas antiguas de entramado de madera en una calle; recreación sin lugar identificado.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (1396, 231, 1657, 415)]",
+      "width": 261,
+      "height": 184,
+      "sha256": "e80f361e7accbaef4c4a871ef7850f4b0fc5a06a883b885bde034a1e8969e7c4"
+    },
+    "B2-26": {
+      "src": "./media-kultur/kultur-B2-26.webp",
+      "type": "recreacion_generada",
+      "de": "Bäume, Grünflächen und ein Gewässer im öffentlichen Raum.",
+      "es": "Árboles, praderas y agua en un espacio público; ejemplo visual de zonas verdes.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_dashboard_poster_in_warm_cr.png [recorte (376, 344, 679, 481)]",
+      "width": 303,
+      "height": 137,
+      "sha256": "de8ff89a0efb0421ff7340fd5acf80d5c4a9f3c26e4dba60829ceb30353fe005"
+    },
+    "B2-33": {
+      "src": "./media-kultur/kultur-B2-33.webp",
+      "type": "recorte_reutilizado",
+      "de": "Abfallbehälter in verschiedenen Farben.",
+      "es": "Contenedores de residuos de distintos colores; las reglas de separación dependen del municipio.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/68282a4cc86b9511de02e2e4.webp",
+      "width": 309,
+      "height": 309,
+      "sha256": "14c3f257ec8cbe8c09d9f87f3b5888d06cbf034ceb62bb3f75189524d97071e6"
+    },
+    "B2-46": {
+      "src": "./media-kultur/kultur-B2-46.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Journalistin führt ein Gespräch auf einem öffentlichen Platz.",
+      "es": "Una periodista entrevista a una persona en un espacio público; escena ilustrativa.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-06.webp",
+      "width": 553,
+      "height": 309,
+      "sha256": "8791eda7baee58d2f913cce3ac8e0b6eb4f9cb01f056e5606af123825a66cd82"
+    },
+    "C1-25": {
+      "src": "./media-kultur/kultur-C1-25.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Person arbeitet mit Büchern in einer Bibliothek.",
+      "es": "Una persona estudia con libros en una biblioteca; escena relacionada con los lugares de estudio.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-05.webp",
+      "width": 554,
+      "height": 309,
+      "sha256": "053748c9238e2ff77ac93f2e5f95dce94aa3fcbf7347220293a442f9c6079521"
+    },
+    "C1-40": {
+      "src": "./media-kultur/kultur-C1-40.webp",
+      "type": "recorte_reutilizado",
+      "de": "Haushaltsgeräte werden in einer technischen Prüfumgebung untersucht.",
+      "es": "Electrodomésticos en un entorno de ensayo técnico; una fase posible de la evaluación de productos.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-02.webp",
+      "width": 554,
+      "height": 310,
+      "sha256": "964ddf4eecf3665f5ac364d891f522d8487351c260e740aa4a2c582f8d34f439"
+    },
+    "C1-17": {
+      "src": "./media-kultur/kultur-C1-17.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Fernzug an einem Bahnsteig.",
+      "es": "Tren de larga distancia en una estación; ilustración de una red de transporte.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/047a7c9737099b6a34fe6b25.webp [recorte (227, 3, 657, 397)]",
+      "width": 430,
+      "height": 394,
+      "sha256": "b96c83558327ee2e3da45067034b4f922c445eec761091f969343fdad8fac2c8"
+    },
+    "C1-14": {
+      "src": "./media-kultur/kultur-C1-14.webp",
+      "type": "recorte_reutilizado",
+      "de": "Frische Lebensmittel an einem Marktstand.",
+      "es": "Alimentos frescos en un puesto de mercado, punto de venta de una cadena de suministro.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/477df0e16fd4daf85b3d9f47.webp [recorte (4, 4, 408, 397)]",
+      "width": 404,
+      "height": 393,
+      "sha256": "882b04e73f5de55e9c4697e5536b9f8eb6b5eecba795cb55a1b124ea30eb04bf"
+    },
+    "C2-06": {
+      "src": "./media-kultur/kultur-C2-06.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein leerer Gerichtssaal mit Richterbank und Büchern.",
+      "es": "Sala de vistas judicial vacía; escena ilustrativa del contexto de las declaraciones de testigos.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-08.webp",
+      "width": 554,
+      "height": 310,
+      "sha256": "f4ae9decedc247feea59ca15492fb8702413fbb250d63950a3f96ac6e16e7f28"
+    },
+    "C2-20": {
+      "src": "./media-kultur/kultur-C2-20.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein alpines Gebäude mit blumengeschmückten Balkonen vor einem Gebirge.",
+      "es": "Edificio de estilo alpino con balcones floridos ante montañas; recreación, no alojamiento acreditado.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/776209047691df395dd50c38.webp [recorte (3, 3, 436, 397)]",
+      "width": 433,
+      "height": 394,
+      "sha256": "ae951a536464f9e7efaeb4eec6af47802cd8d240971978d7ace47d277d2174ee"
+    },
+    "A1-41": {
+      "src": "./media-kultur/kultur-A1-41.webp",
+      "type": "esquema_didactico",
+      "de": "Deutschland, Österreich, Schweiz, Luxemburg, Liechtenstein und Südtirol in Italien. Markierungen zeigen Beispiele aus dem Text, keine Sprachgrenzen.",
+      "es": "Alemania, Austria, Suiza, Luxemburgo, Liechtenstein y Tirol del Sur en Italia. Los colores y puntos marcan ejemplos del texto, no áreas lingüísticas.",
+      "origin": "Cartografía original a partir de Natural Earth lowres (dominio público), nota cultural 119.",
+      "original": "Natural Earth 1:110m, polígonos de países; puntos aproximados para microestados y región mencionada.",
+      "width": 780,
+      "height": 780,
+      "sha256": "15fd400c48239f2685e8d9ae15e402f932323d6c6414f0f4fb3dee81073b1b28"
+    },
+    "A2-10": {
+      "src": "./media-kultur/kultur-A2-10.webp",
+      "type": "esquema_didactico",
+      "de": "Deutschland grenzt an Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
+      "es": "Alemania y sus nueve vecinos: Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos.",
+      "origin": "Cartografía original a partir de Natural Earth lowres (dominio público), nota cultural 119.",
+      "original": "Natural Earth 1:110m, polígonos de países; puntos aproximados para microestados y región mencionada.",
+      "width": 780,
+      "height": 780,
+      "sha256": "854445fca4bca760aa3364543f116a4588bf8e7bd7607eea5f630df335c64ea8"
+    },
+    "A2-08": {
+      "src": "./media-kultur/kultur-A2-08.webp",
+      "type": "esquema_didactico",
+      "de": "Postkarte: Gruß links, Adresse rechts, Briefmarke oben rechts.",
+      "es": "Modelo ficticio: saludo a la izquierda, dirección a la derecha y sello arriba a la derecha.",
+      "origin": "Esquema original basado en la nota cultural. Datos ficticios.",
+      "original": "nota A2-08",
+      "width": 960,
+      "height": 580,
+      "sha256": "84aefb6028423f86bc8fee71fb498f5d49bccb16a1e4915e171fc43dda2e9d17"
+    },
+    "A2-18": {
+      "src": "./media-kultur/kultur-A2-18.webp",
+      "type": "esquema_didactico",
+      "de": "Der Briefumschlag. Briefmarke oben rechts, Empfängeranschrift rechts unten, Postleitzahl vor dem Ort.",
+      "es": "Modelo ficticio: remitente arriba a la izquierda, sello arriba a la derecha, destinatario abajo a la derecha y código postal antes de la localidad.",
+      "origin": "Esquema original basado en la nota cultural. Datos ficticios.",
+      "original": "nota A2-18",
+      "width": 960,
+      "height": 580,
+      "sha256": "0365298f16e838639262f77f52355008c0b6888be73de42e22f671f2f968f5c7"
+    },
+    "A2-05": {
+      "src": "./media-kultur/kultur-A2-05.webp",
+      "type": "esquema_didactico",
+      "de": "Die 16 Bundesländer: Berlin, Bremen, Hamburg, Baden-Württemberg, Bayern, Brandenburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen. Berlin, Bremen und Hamburg sind Stadtstaaten.",
+      "es": "Los 16 estados federados; en verde las tres ciudades-estado: Berlín, Bremen y Hamburgo.",
+      "origin": "Esquema original, lista completa basada en el tema de la nota.",
+      "original": "nota A2-05",
+      "width": 960,
+      "height": 580,
+      "sha256": "0826b4f1d1237a1ba5754214440b52c15cd028620bb2af2847f291ad0f1b5b52"
+    },
+    "A2-12": {
+      "src": "./media-kultur/kultur-A2-12.webp",
+      "type": "esquema_didactico",
+      "de": "Wetter und Klima. Wetter: Zustand der Atmosphäre an einem Ort und Tag.. Klima: Typische Bedingungen über viele Jahre.. Küste: Im Westen wirkt der Atlantik stärker.. Gebirge: In höheren Lagen ist es meist kälter..",
+      "es": "Tiempo: situación en un lugar y día; clima: condiciones típicas de muchos años. Influencia atlántica y altitud.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-12",
+      "width": 960,
+      "height": 580,
+      "sha256": "1a5e8dc1a566620fa5c5cfdb47f584c4f291f5d05ef8b8a5e3e05aed1df90a90",
+      "nodes": [
+        [
+          "Wetter",
+          "Zustand der Atmosphäre an einem Ort und Tag."
+        ],
+        [
+          "Klima",
+          "Typische Bedingungen über viele Jahre."
+        ],
+        [
+          "Küste",
+          "Im Westen wirkt der Atlantik stärker."
+        ],
+        [
+          "Gebirge",
+          "In höheren Lagen ist es meist kälter."
+        ]
+      ]
+    },
+    "A2-14": {
+      "src": "./media-kultur/kultur-A2-14.webp",
+      "type": "esquema_didactico",
+      "de": "Sprachprüfungen. A1 · A2: Elementare Sprachverwendung. B1 · B2: Selbstständige Sprachverwendung. C1 · C2: Kompetente Sprachverwendung. Vier Fertigkeiten: Hören · Lesen · Schreiben · Sprechen.",
+      "es": "Seis niveles del MCER y cuatro destrezas que pueden evaluarse. Los requisitos dependen de la entidad.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-14",
+      "width": 960,
+      "height": 580,
+      "sha256": "d9de3bd5fa2a4f23112be67d5cbaf71f1ae8cdddfb3f273b703527805963b5ef",
+      "nodes": [
+        [
+          "A1 · A2",
+          "Elementare Sprachverwendung"
+        ],
+        [
+          "B1 · B2",
+          "Selbstständige Sprachverwendung"
+        ],
+        [
+          "C1 · C2",
+          "Kompetente Sprachverwendung"
+        ],
+        [
+          "Vier Fertigkeiten",
+          "Hören · Lesen · Schreiben · Sprechen"
+        ]
+      ]
+    },
+    "A2-16": {
+      "src": "./media-kultur/kultur-A2-16.webp",
+      "type": "esquema_didactico",
+      "de": "Formeller Brief mit Absender, Empfänger, Datum, Betreff, Anrede, konkreter Frage und Grußformel.",
+      "es": "Modelo de carta formal ficticia: remitente, destinatario, fecha, asunto, saludo, pregunta concreta y despedida.",
+      "origin": "Esquema original basado en la nota.",
+      "original": "nota A2-16",
+      "width": 960,
+      "height": 580,
+      "sha256": "c75330240c8734b13e7058bbedf373eaaed76bba485cee1b099e9de40cff993a"
+    },
+    "A2-17": {
+      "src": "./media-kultur/kultur-A2-17.webp",
+      "type": "esquema_didactico",
+      "de": "Naturpark oder Nationalpark?. Naturpark: Naturschutz, Erholung und regionale Entwicklung verbinden.. Nationalpark: Natürliche Prozesse möglichst wenig beeinflussen..",
+      "es": "Un parque natural combina protección, ocio y desarrollo regional; un parque nacional busca procesos naturales con mínima intervención.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-17",
+      "width": 960,
+      "height": 580,
+      "sha256": "2ad9237ddc9ce607587c40a86c0f4a377d33c8c98e55fe35deaa03ec93e7ba1c",
+      "nodes": [
+        [
+          "Naturpark",
+          "Naturschutz, Erholung und regionale Entwicklung verbinden."
+        ],
+        [
+          "Nationalpark",
+          "Natürliche Prozesse möglichst wenig beeinflussen."
+        ]
+      ]
+    },
+    "A2-19": {
+      "src": "./media-kultur/kultur-A2-19.webp",
+      "type": "esquema_didactico",
+      "de": "Fiktive Speisekarte: Buchstaben verweisen auf eine Allergen-Legende. Die Kennzeichnung kann je nach Betrieb anders sein.",
+      "es": "Carta ficticia: las letras remiten a la leyenda de alérgenos; el sistema de códigos puede variar según el establecimiento.",
+      "origin": "Esquema didáctico original con datos ficticios.",
+      "original": "nota A2-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "3f3a76f9f3ae5e16c9c2d4293df8a8a8b1d90d85d02a1dff46b49d18043d13aa"
+    },
+    "A2-21": {
+      "src": "./media-kultur/kultur-A2-21.webp",
+      "type": "esquema_didactico",
+      "de": "Beispiel einer Abfahrtstafel mit Abfahrtszeit, Ziel, Zugnummer und Gleis. Keine tatsächlichen Abfahrten.",
+      "es": "Panel de salidas ficticio con hora, destino, número de tren y vía. No es un horario real.",
+      "origin": "Esquema original de datos ficticios.",
+      "original": "nota A2-21",
+      "width": 960,
+      "height": 580,
+      "sha256": "8ebee0af908004fbbc49c2d008caee7f26160a3920067d58e01c1320e90d9263"
+    },
+    "A2-22": {
+      "src": "./media-kultur/kultur-A2-22.webp",
+      "type": "esquema_didactico",
+      "de": "Gesundheitskarte und Medikamente. Praxis: Elektronische Gesundheitskarte vorzeigen.. Behandlung: Ärztliches Gespräch und Untersuchung.. Rezept: Wenn nötig, Verordnung erhalten.. Apotheke: Verordnetes Arzneimittel abholen..",
+      "es": "Consulta: mostrar tarjeta sanitaria, atención, receta si procede y retirada del medicamento.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-22",
+      "width": 960,
+      "height": 580,
+      "sha256": "aa2ae934591a19f65a88cc3cfc95d97f3879792c10e6dec7e09763e9458c82c5",
+      "nodes": [
+        [
+          "Praxis",
+          "Elektronische Gesundheitskarte vorzeigen."
+        ],
+        [
+          "Behandlung",
+          "Ärztliches Gespräch und Untersuchung."
+        ],
+        [
+          "Rezept",
+          "Wenn nötig, Verordnung erhalten."
+        ],
+        [
+          "Apotheke",
+          "Verordnetes Arzneimittel abholen."
+        ]
+      ]
+    },
+    "A2-25": {
+      "src": "./media-kultur/kultur-A2-25.webp",
+      "type": "esquema_didactico",
+      "de": "Kaltmiete und Nebenkosten. Kaltmiete: 600 € Grundmiete. Nebenkosten: 150 € vereinbarte Vorauszahlung. Warmmiete: 750 € in diesem Beispiel. Wichtig: Welche Kosten enthalten sind, steht im Vertrag..",
+      "es": "Ejemplo ficticio: alquiler base de 600 €, gastos de 150 €, total de 750 € en este caso; comprobar el contrato.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-25",
+      "width": 960,
+      "height": 580,
+      "sha256": "57383efacff730631ea499495f898be1b1b1a9e17bd7b11dcab36fac946bd356",
+      "nodes": [
+        [
+          "Kaltmiete",
+          "600 € Grundmiete"
+        ],
+        [
+          "Nebenkosten",
+          "150 € vereinbarte Vorauszahlung"
+        ],
+        [
+          "Warmmiete",
+          "750 € in diesem Beispiel"
+        ],
+        [
+          "Wichtig",
+          "Welche Kosten enthalten sind, steht im Vertrag."
+        ]
+      ]
+    },
+    "A2-26": {
+      "src": "./media-kultur/kultur-A2-26.webp",
+      "type": "esquema_didactico",
+      "de": "Bahn oder Flugzeug?. Bahn: Bahnhof → Zug → Bahnhof; oft von Zentrum zu Zentrum.. Flug: Anreise zum Flughafen → Flug → Weiterfahrt zum Ziel..",
+      "es": "Comparar todo el trayecto, incluidos acceso a estación/aeropuerto y desplazamiento hasta el destino.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-26",
+      "width": 960,
+      "height": 580,
+      "sha256": "26a75fbe1f4dfa5416f1fba534d46868c7aca5268fe65fd841b2175a1f63a68e",
+      "nodes": [
+        [
+          "Bahn",
+          "Bahnhof → Zug → Bahnhof; oft von Zentrum zu Zentrum."
+        ],
+        [
+          "Flug",
+          "Anreise zum Flughafen → Flug → Weiterfahrt zum Ziel."
+        ]
+      ]
+    },
+    "A2-28": {
+      "src": "./media-kultur/kultur-A2-28.webp",
+      "type": "esquema_didactico",
+      "de": "Bürgeramt und Standesamt. Bürgeramt: Anmeldung und Ausweisdokumente, je nach Gemeinde.. Standesamt: Personenstand: Geburt und Eheschließung.. Termin: Vorher erforderliche Unterlagen prüfen..",
+      "es": "Ejemplos de competencias: oficina ciudadana y registro civil; verificar trámite y documentos.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-28",
+      "width": 960,
+      "height": 580,
+      "sha256": "693b533c8c0af05fd8daa72349fd2112aaf5b9811cc8b7b3d8384975579ad079",
+      "nodes": [
+        [
+          "Bürgeramt",
+          "Anmeldung und Ausweisdokumente, je nach Gemeinde."
+        ],
+        [
+          "Standesamt",
+          "Personenstand: Geburt und Eheschließung."
+        ],
+        [
+          "Termin",
+          "Vorher erforderliche Unterlagen prüfen."
+        ]
+      ]
+    },
+    "A2-37": {
+      "src": "./media-kultur/kultur-A2-37.webp",
+      "type": "esquema_didactico",
+      "de": "Umtausch oder Mangel?. Gefällt nicht mehr: Umtausch im Laden oft freiwillig; Bedingungen prüfen.. Ware ist mangelhaft: Gesetzliche Mängelrechte können bestehen.. Beleg: Kaufnachweis und Beschreibung helfen..",
+      "es": "Distinguir cambio por preferencia del comprador de reclamación por defecto; conservar justificante.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-37",
+      "width": 960,
+      "height": 580,
+      "sha256": "fc225e65bd3f3c35e1fc41a3d3558d8156c99371bf006ba7e297ca623fe6bf80",
+      "nodes": [
+        [
+          "Gefällt nicht mehr",
+          "Umtausch im Laden oft freiwillig; Bedingungen prüfen."
+        ],
+        [
+          "Ware ist mangelhaft",
+          "Gesetzliche Mängelrechte können bestehen."
+        ],
+        [
+          "Beleg",
+          "Kaufnachweis und Beschreibung helfen."
+        ]
+      ]
+    },
+    "A2-44": {
+      "src": "./media-kultur/kultur-A2-44.webp",
+      "type": "esquema_didactico",
+      "de": "Wohnungsübergabe. Räume: Zustand und vorhandene Schäden. Zähler: Abgelesene Zählerstände. Schlüssel: Anzahl der übergebenen Schlüssel. Protokoll: Datum, Feststellungen und Beteiligte.",
+      "es": "Acta de entrega: estado, daños, lecturas de contadores, llaves y fecha; lista ilustrativa.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-44",
+      "width": 960,
+      "height": 580,
+      "sha256": "4b7f96bb3164736c9211f17b2ead141d6c9f8c3c07fb0bee89fe0274be9055c6",
+      "nodes": [
+        [
+          "Räume",
+          "Zustand und vorhandene Schäden"
+        ],
+        [
+          "Zähler",
+          "Abgelesene Zählerstände"
+        ],
+        [
+          "Schlüssel",
+          "Anzahl der übergebenen Schlüssel"
+        ],
+        [
+          "Protokoll",
+          "Datum, Feststellungen und Beteiligte"
+        ]
+      ]
+    },
+    "A2-45": {
+      "src": "./media-kultur/kultur-A2-45.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Wetterwarnung verstehen. Was?: Gewitter oder starker Regen. Wo?: Betroffenes Gebiet. Wann?: Beginn und Ende der Warnung. Was tun?: Aktualisierungen und lokale Hinweise beachten..",
+      "es": "Cómo leer una alerta: fenómeno, zona, periodo e indicaciones. No es un aviso meteorológico vigente.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-45",
+      "width": 960,
+      "height": 580,
+      "sha256": "f50144709804770eebf1fb6b8f282b6109f5514e1cdd803eba2f326175aed071",
+      "nodes": [
+        [
+          "Was?",
+          "Gewitter oder starker Regen"
+        ],
+        [
+          "Wo?",
+          "Betroffenes Gebiet"
+        ],
+        [
+          "Wann?",
+          "Beginn und Ende der Warnung"
+        ],
+        [
+          "Was tun?",
+          "Aktualisierungen und lokale Hinweise beachten."
+        ]
+      ]
+    },
+    "B1-01": {
+      "src": "./media-kultur/kultur-B1-01.webp",
+      "type": "esquema_didactico",
+      "de": "Die duale Ausbildung. Betrieb: Praktische Ausbildung im Unternehmen.. Berufsschule: Unterricht und fachtheoretisches Wissen.. Ausbildungsvertrag: Regelt das Ausbildungsverhältnis..",
+      "es": "Formación dual: aprendizaje práctico en empresa, enseñanza en escuela profesional y contrato formativo.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-01",
+      "width": 960,
+      "height": 580,
+      "sha256": "32f6b1eba67c9cfc503a2d81c9bef79517cf916d9d03cc1bf0c525c4ba62df58",
+      "nodes": [
+        [
+          "Betrieb",
+          "Praktische Ausbildung im Unternehmen."
+        ],
+        [
+          "Berufsschule",
+          "Unterricht und fachtheoretisches Wissen."
+        ],
+        [
+          "Ausbildungsvertrag",
+          "Regelt das Ausbildungsverhältnis."
+        ]
+      ]
+    },
+    "B1-02": {
+      "src": "./media-kultur/kultur-B1-02.webp",
+      "type": "esquema_didactico",
+      "de": "Öffentlich-rechtlicher Rundfunk. WDR: Westdeutscher Rundfunk. NDR: Norddeutscher Rundfunk. BR: Bayerischer Rundfunk. Gemeinsam: Regionale Angebote und gemeinsame Programme..",
+      "es": "Ejemplos de organismos regionales de la ARD: WDR, NDR y BR, con producción regional y programas comunes.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-02",
+      "width": 960,
+      "height": 580,
+      "sha256": "f0e30b26c7dda79ad5f9824d6a856cceb3d5a0f4ae39dfaa627b04ca7b72303c",
+      "nodes": [
+        [
+          "WDR",
+          "Westdeutscher Rundfunk"
+        ],
+        [
+          "NDR",
+          "Norddeutscher Rundfunk"
+        ],
+        [
+          "BR",
+          "Bayerischer Rundfunk"
+        ],
+        [
+          "Gemeinsam",
+          "Regionale Angebote und gemeinsame Programme."
+        ]
+      ]
+    },
+    "B1-05": {
+      "src": "./media-kultur/kultur-B1-05.webp",
+      "type": "esquema_didactico",
+      "de": "Besprechung und Protokoll. Tagesordnung: Themen vor der Sitzung festlegen.. Besprechung: Themen beraten und Entscheidungen treffen.. Protokoll: Beschlüsse, Zuständigkeiten und Fristen festhalten..",
+      "es": "Orden del día, reunión y acta: documentar decisiones, responsables y plazos.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-05",
+      "width": 960,
+      "height": 580,
+      "sha256": "f0aba38f9896fff6fdb5c3f07bca4f99984b5d134ca0c053d38c08189aaeb79d",
+      "nodes": [
+        [
+          "Tagesordnung",
+          "Themen vor der Sitzung festlegen."
+        ],
+        [
+          "Besprechung",
+          "Themen beraten und Entscheidungen treffen."
+        ],
+        [
+          "Protokoll",
+          "Beschlüsse, Zuständigkeiten und Fristen festhalten."
+        ]
+      ]
+    },
+    "B1-12": {
+      "src": "./media-kultur/kultur-B1-12.webp",
+      "type": "esquema_didactico",
+      "de": "Mitglied in einem Verein. Satzung: Regelt Zweck und Organisation des Vereins.. Mitgliedschaft: Beitritt und Rechte nach den Vereinsregeln.. Mitgliederversammlung: Mitglieder beraten und entscheiden nach der Satzung..",
+      "es": "Asociación: estatutos, adhesión y asamblea de socios; comprobar sus reglas concretas.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-12",
+      "width": 960,
+      "height": 580,
+      "sha256": "7a2f6e0e2f9032976267142d7f90fa696d9b897d0e0cb6235bbb2a4128c538da",
+      "nodes": [
+        [
+          "Satzung",
+          "Regelt Zweck und Organisation des Vereins."
+        ],
+        [
+          "Mitgliedschaft",
+          "Beitritt und Rechte nach den Vereinsregeln."
+        ],
+        [
+          "Mitgliederversammlung",
+          "Mitglieder beraten und entscheiden nach der Satzung."
+        ]
+      ]
+    },
+    "B1-15": {
+      "src": "./media-kultur/kultur-B1-15.webp",
+      "type": "esquema_didactico",
+      "de": "Bewerbungsunterlagen. Lebenslauf: Stationen, Ausbildung und Erfahrung.. Zeugnisse: Nachweise über Qualifikation und Tätigkeit.. Anschreiben: Motivation und Bezug zur Stelle, wenn verlangt.. Gespräch: Konkrete Beispiele aus der Praxis erläutern..",
+      "es": "Candidatura: currículo, certificados, carta si se pide y ejemplos de experiencia en la entrevista.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-15",
+      "width": 960,
+      "height": 580,
+      "sha256": "21d1d7a333b872cf6a353332320bd36882f6d5402ea1d885cb35c00d7e4fd084",
+      "nodes": [
+        [
+          "Lebenslauf",
+          "Stationen, Ausbildung und Erfahrung."
+        ],
+        [
+          "Zeugnisse",
+          "Nachweise über Qualifikation und Tätigkeit."
+        ],
+        [
+          "Anschreiben",
+          "Motivation und Bezug zur Stelle, wenn verlangt."
+        ],
+        [
+          "Gespräch",
+          "Konkrete Beispiele aus der Praxis erläutern."
+        ]
+      ]
+    },
+    "B1-19": {
+      "src": "./media-kultur/kultur-B1-19.webp",
+      "type": "esquema_didactico",
+      "de": "Mietvertrag lesen. Miete: Grundmiete und vereinbarte Nebenkosten.. Kaution: Vereinbarte Sicherheit für das Mietverhältnis.. Nutzung: Wohnung, Rechte und Pflichten.. Änderungen: Staffel- oder Indexmiete nur nach konkreter Vereinbarung..",
+      "es": "Lectura de contrato de alquiler: renta, fianza, uso y posibles cambios pactados.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "da1c7f54a762a9bf47d3a55817be06623a9afc72ed02bd1b9a3571731ff3c080",
+      "nodes": [
+        [
+          "Miete",
+          "Grundmiete und vereinbarte Nebenkosten."
+        ],
+        [
+          "Kaution",
+          "Vereinbarte Sicherheit für das Mietverhältnis."
+        ],
+        [
+          "Nutzung",
+          "Wohnung, Rechte und Pflichten."
+        ],
+        [
+          "Änderungen",
+          "Staffel- oder Indexmiete nur nach konkreter Vereinbarung."
+        ]
+      ]
+    },
+    "B1-21": {
+      "src": "./media-kultur/kultur-B1-21.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Nachricht überprüfen. Quelle: Originalbericht und Urheber suchen.. Datum: Zeitpunkt und Zusammenhang prüfen.. Vergleich: Unabhängige Berichte heranziehen.. Bewertung: Nachricht und Kommentar unterscheiden..",
+      "es": "Verificación de noticias: fuente, fecha, contexto, otras publicaciones independientes y género.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-21",
+      "width": 960,
+      "height": 580,
+      "sha256": "7a96eace469a4d806bcf5acf70abef93c88a26978d6ca57018cf73b640c23db3",
+      "nodes": [
+        [
+          "Quelle",
+          "Originalbericht und Urheber suchen."
+        ],
+        [
+          "Datum",
+          "Zeitpunkt und Zusammenhang prüfen."
+        ],
+        [
+          "Vergleich",
+          "Unabhängige Berichte heranziehen."
+        ],
+        [
+          "Bewertung",
+          "Nachricht und Kommentar unterscheiden."
+        ]
+      ]
+    },
+    "B1-24": {
+      "src": "./media-kultur/kultur-B1-24.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Reklamation vorbereiten. Kauf: Datum und Kaufbeleg sammeln.. Problem: Mangel objektiv beschreiben.. Lösung: Gewünschte Abhilfe benennen.. Beratung: Bei Bedarf Verbraucherzentrale fragen..",
+      "es": "Reclamación: fecha y justificante, problema objetivo, solución solicitada y asesoramiento si hace falta.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-24",
+      "width": 960,
+      "height": 580,
+      "sha256": "e678ef13c18dd00b91cf62cbadcd85e36431f0ea05f5d23492dfe508b890c0e6",
+      "nodes": [
+        [
+          "Kauf",
+          "Datum und Kaufbeleg sammeln."
+        ],
+        [
+          "Problem",
+          "Mangel objektiv beschreiben."
+        ],
+        [
+          "Lösung",
+          "Gewünschte Abhilfe benennen."
+        ],
+        [
+          "Beratung",
+          "Bei Bedarf Verbraucherzentrale fragen."
+        ]
+      ]
+    },
+    "B1-37": {
+      "src": "./media-kultur/kultur-B1-37.webp",
+      "type": "esquema_didactico",
+      "de": "Welche Stelle ist zuständig?. Bürgeramt: Meldung und Ausweisdokumente.. Standesamt: Geburten und Eheschließungen.. Ausländerbehörde: Aufenthaltsrechtliche Fragen.. Bescheid: Enthält eine Entscheidung, nicht nur den Eingang..",
+      "es": "Competencias orientativas: oficina ciudadana, registro civil y extranjería. Una resolución no es solo el acuse de recibo.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-37",
+      "width": 960,
+      "height": 580,
+      "sha256": "446efd94033eb6c210f1cbf3868b4942041696b1c5dcb7cffc49c9dce813de82",
+      "nodes": [
+        [
+          "Bürgeramt",
+          "Meldung und Ausweisdokumente."
+        ],
+        [
+          "Standesamt",
+          "Geburten und Eheschließungen."
+        ],
+        [
+          "Ausländerbehörde",
+          "Aufenthaltsrechtliche Fragen."
+        ],
+        [
+          "Bescheid",
+          "Enthält eine Entscheidung, nicht nur den Eingang."
+        ]
+      ]
+    },
+    "B2-24": {
+      "src": "./media-kultur/kultur-B2-24.webp",
+      "type": "esquema_didactico",
+      "de": "Fiktive Nährwerttabellen für zwei Produkte je 100 g. Gleiche Bezugsmenge erleichtert den Vergleich.",
+      "es": "Tablas nutricionales ficticias de dos productos por 100 g: una misma cantidad de referencia permite comparar.",
+      "origin": "Esquema original con cifras ficticias coherentes.",
+      "original": "nota B2-24",
+      "width": 960,
+      "height": 580,
+      "sha256": "9d906f60c9d38dd7e91130007e79dc39b4104ed63d95f88d30df3e0c6d982923"
+    },
+    "C1-19": {
+      "src": "./media-kultur/kultur-C1-19.webp",
+      "type": "esquema_didactico",
+      "de": "Rückverfolgbarkeit von Lebensmitteln. Herstellung: Charge eindeutig dokumentieren.. Lieferung: Lieferdokumente zuordnen.. Handel: Betroffene Charge identifizieren.. Bewertung: Vorsorgemaßnahme und bestätigten Befund unterscheiden..",
+      "es": "Trazabilidad alimentaria: lote, documentos de entrega, identificación de partida y distinción entre medidas preventivas y hallazgos confirmados.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural C1-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "b9a101c33454d9b5babf88bf6766cfb17faa90fdd4278c6826bbaf434ef63de8",
+      "nodes": [
+        [
+          "Herstellung",
+          "Charge eindeutig dokumentieren."
+        ],
+        [
+          "Lieferung",
+          "Lieferdokumente zuordnen."
+        ],
+        [
+          "Handel",
+          "Betroffene Charge identifizieren."
+        ],
+        [
+          "Bewertung",
+          "Vorsorgemaßnahme und bestätigten Befund unterscheiden."
+        ]
+      ]
+    },
+    "C1-45": {
+      "src": "./media-kultur/kultur-C1-45.webp",
+      "type": "esquema_didactico",
+      "de": "Eine wissenschaftliche Korrektur. Originalartikel: Welche Aussage stand ursprünglich im Text?. Korrekturhinweis: Welche Tabelle, Zahl oder Aussage wird geändert?. Auswirkung: Was ändert sich tatsächlich an der Schlussfolgerung?.",
+      "es": "Corrección científica: distinguir afirmación original, aviso de corrección y efectos en conclusiones.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural C1-45",
+      "width": 960,
+      "height": 580,
+      "sha256": "3b26a8c09137f97cdb1ee664eff4c1d69183966bd0d7b818a8d676e72bc9ccf3",
+      "nodes": [
+        [
+          "Originalartikel",
+          "Welche Aussage stand ursprünglich im Text?"
+        ],
+        [
+          "Korrekturhinweis",
+          "Welche Tabelle, Zahl oder Aussage wird geändert?"
+        ],
+        [
+          "Auswirkung",
+          "Was ändert sich tatsächlich an der Schlussfolgerung?"
+        ]
+      ]
+    }
+  },
+  "documentaryLinks": {
+    "A1-20": {
+      "author": "User: Bbb at wikivoyage shared",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+      "de": "Chinesischer Turm im Englischen Garten",
+      "es": "Torre China del Jardín Inglés",
+      "url": "https://commons.wikimedia.org/wiki/File:EnglischerGarten_chinesischerTurm.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-23": {
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "de": "Denkmal der Bremer Stadtmusikanten",
+      "es": "Monumento a los músicos de Bremen",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Bremer_Stadtmusikanten_Bremen_2026-02-01_02.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-30": {
+      "author": "Anne Offermanns",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Kölner Dom und Hohenzollernbrücke",
+      "es": "Catedral y puente Hohenzollern de Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hohenzollernbr%C3%BCcke.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-42": {
+      "author": "Wolfgang Gross Bochum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Wattenmeer bei Ebbe",
+      "es": "Mar de Frisia durante la bajamar",
+      "url": "https://commons.wikimedia.org/wiki/File:Wattenmeer_Nordfriesland.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-40": {
+      "author": "Michael Fiegle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Gipfel der Zugspitze",
+      "es": "Cima de la Zugspitze",
+      "url": "https://commons.wikimedia.org/wiki/File:Alpen_Zugspitze.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-41": {
+      "author": "Andreas Wolf 01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Historischer Kleingarten im Museum",
+      "es": "Huerto histórico en el museo de Leipzig",
+      "url": "https://commons.wikimedia.org/wiki/File:Kleingarten_um_1900.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-43": {
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "ICE am Frankfurter Hauptbahnhof",
+      "es": "ICE en la estación central de Fráncfort",
+      "url": "https://commons.wikimedia.org/wiki/File:20230124_ICE_Train_Frankfurt_(Main)_Hauptbahnhof.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "B1-03": {
+      "author": "Felix Hoffmann",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Promenade in Münster",
+      "es": "Promenade de Münster",
+      "url": "https://commons.wikimedia.org/wiki/File:Promenade_M%C3%BCnster.JPG",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    }
+  }
+}

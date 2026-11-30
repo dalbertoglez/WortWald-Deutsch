@@ -1,3 +1,26 @@
+# WortWald Deutsch — ficha de continuidad (v121)
+
+## Estado de v121 — Kultur IV y aleatorización
+- Base exacta: WortWald_Deutsch_120_PWA.zip; parche acumulativo 118→121 solicitado porque 118 es la última versión instalada. PWA completo incluido.
+- 12 escenas fotorrealistas nuevas (sin esquemas adicionales); 117/251 notas con imagen, A1 42/42 y A2 41/45. Pendientes: A2-36, A2-38, A2-39, A2-42 y niveles superiores. 759 multimedia, 251 portadas, 11.263 acepciones, 42.178 filas de gramática, 26 formatos. No se alcanzó la meta de 50 fotos. Descartar carteles generados con estadísticas inventadas; usar inventario y catálogo reales. Separar originales fotográficos de los informes de versiones.
+- Pruebas comparativas 118 y 121: 26 formatos y cinco tipos de examen presentan variación; el banco final y las fichas coinciden byte a byte tras serializar. Corrección WW97 en ww47Prepare para partes exclusivamente editoriales: guardar semilla y consumir ww47Renew; colisión forzada resuelta; preservar orden pedagógico y las sesiones en curso. Abandono y agotamiento de vidas regeneran semilla y reinician solo el bloque correspondiente. Las optimizaciones de la 120 se conservan. No se garantiza una prueba exhaustiva de todas las combinaciones.
+- Consultar AUDITORIA_121.md, PRUEBAS_ALEATORIZACION_121.json, INVENTARIO_VISUAL_121.json y KULTUR_121.json. No incluir configuración real de Firebase; preservar `.git`, reglas, perfiles, datos y progreso. Pruebas en dispositivos reales y Firebase de producción pendientes.
+
+---
+
+# WortWald Deutsch — ficha de continuidad (v120)
+
+## Estado de v120 — Kultur III y rendimiento
+- Base exacta: WortWald_Deutsch_119_PWA.zip. Entrega completa v120 y parche acumulativo 118→120.
+- 105/251 notas con imagen local, 146 pendientes; A1 42/42. 50 recursos nuevos: 20 escenas fotorrealistas (8 recortes de generaciones y 12 recuperaciones históricas), 30 mapas/esquemas. No son 50 fotografías. 747 recursos multimedia; 251 portadas; 11.263 acepciones; 26 formatos. Las fotografías originales de Commons siguen sin poder descargarse.
+- Usar INVENTARIO_VISUAL_120.json y KULTUR_120.json como fuente de asociaciones y procedencia. No usar las cifras de los carteles promocionales generados. No confundir recortes o esquemas con fotografías documentales.
+- Optimización: banco gramatical final canónico en WW80 (42.178 filas; cadenas JSON por grupo con getters); no restaurar antiguas tablas sustituidas. Índice C2 conserva la primera coincidencia y libera memoria. Cache reutiliza núcleo con hash verificado. Mantener nombres, IDs, rutas antiguas y almacenamiento; no incluir configuración real de Firebase.
+- Nuevo preparador de lotes tools/kultur_batch.py; revisar y aprobar los originales antes de integrar.
+- Próxima versión: priorizar escenas fotorrealistas y fotos documentales de A2/B1; conseguir lotes de originales en entorno con descarga habilitada. Mantener la fase visual antes de viñetas y limpieza definitiva. Pruebas reales de móviles, Firebase y GitHub Pages pendientes.
+- Ver AUDITORIA_120.md para mediciones y limitaciones.
+
+---
+
 # WortWald Deutsch 119 — Kultur II
 
 - 55/251 notas con imagen local; 196 pendientes. 12 nuevas recreaciones y un recorte recuperado; 697 recursos multimedia. Ver `AUDITORIA_119.md`, `KULTUR_119.json` e `INVENTARIO_VISUAL_119.json`.

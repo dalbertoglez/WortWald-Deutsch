@@ -1,0 +1,837 @@
+{
+  "scope": "Chromium local, viewport 390x844, red bloqueada, almacenamiento simulado, instrumentación efímera; pruebas de bancos y selección, no partidas exhaustivas.",
+  "baseline118": {
+    "stats": {
+      "dict": "2f1be2b5b1e23dba3092429ead675fcb47a8df0cca104efb62125157df6f7e5c",
+      "grammar": "e92e4ed0f0665b110b7952618e6e2c977da8c7017b05ec7ec1b3c1c975c0eb8d",
+      "version": "118",
+      "rows": 42178,
+      "dictCount": 11263,
+      "covered": 42,
+      "covers": 251
+    },
+    "seed": {
+      "n": 128,
+      "unique": 128
+    },
+    "shuffle": {
+      "same": true,
+      "different": true,
+      "valid": true
+    },
+    "parts": [
+      {
+        "id": "A1-02",
+        "sub": 0,
+        "n": 84,
+        "seed1": 3388482152,
+        "seed2": 4219226585,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "A2-04",
+        "sub": 1,
+        "n": 113,
+        "seed1": 2740373420,
+        "seed2": 3781209269,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "B1-01",
+        "sub": 3,
+        "n": 56,
+        "seed1": 3276598732,
+        "seed2": 2631144533,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "B2-16",
+        "sub": 4,
+        "n": 86,
+        "seed1": 2424447907,
+        "seed2": 1114850894,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "C1-07",
+        "sub": 6,
+        "n": 83,
+        "seed1": 1615856290,
+        "seed2": 3095716810,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "C2-16",
+        "sub": 7,
+        "n": 83,
+        "seed1": 2389038690,
+        "seed2": 876982651,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      }
+    ],
+    "pools": [
+      {
+        "kind": "flash",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "match",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "choice",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "visual",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "listen",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "type",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "bank",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "dictation",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Sound",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Lab",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Transform",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Detect",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Talk",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10OrderAudio",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Comic",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Phone",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Song",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww15Radio",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "scene",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww9Infer",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww9Critical",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "gapType",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "freeTranslate",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww26Crossword",
+        "n": 2,
+        "m": 1,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww34Spell",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww19Multi",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      }
+    ],
+    "exams": [
+      {
+        "mode": "diagnostic",
+        "l": "A1",
+        "n": 24,
+        "m": 24,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "specific",
+        "l": "B2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "final",
+        "l": "C2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "booklet",
+        "l": "A1",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "checkpoint",
+        "l": "A2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      }
+    ],
+    "grammar": {
+      "id": "articulos",
+      "n": 544,
+      "m": 544,
+      "changed": true
+    },
+    "errors": []
+  },
+  "release121": {
+    "stats": {
+      "dict": "2f1be2b5b1e23dba3092429ead675fcb47a8df0cca104efb62125157df6f7e5c",
+      "grammar": "e92e4ed0f0665b110b7952618e6e2c977da8c7017b05ec7ec1b3c1c975c0eb8d",
+      "version": "121",
+      "rows": 42178,
+      "dictCount": 11263,
+      "covered": 117,
+      "covers": 251
+    },
+    "seed": {
+      "n": 128,
+      "unique": 128
+    },
+    "shuffle": {
+      "same": true,
+      "different": true,
+      "valid": true
+    },
+    "parts": [
+      {
+        "id": "A1-02",
+        "sub": 0,
+        "n": 85,
+        "seed1": 2769139353,
+        "seed2": 2945295615,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "A2-04",
+        "sub": 1,
+        "n": 112,
+        "seed1": 1071653772,
+        "seed2": 1249251122,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "B1-01",
+        "sub": 3,
+        "n": 56,
+        "seed1": 4193010531,
+        "seed2": 4054036289,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "B2-16",
+        "sub": 4,
+        "n": 86,
+        "seed1": 3028547305,
+        "seed2": 2866577681,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "C1-07",
+        "sub": 6,
+        "n": 82,
+        "seed1": 266410429,
+        "seed2": 3516400068,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      },
+      {
+        "id": "C2-16",
+        "sub": 7,
+        "n": 85,
+        "seed1": 3378206698,
+        "seed2": 1630436122,
+        "stable": true,
+        "marked": true,
+        "changed": true,
+        "cleared": true,
+        "stableAgain": true,
+        "valid": true
+      }
+    ],
+    "pools": [
+      {
+        "kind": "flash",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "match",
+        "n": 8,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "choice",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "visual",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "listen",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "type",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "bank",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "dictation",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Sound",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Lab",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Transform",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Detect",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10Talk",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww10OrderAudio",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Comic",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Phone",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww12Song",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww15Radio",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "scene",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww9Infer",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww9Critical",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "gapType",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "freeTranslate",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww26Crossword",
+        "n": 1,
+        "m": 2,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww34Spell",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      },
+      {
+        "kind": "ww19Multi",
+        "n": 12,
+        "m": 12,
+        "variation": true,
+        "semanticVariation": true,
+        "invalid": 0
+      }
+    ],
+    "exams": [
+      {
+        "mode": "diagnostic",
+        "l": "A1",
+        "n": 24,
+        "m": 24,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "specific",
+        "l": "B2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "final",
+        "l": "C2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "booklet",
+        "l": "A1",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      },
+      {
+        "mode": "checkpoint",
+        "l": "A2",
+        "n": 100,
+        "m": 100,
+        "changed": true,
+        "invalid": 0
+      }
+    ],
+    "grammar": {
+      "id": "articulos",
+      "n": 544,
+      "m": 544,
+      "changed": true
+    },
+    "errors": []
+  },
+  "editorial118": {
+    "cid": "A1-22",
+    "seed1": null,
+    "seed2": null,
+    "stable": false,
+    "cleared": false,
+    "stableAgain": false,
+    "order": [
+      "flash",
+      "choice",
+      "type",
+      "dictation"
+    ],
+    "valid": true
+  },
+  "editorial121": {
+    "cid": "A1-22",
+    "seed1": 3959007471,
+    "seed2": 3959007472,
+    "stable": true,
+    "cleared": true,
+    "stableAgain": true,
+    "order": [
+      "flash",
+      "choice",
+      "type",
+      "dictation"
+    ],
+    "valid": true
+  },
+  "additionalParts121": [
+    {
+      "id": "A2-04",
+      "sub": 2,
+      "n": 72,
+      "seed1": 2760069945,
+      "seed2": 2968839306,
+      "stable": true,
+      "marked": true,
+      "changed": true,
+      "cleared": true,
+      "stableAgain": true,
+      "valid": true
+    },
+    {
+      "id": "B1-01",
+      "sub": 5,
+      "n": 49,
+      "seed1": 3993447136,
+      "seed2": 3098158753,
+      "stable": true,
+      "marked": true,
+      "changed": true,
+      "cleared": true,
+      "stableAgain": true,
+      "valid": true
+    }
+  ],
+  "abandon121": {
+    "abandoned": true,
+    "marked": true,
+    "gray": "gray",
+    "seed1": 1261305037,
+    "seed2": 1410027489,
+    "queueChanged": true,
+    "completedIntact": true,
+    "futureIntact": true,
+    "startsAt": 0
+  },
+  "failure121": {
+    "marked": true,
+    "red": "red",
+    "seed1": 3188945878,
+    "seed2": 2844914029,
+    "queueChanged": true,
+    "completedIntact": true,
+    "futureIntact": true,
+    "startsAt": 0
+  },
+  "positions121": {
+    "valid": 256,
+    "counts": [
+      66,
+      71,
+      60,
+      59
+    ]
+  },
+  "examRender121": {
+    "created": true,
+    "n": 24,
+    "stable": true,
+    "sameSession": true
+  },
+  "offline118to121": {
+    "total": 773,
+    "fetched": 82,
+    "bytes": 24867428,
+    "coreReused": [
+      "manifest.webmanifest",
+      "icons/icon-192.png",
+      "icons/icon-512.png",
+      "profiles.js",
+      "session.js",
+      "auth.js",
+      "cloud.js",
+      "wortwald-data.js"
+    ],
+    "damaged": "media69/ww95-A1-17.webp",
+    "offline": {
+      "type": "WWM_CACHE_RESULT",
+      "done": 773,
+      "total": 773,
+      "ok": true
+    }
+  }
+}
