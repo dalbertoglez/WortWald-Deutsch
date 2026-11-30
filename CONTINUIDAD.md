@@ -1,3 +1,13 @@
+# WortWald Deutsch — ficha de continuidad (v122)
+
+## Estado de v122 — Kultur V
+- Base exacta: WortWald_Deutsch_121_PWA.zip. Se entregan PWA completo y parche acumulativo 118→122 (última versión publicada conocida); también parche 121→122.
+- 33 nuevas recreaciones fotorrealistas, sin esquemas adicionales: A2 +4, B1 +26, B2 +2, C2 +1. 150/251 notas ilustradas, A1 y A2 completos, B1 42/43 (B1-36 pendiente). B2 10/46; C1 7/46; C2 4/29. 101 pendientes; 792 multimedia. Doce recortes panorámicos de resolución modesta; reemplazar cuando haya originales mejores. No se incorpora el gesto incorrecto ni el cartel promocional generado.
+- Motor v121 intacto salvo asociaciones visuales e identificador de versión. Regresión dirigida de semillas, colisión, reanudación, abandono, contenido y SW 118→122 superada. No se repite la batería completa de 26 formatos en esta iteración visual; permanece documentada en PRUEBAS_ALEATORIZACION_121.json. Firebase y dispositivos físicos pendientes. Mantener el progreso y configuración activa; no incluir firebase-config.json ni .git en los ZIP.
+- Consultar AUDITORIA_122.md, INVENTARIO_VISUAL_122.json, KULTUR_122.json y PRUEBAS_REGRESION_122.json. Próxima fase: B1-36 y ampliación B2/C1/C2.
+
+---
+
 # WortWald Deutsch — ficha de continuidad (v121)
 
 ## Estado de v121 — Kultur IV y aleatorización

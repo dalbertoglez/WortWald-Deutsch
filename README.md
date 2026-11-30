@@ -1,3 +1,9 @@
+# WortWald Deutsch 122 — WortWald Kultur V
+
+33 recreaciones fotorrealistas adicionales; 150/251 notas con imagen local, A1 y A2 completos, B1 42/43. Sin cambios en la lógica de aprendizaje, las semillas, el diseño o Firebase. Actualización acumulativa desde 118 y directa desde 121. Conservar configuración real de Firebase, .git y copias de progreso. Consultar AUDITORIA_122.md, INVENTARIO_VISUAL_122.json, KULTUR_122.json y PRUEBAS_REGRESION_122.json.
+
+---
+
 # WortWald Deutsch 121 — WortWald Kultur IV
 
 - 12 recreaciones fotorrealistas nuevas; 117/251 notas con imagen local. A1 completo; A2 41/45.
