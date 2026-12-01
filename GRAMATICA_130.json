@@ -1,0 +1,3659 @@
+{
+  "notes": [
+    {
+      "id": "articulos",
+      "title": "Los artículos: der, die, das",
+      "level": "A1",
+      "chapters": [
+        "A1-02",
+        "A1-26",
+        "A1-32"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "indefinidos",
+      "title": "Artículos indefinidos: ein, eine",
+      "level": "A1",
+      "chapters": [
+        "A1-09"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "level": "A1",
+      "chapters": [
+        "A1-01",
+        "A1-25",
+        "A1-31",
+        "A1-37",
+        "A1-38",
+        "A1-39",
+        "A1-40",
+        "A1-41",
+        "A1-42"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "sein-haben",
+      "title": "Los verbos sein y haben",
+      "level": "A1",
+      "chapters": [
+        "A1-05"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "presente",
+      "title": "Presente de verbos regulares",
+      "level": "A1",
+      "chapters": [
+        "A1-06",
+        "A1-27"
+      ],
+      "rows": 670
+    },
+    {
+      "id": "orden",
+      "title": "Orden de palabras: verbo en segundo lugar",
+      "level": "A1",
+      "chapters": [
+        "A1-12"
+      ],
+      "rows": 546
+    },
+    {
+      "id": "preguntas",
+      "title": "Preguntas: sí/no y palabras W",
+      "level": "A1",
+      "chapters": [
+        "A1-04",
+        "A1-20"
+      ],
+      "rows": 64
+    },
+    {
+      "id": "negacion",
+      "title": "Negación: nicht y kein",
+      "level": "A1",
+      "chapters": [
+        "A1-11",
+        "A1-35"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "acusativo",
+      "title": "Acusativo: objeto directo",
+      "level": "A1",
+      "chapters": [
+        "A1-08"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "posesivos",
+      "title": "Posesivos: mein, dein, sein, ihr",
+      "level": "A1",
+      "chapters": [
+        "A1-03"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "dativo",
+      "title": "Dativo en expresiones frecuentes",
+      "level": "A1",
+      "chapters": [
+        "A1-14",
+        "A1-29"
+      ],
+      "rows": 544
+    },
+    {
+      "id": "preposiciones",
+      "title": "Preposiciones de lugar y tiempo",
+      "level": "A1",
+      "chapters": [
+        "A1-13",
+        "A1-17"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "separables",
+      "title": "Verbos separables",
+      "level": "A1",
+      "chapters": [
+        "A1-16",
+        "A1-30"
+      ],
+      "rows": 120
+    },
+    {
+      "id": "modales",
+      "title": "Verbos modales: können, müssen, wollen",
+      "level": "A1",
+      "chapters": [
+        "A1-15",
+        "A1-22",
+        "A1-28"
+      ],
+      "rows": 543
+    },
+    {
+      "id": "imperativo",
+      "title": "Imperativo: pedir e indicar",
+      "level": "A1",
+      "chapters": [
+        "A1-18"
+      ],
+      "rows": 128
+    },
+    {
+      "id": "perfekt",
+      "title": "Pasado conversacional: Perfekt",
+      "level": "A1",
+      "chapters": [
+        "A1-21",
+        "A1-23"
+      ],
+      "rows": 543
+    },
+    {
+      "id": "horas",
+      "title": "Expresiones temporales: hora, fecha y ordinales",
+      "level": "A1",
+      "chapters": [
+        "A1-07"
+      ],
+      "rows": 120
+    },
+    {
+      "id": "plurales",
+      "title": "Cómo formar el plural",
+      "level": "A1",
+      "chapters": [
+        "A1-10",
+        "A1-36"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "conectores",
+      "title": "Conectores: und, aber, oder, denn, weil",
+      "level": "A1",
+      "chapters": [
+        "A1-19",
+        "A1-24"
+      ],
+      "rows": 59
+    },
+    {
+      "id": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "level": "A2",
+      "chapters": [
+        "A2-01",
+        "A2-26",
+        "A2-31",
+        "A2-33",
+        "A2-35"
+      ],
+      "rows": 970
+    },
+    {
+      "id": "a2-wechsel",
+      "title": "Preposiciones de doble caso",
+      "level": "A2",
+      "chapters": [
+        "A2-02",
+        "A2-25"
+      ],
+      "rows": 172
+    },
+    {
+      "id": "a2-alswenn",
+      "title": "Als y wenn en el tiempo",
+      "level": "A2",
+      "chapters": [
+        "A2-03",
+        "A2-23"
+      ],
+      "rows": 75
+    },
+    {
+      "id": "a2-praeteritum",
+      "title": "Präteritum de sein, haben y modales",
+      "level": "A2",
+      "chapters": [
+        "A2-04"
+      ],
+      "rows": 389
+    },
+    {
+      "id": "a2-vergleich",
+      "title": "Comparativo y superlativo",
+      "level": "A2",
+      "chapters": [
+        "A2-05"
+      ],
+      "rows": 190
+    },
+    {
+      "id": "a2-dass",
+      "title": "Subordinadas con dass y weil",
+      "level": "A2",
+      "chapters": [
+        "A2-06",
+        "A2-21"
+      ],
+      "rows": 970
+    },
+    {
+      "id": "a2-reflexiv",
+      "title": "Verbos reflexivos y pronombres",
+      "level": "A2",
+      "chapters": [
+        "A2-07",
+        "A2-22"
+      ],
+      "rows": 268
+    },
+    {
+      "id": "a2-akkdat",
+      "title": "Dos complementos: dativo y acusativo",
+      "level": "A2",
+      "chapters": [
+        "A2-08",
+        "A2-18"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "a2-relativ",
+      "title": "Oraciones de relativo",
+      "level": "A2",
+      "chapters": [
+        "A2-09",
+        "A2-19"
+      ],
+      "rows": 190
+    },
+    {
+      "id": "a2-futur",
+      "title": "Futuro con werden",
+      "level": "A2",
+      "chapters": [
+        "A2-10"
+      ],
+      "rows": 970
+    },
+    {
+      "id": "a2-zu",
+      "title": "Infinitivo con zu",
+      "level": "A2",
+      "chapters": [
+        "A2-11",
+        "A2-24",
+        "A2-27"
+      ],
+      "rows": 969
+    },
+    {
+      "id": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "level": "A2",
+      "chapters": [
+        "A2-12",
+        "A2-17",
+        "A2-29",
+        "A2-34",
+        "A2-37",
+        "A2-38",
+        "A2-39",
+        "A2-40",
+        "A2-41",
+        "A2-42",
+        "A2-43",
+        "A2-44",
+        "A2-45"
+      ],
+      "rows": 969
+    },
+    {
+      "id": "a2-konj",
+      "title": "Konjunktiv II: cortesía y deseos",
+      "level": "A2",
+      "chapters": [
+        "A2-13",
+        "A2-20",
+        "A2-30",
+        "A2-36"
+      ],
+      "rows": 221
+    },
+    {
+      "id": "a2-verprep",
+      "title": "Verbos con preposiciones fijas",
+      "level": "A2",
+      "chapters": [
+        "A2-14"
+      ],
+      "rows": 190
+    },
+    {
+      "id": "a2-adjend",
+      "title": "Terminaciones del adjetivo atributivo",
+      "level": "A2",
+      "chapters": [
+        "A2-15"
+      ],
+      "rows": 1139
+    },
+    {
+      "id": "a2-formal",
+      "title": "Tratamiento formal: Sie, Ihnen, Ihr e imperativo",
+      "level": "A2",
+      "chapters": [
+        "A2-16"
+      ],
+      "rows": 190
+    },
+    {
+      "id": "b1-weil-deshalb",
+      "title": "Causa y consecuencia: weil, denn, deshalb",
+      "level": "B1",
+      "chapters": [
+        "B1-01",
+        "B1-15",
+        "B1-24",
+        "B1-27"
+      ],
+      "rows": 143
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "level": "B1",
+      "chapters": [
+        "B1-02",
+        "B1-30",
+        "B1-36",
+        "B1-37",
+        "B1-38",
+        "B1-39",
+        "B1-40",
+        "B1-41",
+        "B1-42",
+        "B1-43",
+        "B2-43"
+      ],
+      "rows": 917
+    },
+    {
+      "id": "b1-praeteritum",
+      "title": "Präteritum y Perfekt al contar una historia",
+      "level": "B1",
+      "chapters": [
+        "B1-03",
+        "B1-31"
+      ],
+      "rows": 244
+    },
+    {
+      "id": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "level": "B1",
+      "chapters": [
+        "B1-04",
+        "B1-14",
+        "B1-29",
+        "B1-34"
+      ],
+      "rows": 917
+    },
+    {
+      "id": "b1-temporals",
+      "title": "Temporales: bevor, nachdem y während",
+      "level": "B1",
+      "chapters": [
+        "B1-05",
+        "B1-17"
+      ],
+      "rows": 102
+    },
+    {
+      "id": "b1-konj2",
+      "title": "Konjunktiv II: deseos y situaciones hipotéticas",
+      "level": "B1",
+      "chapters": [
+        "B1-06",
+        "B1-20"
+      ],
+      "rows": 316
+    },
+    {
+      "id": "b1-relativpron",
+      "title": "Oraciones de relativo en nominativo y acusativo",
+      "level": "B1",
+      "chapters": [
+        "B1-07",
+        "B1-16"
+      ],
+      "rows": 158
+    },
+    {
+      "id": "b1-passiv-werden",
+      "title": "Pasiva de proceso: werden + Partizip II",
+      "level": "B1",
+      "chapters": [
+        "B1-08",
+        "B1-28"
+      ],
+      "rows": 916
+    },
+    {
+      "id": "b1-praep-verben",
+      "title": "Verbos con preposición y preguntas con da(r)-",
+      "level": "B1",
+      "chapters": [
+        "B1-09"
+      ],
+      "rows": 77
+    },
+    {
+      "id": "b1-trotzdem",
+      "title": "Contraste: obwohl, trotzdem y dennoch",
+      "level": "B1",
+      "chapters": [
+        "B1-10",
+        "B1-22",
+        "B1-25",
+        "B1-32"
+      ],
+      "rows": 160
+    },
+    {
+      "id": "b1-adjektivendungen",
+      "title": "Declinación del adjetivo: tres patrones",
+      "level": "B1",
+      "chapters": [
+        "B1-11",
+        "B1-33"
+      ],
+      "rows": 1138
+    },
+    {
+      "id": "b1-indirekte-rede",
+      "title": "Transmitir información con dass y verbos de opinión",
+      "level": "B1",
+      "chapters": [
+        "B1-12",
+        "B1-18",
+        "B1-21",
+        "B1-26"
+      ],
+      "rows": 64
+    },
+    {
+      "id": "b1-lassen",
+      "title": "Lassen: permitir, dejar y encargar",
+      "level": "B1",
+      "chapters": [
+        "B1-13"
+      ],
+      "rows": 916
+    },
+    {
+      "id": "b2-zwar-aber",
+      "title": "Contrastar argumentos: zwar … aber, hingegen, jedoch",
+      "level": "B2",
+      "chapters": [
+        "B2-01",
+        "B2-38",
+        "B2-39"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "b2-nominalisierung",
+      "title": "Nominalización: expresar procesos como sustantivos",
+      "level": "B2",
+      "chapters": [
+        "B2-02",
+        "B2-14",
+        "B2-25",
+        "B2-33"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "b2-passiv-modal",
+      "title": "Pasiva con verbos modales y tiempos",
+      "level": "B2",
+      "chapters": [
+        "B2-03",
+        "B2-15"
+      ],
+      "rows": 75
+    },
+    {
+      "id": "b2-partizipial",
+      "title": "Participios como adjetivos",
+      "level": "B2",
+      "chapters": [
+        "B2-04",
+        "B2-16",
+        "B2-28"
+      ],
+      "rows": 136
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "title": "Irrealidad en el pasado: Konjunktiv II compuesto",
+      "level": "B2",
+      "chapters": [
+        "B2-05",
+        "B2-17",
+        "B2-34"
+      ],
+      "rows": 196
+    },
+    {
+      "id": "b2-konj1-einstieg",
+      "title": "Konjunktiv I en el estilo indirecto",
+      "level": "B2",
+      "chapters": [
+        "B2-06",
+        "B2-18",
+        "B2-27",
+        "B2-46"
+      ],
+      "rows": 120
+    },
+    {
+      "id": "b2-relativ-praep",
+      "title": "Relativas con preposición y pronombres relativos",
+      "level": "B2",
+      "chapters": [
+        "B2-07",
+        "B2-19",
+        "B2-35",
+        "B2-44"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "level": "B2",
+      "chapters": [
+        "B2-08",
+        "B2-20",
+        "B2-31",
+        "B2-41",
+        "B2-42",
+        "B2-43",
+        "B2-44",
+        "B2-45",
+        "B2-46"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "b2-funktionsverb",
+      "title": "Verbos funcionales y colocaciones nominales",
+      "level": "B2",
+      "chapters": [
+        "B2-09",
+        "B2-21"
+      ],
+      "rows": 179
+    },
+    {
+      "id": "b2-einerseits",
+      "title": "Conectores adverbiales correlativos",
+      "level": "B2",
+      "chapters": [
+        "B2-10",
+        "B2-13",
+        "B2-22",
+        "B2-30"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "b2-register",
+      "title": "Tratamiento formal, Konjunktiv II y complementos",
+      "level": "B2",
+      "chapters": [
+        "B2-11",
+        "B2-23",
+        "B2-40",
+        "B2-41"
+      ],
+      "rows": 112
+    },
+    {
+      "id": "b2-je-desto",
+      "title": "Correlaciones: je … desto / umso",
+      "level": "B2",
+      "chapters": [
+        "B2-12",
+        "B2-24",
+        "B2-29"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "level": "C1",
+      "chapters": [
+        "C1-01",
+        "C1-14",
+        "C1-36",
+        "C1-37",
+        "C1-38",
+        "C1-39",
+        "C1-40",
+        "C1-42",
+        "C1-10"
+      ],
+      "rows": 132
+    },
+    {
+      "id": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "level": "C1",
+      "chapters": [
+        "C1-02",
+        "C1-15",
+        "C1-29",
+        "C1-31",
+        "C1-32",
+        "C1-37"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "c1-sofern-soweit",
+      "title": "Condiciones matizadas: sofern, falls, soweit",
+      "level": "C1",
+      "chapters": [
+        "C1-03",
+        "C1-43",
+        "C1-39",
+        "C2-29"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c1-zumal-zudem",
+      "title": "Conectores de justificación y adición: zumal, zudem, insofern",
+      "level": "C1",
+      "chapters": [
+        "C1-04",
+        "C1-17",
+        "C1-27"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c1-partizipialgruppen",
+      "title": "Grupos participiales amplios y reformulación",
+      "level": "C1",
+      "chapters": [
+        "C1-05",
+        "C1-18",
+        "C1-31"
+      ],
+      "rows": 136
+    },
+    {
+      "id": "c1-modalvermutung",
+      "title": "Expresar probabilidad: dürfte, wohl, könnte, offenbar",
+      "level": "C1",
+      "chapters": [
+        "C1-06",
+        "C1-19",
+        "C1-25",
+        "C1-10",
+        "C1-14",
+        "C1-32",
+        "C2-21"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c1-passiversatz",
+      "title": "Alternativas a la pasiva: sich lassen, -bar y sein + zu",
+      "level": "C1",
+      "chapters": [
+        "C1-07",
+        "C1-20",
+        "C1-40"
+      ],
+      "rows": 139
+    },
+    {
+      "id": "c1-redewendungen",
+      "title": "Régimen y flexión en locuciones verbales",
+      "level": "C1",
+      "chapters": [
+        "C1-08",
+        "C1-21",
+        "C1-36"
+      ],
+      "rows": 175
+    },
+    {
+      "id": "c1-argumentieren",
+      "title": "Matizar una tesis con concesiones y restricciones",
+      "level": "C1",
+      "chapters": [
+        "C1-09",
+        "C1-22",
+        "C1-30",
+        "C1-35",
+        "C1-25",
+        "C1-38"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c1-implizit",
+      "title": "Partículas de foco, negación y construcción aufhören + zu",
+      "level": "C1",
+      "chapters": [
+        "C1-10"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "level": "C1",
+      "chapters": [
+        "C1-11",
+        "C1-26",
+        "C1-44",
+        "C1-45",
+        "C1-46"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c1-mediation",
+      "title": "Sintaxis de verbos de comunicación y atribución",
+      "level": "C1",
+      "chapters": [
+        "C1-12",
+        "C1-24",
+        "C1-28",
+        "C1-34",
+        "C2-06"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c1-c1-abschluss",
+      "title": "Construcciones de síntesis: régimen, pasiva y subordinadas",
+      "level": "C1",
+      "chapters": [
+        "C1-13"
+      ],
+      "rows": 74
+    },
+    {
+      "id": "c2-01",
+      "title": "Partículas modales, foco y entonación",
+      "level": "C2",
+      "chapters": [
+        "C2-01"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-02",
+      "title": "Gradación y alcance: kaum, fast, durchaus, keineswegs",
+      "level": "C2",
+      "chapters": [
+        "C2-02"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-03",
+      "title": "Concesión con mögen y verbo inicial",
+      "level": "C2",
+      "chapters": [
+        "C2-03"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-04",
+      "title": "Konjunktiv II y subordinadas de cortesía",
+      "level": "C2",
+      "chapters": [
+        "C2-04"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-05",
+      "title": "Vorfeld, inversión y oraciones escindidas",
+      "level": "C2",
+      "chapters": [
+        "C2-05"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-06",
+      "title": "Discurso referido: Konjunktiv I y Ersatzkonjunktiv",
+      "level": "C2",
+      "chapters": [
+        "C2-06"
+      ],
+      "rows": 138
+    },
+    {
+      "id": "c2-07",
+      "title": "Subordinadas sustantivas y correlatos es/darauf",
+      "level": "C2",
+      "chapters": [
+        "C2-07"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-08",
+      "title": "Gerundivo atributivo: zu + Partizip I",
+      "level": "C2",
+      "chapters": [
+        "C2-08"
+      ],
+      "rows": 144
+    },
+    {
+      "id": "c2-09",
+      "title": "Pluscuamperfecto y pasiva narrativa",
+      "level": "C2",
+      "chapters": [
+        "C2-09"
+      ],
+      "rows": 296
+    },
+    {
+      "id": "c2-10",
+      "title": "Concordancia y variantes de la forma estándar",
+      "level": "C2",
+      "chapters": [
+        "C2-10"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c2-11",
+      "title": "Condicionales restrictivas e inversión sin wenn",
+      "level": "C2",
+      "chapters": [
+        "C2-11"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-12",
+      "title": "Alcance de la negación y partículas de foco",
+      "level": "C2",
+      "chapters": [
+        "C2-12",
+        "C2-26"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-13",
+      "title": "Expresiones cuantitativas y genitivo partitivo",
+      "level": "C2",
+      "chapters": [
+        "C2-13"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-14",
+      "title": "Infinitivas con ohne zu, statt zu y damit",
+      "level": "C2",
+      "chapters": [
+        "C2-14"
+      ],
+      "rows": 99
+    },
+    {
+      "id": "c2-15",
+      "title": "Nominalizaciones de infinitivos y adjetivos",
+      "level": "C2",
+      "chapters": [
+        "C2-15"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "c2-16",
+      "title": "Ersatzinfinitiv y orden del grupo verbal",
+      "level": "C2",
+      "chapters": [
+        "C2-16"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-17",
+      "title": "Atributos participiales complejos y concordancia",
+      "level": "C2",
+      "chapters": [
+        "C2-17"
+      ],
+      "rows": 136
+    },
+    {
+      "id": "c2-18",
+      "title": "Régimen verbal y adverbios pronominales",
+      "level": "C2",
+      "chapters": [
+        "C2-18"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c2-19",
+      "title": "Homónimos separables e inseparables",
+      "level": "C2",
+      "chapters": [
+        "C2-19"
+      ],
+      "rows": 96
+    },
+    {
+      "id": "c2-20",
+      "title": "Preposiciones de genitivo y nominalizaciones",
+      "level": "C2",
+      "chapters": [
+        "C2-20"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c2-21",
+      "title": "Comparativas irreales con als, als ob, als wenn",
+      "level": "C2",
+      "chapters": [
+        "C2-21"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-22",
+      "title": "Pasiva impersonal, es formal y dativo",
+      "level": "C2",
+      "chapters": [
+        "C2-22"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c2-23",
+      "title": "Relativas libres y relativas con was/worauf",
+      "level": "C2",
+      "chapters": [
+        "C2-23"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-24",
+      "title": "Elipsis, coordinación y paralelismo sintáctico",
+      "level": "C2",
+      "chapters": [
+        "C2-24"
+      ],
+      "rows": 86
+    },
+    {
+      "id": "c2-25",
+      "title": "Konjunktiv II pasado y modalidad epistémica",
+      "level": "C2",
+      "chapters": [
+        "C2-25"
+      ],
+      "rows": 136
+    },
+    {
+      "id": "c2-26",
+      "title": "Adversativas con posición verbal contrastada",
+      "level": "C2",
+      "chapters": [
+        "C2-26"
+      ],
+      "rows": 152
+    },
+    {
+      "id": "c2-27",
+      "title": "Conectores correlativos y subordinación múltiple",
+      "level": "C2",
+      "chapters": [
+        "C2-27"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "c2-28",
+      "title": "Modales subjetivos: müssen, dürfen, sollen, wollen",
+      "level": "C2",
+      "chapters": [
+        "C2-28"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "c2-29",
+      "title": "Futur II, anterioridad y deducción",
+      "level": "C2",
+      "chapters": [
+        "C2-29"
+      ],
+      "rows": 160
+    },
+    {
+      "id": "ww19-a1-wo-wohin",
+      "title": "¿Dónde y adónde? wo, wohin y woher",
+      "level": "A1",
+      "chapters": [
+        "A1-33"
+      ],
+      "rows": 80
+    },
+    {
+      "id": "ww19-a1-esgibt",
+      "title": "Es gibt, hay y la localización",
+      "level": "A1",
+      "chapters": [
+        "A1-34"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww19-a2-seit-vor",
+      "title": "Seit, vor y duración temporal",
+      "level": "A2",
+      "chapters": [
+        "A2-32"
+      ],
+      "rows": 136
+    },
+    {
+      "id": "ww19-a2-termin-beratung",
+      "title": "Pedir citas y formular solicitudes educadas",
+      "level": "A2",
+      "chapters": [
+        "A2-28"
+      ],
+      "rows": 154
+    },
+    {
+      "id": "ww19-b1-genitiv",
+      "title": "El genitivo: pertenencia, nombres y expresiones",
+      "level": "B1",
+      "chapters": [
+        "B1-19"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "title": "Lassen: permitir, mandar hacer y dejar de hacer",
+      "level": "B1",
+      "chapters": [
+        "B1-23"
+      ],
+      "rows": 916
+    },
+    {
+      "id": "ww19-b1-berichten-behaupten",
+      "title": "Verbos de comunicación con dass y zu",
+      "level": "B1",
+      "chapters": [
+        "B1-35"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww19-b2-einraeumung",
+      "title": "Conceder una objeción sin perder la tesis",
+      "level": "B2",
+      "chapters": [
+        "B2-26"
+      ],
+      "rows": 68
+    },
+    {
+      "id": "ww19-b2-standpunkt",
+      "title": "Construcciones para expresar una postura: halten für, sprechen gegen/für",
+      "level": "B2",
+      "chapters": [
+        "B2-32"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "ww19-b2-zustandspassiv",
+      "title": "Vorgangspassiv y Zustandspassiv",
+      "level": "B2",
+      "chapters": [
+        "B2-36"
+      ],
+      "rows": 66
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "title": "Verbos modales para hipótesis y rumores",
+      "level": "B2",
+      "chapters": [
+        "B2-37"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "ww19-c1-insofern",
+      "title": "Insofern y la construcción insofern …, als …",
+      "level": "C1",
+      "chapters": [
+        "C1-16"
+      ],
+      "rows": 65
+    },
+    {
+      "id": "ww19-c1-als-ob",
+      "title": "Als ob: comparaciones irreales e interpretaciones",
+      "level": "C1",
+      "chapters": [
+        "C1-23"
+      ],
+      "rows": 72
+    },
+    {
+      "id": "ww19-c1-register",
+      "title": "Sintaxis de registro escrito: zufolge, nominalización y sein + zu",
+      "level": "C1",
+      "chapters": [
+        "C1-33"
+      ],
+      "rows": 132
+    },
+    {
+      "id": "ww19-c1-textverknuepfung",
+      "title": "Conectores avanzados: indes, hingegen y demgegenüber",
+      "level": "C1",
+      "chapters": [
+        "C1-41",
+        "C1-42"
+      ],
+      "rows": 150
+    },
+    {
+      "id": "ww32-tekamolo",
+      "title": "TeKaMoLo: tiempo, causa, modo y lugar",
+      "level": "B1",
+      "chapters": [
+        "B1-35"
+      ],
+      "rows": 143
+    },
+    {
+      "id": "ww32-negacion-foco",
+      "title": "Posición de nicht y alcance de la negación",
+      "level": "A1",
+      "chapters": [
+        "A1-11"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww32-satzklammer",
+      "title": "Satzklammer: el marco verbal de la oración alemana",
+      "level": "A1",
+      "chapters": [
+        "A1-12"
+      ],
+      "rows": 198
+    },
+    {
+      "id": "ww58-irregular",
+      "title": "Presente: cambio vocálico e/i y a/ä",
+      "level": "A1",
+      "chapters": [
+        "A1-18"
+      ],
+      "rows": 344
+    },
+    {
+      "id": "ww58-impersonal",
+      "title": "Es impersonal: tiempo atmosférico y expresiones fijas",
+      "level": "A1",
+      "chapters": [
+        "A1-26"
+      ],
+      "rows": 112
+    },
+    {
+      "id": "ww58-contractions",
+      "title": "Contracciones de preposición y artículo",
+      "level": "A1",
+      "chapters": [
+        "A1-20"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww58-demonstrative",
+      "title": "Demostrativos, welcher y jener",
+      "level": "A2",
+      "chapters": [
+        "A2-33"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww58-indefinite",
+      "title": "Pronombres indefinidos: man, jemand, niemand, etwas, nichts",
+      "level": "A2",
+      "chapters": [
+        "A2-31"
+      ],
+      "rows": 108
+    },
+    {
+      "id": "ww58-n-decl",
+      "title": "Declinación débil de sustantivos masculinos",
+      "level": "A2",
+      "chapters": [
+        "A2-37"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww58-dat-plural",
+      "title": "Dativo plural y terminación del sustantivo",
+      "level": "A2",
+      "chapters": [
+        "A2-18"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww58-adj-nom",
+      "title": "Adjetivo predicativo, atributivo y adverbial",
+      "level": "A2",
+      "chapters": [
+        "A2-34"
+      ],
+      "rows": 308
+    },
+    {
+      "id": "ww58-plusquam",
+      "title": "Plusquamperfekt: anterioridad en el pasado",
+      "level": "B1",
+      "chapters": [
+        "B1-31",
+        "B2-45"
+      ],
+      "rows": 916
+    },
+    {
+      "id": "ww58-correlation",
+      "title": "Conjunciones dobles: sowohl, weder, entweder, nicht nur",
+      "level": "B1",
+      "chapters": [
+        "B1-30"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "ww58-genprep",
+      "title": "Preposiciones de genitivo: wegen, trotz, während, statt",
+      "level": "B1",
+      "chapters": [
+        "B1-19"
+      ],
+      "rows": 138
+    },
+    {
+      "id": "ww58-dagen",
+      "title": "Adverbios pronominales y correlatos da(r)-/wo(r)-",
+      "level": "B1",
+      "chapters": [
+        "B1-09"
+      ],
+      "rows": 916
+    },
+    {
+      "id": "ww58-relgen",
+      "title": "Relativos en genitivo: dessen y deren",
+      "level": "B2",
+      "chapters": [
+        "B2-35"
+      ],
+      "rows": 488
+    },
+    {
+      "id": "ww58-infperfect",
+      "title": "Infinitivo perfecto y anterioridad de una infinitiva",
+      "level": "B2",
+      "chapters": [
+        "B2-17"
+      ],
+      "rows": 540
+    },
+    {
+      "id": "ww58-es",
+      "title": "Usos de es: referencia, sujeto formal y correlato",
+      "level": "B2",
+      "chapters": [
+        "B2-40"
+      ],
+      "rows": 96
+    },
+    {
+      "id": "ww58-valence",
+      "title": "Valencia verbal: acusativo, dativo y genitivo",
+      "level": "B2",
+      "chapters": [
+        "B2-43"
+      ],
+      "rows": 480
+    },
+    {
+      "id": "ww58-nachfeld",
+      "title": "Campos topológicos: Vorfeld, Mittelfeld y Nachfeld",
+      "level": "C1",
+      "chapters": [
+        "C1-18"
+      ],
+      "rows": 631
+    },
+    {
+      "id": "ww58-verbless",
+      "title": "Subordinadas reducidas y elipsis del verbo",
+      "level": "C1",
+      "chapters": [
+        "C1-26"
+      ],
+      "rows": 631
+    },
+    {
+      "id": "ww58-comparative",
+      "title": "Comparación de igualdad, proporción y grado relativo",
+      "level": "C1",
+      "chapters": [
+        "C1-29"
+      ],
+      "rows": 631
+    },
+    {
+      "id": "ww58-wordformation",
+      "title": "Formación de palabras: composición y derivación",
+      "level": "C1",
+      "chapters": [
+        "C1-31"
+      ],
+      "rows": 168
+    },
+    {
+      "id": "ww59-posspron",
+      "title": "Pronombres posesivos autónomos",
+      "level": "A2",
+      "chapters": [
+        "A2-05"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww59-mixednoun",
+      "title": "Flexión nominal mixta y genitivos especiales",
+      "level": "B1",
+      "chapters": [
+        "B1-10"
+      ],
+      "rows": 126
+    },
+    {
+      "id": "ww59-strongmixed",
+      "title": "Verbos fuertes, débiles, mixtos y formas básicas",
+      "level": "B1",
+      "chapters": [
+        "B1-11"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww59-infbare",
+      "title": "Infinitivo sin zu: percepción, movimiento y aprendizaje",
+      "level": "B2",
+      "chapters": [
+        "B2-11"
+      ],
+      "rows": 540
+    },
+    {
+      "id": "ww59-reciprocal",
+      "title": "Reciprocidad y reflexividad: einander, sich",
+      "level": "B1",
+      "chapters": [
+        "B1-15"
+      ],
+      "rows": 112
+    },
+    {
+      "id": "ww59-apposition",
+      "title": "Aposición, títulos y concordancia de caso",
+      "level": "C1",
+      "chapters": [
+        "C1-15"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww59-particleverbs",
+      "title": "Prefijos verbales inseparables y derivación verbal",
+      "level": "C1",
+      "chapters": [
+        "C1-17"
+      ],
+      "rows": 624
+    },
+    {
+      "id": "ww59-subjectclauses",
+      "title": "Subordinadas sujeto, objeto y predicativo",
+      "level": "B2",
+      "chapters": [
+        "B2-14"
+      ],
+      "rows": 324
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "title": "Adverbios temporales, locales, modales y causales",
+      "level": "A2",
+      "chapters": [
+        "A2-16"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww59-indirectcommands",
+      "title": "Exhortación indirecta y Konjunktiv I de mandato",
+      "level": "C1",
+      "chapters": [
+        "C1-20"
+      ],
+      "rows": 312
+    },
+    {
+      "id": "ww59-articles-zero",
+      "title": "Artículo cero: materia, profesión y nombres propios",
+      "level": "B1",
+      "chapters": [
+        "B1-16"
+      ],
+      "rows": 84
+    },
+    {
+      "id": "ww59-complementadj",
+      "title": "Régimen de adjetivos y complementos predicativos",
+      "level": "B2",
+      "chapters": [
+        "B2-16"
+      ],
+      "rows": 328
+    },
+    {
+      "id": "ww59-coordination",
+      "title": "Coordinación de constituyentes, comparaciones y Zeugma",
+      "level": "C1",
+      "chapters": [
+        "C1-22"
+      ],
+      "rows": 631
+    },
+    {
+      "id": "ww59-numerals",
+      "title": "Numerales cardinales, ordinales y fracciones",
+      "level": "A2",
+      "chapters": [
+        "A2-18"
+      ],
+      "rows": 189
+    },
+    {
+      "id": "ww59-diminutive",
+      "title": "Diminutivos, sufijos nominales y género",
+      "level": "B1",
+      "chapters": [
+        "B1-18"
+      ],
+      "rows": 138
+    },
+    {
+      "id": "ww59-extraposition",
+      "title": "Extrapolación, dislocación y elementos periféricos",
+      "level": "C2",
+      "chapters": [
+        "C2-05"
+      ],
+      "rows": 601
+    },
+    {
+      "id": "ww59-unless",
+      "title": "Condiciones exceptivas: es sei denn, außer wenn, andernfalls",
+      "level": "B2",
+      "chapters": [
+        "B2-19",
+        "B2-42"
+      ],
+      "rows": 540
+    }
+  ],
+  "primary": [
+    {
+      "id": "A1-01",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-02",
+      "level": "A1",
+      "grammar": "articulos",
+      "title": "Los artículos: der, die, das",
+      "rows": 544
+    },
+    {
+      "id": "A1-03",
+      "level": "A1",
+      "grammar": "posesivos",
+      "title": "Posesivos: mein, dein, sein, ihr",
+      "rows": 544
+    },
+    {
+      "id": "A1-04",
+      "level": "A1",
+      "grammar": "preguntas",
+      "title": "Preguntas: sí/no y palabras W",
+      "rows": 64
+    },
+    {
+      "id": "A1-05",
+      "level": "A1",
+      "grammar": "sein-haben",
+      "title": "Los verbos sein y haben",
+      "rows": 189
+    },
+    {
+      "id": "A1-06",
+      "level": "A1",
+      "grammar": "presente",
+      "title": "Presente de verbos regulares",
+      "rows": 670
+    },
+    {
+      "id": "A1-07",
+      "level": "A1",
+      "grammar": "horas",
+      "title": "Expresiones temporales: hora, fecha y ordinales",
+      "rows": 120
+    },
+    {
+      "id": "A1-08",
+      "level": "A1",
+      "grammar": "acusativo",
+      "title": "Acusativo: objeto directo",
+      "rows": 544
+    },
+    {
+      "id": "A1-09",
+      "level": "A1",
+      "grammar": "indefinidos",
+      "title": "Artículos indefinidos: ein, eine",
+      "rows": 544
+    },
+    {
+      "id": "A1-10",
+      "level": "A1",
+      "grammar": "plurales",
+      "title": "Cómo formar el plural",
+      "rows": 189
+    },
+    {
+      "id": "A1-11",
+      "level": "A1",
+      "grammar": "negacion",
+      "title": "Negación: nicht y kein",
+      "rows": 544
+    },
+    {
+      "id": "A1-12",
+      "level": "A1",
+      "grammar": "orden",
+      "title": "Orden de palabras: verbo en segundo lugar",
+      "rows": 546
+    },
+    {
+      "id": "A1-13",
+      "level": "A1",
+      "grammar": "preposiciones",
+      "title": "Preposiciones de lugar y tiempo",
+      "rows": 189
+    },
+    {
+      "id": "A1-14",
+      "level": "A1",
+      "grammar": "dativo",
+      "title": "Dativo en expresiones frecuentes",
+      "rows": 544
+    },
+    {
+      "id": "A1-15",
+      "level": "A1",
+      "grammar": "modales",
+      "title": "Verbos modales: können, müssen, wollen",
+      "rows": 543
+    },
+    {
+      "id": "A1-16",
+      "level": "A1",
+      "grammar": "separables",
+      "title": "Verbos separables",
+      "rows": 120
+    },
+    {
+      "id": "A1-17",
+      "level": "A1",
+      "grammar": "preposiciones",
+      "title": "Preposiciones de lugar y tiempo",
+      "rows": 189
+    },
+    {
+      "id": "A1-18",
+      "level": "A1",
+      "grammar": "imperativo",
+      "title": "Imperativo: pedir e indicar",
+      "rows": 128
+    },
+    {
+      "id": "A1-19",
+      "level": "A1",
+      "grammar": "conectores",
+      "title": "Conectores: und, aber, oder, denn, weil",
+      "rows": 59
+    },
+    {
+      "id": "A1-20",
+      "level": "A1",
+      "grammar": "preguntas",
+      "title": "Preguntas: sí/no y palabras W",
+      "rows": 64
+    },
+    {
+      "id": "A1-21",
+      "level": "A1",
+      "grammar": "perfekt",
+      "title": "Pasado conversacional: Perfekt",
+      "rows": 543
+    },
+    {
+      "id": "A1-22",
+      "level": "A1",
+      "grammar": "modales",
+      "title": "Verbos modales: können, müssen, wollen",
+      "rows": 543
+    },
+    {
+      "id": "A1-23",
+      "level": "A1",
+      "grammar": "perfekt",
+      "title": "Pasado conversacional: Perfekt",
+      "rows": 543
+    },
+    {
+      "id": "A1-24",
+      "level": "A1",
+      "grammar": "conectores",
+      "title": "Conectores: und, aber, oder, denn, weil",
+      "rows": 59
+    },
+    {
+      "id": "A1-25",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-26",
+      "level": "A1",
+      "grammar": "articulos",
+      "title": "Los artículos: der, die, das",
+      "rows": 544
+    },
+    {
+      "id": "A1-27",
+      "level": "A1",
+      "grammar": "presente",
+      "title": "Presente de verbos regulares",
+      "rows": 670
+    },
+    {
+      "id": "A1-28",
+      "level": "A1",
+      "grammar": "modales",
+      "title": "Verbos modales: können, müssen, wollen",
+      "rows": 543
+    },
+    {
+      "id": "A1-29",
+      "level": "A1",
+      "grammar": "dativo",
+      "title": "Dativo en expresiones frecuentes",
+      "rows": 544
+    },
+    {
+      "id": "A1-30",
+      "level": "A1",
+      "grammar": "separables",
+      "title": "Verbos separables",
+      "rows": 120
+    },
+    {
+      "id": "A1-31",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-32",
+      "level": "A1",
+      "grammar": "articulos",
+      "title": "Los artículos: der, die, das",
+      "rows": 544
+    },
+    {
+      "id": "A1-33",
+      "level": "A1",
+      "grammar": "ww19-a1-wo-wohin",
+      "title": "¿Dónde y adónde? wo, wohin y woher",
+      "rows": 80
+    },
+    {
+      "id": "A1-34",
+      "level": "A1",
+      "grammar": "ww19-a1-esgibt",
+      "title": "Es gibt, hay y la localización",
+      "rows": 189
+    },
+    {
+      "id": "A1-35",
+      "level": "A1",
+      "grammar": "negacion",
+      "title": "Negación: nicht y kein",
+      "rows": 544
+    },
+    {
+      "id": "A1-36",
+      "level": "A1",
+      "grammar": "plurales",
+      "title": "Cómo formar el plural",
+      "rows": 189
+    },
+    {
+      "id": "A1-37",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-38",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-39",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-40",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-41",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A1-42",
+      "level": "A1",
+      "grammar": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "rows": 189
+    },
+    {
+      "id": "A2-01",
+      "level": "A2",
+      "grammar": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "rows": 970
+    },
+    {
+      "id": "A2-02",
+      "level": "A2",
+      "grammar": "a2-wechsel",
+      "title": "Preposiciones de doble caso",
+      "rows": 172
+    },
+    {
+      "id": "A2-03",
+      "level": "A2",
+      "grammar": "a2-alswenn",
+      "title": "Als y wenn en el tiempo",
+      "rows": 75
+    },
+    {
+      "id": "A2-04",
+      "level": "A2",
+      "grammar": "a2-praeteritum",
+      "title": "Präteritum de sein, haben y modales",
+      "rows": 389
+    },
+    {
+      "id": "A2-05",
+      "level": "A2",
+      "grammar": "a2-vergleich",
+      "title": "Comparativo y superlativo",
+      "rows": 190
+    },
+    {
+      "id": "A2-06",
+      "level": "A2",
+      "grammar": "a2-dass",
+      "title": "Subordinadas con dass y weil",
+      "rows": 970
+    },
+    {
+      "id": "A2-07",
+      "level": "A2",
+      "grammar": "a2-reflexiv",
+      "title": "Verbos reflexivos y pronombres",
+      "rows": 268
+    },
+    {
+      "id": "A2-08",
+      "level": "A2",
+      "grammar": "a2-akkdat",
+      "title": "Dos complementos: dativo y acusativo",
+      "rows": 168
+    },
+    {
+      "id": "A2-09",
+      "level": "A2",
+      "grammar": "a2-relativ",
+      "title": "Oraciones de relativo",
+      "rows": 190
+    },
+    {
+      "id": "A2-10",
+      "level": "A2",
+      "grammar": "a2-futur",
+      "title": "Futuro con werden",
+      "rows": 970
+    },
+    {
+      "id": "A2-11",
+      "level": "A2",
+      "grammar": "a2-zu",
+      "title": "Infinitivo con zu",
+      "rows": 969
+    },
+    {
+      "id": "A2-12",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-13",
+      "level": "A2",
+      "grammar": "a2-konj",
+      "title": "Konjunktiv II: cortesía y deseos",
+      "rows": 221
+    },
+    {
+      "id": "A2-14",
+      "level": "A2",
+      "grammar": "a2-verprep",
+      "title": "Verbos con preposiciones fijas",
+      "rows": 190
+    },
+    {
+      "id": "A2-15",
+      "level": "A2",
+      "grammar": "a2-adjend",
+      "title": "Terminaciones del adjetivo atributivo",
+      "rows": 1139
+    },
+    {
+      "id": "A2-16",
+      "level": "A2",
+      "grammar": "a2-formal",
+      "title": "Tratamiento formal: Sie, Ihnen, Ihr e imperativo",
+      "rows": 190
+    },
+    {
+      "id": "A2-17",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-18",
+      "level": "A2",
+      "grammar": "a2-akkdat",
+      "title": "Dos complementos: dativo y acusativo",
+      "rows": 168
+    },
+    {
+      "id": "A2-19",
+      "level": "A2",
+      "grammar": "a2-relativ",
+      "title": "Oraciones de relativo",
+      "rows": 190
+    },
+    {
+      "id": "A2-20",
+      "level": "A2",
+      "grammar": "a2-konj",
+      "title": "Konjunktiv II: cortesía y deseos",
+      "rows": 221
+    },
+    {
+      "id": "A2-21",
+      "level": "A2",
+      "grammar": "a2-dass",
+      "title": "Subordinadas con dass y weil",
+      "rows": 970
+    },
+    {
+      "id": "A2-22",
+      "level": "A2",
+      "grammar": "a2-reflexiv",
+      "title": "Verbos reflexivos y pronombres",
+      "rows": 268
+    },
+    {
+      "id": "A2-23",
+      "level": "A2",
+      "grammar": "a2-alswenn",
+      "title": "Als y wenn en el tiempo",
+      "rows": 75
+    },
+    {
+      "id": "A2-24",
+      "level": "A2",
+      "grammar": "a2-zu",
+      "title": "Infinitivo con zu",
+      "rows": 969
+    },
+    {
+      "id": "A2-25",
+      "level": "A2",
+      "grammar": "a2-wechsel",
+      "title": "Preposiciones de doble caso",
+      "rows": 172
+    },
+    {
+      "id": "A2-26",
+      "level": "A2",
+      "grammar": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "rows": 970
+    },
+    {
+      "id": "A2-27",
+      "level": "A2",
+      "grammar": "a2-zu",
+      "title": "Infinitivo con zu",
+      "rows": 969
+    },
+    {
+      "id": "A2-28",
+      "level": "A2",
+      "grammar": "ww19-a2-termin-beratung",
+      "title": "Pedir citas y formular solicitudes educadas",
+      "rows": 154
+    },
+    {
+      "id": "A2-29",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-30",
+      "level": "A2",
+      "grammar": "a2-konj",
+      "title": "Konjunktiv II: cortesía y deseos",
+      "rows": 221
+    },
+    {
+      "id": "A2-31",
+      "level": "A2",
+      "grammar": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "rows": 970
+    },
+    {
+      "id": "A2-32",
+      "level": "A2",
+      "grammar": "ww19-a2-seit-vor",
+      "title": "Seit, vor y duración temporal",
+      "rows": 136
+    },
+    {
+      "id": "A2-33",
+      "level": "A2",
+      "grammar": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "rows": 970
+    },
+    {
+      "id": "A2-34",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-35",
+      "level": "A2",
+      "grammar": "a2-perfekt",
+      "title": "El Perfekt: participios y auxiliares",
+      "rows": 970
+    },
+    {
+      "id": "A2-36",
+      "level": "A2",
+      "grammar": "a2-konj",
+      "title": "Konjunktiv II: cortesía y deseos",
+      "rows": 221
+    },
+    {
+      "id": "A2-37",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-38",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-39",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-40",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-41",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-42",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-43",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-44",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "A2-45",
+      "level": "A2",
+      "grammar": "a2-obwohl",
+      "title": "Contraste con obwohl y trotzdem",
+      "rows": 969
+    },
+    {
+      "id": "B1-01",
+      "level": "B1",
+      "grammar": "b1-weil-deshalb",
+      "title": "Causa y consecuencia: weil, denn, deshalb",
+      "rows": 143
+    },
+    {
+      "id": "B1-02",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-03",
+      "level": "B1",
+      "grammar": "b1-praeteritum",
+      "title": "Präteritum y Perfekt al contar una historia",
+      "rows": 244
+    },
+    {
+      "id": "B1-04",
+      "level": "B1",
+      "grammar": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "rows": 917
+    },
+    {
+      "id": "B1-05",
+      "level": "B1",
+      "grammar": "b1-temporals",
+      "title": "Temporales: bevor, nachdem y während",
+      "rows": 102
+    },
+    {
+      "id": "B1-06",
+      "level": "B1",
+      "grammar": "b1-konj2",
+      "title": "Konjunktiv II: deseos y situaciones hipotéticas",
+      "rows": 316
+    },
+    {
+      "id": "B1-07",
+      "level": "B1",
+      "grammar": "b1-relativpron",
+      "title": "Oraciones de relativo en nominativo y acusativo",
+      "rows": 158
+    },
+    {
+      "id": "B1-08",
+      "level": "B1",
+      "grammar": "b1-passiv-werden",
+      "title": "Pasiva de proceso: werden + Partizip II",
+      "rows": 916
+    },
+    {
+      "id": "B1-09",
+      "level": "B1",
+      "grammar": "b1-praep-verben",
+      "title": "Verbos con preposición y preguntas con da(r)-",
+      "rows": 77
+    },
+    {
+      "id": "B1-10",
+      "level": "B1",
+      "grammar": "b1-trotzdem",
+      "title": "Contraste: obwohl, trotzdem y dennoch",
+      "rows": 160
+    },
+    {
+      "id": "B1-11",
+      "level": "B1",
+      "grammar": "b1-adjektivendungen",
+      "title": "Declinación del adjetivo: tres patrones",
+      "rows": 1138
+    },
+    {
+      "id": "B1-12",
+      "level": "B1",
+      "grammar": "b1-indirekte-rede",
+      "title": "Transmitir información con dass y verbos de opinión",
+      "rows": 64
+    },
+    {
+      "id": "B1-13",
+      "level": "B1",
+      "grammar": "b1-lassen",
+      "title": "Lassen: permitir, dejar y encargar",
+      "rows": 916
+    },
+    {
+      "id": "B1-14",
+      "level": "B1",
+      "grammar": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "rows": 917
+    },
+    {
+      "id": "B1-15",
+      "level": "B1",
+      "grammar": "b1-weil-deshalb",
+      "title": "Causa y consecuencia: weil, denn, deshalb",
+      "rows": 143
+    },
+    {
+      "id": "B1-16",
+      "level": "B1",
+      "grammar": "b1-relativpron",
+      "title": "Oraciones de relativo en nominativo y acusativo",
+      "rows": 158
+    },
+    {
+      "id": "B1-17",
+      "level": "B1",
+      "grammar": "b1-temporals",
+      "title": "Temporales: bevor, nachdem y während",
+      "rows": 102
+    },
+    {
+      "id": "B1-18",
+      "level": "B1",
+      "grammar": "b1-indirekte-rede",
+      "title": "Transmitir información con dass y verbos de opinión",
+      "rows": 64
+    },
+    {
+      "id": "B1-19",
+      "level": "B1",
+      "grammar": "ww19-b1-genitiv",
+      "title": "El genitivo: pertenencia, nombres y expresiones",
+      "rows": 168
+    },
+    {
+      "id": "B1-20",
+      "level": "B1",
+      "grammar": "b1-konj2",
+      "title": "Konjunktiv II: deseos y situaciones hipotéticas",
+      "rows": 316
+    },
+    {
+      "id": "B1-21",
+      "level": "B1",
+      "grammar": "b1-indirekte-rede",
+      "title": "Transmitir información con dass y verbos de opinión",
+      "rows": 64
+    },
+    {
+      "id": "B1-22",
+      "level": "B1",
+      "grammar": "b1-trotzdem",
+      "title": "Contraste: obwohl, trotzdem y dennoch",
+      "rows": 160
+    },
+    {
+      "id": "B1-23",
+      "level": "B1",
+      "grammar": "ww19-b1-lassen-konstruktionen",
+      "title": "Lassen: permitir, mandar hacer y dejar de hacer",
+      "rows": 916
+    },
+    {
+      "id": "B1-24",
+      "level": "B1",
+      "grammar": "b1-weil-deshalb",
+      "title": "Causa y consecuencia: weil, denn, deshalb",
+      "rows": 143
+    },
+    {
+      "id": "B1-25",
+      "level": "B1",
+      "grammar": "b1-trotzdem",
+      "title": "Contraste: obwohl, trotzdem y dennoch",
+      "rows": 160
+    },
+    {
+      "id": "B1-26",
+      "level": "B1",
+      "grammar": "b1-indirekte-rede",
+      "title": "Transmitir información con dass y verbos de opinión",
+      "rows": 64
+    },
+    {
+      "id": "B1-27",
+      "level": "B1",
+      "grammar": "b1-weil-deshalb",
+      "title": "Causa y consecuencia: weil, denn, deshalb",
+      "rows": 143
+    },
+    {
+      "id": "B1-28",
+      "level": "B1",
+      "grammar": "b1-passiv-werden",
+      "title": "Pasiva de proceso: werden + Partizip II",
+      "rows": 916
+    },
+    {
+      "id": "B1-29",
+      "level": "B1",
+      "grammar": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "rows": 917
+    },
+    {
+      "id": "B1-30",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-31",
+      "level": "B1",
+      "grammar": "b1-praeteritum",
+      "title": "Präteritum y Perfekt al contar una historia",
+      "rows": 244
+    },
+    {
+      "id": "B1-32",
+      "level": "B1",
+      "grammar": "b1-trotzdem",
+      "title": "Contraste: obwohl, trotzdem y dennoch",
+      "rows": 160
+    },
+    {
+      "id": "B1-33",
+      "level": "B1",
+      "grammar": "b1-adjektivendungen",
+      "title": "Declinación del adjetivo: tres patrones",
+      "rows": 1138
+    },
+    {
+      "id": "B1-34",
+      "level": "B1",
+      "grammar": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "rows": 917
+    },
+    {
+      "id": "B1-35",
+      "level": "B1",
+      "grammar": "ww19-b1-berichten-behaupten",
+      "title": "Verbos de comunicación con dass y zu",
+      "rows": 189
+    },
+    {
+      "id": "B1-36",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-37",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-38",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-39",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-40",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-41",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-42",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B1-43",
+      "level": "B1",
+      "grammar": "b1-indirekte-fragen",
+      "title": "Preguntas indirectas con ob y palabras interrogativas",
+      "rows": 917
+    },
+    {
+      "id": "B2-01",
+      "level": "B2",
+      "grammar": "b2-zwar-aber",
+      "title": "Contrastar argumentos: zwar … aber, hingegen, jedoch",
+      "rows": 72
+    },
+    {
+      "id": "B2-02",
+      "level": "B2",
+      "grammar": "b2-nominalisierung",
+      "title": "Nominalización: expresar procesos como sustantivos",
+      "rows": 168
+    },
+    {
+      "id": "B2-03",
+      "level": "B2",
+      "grammar": "b2-passiv-modal",
+      "title": "Pasiva con verbos modales y tiempos",
+      "rows": 75
+    },
+    {
+      "id": "B2-04",
+      "level": "B2",
+      "grammar": "b2-partizipial",
+      "title": "Participios como adjetivos",
+      "rows": 136
+    },
+    {
+      "id": "B2-05",
+      "level": "B2",
+      "grammar": "b2-konj2-vergangen",
+      "title": "Irrealidad en el pasado: Konjunktiv II compuesto",
+      "rows": 196
+    },
+    {
+      "id": "B2-06",
+      "level": "B2",
+      "grammar": "b2-konj1-einstieg",
+      "title": "Konjunktiv I en el estilo indirecto",
+      "rows": 120
+    },
+    {
+      "id": "B2-07",
+      "level": "B2",
+      "grammar": "b2-relativ-praep",
+      "title": "Relativas con preposición y pronombres relativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-08",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-09",
+      "level": "B2",
+      "grammar": "b2-funktionsverb",
+      "title": "Verbos funcionales y colocaciones nominales",
+      "rows": 179
+    },
+    {
+      "id": "B2-10",
+      "level": "B2",
+      "grammar": "b2-einerseits",
+      "title": "Conectores adverbiales correlativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-11",
+      "level": "B2",
+      "grammar": "b2-register",
+      "title": "Tratamiento formal, Konjunktiv II y complementos",
+      "rows": 112
+    },
+    {
+      "id": "B2-12",
+      "level": "B2",
+      "grammar": "b2-je-desto",
+      "title": "Correlaciones: je … desto / umso",
+      "rows": 65
+    },
+    {
+      "id": "B2-13",
+      "level": "B2",
+      "grammar": "b2-einerseits",
+      "title": "Conectores adverbiales correlativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-14",
+      "level": "B2",
+      "grammar": "b2-nominalisierung",
+      "title": "Nominalización: expresar procesos como sustantivos",
+      "rows": 168
+    },
+    {
+      "id": "B2-15",
+      "level": "B2",
+      "grammar": "b2-passiv-modal",
+      "title": "Pasiva con verbos modales y tiempos",
+      "rows": 75
+    },
+    {
+      "id": "B2-16",
+      "level": "B2",
+      "grammar": "b2-partizipial",
+      "title": "Participios como adjetivos",
+      "rows": 136
+    },
+    {
+      "id": "B2-17",
+      "level": "B2",
+      "grammar": "b2-konj2-vergangen",
+      "title": "Irrealidad en el pasado: Konjunktiv II compuesto",
+      "rows": 196
+    },
+    {
+      "id": "B2-18",
+      "level": "B2",
+      "grammar": "b2-konj1-einstieg",
+      "title": "Konjunktiv I en el estilo indirecto",
+      "rows": 120
+    },
+    {
+      "id": "B2-19",
+      "level": "B2",
+      "grammar": "b2-relativ-praep",
+      "title": "Relativas con preposición y pronombres relativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-20",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-21",
+      "level": "B2",
+      "grammar": "b2-funktionsverb",
+      "title": "Verbos funcionales y colocaciones nominales",
+      "rows": 179
+    },
+    {
+      "id": "B2-22",
+      "level": "B2",
+      "grammar": "b2-einerseits",
+      "title": "Conectores adverbiales correlativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-23",
+      "level": "B2",
+      "grammar": "b2-register",
+      "title": "Tratamiento formal, Konjunktiv II y complementos",
+      "rows": 112
+    },
+    {
+      "id": "B2-24",
+      "level": "B2",
+      "grammar": "b2-je-desto",
+      "title": "Correlaciones: je … desto / umso",
+      "rows": 65
+    },
+    {
+      "id": "B2-25",
+      "level": "B2",
+      "grammar": "b2-nominalisierung",
+      "title": "Nominalización: expresar procesos como sustantivos",
+      "rows": 168
+    },
+    {
+      "id": "B2-26",
+      "level": "B2",
+      "grammar": "ww19-b2-einraeumung",
+      "title": "Conceder una objeción sin perder la tesis",
+      "rows": 68
+    },
+    {
+      "id": "B2-27",
+      "level": "B2",
+      "grammar": "b2-konj1-einstieg",
+      "title": "Konjunktiv I en el estilo indirecto",
+      "rows": 120
+    },
+    {
+      "id": "B2-28",
+      "level": "B2",
+      "grammar": "b2-partizipial",
+      "title": "Participios como adjetivos",
+      "rows": 136
+    },
+    {
+      "id": "B2-29",
+      "level": "B2",
+      "grammar": "b2-je-desto",
+      "title": "Correlaciones: je … desto / umso",
+      "rows": 65
+    },
+    {
+      "id": "B2-30",
+      "level": "B2",
+      "grammar": "b2-einerseits",
+      "title": "Conectores adverbiales correlativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-31",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-32",
+      "level": "B2",
+      "grammar": "ww19-b2-standpunkt",
+      "title": "Construcciones para expresar una postura: halten für, sprechen gegen/für",
+      "rows": 65
+    },
+    {
+      "id": "B2-33",
+      "level": "B2",
+      "grammar": "b2-nominalisierung",
+      "title": "Nominalización: expresar procesos como sustantivos",
+      "rows": 168
+    },
+    {
+      "id": "B2-34",
+      "level": "B2",
+      "grammar": "b2-konj2-vergangen",
+      "title": "Irrealidad en el pasado: Konjunktiv II compuesto",
+      "rows": 196
+    },
+    {
+      "id": "B2-35",
+      "level": "B2",
+      "grammar": "b2-relativ-praep",
+      "title": "Relativas con preposición y pronombres relativos",
+      "rows": 65
+    },
+    {
+      "id": "B2-36",
+      "level": "B2",
+      "grammar": "ww19-b2-zustandspassiv",
+      "title": "Vorgangspassiv y Zustandspassiv",
+      "rows": 66
+    },
+    {
+      "id": "B2-37",
+      "level": "B2",
+      "grammar": "ww19-b2-modalverben-subjektiv",
+      "title": "Verbos modales para hipótesis y rumores",
+      "rows": 72
+    },
+    {
+      "id": "B2-38",
+      "level": "B2",
+      "grammar": "b2-zwar-aber",
+      "title": "Contrastar argumentos: zwar … aber, hingegen, jedoch",
+      "rows": 72
+    },
+    {
+      "id": "B2-39",
+      "level": "B2",
+      "grammar": "b2-zwar-aber",
+      "title": "Contrastar argumentos: zwar … aber, hingegen, jedoch",
+      "rows": 72
+    },
+    {
+      "id": "B2-40",
+      "level": "B2",
+      "grammar": "b2-register",
+      "title": "Tratamiento formal, Konjunktiv II y complementos",
+      "rows": 112
+    },
+    {
+      "id": "B2-41",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-42",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-43",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-44",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-45",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "B2-46",
+      "level": "B2",
+      "grammar": "b2-modalpartikeln",
+      "title": "Partículas modales: doch, ja, mal, eben",
+      "rows": 65
+    },
+    {
+      "id": "C1-01",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-02",
+      "level": "C1",
+      "grammar": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "rows": 168
+    },
+    {
+      "id": "C1-03",
+      "level": "C1",
+      "grammar": "c1-sofern-soweit",
+      "title": "Condiciones matizadas: sofern, falls, soweit",
+      "rows": 72
+    },
+    {
+      "id": "C1-04",
+      "level": "C1",
+      "grammar": "c1-zumal-zudem",
+      "title": "Conectores de justificación y adición: zumal, zudem, insofern",
+      "rows": 72
+    },
+    {
+      "id": "C1-05",
+      "level": "C1",
+      "grammar": "c1-partizipialgruppen",
+      "title": "Grupos participiales amplios y reformulación",
+      "rows": 136
+    },
+    {
+      "id": "C1-06",
+      "level": "C1",
+      "grammar": "c1-modalvermutung",
+      "title": "Expresar probabilidad: dürfte, wohl, könnte, offenbar",
+      "rows": 72
+    },
+    {
+      "id": "C1-07",
+      "level": "C1",
+      "grammar": "c1-passiversatz",
+      "title": "Alternativas a la pasiva: sich lassen, -bar y sein + zu",
+      "rows": 139
+    },
+    {
+      "id": "C1-08",
+      "level": "C1",
+      "grammar": "c1-redewendungen",
+      "title": "Régimen y flexión en locuciones verbales",
+      "rows": 175
+    },
+    {
+      "id": "C1-09",
+      "level": "C1",
+      "grammar": "c1-argumentieren",
+      "title": "Matizar una tesis con concesiones y restricciones",
+      "rows": 72
+    },
+    {
+      "id": "C1-10",
+      "level": "C1",
+      "grammar": "c1-implizit",
+      "title": "Partículas de foco, negación y construcción aufhören + zu",
+      "rows": 72
+    },
+    {
+      "id": "C1-11",
+      "level": "C1",
+      "grammar": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "rows": 65
+    },
+    {
+      "id": "C1-12",
+      "level": "C1",
+      "grammar": "c1-mediation",
+      "title": "Sintaxis de verbos de comunicación y atribución",
+      "rows": 65
+    },
+    {
+      "id": "C1-13",
+      "level": "C1",
+      "grammar": "c1-c1-abschluss",
+      "title": "Construcciones de síntesis: régimen, pasiva y subordinadas",
+      "rows": 74
+    },
+    {
+      "id": "C1-14",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-15",
+      "level": "C1",
+      "grammar": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "rows": 168
+    },
+    {
+      "id": "C1-16",
+      "level": "C1",
+      "grammar": "ww19-c1-insofern",
+      "title": "Insofern y la construcción insofern …, als …",
+      "rows": 65
+    },
+    {
+      "id": "C1-17",
+      "level": "C1",
+      "grammar": "c1-zumal-zudem",
+      "title": "Conectores de justificación y adición: zumal, zudem, insofern",
+      "rows": 72
+    },
+    {
+      "id": "C1-18",
+      "level": "C1",
+      "grammar": "c1-partizipialgruppen",
+      "title": "Grupos participiales amplios y reformulación",
+      "rows": 136
+    },
+    {
+      "id": "C1-19",
+      "level": "C1",
+      "grammar": "c1-modalvermutung",
+      "title": "Expresar probabilidad: dürfte, wohl, könnte, offenbar",
+      "rows": 72
+    },
+    {
+      "id": "C1-20",
+      "level": "C1",
+      "grammar": "c1-passiversatz",
+      "title": "Alternativas a la pasiva: sich lassen, -bar y sein + zu",
+      "rows": 139
+    },
+    {
+      "id": "C1-21",
+      "level": "C1",
+      "grammar": "c1-redewendungen",
+      "title": "Régimen y flexión en locuciones verbales",
+      "rows": 175
+    },
+    {
+      "id": "C1-22",
+      "level": "C1",
+      "grammar": "c1-argumentieren",
+      "title": "Matizar una tesis con concesiones y restricciones",
+      "rows": 72
+    },
+    {
+      "id": "C1-23",
+      "level": "C1",
+      "grammar": "ww19-c1-als-ob",
+      "title": "Als ob: comparaciones irreales e interpretaciones",
+      "rows": 72
+    },
+    {
+      "id": "C1-24",
+      "level": "C1",
+      "grammar": "c1-mediation",
+      "title": "Sintaxis de verbos de comunicación y atribución",
+      "rows": 65
+    },
+    {
+      "id": "C1-25",
+      "level": "C1",
+      "grammar": "c1-modalvermutung",
+      "title": "Expresar probabilidad: dürfte, wohl, könnte, offenbar",
+      "rows": 72
+    },
+    {
+      "id": "C1-26",
+      "level": "C1",
+      "grammar": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "rows": 65
+    },
+    {
+      "id": "C1-27",
+      "level": "C1",
+      "grammar": "c1-zumal-zudem",
+      "title": "Conectores de justificación y adición: zumal, zudem, insofern",
+      "rows": 72
+    },
+    {
+      "id": "C1-28",
+      "level": "C1",
+      "grammar": "c1-mediation",
+      "title": "Sintaxis de verbos de comunicación y atribución",
+      "rows": 65
+    },
+    {
+      "id": "C1-29",
+      "level": "C1",
+      "grammar": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "rows": 168
+    },
+    {
+      "id": "C1-30",
+      "level": "C1",
+      "grammar": "c1-argumentieren",
+      "title": "Matizar una tesis con concesiones y restricciones",
+      "rows": 72
+    },
+    {
+      "id": "C1-31",
+      "level": "C1",
+      "grammar": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "rows": 168
+    },
+    {
+      "id": "C1-32",
+      "level": "C1",
+      "grammar": "c1-nominalstil",
+      "title": "Nominalstil y Verbalstil: densidad frente a claridad",
+      "rows": 168
+    },
+    {
+      "id": "C1-33",
+      "level": "C1",
+      "grammar": "ww19-c1-register",
+      "title": "Sintaxis de registro escrito: zufolge, nominalización y sein + zu",
+      "rows": 132
+    },
+    {
+      "id": "C1-34",
+      "level": "C1",
+      "grammar": "c1-mediation",
+      "title": "Sintaxis de verbos de comunicación y atribución",
+      "rows": 65
+    },
+    {
+      "id": "C1-35",
+      "level": "C1",
+      "grammar": "c1-argumentieren",
+      "title": "Matizar una tesis con concesiones y restricciones",
+      "rows": 72
+    },
+    {
+      "id": "C1-36",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-37",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-38",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-39",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-40",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-41",
+      "level": "C1",
+      "grammar": "ww19-c1-textverknuepfung",
+      "title": "Conectores avanzados: indes, hingegen y demgegenüber",
+      "rows": 150
+    },
+    {
+      "id": "C1-42",
+      "level": "C1",
+      "grammar": "c1-konj1-fein",
+      "title": "Discurso referido avanzado: Konjunktiv I y sustituciones",
+      "rows": 132
+    },
+    {
+      "id": "C1-43",
+      "level": "C1",
+      "grammar": "c1-sofern-soweit",
+      "title": "Condiciones matizadas: sofern, falls, soweit",
+      "rows": 72
+    },
+    {
+      "id": "C1-44",
+      "level": "C1",
+      "grammar": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "rows": 65
+    },
+    {
+      "id": "C1-45",
+      "level": "C1",
+      "grammar": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "rows": 65
+    },
+    {
+      "id": "C1-46",
+      "level": "C1",
+      "grammar": "c1-textkohaerenz",
+      "title": "Cohesión textual: referentes, elipsis y reformulación",
+      "rows": 65
+    },
+    {
+      "id": "C2-01",
+      "level": "C2",
+      "grammar": "c2-01",
+      "title": "Partículas modales, foco y entonación",
+      "rows": 65
+    },
+    {
+      "id": "C2-02",
+      "level": "C2",
+      "grammar": "c2-02",
+      "title": "Gradación y alcance: kaum, fast, durchaus, keineswegs",
+      "rows": 65
+    },
+    {
+      "id": "C2-03",
+      "level": "C2",
+      "grammar": "c2-03",
+      "title": "Concesión con mögen y verbo inicial",
+      "rows": 65
+    },
+    {
+      "id": "C2-04",
+      "level": "C2",
+      "grammar": "c2-04",
+      "title": "Konjunktiv II y subordinadas de cortesía",
+      "rows": 65
+    },
+    {
+      "id": "C2-05",
+      "level": "C2",
+      "grammar": "c2-05",
+      "title": "Vorfeld, inversión y oraciones escindidas",
+      "rows": 65
+    },
+    {
+      "id": "C2-06",
+      "level": "C2",
+      "grammar": "c2-06",
+      "title": "Discurso referido: Konjunktiv I y Ersatzkonjunktiv",
+      "rows": 138
+    },
+    {
+      "id": "C2-07",
+      "level": "C2",
+      "grammar": "c2-07",
+      "title": "Subordinadas sustantivas y correlatos es/darauf",
+      "rows": 65
+    },
+    {
+      "id": "C2-08",
+      "level": "C2",
+      "grammar": "c2-08",
+      "title": "Gerundivo atributivo: zu + Partizip I",
+      "rows": 144
+    },
+    {
+      "id": "C2-09",
+      "level": "C2",
+      "grammar": "c2-09",
+      "title": "Pluscuamperfecto y pasiva narrativa",
+      "rows": 296
+    },
+    {
+      "id": "C2-10",
+      "level": "C2",
+      "grammar": "c2-10",
+      "title": "Concordancia y variantes de la forma estándar",
+      "rows": 72
+    },
+    {
+      "id": "C2-11",
+      "level": "C2",
+      "grammar": "c2-11",
+      "title": "Condicionales restrictivas e inversión sin wenn",
+      "rows": 65
+    },
+    {
+      "id": "C2-12",
+      "level": "C2",
+      "grammar": "c2-12",
+      "title": "Alcance de la negación y partículas de foco",
+      "rows": 65
+    },
+    {
+      "id": "C2-13",
+      "level": "C2",
+      "grammar": "c2-13",
+      "title": "Expresiones cuantitativas y genitivo partitivo",
+      "rows": 65
+    },
+    {
+      "id": "C2-14",
+      "level": "C2",
+      "grammar": "c2-14",
+      "title": "Infinitivas con ohne zu, statt zu y damit",
+      "rows": 99
+    },
+    {
+      "id": "C2-15",
+      "level": "C2",
+      "grammar": "c2-15",
+      "title": "Nominalizaciones de infinitivos y adjetivos",
+      "rows": 189
+    },
+    {
+      "id": "C2-16",
+      "level": "C2",
+      "grammar": "c2-16",
+      "title": "Ersatzinfinitiv y orden del grupo verbal",
+      "rows": 65
+    },
+    {
+      "id": "C2-17",
+      "level": "C2",
+      "grammar": "c2-17",
+      "title": "Atributos participiales complejos y concordancia",
+      "rows": 136
+    },
+    {
+      "id": "C2-18",
+      "level": "C2",
+      "grammar": "c2-18",
+      "title": "Régimen verbal y adverbios pronominales",
+      "rows": 72
+    },
+    {
+      "id": "C2-19",
+      "level": "C2",
+      "grammar": "c2-19",
+      "title": "Homónimos separables e inseparables",
+      "rows": 96
+    },
+    {
+      "id": "C2-20",
+      "level": "C2",
+      "grammar": "c2-20",
+      "title": "Preposiciones de genitivo y nominalizaciones",
+      "rows": 72
+    },
+    {
+      "id": "C2-21",
+      "level": "C2",
+      "grammar": "c2-21",
+      "title": "Comparativas irreales con als, als ob, als wenn",
+      "rows": 65
+    },
+    {
+      "id": "C2-22",
+      "level": "C2",
+      "grammar": "c2-22",
+      "title": "Pasiva impersonal, es formal y dativo",
+      "rows": 72
+    },
+    {
+      "id": "C2-23",
+      "level": "C2",
+      "grammar": "c2-23",
+      "title": "Relativas libres y relativas con was/worauf",
+      "rows": 65
+    },
+    {
+      "id": "C2-24",
+      "level": "C2",
+      "grammar": "c2-24",
+      "title": "Elipsis, coordinación y paralelismo sintáctico",
+      "rows": 86
+    },
+    {
+      "id": "C2-25",
+      "level": "C2",
+      "grammar": "c2-25",
+      "title": "Konjunktiv II pasado y modalidad epistémica",
+      "rows": 136
+    },
+    {
+      "id": "C2-26",
+      "level": "C2",
+      "grammar": "c2-26",
+      "title": "Adversativas con posición verbal contrastada",
+      "rows": 152
+    },
+    {
+      "id": "C2-27",
+      "level": "C2",
+      "grammar": "c2-27",
+      "title": "Conectores correlativos y subordinación múltiple",
+      "rows": 65
+    },
+    {
+      "id": "C2-28",
+      "level": "C2",
+      "grammar": "c2-28",
+      "title": "Modales subjetivos: müssen, dürfen, sollen, wollen",
+      "rows": 72
+    },
+    {
+      "id": "C2-29",
+      "level": "C2",
+      "grammar": "c2-29",
+      "title": "Futur II, anterioridad y deducción",
+      "rows": 160
+    }
+  ],
+  "a1": {
+    "primary": {
+      "id": "pronombres",
+      "title": "Pronombres personales y concordancia",
+      "unit": "A1",
+      "emoji": "🦊",
+      "intro": "Los pronombres personales de nominativo son ich, du, er/sie/es, wir, ihr, sie y Sie. Sustituyen grupos nominales y determinan la forma del verbo conjugado.",
+      "paragraphs": [
+        "Er, sie y es reflejan el género gramatical del antecedente, no siempre su sexo. Sie formal se escribe con mayúscula y usa la forma verbal de tercera persona plural.",
+        "En el plural, sie puede referirse a personas o cosas de cualquier género; el verbo permite distinguir sie kommt de sie kommen. El pronombre ihr de segunda persona plural no debe confundirse con el dativo femenino ihr.",
+        "El sujeto normalmente no se omite como en español. En coordinación, puede compartirse: Er liest und schreibt. Un nombre neutro se retoma con es; con personas, la referencia natural también puede influir según el contexto."
+      ],
+      "patterns": [],
+      "examples": [
+        [
+          "Ich bin Fina.",
+          "Yo soy Fina."
+        ],
+        [
+          "Du lernst Deutsch.",
+          "Tú aprendes alemán."
+        ],
+        [
+          "Wir wohnen in Berlin.",
+          "Vivimos en Berlín."
+        ],
+        [
+          "Sprechen Sie Deutsch?",
+          "¿Habla usted alemán?"
+        ],
+        [
+          "Sie sprechen Deutsch.",
+          "Usted habla alemán / Ustedes hablan alemán."
+        ],
+        [
+          "Wir wohnen in Köln.",
+          "Vivimos en Colonia."
+        ],
+        [
+          "Sie lernen zusammen.",
+          "Ellos/Ellas aprenden juntos/as."
+        ]
+      ],
+      "quiz": [
+        "Pronombre de tercera persona plural. · Anna und Paul wohnen hier. ___ lernen Deutsch.",
+        "Sie",
+        "Er",
+        "Ihr",
+        "Du"
+      ],
+      "gap": [
+        "Pronombre de tercera persona masculino. · Paul ist hier. ___ spielt Klavier.",
+        "Er",
+        "Es",
+        "Wir",
+        "Du"
+      ],
+      "order": "Wir lernen Deutsch.",
+      "deep": [],
+      "pitfall": "No confundas sie wohnt (ella vive) con sie wohnen (ellos viven) o Sie wohnen (usted vive).",
+      "level": "A1"
+    },
+    "bank": [
+      [
+        "Anna und Paul wohnen hier. ___ lernen Deutsch.",
+        "Pronombre de tercera persona plural.",
+        "Sie",
+        [
+          "Er",
+          "Ihr",
+          "Du"
+        ]
+      ],
+      [
+        "Paul ist hier. ___ spielt Klavier.",
+        "Pronombre de tercera persona masculino.",
+        "Er",
+        [
+          "Es",
+          "Wir",
+          "Du"
+        ]
+      ],
+      [
+        "___ wohne in Leipzig.",
+        "Elige el pronombre de primera persona singular.",
+        "Ich",
+        [
+          "Du",
+          "Er",
+          "Wir"
+        ]
+      ],
+      [
+        "___ kommt aus Hannover.",
+        "Elige el pronombre femenino singular.",
+        "Sie",
+        [
+          "Wir",
+          "Ihr",
+          "Ich"
+        ]
+      ],
+      [
+        "___ wohnt in Bremen.",
+        "Elige el pronombre de segunda persona plural (vosotros).",
+        "Ihr",
+        [
+          "Ich",
+          "Wir",
+          "Du"
+        ]
+      ],
+      [
+        "___ lernen Deutsch.",
+        "Elige el pronombre de primera persona plural.",
+        "Wir",
+        [
+          "Du",
+          "Er",
+          "Ihr"
+        ]
+      ],
+      [
+        "Du ___ in Berlin.",
+        "Conjuga wohnen en presente.",
+        "wohnst",
+        [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Er ___ aus Köln.",
+        "Conjuga kommen en presente.",
+        "kommt",
+        [
+          "komme",
+          "kommst",
+          "kommen"
+        ]
+      ],
+      [
+        "Ich ___ Fina.",
+        "Conjuga sein en presente.",
+        "bin",
+        [
+          "bist",
+          "ist",
+          "sind"
+        ]
+      ],
+      [
+        "Wir ___ hier.",
+        "Conjuga sein en presente.",
+        "sind",
+        [
+          "bin",
+          "ist",
+          "seid"
+        ]
+      ],
+      [
+        "Ich ___ in Berlin.",
+        "Conjuga wohnen en presente.",
+        "wohne",
+        [
+          "wohnst",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Ich ___ in Leipzig.",
+        "Conjuga wohnen en presente.",
+        "wohne",
+        [
+          "wohnst",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Ich ___ in Hannover.",
+        "Conjuga wohnen en presente.",
+        "wohne",
+        [
+          "wohnst",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Ich ___ hier.",
+        "Conjuga wohnen en presente.",
+        "wohne",
+        [
+          "wohnst",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Ich ___ in Bremen.",
+        "Conjuga wohnen en presente.",
+        "wohne",
+        [
+          "wohnst",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Du ___ in Leipzig.",
+        "Conjuga wohnen en presente.",
+        "wohnst",
+        [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Du ___ in Hannover.",
+        "Conjuga wohnen en presente.",
+        "wohnst",
+        [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Du ___ hier.",
+        "Conjuga wohnen en presente.",
+        "wohnst",
+        [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Du ___ in Bremen.",
+        "Conjuga wohnen en presente.",
+        "wohnst",
+        [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ]
+      ],
+      [
+        "Er ___ in Berlin.",
+        "Conjuga wohnen en presente.",
+        "wohnt",
+        [
+          "wohne",
+          "wohnst",
+          "wohnen"
+        ]
+      ]
+    ],
+    "sein": [
+      {
+        "id": "sein-haben",
+        "title": "Los verbos sein y haben",
+        "chapters": [
+          "A1-05"
+        ],
+        "rows": 189,
+        "sample": [
+          [
+            "Ihr ___ heute frei.",
+            "Presente de haben.",
+            "habt",
+            [
+              "hat",
+              "haben",
+              "hast"
+            ]
+          ],
+          [
+            "Ihr ___ müde.",
+            "Presente de sein.",
+            "seid",
+            [
+              "sind",
+              "ist",
+              "bist"
+            ]
+          ],
+          [
+            "Wir ___ zu Hause.",
+            "Conjuga sein en presente.",
+            "sind",
+            [
+              "seid",
+              "ist",
+              "bin"
+            ]
+          ],
+          [
+            "Du ___ ein Zimmer.",
+            "Conjuga haben en presente.",
+            "hast",
+            [
+              "hat",
+              "habe",
+              "haben"
+            ]
+          ],
+          [
+            "Ihr ___ hier.",
+            "Conjuga sein en presente.",
+            "seid",
+            [
+              "sind",
+              "ist",
+              "bist"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

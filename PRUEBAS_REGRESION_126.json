@@ -1,0 +1,7703 @@
+{
+  "release": "126",
+  "engine": {
+    "results": [
+      {
+        "cid": "A1-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2365386423,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 18,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 89,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 235051334,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 2,
+              "basic": 2,
+              "distractors": 33,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 84,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1184938153,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 5,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 85,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1389443772,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 3,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 84,
+            "rawEarly": 0,
+            "rawWrong": 22,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 801212007,
+            "repair": {
+              "misplaced": 22,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 85,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1052858504,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 1,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 85,
+            "rawEarly": 0,
+            "rawWrong": 23,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1279361177,
+            "repair": {
+              "misplaced": 23,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 1,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 85,
+            "rawEarly": 0,
+            "rawWrong": 59,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1195803525,
+            "repair": {
+              "misplaced": 59,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 751635518,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1183780223,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2928476687,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 3,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2340258391,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 799844094,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2226093408,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3641777452,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 3,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3115868116,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 63,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 969118891,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 69,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3246880171,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 1,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 518545566,
+            "repair": {
+              "misplaced": 1,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 2,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3798962995,
+            "repair": {
+              "misplaced": 2,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 80,
+            "rawEarly": 0,
+            "rawWrong": 1,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3211966361,
+            "repair": {
+              "misplaced": 1,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 101,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2573872363,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 101,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 473408338,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 101,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2584475174,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 3,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1922308483,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 4,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 226111227,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A1-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 432111548,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 89,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 4178372225,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 1,
+              "inserted": 0,
+              "basic": 1,
+              "distractors": 18,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3596623869,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 20,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 75452177,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 11,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 84,
+            "rawEarly": 9,
+            "rawWrong": 21,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3243984228,
+            "repair": {
+              "misplaced": 21,
+              "early": 3,
+              "moved": 0,
+              "inserted": 3,
+              "basic": 0,
+              "distractors": 1,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 32,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2295894116,
+            "repair": {
+              "misplaced": 32,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 70,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3244710351,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 74,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2612213276,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 65,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1098950522,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 59,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 200198541,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 89,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3774597075,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 93,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3582900652,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 75,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1339156802,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 74,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1275397404,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "A2-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1755892742,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 61,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2943580452,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 15,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 60,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2281617136,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 111,
+            "rawEarly": 7,
+            "rawWrong": 19,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1508830704,
+            "repair": {
+              "misplaced": 19,
+              "early": 2,
+              "moved": 0,
+              "inserted": 4,
+              "basic": 0,
+              "distractors": 12,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 62,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1806439447,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 61,
+            "rawEarly": 0,
+            "rawWrong": 35,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1561057216,
+            "repair": {
+              "misplaced": 35,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 56,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2126561998,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 77,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1086629156,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 48,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3674686078,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 48,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2809302268,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 62,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 215045513,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 63,
+            "rawEarly": 0,
+            "rawWrong": 2,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 189125064,
+            "repair": {
+              "misplaced": 2,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 66,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1391722482,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 66,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 4201926682,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B1-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2154713407,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 72,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1428031621,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 72,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3058947505,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 89,
+            "rawEarly": 2,
+            "rawWrong": 22,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3850031155,
+            "repair": {
+              "misplaced": 22,
+              "early": 2,
+              "moved": 0,
+              "inserted": 6,
+              "basic": 0,
+              "distractors": 4,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 94,
+            "rawEarly": 17,
+            "rawWrong": 36,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 86295342,
+            "repair": {
+              "misplaced": 36,
+              "early": 7,
+              "moved": 0,
+              "inserted": 11,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 83,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2702868576,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 83,
+            "rawEarly": 0,
+            "rawWrong": 45,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1006674385,
+            "repair": {
+              "misplaced": 45,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3409054961,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1952637152,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 92,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1085134316,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3141058601,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1953571157,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1823916275,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 1,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 406264314,
+            "repair": {
+              "misplaced": 1,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 108,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 300793791,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2382386222,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 99,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1379614478,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 99,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3959403254,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 99,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1733031530,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "B2-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2374564303,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 83,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1080514235,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1828767250,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 7,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 260051704,
+            "repair": {
+              "misplaced": 7,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 84,
+            "rawEarly": 1,
+            "rawWrong": 29,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3373898913,
+            "repair": {
+              "misplaced": 29,
+              "early": 1,
+              "moved": 0,
+              "inserted": 2,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 84,
+            "rawEarly": 9,
+            "rawWrong": 29,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3663833082,
+            "repair": {
+              "misplaced": 29,
+              "early": 2,
+              "moved": 0,
+              "inserted": 3,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 94,
+            "rawEarly": 0,
+            "rawWrong": 45,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2092561426,
+            "repair": {
+              "misplaced": 45,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 115081755,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2557625636,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 145485762,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1677268287,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3317374947,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2901747252,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3598247797,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 88,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 950258342,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 923114206,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 3,
+            "n": 87,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2328420572,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 106,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 86963136,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 106,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2922352357,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 105,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3667665772,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C1-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1914470068,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 0,
+        "rows": [
+          {
+            "j": 0,
+            "n": 72,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1063275826,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 74,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 80662064,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 1,
+              "basic": 1,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 1,
+        "rows": [
+          {
+            "j": 0,
+            "n": 70,
+            "rawEarly": 1,
+            "rawWrong": 13,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2798179601,
+            "repair": {
+              "misplaced": 13,
+              "early": 1,
+              "moved": 0,
+              "inserted": 1,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 82,
+            "rawEarly": 23,
+            "rawWrong": 11,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2749547445,
+            "repair": {
+              "misplaced": 11,
+              "early": 5,
+              "moved": 0,
+              "inserted": 13,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 2,
+        "rows": [
+          {
+            "j": 0,
+            "n": 77,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2562575552,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 76,
+            "rawEarly": 0,
+            "rawWrong": 45,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 269841703,
+            "repair": {
+              "misplaced": 45,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 3,
+        "rows": [
+          {
+            "j": 0,
+            "n": 66,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1511950403,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 66,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2560668018,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 4,
+        "rows": [
+          {
+            "j": 0,
+            "n": 86,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3088711423,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 5,
+        "rows": [
+          {
+            "j": 0,
+            "n": 78,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3532907034,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 78,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 894063229,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 77,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1580840253,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 6,
+        "rows": [
+          {
+            "j": 0,
+            "n": 106,
+            "rawEarly": 0,
+            "rawWrong": 1,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1537672967,
+            "repair": {
+              "misplaced": 1,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1182242443,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 107,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3713372619,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 7,
+        "rows": [
+          {
+            "j": 0,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3376562712,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 1,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 1718555175,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          },
+          {
+            "j": 2,
+            "n": 81,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 2689360075,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      },
+      {
+        "cid": "C2-01",
+        "sub": 8,
+        "rows": [
+          {
+            "j": 0,
+            "n": 100,
+            "rawEarly": 0,
+            "rawWrong": 0,
+            "early": 0,
+            "wrong": 0,
+            "basic": 0,
+            "invalid": 0,
+            "seed": 3798353790,
+            "repair": {
+              "misplaced": 0,
+              "early": 0,
+              "moved": 0,
+              "inserted": 0,
+              "basic": 0,
+              "distractors": 0,
+              "trimmed": 0
+            }
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "special": {
+      "i": 11,
+      "b": 41,
+      "dep": [
+        41
+      ],
+      "sequence": [
+        [
+          "flash",
+          "Willkommen!"
+        ],
+        [
+          "flash",
+          "herzlich willkommen"
+        ],
+        [
+          "dictation",
+          "herzlich willkommen"
+        ]
+      ],
+      "locations": [
+        {
+          "cid": "A1-01",
+          "i": 11,
+          "de": "herzlich willkommen",
+          "allowed": true
+        },
+        {
+          "cid": "A1-01",
+          "i": 32,
+          "de": "Herzlich willkommen!",
+          "allowed": true
+        },
+        {
+          "cid": "A1-01",
+          "i": 41,
+          "de": "Willkommen!",
+          "allowed": true
+        },
+        {
+          "cid": "A1-31",
+          "i": 24,
+          "de": "Willkommen!",
+          "allowed": true
+        }
+      ]
+    },
+    "seed": {
+      "s": 44049173,
+      "t": 2446471269,
+      "stable": true,
+      "changed": true
+    },
+    "all": [
+      {
+        "cid": "A1-01",
+        "words": 77,
+        "dependencyPairs": 9,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 73,
+          "moved": 77,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-02",
+        "words": 55,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 54,
+          "moved": 55,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-03",
+        "words": 65,
+        "dependencyPairs": 5,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 62,
+          "moved": 65,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-04",
+        "words": 70,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 69,
+          "moved": 70,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-05",
+        "words": 72,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 71,
+          "moved": 72,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-06",
+        "words": 48,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-07",
+        "words": 109,
+        "dependencyPairs": 9,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 105,
+          "moved": 109,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-08",
+        "words": 68,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 67,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-09",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-10",
+        "words": 36,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 36,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-11",
+        "words": 68,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 67,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-12",
+        "words": 46,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-13",
+        "words": 68,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 65,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-14",
+        "words": 48,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-15",
+        "words": 55,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 53,
+          "moved": 55,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-16",
+        "words": 54,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 52,
+          "moved": 54,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-17",
+        "words": 85,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 84,
+          "moved": 85,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-18",
+        "words": 44,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-19",
+        "words": 68,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 67,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-20",
+        "words": 38,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-21",
+        "words": 32,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 31,
+          "moved": 32,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-22",
+        "words": 46,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-23",
+        "words": 51,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 50,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-24",
+        "words": 50,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-25",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-26",
+        "words": 27,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 26,
+          "moved": 27,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-27",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-28",
+        "words": 41,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-29",
+        "words": 27,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 26,
+          "moved": 27,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-30",
+        "words": 50,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-31",
+        "words": 29,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 28,
+          "moved": 29,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-32",
+        "words": 44,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-33",
+        "words": 33,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 32,
+          "moved": 33,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-34",
+        "words": 49,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-35",
+        "words": 62,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 61,
+          "moved": 62,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-36",
+        "words": 32,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 31,
+          "moved": 32,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-37",
+        "words": 34,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 33,
+          "moved": 34,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-38",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-39",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-40",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-41",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A1-42",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-01",
+        "words": 29,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 27,
+          "moved": 29,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-02",
+        "words": 29,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 28,
+          "moved": 29,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-03",
+        "words": 28,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 26,
+          "moved": 28,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-04",
+        "words": 19,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 18,
+          "moved": 19,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-05",
+        "words": 36,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 36,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-06",
+        "words": 30,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 29,
+          "moved": 30,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-07",
+        "words": 56,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 55,
+          "moved": 56,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-08",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-09",
+        "words": 28,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 27,
+          "moved": 28,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-10",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-11",
+        "words": 20,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 19,
+          "moved": 20,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-12",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-13",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-14",
+        "words": 40,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-15",
+        "words": 35,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 34,
+          "moved": 35,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-16",
+        "words": 35,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 34,
+          "moved": 35,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-17",
+        "words": 95,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 94,
+          "moved": 95,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-18",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-19",
+        "words": 82,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 81,
+          "moved": 82,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-20",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-21",
+        "words": 30,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 27,
+          "moved": 30,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-22",
+        "words": 139,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 138,
+          "moved": 139,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-23",
+        "words": 58,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 58,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-24",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-25",
+        "words": 80,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 79,
+          "moved": 80,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-26",
+        "words": 20,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 19,
+          "moved": 20,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-27",
+        "words": 85,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 84,
+          "moved": 85,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-28",
+        "words": 27,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 26,
+          "moved": 27,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-29",
+        "words": 46,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-30",
+        "words": 14,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 13,
+          "moved": 14,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-31",
+        "words": 56,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 55,
+          "moved": 56,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-32",
+        "words": 98,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 97,
+          "moved": 98,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-33",
+        "words": 102,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 101,
+          "moved": 102,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-34",
+        "words": 109,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 108,
+          "moved": 109,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-35",
+        "words": 117,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 116,
+          "moved": 117,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-36",
+        "words": 13,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 12,
+          "moved": 13,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-37",
+        "words": 20,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 19,
+          "moved": 20,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-38",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-39",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-40",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-41",
+        "words": 25,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 24,
+          "moved": 25,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-42",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-43",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-44",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "A2-45",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-01",
+        "words": 22,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 21,
+          "moved": 22,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-02",
+        "words": 21,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 20,
+          "moved": 21,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-03",
+        "words": 43,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-04",
+        "words": 18,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 17,
+          "moved": 18,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-05",
+        "words": 68,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 67,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-06",
+        "words": 47,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-07",
+        "words": 27,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 27,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-08",
+        "words": 40,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-09",
+        "words": 60,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 59,
+          "moved": 60,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-10",
+        "words": 76,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 75,
+          "moved": 76,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-11",
+        "words": 68,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 67,
+          "moved": 68,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-12",
+        "words": 60,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 59,
+          "moved": 60,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-13",
+        "words": 46,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-14",
+        "words": 75,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 73,
+          "moved": 75,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-15",
+        "words": 18,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 17,
+          "moved": 18,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-16",
+        "words": 19,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 18,
+          "moved": 19,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-17",
+        "words": 13,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 12,
+          "moved": 13,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-18",
+        "words": 58,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 58,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-19",
+        "words": 55,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 54,
+          "moved": 55,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-20",
+        "words": 19,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 18,
+          "moved": 19,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-21",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-22",
+        "words": 63,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 62,
+          "moved": 63,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-23",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-24",
+        "words": 9,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 8,
+          "moved": 9,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-25",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-26",
+        "words": 16,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 15,
+          "moved": 16,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-27",
+        "words": 55,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 54,
+          "moved": 55,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-28",
+        "words": 30,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 29,
+          "moved": 30,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-29",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-30",
+        "words": 49,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-31",
+        "words": 53,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 52,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-32",
+        "words": 76,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 74,
+          "moved": 76,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-33",
+        "words": 61,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 60,
+          "moved": 61,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-34",
+        "words": 58,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 58,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-35",
+        "words": 112,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 111,
+          "moved": 112,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-36",
+        "words": 33,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 32,
+          "moved": 33,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-37",
+        "words": 22,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 21,
+          "moved": 22,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-38",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-39",
+        "words": 24,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 23,
+          "moved": 24,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-40",
+        "words": 26,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 25,
+          "moved": 26,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-41",
+        "words": 22,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 21,
+          "moved": 22,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-42",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B1-43",
+        "words": 23,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 22,
+          "moved": 23,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-01",
+        "words": 49,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-02",
+        "words": 46,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-03",
+        "words": 46,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-04",
+        "words": 43,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-05",
+        "words": 45,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 45,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-06",
+        "words": 50,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-07",
+        "words": 42,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-08",
+        "words": 41,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-09",
+        "words": 37,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-10",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-11",
+        "words": 43,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-12",
+        "words": 43,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-13",
+        "words": 40,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-14",
+        "words": 54,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 53,
+          "moved": 54,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-15",
+        "words": 44,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-16",
+        "words": 49,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-17",
+        "words": 38,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-18",
+        "words": 41,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-19",
+        "words": 46,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-20",
+        "words": 44,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-21",
+        "words": 49,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-22",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-23",
+        "words": 47,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-24",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-25",
+        "words": 38,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-26",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-27",
+        "words": 37,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-28",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-29",
+        "words": 37,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-30",
+        "words": 52,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 51,
+          "moved": 52,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-31",
+        "words": 40,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-32",
+        "words": 46,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-33",
+        "words": 37,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-34",
+        "words": 51,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-35",
+        "words": 44,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-36",
+        "words": 40,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-37",
+        "words": 38,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-38",
+        "words": 36,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 36,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-39",
+        "words": 39,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-40",
+        "words": 51,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-41",
+        "words": 40,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-42",
+        "words": 38,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-43",
+        "words": 37,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-44",
+        "words": 41,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-45",
+        "words": 37,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "B2-46",
+        "words": 48,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-01",
+        "words": 49,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-02",
+        "words": 41,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-03",
+        "words": 49,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-04",
+        "words": 47,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-05",
+        "words": 40,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-06",
+        "words": 53,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 3,
+        "stats": {
+          "misplaced": 1,
+          "early": 50,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-07",
+        "words": 50,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-08",
+        "words": 38,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-09",
+        "words": 39,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-10",
+        "words": 59,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 59,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-11",
+        "words": 46,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 46,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-12",
+        "words": 44,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-13",
+        "words": 45,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 45,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-14",
+        "words": 44,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-15",
+        "words": 44,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-16",
+        "words": 38,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-17",
+        "words": 36,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 36,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-18",
+        "words": 34,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 32,
+          "moved": 34,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-19",
+        "words": 41,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-20",
+        "words": 39,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-21",
+        "words": 48,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-22",
+        "words": 37,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-23",
+        "words": 41,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-24",
+        "words": 41,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 39,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-25",
+        "words": 47,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-26",
+        "words": 37,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-27",
+        "words": 39,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-28",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-29",
+        "words": 45,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 45,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-30",
+        "words": 37,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-31",
+        "words": 35,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 34,
+          "moved": 35,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-32",
+        "words": 37,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-33",
+        "words": 50,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-34",
+        "words": 43,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-35",
+        "words": 40,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-36",
+        "words": 38,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 38,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-37",
+        "words": 37,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 36,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-38",
+        "words": 45,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 43,
+          "moved": 45,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-39",
+        "words": 37,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 35,
+          "moved": 37,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-40",
+        "words": 33,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 31,
+          "moved": 33,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-41",
+        "words": 35,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 33,
+          "moved": 35,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-42",
+        "words": 41,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 41,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-43",
+        "words": 39,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-44",
+        "words": 44,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 3,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 44,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-45",
+        "words": 33,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 32,
+          "moved": 33,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C1-46",
+        "words": 39,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 38,
+          "moved": 39,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-01",
+        "words": 50,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-02",
+        "words": 42,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 41,
+          "moved": 42,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-03",
+        "words": 51,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-04",
+        "words": 59,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 58,
+          "moved": 59,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-05",
+        "words": 54,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 52,
+          "moved": 54,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-06",
+        "words": 51,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-07",
+        "words": 53,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 51,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-08",
+        "words": 53,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 52,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-09",
+        "words": 53,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 52,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-10",
+        "words": 59,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 59,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-11",
+        "words": 50,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 48,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-12",
+        "words": 50,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 49,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-13",
+        "words": 48,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-14",
+        "words": 51,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 51,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-15",
+        "words": 48,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 48,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-16",
+        "words": 52,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 50,
+          "moved": 52,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-17",
+        "words": 43,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 40,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-18",
+        "words": 47,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 3,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 4,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-19",
+        "words": 50,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 50,
+          "inserted": 0,
+          "basic": 3,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-20",
+        "words": 47,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 44,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-21",
+        "words": 49,
+        "dependencyPairs": 4,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-22",
+        "words": 59,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 59,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-23",
+        "words": 47,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 46,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-24",
+        "words": 60,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 57,
+          "moved": 60,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-25",
+        "words": 40,
+        "dependencyPairs": 3,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 37,
+          "moved": 40,
+          "inserted": 0,
+          "basic": 2,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-26",
+        "words": 53,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 51,
+          "moved": 53,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-27",
+        "words": 47,
+        "dependencyPairs": 2,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 45,
+          "moved": 47,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-28",
+        "words": 49,
+        "dependencyPairs": 1,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 2,
+        "stats": {
+          "misplaced": 1,
+          "early": 47,
+          "moved": 49,
+          "inserted": 0,
+          "basic": 1,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      },
+      {
+        "cid": "C2-29",
+        "words": 43,
+        "dependencyPairs": 0,
+        "early": 0,
+        "wrong": 0,
+        "basic": 0,
+        "invalid": 0,
+        "missing": 0,
+        "maxRun": 1,
+        "stats": {
+          "misplaced": 1,
+          "early": 42,
+          "moved": 43,
+          "inserted": 0,
+          "basic": 0,
+          "distractors": 0,
+          "trimmed": 0
+        }
+      }
+    ],
+    "live": {
+      "queued": [
+        [
+          "flash",
+          "Willkommen!"
+        ],
+        [
+          "flash",
+          "herzlich willkommen"
+        ],
+        [
+          "dictation",
+          "herzlich willkommen"
+        ]
+      ],
+      "stable": true,
+      "xpUnchanged": true
+    },
+    "voice": [
+      [
+        "Katja Natural",
+        "de-DE"
+      ]
+    ]
+  },
+  "serviceWorker": {
+    "from": "122",
+    "to": "126",
+    "total": 907,
+    "done": 907,
+    "ok": true,
+    "downloads": 107,
+    "corrupt": "./media69/ww95-A1-17.webp",
+    "repaired": true,
+    "byteMismatch": []
+  },
+  "scope": "251 fascículos en prueba adversa del control; seis fascículos y nueve etapas en motor real; no todas las generaciones posibles ni sonido físico"
+}

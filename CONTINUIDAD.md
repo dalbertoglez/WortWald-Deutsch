@@ -1,3 +1,124 @@
+# Continuidad WortWald Deutsch 131 — Comic V
+
+- Base: ZIP completo 130, actualización acumulativa desde 122. Trabajo exclusivamente visual, según petición del usuario. 5 láminas independientes, 12 viñetas cada una, generadas juntas. Todas aprovechables, ningún cartel promocional. Originales de 1408 × 1056; recortes 338 × 336, WebP calidad 92, 3.620.664 bytes en conjunto. No hay duplicados exactos de imágenes del registro de cómics.
+- 60 nuevas viñetas: 59 pendientes de B1 y primera de B2-01. Total 261/676, 130 cómics completos y uno parcial; B1 completo (43 guiones, 86 paneles). 415 paneles pendientes, incluidos los tres restantes de B2-01. Solo se cuenta el guion principal por fascículo; otras variantes no están necesariamente ilustradas.
+- Correspondencia temática comprobada por diálogo real. La continuidad gráfica no es perfecta en algunos casos: por ejemplo B1-33 representa una tostadora en el primer cuadro y una lavadora en el segundo, B1-07 muestra una vecina en el saludo, no un vecino masculino. En B1-13 hay tarjetas postales impresas, no una imprenta. Estas ilustraciones apoyan el contexto pero no son una representación literal de todos los detalles; revisar en futura fase de calidad visual. No hay texto didáctico incrustado; se conserva el diálogo original independiente.
+- El motor 130 queda intacto salvo el registro de 60 imágenes y la versión; no se ha modificado la gramática, aleatorización, semillas, audio, perfiles, Firebase, ni datos didácticos. 251 portadas, 251 imágenes culturales y todos los recursos anteriores se conservan byte a byte. Se conserva el inventario gramatical 130, sin nueva auditoría en 131.
+- Recordatorio explícito del usuario para después de terminar viñetas: auditoría de objetivos gramaticales; separar sein y haben en notas propias; introducir y garantizar la práctica de sein desde A1-01; permitir varias notas gramaticales vinculadas y garantizar la cobertura efectiva de los objetivos por fascículo y nivel sin perder aleatorización. No implementar durante esta fase visual.
+- Pruebas: Chromium con almacenamiento simulado, 251 guiones comparados con inventario, 131 guiones representados con sus textos y paneles asignados (130 completos y uno parcial), 3 modos y 4 dimensiones en B1-43, cero excepciones JS observadas. 261 imágenes decodificadas por separado; hashes y sintaxis JS comprobados. Service worker simulado desde 122: 1168 recursos, 800 reutilizados, 368 solicitudes, recuperación de imagen dañada. Firebase real, audio físico y despliegue no probados; no se repitió batería completa de semillas ni gramática, cuyo código permanece intacto.
+- Próxima fase: B2 (incluidos paneles restantes B2-01). Mantener producción exclusivamente visual, un encargo múltiple de láminas independientes, cada una con 12 escenas exactas, sin informes ni maquetas. No garantizar que no volverán a salir originales inválidos; revisar y rechazar. Base: WortWald_Deutsch_131_PWA.zip. Parche acumulativo desde 122 hasta que usuario indique otra base. Conservar configuración real de Firebase, reglas, .git, perfiles y progreso.
+
+## Cobertura de paneles por nivel
+- A1: 84/84 paneles, 42 guiones completos.
+- A2: 90/90 paneles, 45 guiones completos.
+- B1: 86/86 paneles, 43 guiones completos.
+- B2: 1/150 paneles, 0 guiones completos.
+- C1: 0/150 paneles, 0 guiones completos.
+- C2: 0/116 paneles, 0 guiones completos.
+
+---
+
+# WortWald Deutsch 130 — Comic IV (entrega parcial)
+
+- Base: PWA 129. Objetivo de completar B1 (86 paneles) no alcanzado. 27 incorporaciones: 22 recortes de nuevas cuadrículas y 5 recortes de originales alternativos de 129 nunca incorporados, todos distintos por hash. 12/43 guiones B1 completos, 3 parciales, 28 sin imágenes específicas; 59 paneles pendientes. Total 201/676 paneles, 99/251 guiones completos, 102 con alguna ilustración. A1 y A2 permanecen completos. 1094 recursos multimedia.
+- Generación: varias solicitudes devolvieron escenas aisladas, cuadrículas genéricas o carteles con cifras ficticias. Los carteles se descartaron íntegramente. Se seleccionaron escenas por pertinencia al guion, no por posición de cuadrícula. Algunas ilustran el contexto, no literalmente cada detalle (p. ej. B1-35, estación en vez de interior del tren; B1-14, conversación de café). Cinco originales recuperados tienen resolución provisional. No incorporar material no pertinente solo para completar cifras. Catálogo construido a partir de archivos WebP reales.
+- Se conserva el motor 129 exactamente salvo registro de imágenes y versión. No se modifican las reglas de aprendizaje, semillas, perfiles, audio, Firebase, ni datos.
+- Auditoría gramatical: 157 notas, 42.178 filas, todas con banco y vínculos; 117 identificadores distintos de nota principal. 193 fascículos sin nota complementaria en el mapa activo, 54 con una, 4 con dos. `WW34_RELATED_GRAMMAR` se usa para biblioteca, repaso y selección de exámenes; algunas rutas emplean el banco principal. Una generación de B1-35 mostró varios IDs de gramática en etapa 4 y consolidación, y `ww32-tekamolo` en desafío. No implica que toda nota vinculada se practique obligatoriamente en cada intento. A1-01 tiene principal `pronombres` (189 filas, dos consignas explícitas de sein: bin y sind). La nota `sein-haben` (189 filas) está vinculada a A1-05. En una generación A1-01 se observó una consigna explícita de sein en consolidación; ninguna en etapa 4 ni desafío. Pendiente futuro: matriz de objetivos gramaticales obligatorios por nivel y fascículo, con cuotas mínimas y requisitos previos, garantizando que sein se ejercite desde A1-01 sin anticipar explicaciones, sin sacrificar la aleatorización. No es una modificación solicitada en 130. Véanse GRAMATICA_130.json y GRAMATICA_RUTA_130.json. No se certifica aquí la cobertura pedagógica exhaustiva de los seis niveles.
+- Pruebas: Chromium 251 guiones comparados con inventario, 102 representados con sus textos y paneles asignados, tres modos y cuatro dimensiones (B1-43). Decodificación y hashes de 201 paneles. Service worker simulado desde 122: 1108 recursos, 800 reutilizados, 308 solicitudes, recuperación de imagen dañada. Firebase real, audio físico y despliegue no probados. Código de aleatorización intacto; no se repitió batería completa.
+- Próxima fase: completar los siguientes paneles de B1 antes de B2. Resolver la producción de originales específicos sin contaminación por contexto de informes. Base: WortWald_Deutsch_130_PWA.zip. Parche acumulativo desde 122. Conservar configuración real de Firebase, reglas, .git, perfiles y progreso.
+
+## Paneles B1 pendientes (59)
+- B1-01: viñeta(s) 1, 2
+- B1-02: viñeta(s) 1, 2
+- B1-03: viñeta(s) 1, 2
+- B1-04: viñeta(s) 1, 2
+- B1-05: viñeta(s) 1, 2
+- B1-06: viñeta(s) 1, 2
+- B1-07: viñeta(s) 1, 2
+- B1-08: viñeta(s) 1, 2
+- B1-11: viñeta(s) 1, 2
+- B1-12: viñeta(s) 1, 2
+- B1-13: viñeta(s) 1, 2
+- B1-15: viñeta(s) 1, 2
+- B1-16: viñeta(s) 1, 2
+- B1-17: viñeta(s) 1, 2
+- B1-18: viñeta(s) 1, 2
+- B1-20: viñeta(s) 1, 2
+- B1-21: viñeta(s) 1, 2
+- B1-22: viñeta(s) 1, 2
+- B1-23: viñeta(s) 1, 2
+- B1-24: viñeta(s) 1, 2
+- B1-26: viñeta(s) 1, 2
+- B1-27: viñeta(s) 1, 2
+- B1-28: viñeta(s) 2
+- B1-29: viñeta(s) 1, 2
+- B1-33: viñeta(s) 1, 2
+- B1-35: viñeta(s) 2
+- B1-37: viñeta(s) 1, 2
+- B1-38: viñeta(s) 1, 2
+- B1-39: viñeta(s) 1, 2
+- B1-40: viñeta(s) 2
+- B1-42: viñeta(s) 1, 2
+
+---
+
+# Estado actual — v129 · WortWald Comic III
+
+- Base exacta: 128. 90 viñetas específicas de A2-01–45. A1: 42/42 guiones y 84/84 paneles; A2: 45/45 guiones y 90/90 paneles. Global: 174/676 (25,74 %), 502 pendientes; 87/251 guiones principales completos. Inventario y mapa acumulativo: INVENTARIO_VISUAL_129.json y COMIC_129.json.
+- Producción: encargo múltiple de ocho bloques narrativos a partir de los guiones exactos. El generador agrupó los bloques en mosaicos grandes, en vez de entregar cada lámina por separado. Se eligieron y recortaron 90 escenas de tres de esos mosaicos. No hubo carteles promocionales en esta entrega; se descartaron dos láminas de una segunda tentativa porque mostraban personas humanas en lugar de los animales de WortWald. No contabilizar duplicados ni imágenes inadecuadas. No se puede garantizar el comportamiento futuro del generador.
+- IMPORTANTE: las 90 nuevas viñetas son provisionales en resolución: 107–241 px de ancho, 90–170 px de alto. No se han ampliado artificialmente los originales; en modo ampliado pueden verse poco nítidas. Registrar para futura sustitución por originales de mayor resolución. El catálogo real se construye con los WebP incorporados. Los detalles dibujados (mapas, postales, documentos, cifras, etc.) no son fuentes de datos exactos.
+- Las funciones de aprendizaje, semillas, audio y visor conservan exactamente el código de 128; solo se añade el mapa de imágenes y se eleva el identificador de versión. Las viñetas ilustran el guion principal, no todas las variantes.
+- Prueba del motor en Chromium: 251 guiones comparados con inventario, 87 cómics de A1 y A2 representados, tres modos de lectura y cuatro dimensiones (muestra). Imágenes decodificadas aparte. Actualización simulada de 122: 1081 recursos, 800 reutilizados, 281 solicitudes de red y recuperación de una ilustración dañada. Firebase real, audio físico y despliegue real no probados. No se repitió toda la auditoría de semillas: código idéntico.
+- Pendiente editorial: revisar las intervenciones genéricas «Wir sprechen über dieses Thema» de A1-31–38 y A2-31–36; las imágenes ilustran el contexto. No cambiar guiones ni claves sin migrar las asociaciones.
+- Próxima fase: B1. Buscar originales independientes por lámina, idealmente de resolución equivalente o superior a v128, mantener el objetivo de al menos 60 viñetas válidas. Base: WortWald_Deutsch_129_PWA.zip. Parche acumulativo desde 122. Conservar configuración real de Firebase, reglas, .git, perfiles y progreso.
+
+---
+
+# Estado actual — v128 · WortWald Comic II
+
+- Base exacta: 127. 72 nuevas viñetas específicas de A1-07–42. A1: 42/42 guiones principales, 84/84 paneles. Global: 84/676 (12,43 %), 592 pendientes. Inventario y mapa acumulativo: INVENTARIO_VISUAL_128.json y COMIC_128.json.
+- Producción: una solicitud múltiple de seis láminas de 12 escenas narrativas con descripción exacta del guion, en orden, sin cifras ni material de presentación. Seis láminas válidas, cero carteles. La lámina de A1-25–30 tenía una fila redundante, descartada. Recorte por separadores detectados, validación de cada imagen y de las claves exactas (personaje + texto). No es posible garantizar que el generador nunca produzca un cartel: rechazar cualquier original no válido y no contabilizarlo.
+- Las funciones de aprendizaje, semillas, audio y visor conservan exactamente el código de 127; solo se añade el mapa de imágenes y se eleva el identificador de versión. Las viñetas ilustran el guion principal, no todas las variantes.
+- Prueba del motor en Chromium: 251 guiones comparados con inventario, 42 cómics A1 representados, tres modos de lectura y cuatro dimensiones (muestra). Imágenes decodificadas aparte. Actualización simulada de 122: 991 recursos, recuperación de una ilustración dañada. Firebase real, audio físico y despliegue real no probados. No repetir todas las pruebas de semillas: código idéntico.
+- Pendiente editorial: revisar las intervenciones genéricas «Wir sprechen über dieses Thema» de A1-31–38; las imágenes sí ilustran el tema original. No cambiar guiones ni claves sin migrar las asociaciones. Los mapas/relojes dibujados son ilustrativos, no fuentes de datos exactos.
+- Próxima fase: A2. Agrupar guiones completos en láminas distintas y entregar PWA real. Base: WortWald_Deutsch_128_PWA.zip. Parche acumulativo desde 122. Conservar configuración real de Firebase, reglas, .git, perfiles y progreso.
+
+---
+
+# Estado actual — v127
+
+Comic I: 12 viñetas de A1-01–06; 6/251 guiones principales completos, 664/676 paneles pendientes. Usar INVENTARIO_VISUAL_127.json y COMIC_127.json como fuente de asociaciones exactas. No usar identificadores de capítulo solos: hay variantes con diálogos diferentes. El texto y el audio permanecen fuera del arte. Mantener el control pedagógico y las semillas de v126, protección de voces, Firebase, configuración real y progreso. Base siguiente: WortWald_Deutsch_127_PWA.zip. Actualización acumulativa entregada desde 122.
+
+# WortWald Deutsch 126 — Secuencia pedagógica y voces
+
+Base exacta: 125. Paquete completo y actualización acumulativa desde 122. Control universal de presentación antes de evaluación, separación de gramática y vocabulario, dependencias léxicas básicas dentro del fascículo, distractores de vocabulario ya presentado, protección de sesiones y semillas. Se refuerza el cambio de edición del audio sin borrar preferencias válidas. Las pruebas de secuencia adversa abarcan 251 fascículos; la generación completa de las nueve etapas se ha muestreado en seis fascículos. Comprobar físicamente el audio y uso real. No modificar Firebase, sus reglas, .git ni progreso. Las 251 notas culturales y portadas se conservan; fase de cómic pospuesta hasta verificar la secuencia. Consultar AUDITORIA_126.md y PRUEBAS_REGRESION_126.json.
+
+---
+
+# WortWald Deutsch 125 — Kultur VIII
+
+Base verificada: PWA 124. C2 completo: 29/29; totalidad cultural 251/251 notas con imagen local, incluidas las anteriores con esquemas. 25 recreaciones nuevas. Audio: evitar voz predeterminada no alemana, espera acotada de voces, prioridad natural y reintentos alemanes, rutas heredadas protegidas. Pruebas simuladas satisfactorias; falta probar el sonido en teléfonos reales. Usar PWA completo o parche acumulativo 122 → 125. No modificar Firebase, sus reglas, .git ni progreso.
+
+Próxima fase: WortWald Comic; revisar guiones y 676 paneles, recuperar asociaciones existentes; después calidad visual y consolidación definitiva. Revisar también los nueve recortes estrechos de C2 y las imágenes de menor calidad de entregas anteriores. Consultar AUDITORIA_125.md, KULTUR_125.json, INVENTARIO_VISUAL_125.json y PRUEBAS_REGRESION_125.json.
+
+---
+
+# WortWald Deutsch 124 — Kultur VII
+
+39 recreaciones fotorrealistas nuevas de C1, 226/251 notas con imagen local. C1: 46/46. Pendientes: 25 de C2. Se preserva el motor de aprendizaje de la 123, con cambios limitados a la versión y asociaciones culturales. Actualización acumulativa desde 122. Conservar configuración Firebase real y .git.
+
+Próxima fase: C2; después revisión visual y viñetas. Las recreaciones no son fotografías documentales. No retirar migraciones ni mecanismos de semillas.
+
+# WortWald Deutsch — ficha de continuidad (v123)
+
+## Estado de v123 — Kultur VI
+- Base exacta: WortWald_Deutsch_122_PWA.zip. Se entregan PWA completo y parche acumulativo 118→123 (última versión publicada conocida); también parche 122→123.
+- 37 nuevas recreaciones fotorrealistas, sin esquemas adicionales: B1 +1, B2 +36. 187/251 notas ilustradas. A1, A2, B1 y B2 completos. C1 7/46; C2 4/29. 64 pendientes; 829 multimedia. 24 recortes de resolución modesta; reemplazar cuando haya originales mejores. B1-36 es una escena de ánimo, no demostración inequívoca del pulgar. B2-35 y B2-45 identificados explícitamente como recreaciones, sin valor documental.
+- Motor v122 intacto salvo asociaciones visuales e identificador de versión. Regresión dirigida de semillas, colisión, reanudación, abandono, contenido y SW 118→123 superada. No se repite la batería completa de 26 formatos en esta iteración visual; permanece documentada en PRUEBAS_ALEATORIZACION_121.json. Firebase y dispositivos físicos pendientes. Mantener el progreso y configuración activa; no incluir firebase-config.json ni .git en los ZIP.
+- Consultar AUDITORIA_123.md, INVENTARIO_VISUAL_123.json, KULTUR_123.json y PRUEBAS_REGRESION_123.json. Próxima fase: C1 (39) y C2 (25).
+
+---
+
 # WortWald Deutsch — ficha de continuidad (v122)
 
 ## Estado de v122 — Kultur V

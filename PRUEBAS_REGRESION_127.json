@@ -1,0 +1,180 @@
+{
+  "scope": "Chromium local, archivos reales, almacenamiento aislado, scripts insertados directamente; imágenes verificadas por decodificación WebP separada. Hook de prueba temporal no incluido en PWA.",
+  "stats": {
+    "version": "127",
+    "chapters": 251,
+    "covers": 251,
+    "culture": 251,
+    "dict": 11263,
+    "seed": 128
+  },
+  "mainPanelCount": 676,
+  "mainCovered": 12,
+  "fullyCoveredMain": 6,
+  "dom": [
+    {
+      "id": "A1-01",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-01-1ewmy19-1.webp",
+          "text": "Hallo, ich bin Fina.",
+          "role": "🦊 FinaHallo, ich bin Fina.",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-01-1ewmy19-2.webp",
+          "text": "Ich komme aus Bremen.",
+          "role": "🐰 LeniIch komme aus Bremen.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    },
+    {
+      "id": "A1-02",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-02-y6rlew-1.webp",
+          "text": "Das Brot ist frisch.",
+          "role": "🦊 FinaDas Brot ist frisch.",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-02-y6rlew-2.webp",
+          "text": "Hier ist die Milch.",
+          "role": "🐻 BrunoHier ist die Milch.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    },
+    {
+      "id": "A1-03",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-03-1twpo2w-1.webp",
+          "text": "Das ist meine Mutter.",
+          "role": "🦊 FinaDas ist meine Mutter.",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-03-1twpo2w-2.webp",
+          "text": "Mein Bruder heißt Paul.",
+          "role": "🐻 BrunoMein Bruder heißt Paul.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    },
+    {
+      "id": "A1-04",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-04-1m7x0dz-1.webp",
+          "text": "Woher kommst du?",
+          "role": "🦊 FinaWoher kommst du?",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-04-1m7x0dz-2.webp",
+          "text": "Ich wohne in Berlin.",
+          "role": "🐻 BrunoIch wohne in Berlin.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    },
+    {
+      "id": "A1-05",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-05-19ylal4-1.webp",
+          "text": "Unsere Wohnung ist klein.",
+          "role": "🦊 FinaUnsere Wohnung ist klein.",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-05-19ylal4-2.webp",
+          "text": "Wir haben einen Balkon.",
+          "role": "🐰 LeniWir haben einen Balkon.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    },
+    {
+      "id": "A1-06",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-06-15eorq4-1.webp",
+          "text": "Ich lerne Deutsch.",
+          "role": "🦊 FinaIch lerne Deutsch.",
+          "lang": "de",
+          "loaded": true
+        },
+        {
+          "src": "./media71/comic-A1-06-15eorq4-2.webp",
+          "text": "Wir sprechen langsam.",
+          "role": "🐻 BrunoWir sprechen langsam.",
+          "lang": "de",
+          "loaded": true
+        }
+      ],
+      "responsive": true,
+      "readerModes": true
+    }
+  ],
+  "otherVariant": {
+    "text": [
+      "Hallo! Ich bin Nora.",
+      "Ich komme aus Wien, aber jetzt wohne ich in Bonn. Und du?"
+    ],
+    "keys": [
+      "comic:A1-01:k9sh18:1",
+      "comic:A1-01:k9sh18:2"
+    ],
+    "expected": [
+      "",
+      ""
+    ],
+    "options": [
+      "Aus Berlin.",
+      "Aus Wien.",
+      "Aus Graz.",
+      "Aus Bonn."
+    ],
+    "answer": "Aus Wien."
+  },
+  "seed": {
+    "stable": true,
+    "renewed": true,
+    "checked": true
+  },
+  "errors": [],
+  "integrity": {
+    "media": 905,
+    "coreAndMedia": 919,
+    "hashesCore": 13,
+    "hashesArt": 350,
+    "learningCodeExactApartFromNewVisualBlockAndRelease": true,
+    "previousMediaUnchanged": true,
+    "serviceWorkerSyntaxChecked": true,
+    "serviceWorkerInstallExecuted": false,
+    "notes": "Verificación estática de inventario y hashes; instalación real no ejecutada."
+  }
+}

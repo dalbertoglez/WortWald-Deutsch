@@ -1,0 +1,1784 @@
+{
+  "a1": {
+    "rows": 189,
+    "sein": 2,
+    "forms": [
+      "bin",
+      "sind"
+    ]
+  },
+  "related": [
+    {
+      "id": "A1-01",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-02",
+      "primary": "articulos",
+      "related": []
+    },
+    {
+      "id": "A1-03",
+      "primary": "posesivos",
+      "related": []
+    },
+    {
+      "id": "A1-04",
+      "primary": "preguntas",
+      "related": []
+    },
+    {
+      "id": "A1-05",
+      "primary": "sein-haben",
+      "related": []
+    },
+    {
+      "id": "A1-06",
+      "primary": "presente",
+      "related": []
+    },
+    {
+      "id": "A1-07",
+      "primary": "horas",
+      "related": []
+    },
+    {
+      "id": "A1-08",
+      "primary": "acusativo",
+      "related": []
+    },
+    {
+      "id": "A1-09",
+      "primary": "indefinidos",
+      "related": []
+    },
+    {
+      "id": "A1-10",
+      "primary": "plurales",
+      "related": []
+    },
+    {
+      "id": "A1-11",
+      "primary": "negacion",
+      "related": []
+    },
+    {
+      "id": "A1-12",
+      "primary": "orden",
+      "related": []
+    },
+    {
+      "id": "A1-13",
+      "primary": "preposiciones",
+      "related": []
+    },
+    {
+      "id": "A1-14",
+      "primary": "dativo",
+      "related": []
+    },
+    {
+      "id": "A1-15",
+      "primary": "modales",
+      "related": []
+    },
+    {
+      "id": "A1-16",
+      "primary": "separables",
+      "related": []
+    },
+    {
+      "id": "A1-17",
+      "primary": "preposiciones",
+      "related": []
+    },
+    {
+      "id": "A1-18",
+      "primary": "imperativo",
+      "related": [
+        "ww58-irregular"
+      ]
+    },
+    {
+      "id": "A1-19",
+      "primary": "conectores",
+      "related": []
+    },
+    {
+      "id": "A1-20",
+      "primary": "preguntas",
+      "related": [
+        "ww58-contractions"
+      ]
+    },
+    {
+      "id": "A1-21",
+      "primary": "perfekt",
+      "related": []
+    },
+    {
+      "id": "A1-22",
+      "primary": "modales",
+      "related": []
+    },
+    {
+      "id": "A1-23",
+      "primary": "perfekt",
+      "related": []
+    },
+    {
+      "id": "A1-24",
+      "primary": "conectores",
+      "related": []
+    },
+    {
+      "id": "A1-25",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-26",
+      "primary": "articulos",
+      "related": [
+        "ww58-impersonal"
+      ]
+    },
+    {
+      "id": "A1-27",
+      "primary": "presente",
+      "related": []
+    },
+    {
+      "id": "A1-28",
+      "primary": "modales",
+      "related": []
+    },
+    {
+      "id": "A1-29",
+      "primary": "dativo",
+      "related": []
+    },
+    {
+      "id": "A1-30",
+      "primary": "separables",
+      "related": []
+    },
+    {
+      "id": "A1-31",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-32",
+      "primary": "articulos",
+      "related": []
+    },
+    {
+      "id": "A1-33",
+      "primary": "ww19-a1-wo-wohin",
+      "related": []
+    },
+    {
+      "id": "A1-34",
+      "primary": "ww19-a1-esgibt",
+      "related": []
+    },
+    {
+      "id": "A1-35",
+      "primary": "negacion",
+      "related": []
+    },
+    {
+      "id": "A1-36",
+      "primary": "plurales",
+      "related": []
+    },
+    {
+      "id": "A1-37",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-38",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-39",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-40",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-41",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A1-42",
+      "primary": "pronombres",
+      "related": []
+    },
+    {
+      "id": "A2-01",
+      "primary": "a2-perfekt",
+      "related": []
+    },
+    {
+      "id": "A2-02",
+      "primary": "a2-wechsel",
+      "related": []
+    },
+    {
+      "id": "A2-03",
+      "primary": "a2-alswenn",
+      "related": []
+    },
+    {
+      "id": "A2-04",
+      "primary": "a2-praeteritum",
+      "related": []
+    },
+    {
+      "id": "A2-05",
+      "primary": "a2-vergleich",
+      "related": [
+        "ww59-posspron"
+      ]
+    },
+    {
+      "id": "A2-06",
+      "primary": "a2-dass",
+      "related": [
+        "ww32-satzklammer"
+      ]
+    },
+    {
+      "id": "A2-07",
+      "primary": "a2-reflexiv",
+      "related": []
+    },
+    {
+      "id": "A2-08",
+      "primary": "a2-akkdat",
+      "related": []
+    },
+    {
+      "id": "A2-09",
+      "primary": "a2-relativ",
+      "related": []
+    },
+    {
+      "id": "A2-10",
+      "primary": "a2-futur",
+      "related": []
+    },
+    {
+      "id": "A2-11",
+      "primary": "a2-zu",
+      "related": []
+    },
+    {
+      "id": "A2-12",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-13",
+      "primary": "a2-konj",
+      "related": []
+    },
+    {
+      "id": "A2-14",
+      "primary": "a2-verprep",
+      "related": []
+    },
+    {
+      "id": "A2-15",
+      "primary": "a2-adjend",
+      "related": []
+    },
+    {
+      "id": "A2-16",
+      "primary": "a2-formal",
+      "related": [
+        "ww59-adverbtypes"
+      ]
+    },
+    {
+      "id": "A2-17",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-18",
+      "primary": "a2-akkdat",
+      "related": [
+        "ww58-dat-plural",
+        "ww59-numerals"
+      ]
+    },
+    {
+      "id": "A2-19",
+      "primary": "a2-relativ",
+      "related": []
+    },
+    {
+      "id": "A2-20",
+      "primary": "a2-konj",
+      "related": []
+    },
+    {
+      "id": "A2-21",
+      "primary": "a2-dass",
+      "related": []
+    },
+    {
+      "id": "A2-22",
+      "primary": "a2-reflexiv",
+      "related": []
+    },
+    {
+      "id": "A2-23",
+      "primary": "a2-alswenn",
+      "related": []
+    },
+    {
+      "id": "A2-24",
+      "primary": "a2-zu",
+      "related": []
+    },
+    {
+      "id": "A2-25",
+      "primary": "a2-wechsel",
+      "related": []
+    },
+    {
+      "id": "A2-26",
+      "primary": "a2-perfekt",
+      "related": []
+    },
+    {
+      "id": "A2-27",
+      "primary": "a2-zu",
+      "related": []
+    },
+    {
+      "id": "A2-28",
+      "primary": "ww19-a2-termin-beratung",
+      "related": []
+    },
+    {
+      "id": "A2-29",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-30",
+      "primary": "a2-konj",
+      "related": []
+    },
+    {
+      "id": "A2-31",
+      "primary": "a2-perfekt",
+      "related": [
+        "ww58-indefinite"
+      ]
+    },
+    {
+      "id": "A2-32",
+      "primary": "ww19-a2-seit-vor",
+      "related": []
+    },
+    {
+      "id": "A2-33",
+      "primary": "a2-perfekt",
+      "related": [
+        "ww58-demonstrative"
+      ]
+    },
+    {
+      "id": "A2-34",
+      "primary": "a2-obwohl",
+      "related": [
+        "ww58-adj-nom"
+      ]
+    },
+    {
+      "id": "A2-35",
+      "primary": "a2-perfekt",
+      "related": []
+    },
+    {
+      "id": "A2-36",
+      "primary": "a2-konj",
+      "related": []
+    },
+    {
+      "id": "A2-37",
+      "primary": "a2-obwohl",
+      "related": [
+        "ww58-n-decl"
+      ]
+    },
+    {
+      "id": "A2-38",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-39",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-40",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-41",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-42",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-43",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-44",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "A2-45",
+      "primary": "a2-obwohl",
+      "related": []
+    },
+    {
+      "id": "B1-01",
+      "primary": "b1-weil-deshalb",
+      "related": []
+    },
+    {
+      "id": "B1-02",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-03",
+      "primary": "b1-praeteritum",
+      "related": []
+    },
+    {
+      "id": "B1-04",
+      "primary": "b1-um-zu",
+      "related": []
+    },
+    {
+      "id": "B1-05",
+      "primary": "b1-temporals",
+      "related": []
+    },
+    {
+      "id": "B1-06",
+      "primary": "b1-konj2",
+      "related": []
+    },
+    {
+      "id": "B1-07",
+      "primary": "b1-relativpron",
+      "related": []
+    },
+    {
+      "id": "B1-08",
+      "primary": "b1-passiv-werden",
+      "related": []
+    },
+    {
+      "id": "B1-09",
+      "primary": "b1-praep-verben",
+      "related": [
+        "ww58-dagen"
+      ]
+    },
+    {
+      "id": "B1-10",
+      "primary": "b1-trotzdem",
+      "related": [
+        "ww59-mixednoun"
+      ]
+    },
+    {
+      "id": "B1-11",
+      "primary": "b1-adjektivendungen",
+      "related": [
+        "ww59-strongmixed"
+      ]
+    },
+    {
+      "id": "B1-12",
+      "primary": "b1-indirekte-rede",
+      "related": []
+    },
+    {
+      "id": "B1-13",
+      "primary": "b1-lassen",
+      "related": []
+    },
+    {
+      "id": "B1-14",
+      "primary": "b1-um-zu",
+      "related": []
+    },
+    {
+      "id": "B1-15",
+      "primary": "b1-weil-deshalb",
+      "related": [
+        "ww59-reciprocal"
+      ]
+    },
+    {
+      "id": "B1-16",
+      "primary": "b1-relativpron",
+      "related": [
+        "ww59-articles-zero"
+      ]
+    },
+    {
+      "id": "B1-17",
+      "primary": "b1-temporals",
+      "related": []
+    },
+    {
+      "id": "B1-18",
+      "primary": "b1-indirekte-rede",
+      "related": [
+        "ww59-diminutive"
+      ]
+    },
+    {
+      "id": "B1-19",
+      "primary": "ww19-b1-genitiv",
+      "related": [
+        "ww58-genprep"
+      ]
+    },
+    {
+      "id": "B1-20",
+      "primary": "b1-konj2",
+      "related": []
+    },
+    {
+      "id": "B1-21",
+      "primary": "b1-indirekte-rede",
+      "related": [
+        "ww32-negacion-foco"
+      ]
+    },
+    {
+      "id": "B1-22",
+      "primary": "b1-trotzdem",
+      "related": []
+    },
+    {
+      "id": "B1-23",
+      "primary": "ww19-b1-lassen-konstruktionen",
+      "related": []
+    },
+    {
+      "id": "B1-24",
+      "primary": "b1-weil-deshalb",
+      "related": []
+    },
+    {
+      "id": "B1-25",
+      "primary": "b1-trotzdem",
+      "related": []
+    },
+    {
+      "id": "B1-26",
+      "primary": "b1-indirekte-rede",
+      "related": []
+    },
+    {
+      "id": "B1-27",
+      "primary": "b1-weil-deshalb",
+      "related": []
+    },
+    {
+      "id": "B1-28",
+      "primary": "b1-passiv-werden",
+      "related": []
+    },
+    {
+      "id": "B1-29",
+      "primary": "b1-um-zu",
+      "related": []
+    },
+    {
+      "id": "B1-30",
+      "primary": "b1-indirekte-fragen",
+      "related": [
+        "ww58-correlation"
+      ]
+    },
+    {
+      "id": "B1-31",
+      "primary": "b1-praeteritum",
+      "related": [
+        "ww58-plusquam"
+      ]
+    },
+    {
+      "id": "B1-32",
+      "primary": "b1-trotzdem",
+      "related": []
+    },
+    {
+      "id": "B1-33",
+      "primary": "b1-adjektivendungen",
+      "related": []
+    },
+    {
+      "id": "B1-34",
+      "primary": "b1-um-zu",
+      "related": []
+    },
+    {
+      "id": "B1-35",
+      "primary": "ww19-b1-berichten-behaupten",
+      "related": [
+        "ww32-tekamolo"
+      ]
+    },
+    {
+      "id": "B1-36",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-37",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-38",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-39",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-40",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-41",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-42",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B1-43",
+      "primary": "b1-indirekte-fragen",
+      "related": []
+    },
+    {
+      "id": "B2-01",
+      "primary": "b2-zwar-aber",
+      "related": []
+    },
+    {
+      "id": "B2-02",
+      "primary": "b2-nominalisierung",
+      "related": []
+    },
+    {
+      "id": "B2-03",
+      "primary": "b2-passiv-modal",
+      "related": []
+    },
+    {
+      "id": "B2-04",
+      "primary": "b2-partizipial",
+      "related": []
+    },
+    {
+      "id": "B2-05",
+      "primary": "b2-konj2-vergangen",
+      "related": []
+    },
+    {
+      "id": "B2-06",
+      "primary": "b2-konj1-einstieg",
+      "related": []
+    },
+    {
+      "id": "B2-07",
+      "primary": "b2-relativ-praep",
+      "related": []
+    },
+    {
+      "id": "B2-08",
+      "primary": "b2-modalpartikeln",
+      "related": []
+    },
+    {
+      "id": "B2-09",
+      "primary": "b2-funktionsverb",
+      "related": []
+    },
+    {
+      "id": "B2-10",
+      "primary": "b2-einerseits",
+      "related": []
+    },
+    {
+      "id": "B2-11",
+      "primary": "b2-register",
+      "related": [
+        "ww59-infbare"
+      ]
+    },
+    {
+      "id": "B2-12",
+      "primary": "b2-je-desto",
+      "related": []
+    },
+    {
+      "id": "B2-13",
+      "primary": "b2-einerseits",
+      "related": []
+    },
+    {
+      "id": "B2-14",
+      "primary": "b2-nominalisierung",
+      "related": [
+        "ww59-subjectclauses"
+      ]
+    },
+    {
+      "id": "B2-15",
+      "primary": "b2-passiv-modal",
+      "related": []
+    },
+    {
+      "id": "B2-16",
+      "primary": "b2-partizipial",
+      "related": [
+        "ww59-complementadj"
+      ]
+    },
+    {
+      "id": "B2-17",
+      "primary": "b2-konj2-vergangen",
+      "related": [
+        "ww58-infperfect"
+      ]
+    },
+    {
+      "id": "B2-18",
+      "primary": "b2-konj1-einstieg",
+      "related": []
+    },
+    {
+      "id": "B2-19",
+      "primary": "b2-relativ-praep",
+      "related": [
+        "ww59-unless"
+      ]
+    },
+    {
+      "id": "B2-20",
+      "primary": "b2-modalpartikeln",
+      "related": []
+    },
+    {
+      "id": "B2-21",
+      "primary": "b2-funktionsverb",
+      "related": []
+    },
+    {
+      "id": "B2-22",
+      "primary": "b2-einerseits",
+      "related": []
+    },
+    {
+      "id": "B2-23",
+      "primary": "b2-register",
+      "related": []
+    },
+    {
+      "id": "B2-24",
+      "primary": "b2-je-desto",
+      "related": []
+    },
+    {
+      "id": "B2-25",
+      "primary": "b2-nominalisierung",
+      "related": []
+    },
+    {
+      "id": "B2-26",
+      "primary": "ww19-b2-einraeumung",
+      "related": []
+    },
+    {
+      "id": "B2-27",
+      "primary": "b2-konj1-einstieg",
+      "related": []
+    },
+    {
+      "id": "B2-28",
+      "primary": "b2-partizipial",
+      "related": []
+    },
+    {
+      "id": "B2-29",
+      "primary": "b2-je-desto",
+      "related": []
+    },
+    {
+      "id": "B2-30",
+      "primary": "b2-einerseits",
+      "related": []
+    },
+    {
+      "id": "B2-31",
+      "primary": "b2-modalpartikeln",
+      "related": []
+    },
+    {
+      "id": "B2-32",
+      "primary": "ww19-b2-standpunkt",
+      "related": []
+    },
+    {
+      "id": "B2-33",
+      "primary": "b2-nominalisierung",
+      "related": []
+    },
+    {
+      "id": "B2-34",
+      "primary": "b2-konj2-vergangen",
+      "related": []
+    },
+    {
+      "id": "B2-35",
+      "primary": "b2-relativ-praep",
+      "related": [
+        "ww58-relgen"
+      ]
+    },
+    {
+      "id": "B2-36",
+      "primary": "ww19-b2-zustandspassiv",
+      "related": []
+    },
+    {
+      "id": "B2-37",
+      "primary": "ww19-b2-modalverben-subjektiv",
+      "related": []
+    },
+    {
+      "id": "B2-38",
+      "primary": "b2-zwar-aber",
+      "related": []
+    },
+    {
+      "id": "B2-39",
+      "primary": "b2-zwar-aber",
+      "related": []
+    },
+    {
+      "id": "B2-40",
+      "primary": "b2-register",
+      "related": [
+        "ww58-es"
+      ]
+    },
+    {
+      "id": "B2-41",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "b2-register"
+      ]
+    },
+    {
+      "id": "B2-42",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "ww59-unless"
+      ]
+    },
+    {
+      "id": "B2-43",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "ww58-valence",
+        "b1-indirekte-fragen"
+      ]
+    },
+    {
+      "id": "B2-44",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "b2-relativ-praep"
+      ]
+    },
+    {
+      "id": "B2-45",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "ww58-plusquam"
+      ]
+    },
+    {
+      "id": "B2-46",
+      "primary": "b2-modalpartikeln",
+      "related": [
+        "b2-konj1-einstieg"
+      ]
+    },
+    {
+      "id": "C1-01",
+      "primary": "c1-konj1-fein",
+      "related": []
+    },
+    {
+      "id": "C1-02",
+      "primary": "c1-nominalstil",
+      "related": []
+    },
+    {
+      "id": "C1-03",
+      "primary": "c1-sofern-soweit",
+      "related": []
+    },
+    {
+      "id": "C1-04",
+      "primary": "c1-zumal-zudem",
+      "related": []
+    },
+    {
+      "id": "C1-05",
+      "primary": "c1-partizipialgruppen",
+      "related": []
+    },
+    {
+      "id": "C1-06",
+      "primary": "c1-modalvermutung",
+      "related": []
+    },
+    {
+      "id": "C1-07",
+      "primary": "c1-passiversatz",
+      "related": []
+    },
+    {
+      "id": "C1-08",
+      "primary": "c1-redewendungen",
+      "related": []
+    },
+    {
+      "id": "C1-09",
+      "primary": "c1-argumentieren",
+      "related": []
+    },
+    {
+      "id": "C1-10",
+      "primary": "c1-implizit",
+      "related": [
+        "c1-modalvermutung",
+        "c1-konj1-fein"
+      ]
+    },
+    {
+      "id": "C1-11",
+      "primary": "c1-textkohaerenz",
+      "related": []
+    },
+    {
+      "id": "C1-12",
+      "primary": "c1-mediation",
+      "related": []
+    },
+    {
+      "id": "C1-13",
+      "primary": "c1-c1-abschluss",
+      "related": []
+    },
+    {
+      "id": "C1-14",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-modalvermutung"
+      ]
+    },
+    {
+      "id": "C1-15",
+      "primary": "c1-nominalstil",
+      "related": [
+        "ww59-apposition"
+      ]
+    },
+    {
+      "id": "C1-16",
+      "primary": "ww19-c1-insofern",
+      "related": []
+    },
+    {
+      "id": "C1-17",
+      "primary": "c1-zumal-zudem",
+      "related": [
+        "ww59-particleverbs"
+      ]
+    },
+    {
+      "id": "C1-18",
+      "primary": "c1-partizipialgruppen",
+      "related": [
+        "ww58-nachfeld"
+      ]
+    },
+    {
+      "id": "C1-19",
+      "primary": "c1-modalvermutung",
+      "related": []
+    },
+    {
+      "id": "C1-20",
+      "primary": "c1-passiversatz",
+      "related": [
+        "ww59-indirectcommands"
+      ]
+    },
+    {
+      "id": "C1-21",
+      "primary": "c1-redewendungen",
+      "related": []
+    },
+    {
+      "id": "C1-22",
+      "primary": "c1-argumentieren",
+      "related": [
+        "ww59-coordination"
+      ]
+    },
+    {
+      "id": "C1-23",
+      "primary": "ww19-c1-als-ob",
+      "related": []
+    },
+    {
+      "id": "C1-24",
+      "primary": "c1-mediation",
+      "related": []
+    },
+    {
+      "id": "C1-25",
+      "primary": "c1-modalvermutung",
+      "related": [
+        "c1-argumentieren"
+      ]
+    },
+    {
+      "id": "C1-26",
+      "primary": "c1-textkohaerenz",
+      "related": [
+        "ww58-verbless"
+      ]
+    },
+    {
+      "id": "C1-27",
+      "primary": "c1-zumal-zudem",
+      "related": []
+    },
+    {
+      "id": "C1-28",
+      "primary": "c1-mediation",
+      "related": []
+    },
+    {
+      "id": "C1-29",
+      "primary": "c1-nominalstil",
+      "related": [
+        "ww58-comparative"
+      ]
+    },
+    {
+      "id": "C1-30",
+      "primary": "c1-argumentieren",
+      "related": []
+    },
+    {
+      "id": "C1-31",
+      "primary": "c1-nominalstil",
+      "related": [
+        "ww58-wordformation",
+        "c1-partizipialgruppen"
+      ]
+    },
+    {
+      "id": "C1-32",
+      "primary": "c1-nominalstil",
+      "related": [
+        "c1-modalvermutung"
+      ]
+    },
+    {
+      "id": "C1-33",
+      "primary": "ww19-c1-register",
+      "related": []
+    },
+    {
+      "id": "C1-34",
+      "primary": "c1-mediation",
+      "related": []
+    },
+    {
+      "id": "C1-35",
+      "primary": "c1-argumentieren",
+      "related": []
+    },
+    {
+      "id": "C1-36",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-redewendungen"
+      ]
+    },
+    {
+      "id": "C1-37",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-nominalstil"
+      ]
+    },
+    {
+      "id": "C1-38",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-argumentieren"
+      ]
+    },
+    {
+      "id": "C1-39",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-sofern-soweit"
+      ]
+    },
+    {
+      "id": "C1-40",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "c1-passiversatz"
+      ]
+    },
+    {
+      "id": "C1-41",
+      "primary": "ww19-c1-textverknuepfung",
+      "related": []
+    },
+    {
+      "id": "C1-42",
+      "primary": "c1-konj1-fein",
+      "related": [
+        "ww19-c1-textverknuepfung"
+      ]
+    },
+    {
+      "id": "C1-43",
+      "primary": "c1-sofern-soweit",
+      "related": []
+    },
+    {
+      "id": "C1-44",
+      "primary": "c1-textkohaerenz",
+      "related": []
+    },
+    {
+      "id": "C1-45",
+      "primary": "c1-textkohaerenz",
+      "related": []
+    },
+    {
+      "id": "C1-46",
+      "primary": "c1-textkohaerenz",
+      "related": []
+    },
+    {
+      "id": "C2-01",
+      "primary": "c2-01",
+      "related": []
+    },
+    {
+      "id": "C2-02",
+      "primary": "c2-02",
+      "related": []
+    },
+    {
+      "id": "C2-03",
+      "primary": "c2-03",
+      "related": []
+    },
+    {
+      "id": "C2-04",
+      "primary": "c2-04",
+      "related": []
+    },
+    {
+      "id": "C2-05",
+      "primary": "c2-05",
+      "related": [
+        "ww59-extraposition"
+      ]
+    },
+    {
+      "id": "C2-06",
+      "primary": "c2-06",
+      "related": [
+        "c1-mediation"
+      ]
+    },
+    {
+      "id": "C2-07",
+      "primary": "c2-07",
+      "related": []
+    },
+    {
+      "id": "C2-08",
+      "primary": "c2-08",
+      "related": []
+    },
+    {
+      "id": "C2-09",
+      "primary": "c2-09",
+      "related": []
+    },
+    {
+      "id": "C2-10",
+      "primary": "c2-10",
+      "related": []
+    },
+    {
+      "id": "C2-11",
+      "primary": "c2-11",
+      "related": []
+    },
+    {
+      "id": "C2-12",
+      "primary": "c2-12",
+      "related": []
+    },
+    {
+      "id": "C2-13",
+      "primary": "c2-13",
+      "related": []
+    },
+    {
+      "id": "C2-14",
+      "primary": "c2-14",
+      "related": []
+    },
+    {
+      "id": "C2-15",
+      "primary": "c2-15",
+      "related": []
+    },
+    {
+      "id": "C2-16",
+      "primary": "c2-16",
+      "related": []
+    },
+    {
+      "id": "C2-17",
+      "primary": "c2-17",
+      "related": []
+    },
+    {
+      "id": "C2-18",
+      "primary": "c2-18",
+      "related": []
+    },
+    {
+      "id": "C2-19",
+      "primary": "c2-19",
+      "related": []
+    },
+    {
+      "id": "C2-20",
+      "primary": "c2-20",
+      "related": []
+    },
+    {
+      "id": "C2-21",
+      "primary": "c2-21",
+      "related": [
+        "c1-modalvermutung"
+      ]
+    },
+    {
+      "id": "C2-22",
+      "primary": "c2-22",
+      "related": []
+    },
+    {
+      "id": "C2-23",
+      "primary": "c2-23",
+      "related": []
+    },
+    {
+      "id": "C2-24",
+      "primary": "c2-24",
+      "related": []
+    },
+    {
+      "id": "C2-25",
+      "primary": "c2-25",
+      "related": []
+    },
+    {
+      "id": "C2-26",
+      "primary": "c2-26",
+      "related": [
+        "c2-12"
+      ]
+    },
+    {
+      "id": "C2-27",
+      "primary": "c2-27",
+      "related": []
+    },
+    {
+      "id": "C2-28",
+      "primary": "c2-28",
+      "related": []
+    },
+    {
+      "id": "C2-29",
+      "primary": "c2-29",
+      "related": [
+        "c1-sofern-soweit"
+      ]
+    }
+  ],
+  "plans": {
+    "A1-01": [
+      {
+        "sub": 0,
+        "parts": 2,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 1,
+        "parts": 3,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 2,
+        "parts": 3,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 3,
+        "parts": 4,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 4,
+        "parts": 4,
+        "count": 23,
+        "notes": [
+          "pronombres"
+        ],
+        "examples": [
+          {
+            "kind": "grammarCard",
+            "grammar": "pronombres",
+            "prompt": "Pronombres personales y concordancia",
+            "source": "",
+            "answer": ""
+          },
+          {
+            "kind": "ww10Detect",
+            "grammar": "pronombres",
+            "prompt": "Localiza y corrige la forma que no cumple la consigna. Conjuga kommen en presente.",
+            "source": "Du komme aus Dresden.",
+            "answer": "kommst"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga wohnen en presente.",
+            "source": "Ihr ___ hier.",
+            "answer": "wohnt"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga lernen en presente.",
+            "source": "Er ___ Deutsch.",
+            "answer": "lernt"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Pronombre personal de nominativo, referente singular.",
+            "source": "Die Uhr ist dort. ___ gehört mir.",
+            "answer": "Sie"
+          }
+        ],
+        "sein": []
+      },
+      {
+        "sub": 5,
+        "parts": 2,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 6,
+        "parts": 3,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 7,
+        "parts": 5,
+        "count": 23,
+        "notes": [
+          "pronombres"
+        ],
+        "examples": [
+          {
+            "kind": "ww10Detect",
+            "grammar": "pronombres",
+            "prompt": "Localiza y corrige la forma que no cumple la consigna. Conjuga kommen en presente.",
+            "source": "Du komme aus Bremen.",
+            "answer": "kommst"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Pronombre personal de nominativo, referente singular.",
+            "source": "Der Tisch ist neu. ___ gehört mir.",
+            "answer": "Er"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga kommen en presente.",
+            "source": "Ich ___ aus Hamburg.",
+            "answer": "komme"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga kommen en presente.",
+            "source": "Du ___ aus Bremen.",
+            "answer": "kommst"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga kommen en presente.",
+            "source": "Wir ___ aus Köln.",
+            "answer": "kommen"
+          }
+        ],
+        "sein": [
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga sein en presente.",
+            "source": "Ich ___ Fina.",
+            "answer": "bin"
+          }
+        ]
+      },
+      {
+        "sub": 8,
+        "parts": 1,
+        "count": 22,
+        "notes": [
+          "pronombres"
+        ],
+        "examples": [
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga wohnen en presente.",
+            "source": "Ich ___ in Berlin.",
+            "answer": "wohne"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga wohnen en presente.",
+            "source": "Fina und Otto ___ in Hannover.",
+            "answer": "wohnen"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Pronombre personal de nominativo según antecedente.",
+            "source": "Die Katze ist hier. ___ ist bereit.",
+            "answer": "Sie"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga wohnen en presente.",
+            "source": "Wir ___ in Berlin.",
+            "answer": "wohnen"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "pronombres",
+            "prompt": "Conjuga lernen en presente.",
+            "source": "Ihr ___ hier.",
+            "answer": "lernt"
+          }
+        ],
+        "sein": []
+      }
+    ],
+    "B1-35": [
+      {
+        "sub": 0,
+        "parts": 2,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 1,
+        "parts": 4,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 2,
+        "parts": 3,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 3,
+        "parts": 2,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 4,
+        "parts": 1,
+        "count": 18,
+        "notes": [
+          "ww19-b1-berichten-behaupten",
+          "b1-indirekte-fragen",
+          "b1-passiv-werden",
+          "b1-weil-deshalb"
+        ],
+        "examples": [
+          {
+            "kind": "grammarCard",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Verbos de comunicación con dass y zu",
+            "source": "",
+            "answer": ""
+          },
+          {
+            "kind": "ww10Transform",
+            "grammar": "b1-indirekte-fragen",
+            "prompt": "Introduce la pregunta indirecta con Ich möchte wissen, ob.",
+            "source": "Ist der Text über „Eine Pension am See“ vollständig?",
+            "answer": "Ich möchte wissen, ob der Text über „Eine Pension am See“ vollständig ist."
+          },
+          {
+            "kind": "ww10Detect",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Localiza y corrige la forma que no cumple la consigna. Infinitivo perfecto del verbo transitivo bearbeiten.",
+            "source": "Die Leiterin behauptet, das Dokument bearbeitet zu sein.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Infinitivo perfecto del verbo transitivo bearbeiten.",
+            "source": "Die Ärztin behauptet, die Tabelle bearbeitet zu ___.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Transform",
+            "grammar": "b1-passiv-werden",
+            "prompt": "Pasa a pasiva de proceso en presente. Conserva el agente con von + dativo, antes del participio.",
+            "source": "Die Gruppe bespricht das Thema „Eine Jugendherberge in der Stadt“.",
+            "answer": "Das Thema „Eine Jugendherberge in der Stadt“ wird von der Gruppe besprochen."
+          }
+        ],
+        "sein": []
+      },
+      {
+        "sub": 5,
+        "parts": 3,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 6,
+        "parts": 4,
+        "count": 0,
+        "notes": [],
+        "examples": [],
+        "sein": []
+      },
+      {
+        "sub": 7,
+        "parts": 3,
+        "count": 19,
+        "notes": [
+          "b1-indirekte-fragen",
+          "ww19-b1-berichten-behaupten",
+          "b1-passiv-werden",
+          "b1-weil-deshalb"
+        ],
+        "examples": [
+          {
+            "kind": "ww10Transform",
+            "grammar": "b1-indirekte-fragen",
+            "prompt": "Introduce la pregunta indirecta con Ich möchte wissen, ob.",
+            "source": "Ist der Text über „Eine Pension am See“ vollständig?",
+            "answer": "Ich möchte wissen, ob der Text über „Eine Pension am See“ vollständig ist."
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Infinitivo perfecto del verbo transitivo bearbeiten.",
+            "source": "Die Leiterin behauptet, das Dokument bearbeitet zu ___.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Presente de haben en subordinada.",
+            "source": "Sie behauptet, dass sie recht ___.",
+            "answer": "hat"
+          },
+          {
+            "kind": "ww10Detect",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Localiza y corrige la forma que no cumple la consigna. Infinitivo perfecto del verbo transitivo prüfen.",
+            "source": "Die Ärztin behauptet, das Dokument geprüft zu sein.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Transform",
+            "grammar": "b1-passiv-werden",
+            "prompt": "Pasa a pasiva de proceso en presente. Conserva el agente con von + dativo, antes del participio.",
+            "source": "Die Gruppe bespricht das Thema „Eine Jugendherberge in der Stadt“.",
+            "answer": "Das Thema „Eine Jugendherberge in der Stadt“ wird von der Gruppe besprochen."
+          }
+        ],
+        "sein": []
+      },
+      {
+        "sub": 8,
+        "parts": 1,
+        "count": 24,
+        "notes": [
+          "ww19-b1-berichten-behaupten",
+          "ww32-tekamolo",
+          "a2-relativ",
+          "a2-obwohl",
+          "a2-alswenn"
+        ],
+        "examples": [
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Presente de ankommen, verbo separable en subordinada.",
+            "source": "Er berichtet, dass der Zug später ___.",
+            "answer": "ankommt"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Perfekt de prüfen en subordinada.",
+            "source": "Sie behauptet, dass sie den Hinweis geprüft ___.",
+            "answer": "hat"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Infinitivo perfecto del verbo transitivo besprechen.",
+            "source": "Der Professor behauptet, den Bericht besprochen zu ___.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Infinitivo perfecto del verbo transitivo ändern.",
+            "source": "Die Sprecherin behauptet, das Ergebnis geändert zu ___.",
+            "answer": "haben"
+          },
+          {
+            "kind": "ww10Lab",
+            "grammar": "ww19-b1-berichten-behaupten",
+            "prompt": "Infinitivo perfecto del verbo transitivo prüfen.",
+            "source": "Die Ärztin behauptet, die Frage geprüft zu ___.",
+            "answer": "haben"
+          }
+        ],
+        "sein": []
+      }
+    ]
+  },
+  "errors": []
+}

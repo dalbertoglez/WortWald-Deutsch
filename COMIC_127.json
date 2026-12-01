@@ -1,0 +1,134 @@
+{
+  "comic:A1-01:1ewmy19:1": {
+    "src": "./media71/comic-A1-01-1ewmy19-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina se presenta a Leni en el aula.",
+    "role": "Fina",
+    "text": "Hallo, ich bin Fina.",
+    "sha256": "9fd8303433aabb40d6d8d34372e4ad0bfa7a3364de5a1dc64a8e65fe77262163",
+    "width": 352,
+    "height": 345,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 1"
+  },
+  "comic:A1-01:1ewmy19:2": {
+    "src": "./media71/comic-A1-01-1ewmy19-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Leni enseña una postal de Bremen a Fina.",
+    "role": "Leni",
+    "text": "Ich komme aus Bremen.",
+    "sha256": "7bbf66dc0037bad02d1cb61c5b653aac44d967c80c8deec97fa7f8f3c7f7a34b",
+    "width": 346,
+    "height": 345,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 2"
+  },
+  "comic:A1-02:y6rlew:1": {
+    "src": "./media71/comic-A1-02-y6rlew-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina muestra pan fresco en la cafetería.",
+    "role": "Fina",
+    "text": "Das Brot ist frisch.",
+    "sha256": "ad014770c00cd3c8b7768bdf3c9628650f2fb44228f95001e502866e00a419e7",
+    "width": 347,
+    "height": 345,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 3"
+  },
+  "comic:A1-02:y6rlew:2": {
+    "src": "./media71/comic-A1-02-y6rlew-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Bruno ofrece un vaso de leche.",
+    "role": "Bruno",
+    "text": "Hier ist die Milch.",
+    "sha256": "fd1a1243e91e54d4a43f396096de5d1d794ddc69393ec8e7e3e7f0a3707d6465",
+    "width": 353,
+    "height": 345,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 4"
+  },
+  "comic:A1-03:1twpo2w:1": {
+    "src": "./media71/comic-A1-03-1twpo2w-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina presenta a su madre.",
+    "role": "Fina",
+    "text": "Das ist meine Mutter.",
+    "sha256": "6dc3babe24c2a1d4f56df14b244f4168085af7011003aca233d67158765ee66a",
+    "width": 352,
+    "height": 350,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 5"
+  },
+  "comic:A1-03:1twpo2w:2": {
+    "src": "./media71/comic-A1-03-1twpo2w-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Bruno muestra una fotografía de su hermano Paul.",
+    "role": "Bruno",
+    "text": "Mein Bruder heißt Paul.",
+    "sha256": "f201c3e32ebd6da28101280fb4e57e4b3ca68545ed220d71bdc4aa5f67a45f5a",
+    "width": 346,
+    "height": 350,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 6"
+  },
+  "comic:A1-04:1m7x0dz:1": {
+    "src": "./media71/comic-A1-04-1m7x0dz-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina pregunta a Bruno de dónde viene, ante un mapa.",
+    "role": "Fina",
+    "text": "Woher kommst du?",
+    "sha256": "6a627766504490f353d99dbdffdf27bfefc23bf72051ea83cafae5ae71c9f1be",
+    "width": 347,
+    "height": 350,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 7"
+  },
+  "comic:A1-04:1m7x0dz:2": {
+    "src": "./media71/comic-A1-04-1m7x0dz-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Bruno muestra una imagen de Berlín.",
+    "role": "Bruno",
+    "text": "Ich wohne in Berlin.",
+    "sha256": "f8b3ff396e31185dc97f6031ad9a36214431effa18d06487af29033161995830",
+    "width": 353,
+    "height": 350,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 8"
+  },
+  "comic:A1-05:19ylal4:1": {
+    "src": "./media71/comic-A1-05-19ylal4-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina enseña a Leni una habitación pequeña del piso.",
+    "role": "Fina",
+    "text": "Unsere Wohnung ist klein.",
+    "sha256": "781446aee349a2844a5d3b6f74285ec041028148a24e5b575feb5b2467bcc602",
+    "width": 352,
+    "height": 351,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 9"
+  },
+  "comic:A1-05:19ylal4:2": {
+    "src": "./media71/comic-A1-05-19ylal4-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Leni muestra a Fina el balcón con flores.",
+    "role": "Leni",
+    "text": "Wir haben einen Balkon.",
+    "sha256": "b5bfee40c3501d198703676eef1f3081638ea917d14f38c354c94f87a721daea",
+    "width": 346,
+    "height": 351,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 10"
+  },
+  "comic:A1-06:15eorq4:1": {
+    "src": "./media71/comic-A1-06-15eorq4-1.webp",
+    "type": "acuarela_especifica",
+    "alt": "Fina estudia alemán junto a Bruno.",
+    "role": "Fina",
+    "text": "Ich lerne Deutsch.",
+    "sha256": "50c90ffd94c47597b2e291b233311cd7bc153afd149592caecff57805e47e7dc",
+    "width": 347,
+    "height": 351,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 11"
+  },
+  "comic:A1-06:15eorq4:2": {
+    "src": "./media71/comic-A1-06-15eorq4-2.webp",
+    "type": "acuarela_especifica",
+    "alt": "Bruno conversa con Fina despacio, ante los libros.",
+    "role": "Bruno",
+    "text": "Wir sprechen langsam.",
+    "sha256": "94e437dd95465e5fca65c3cbe0c49da46596185f1b0a45ac00a90e8a0619b1a9",
+    "width": 353,
+    "height": 351,
+    "origin": "Recreación narrativa generada por IA, v127, lámina A1-01–06, celda 12"
+  }
+}

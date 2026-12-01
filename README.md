@@ -1,3 +1,47 @@
+# WortWald Deutsch 131 — Comic V
+
+60 viñetas nuevas; B1 completo. 261/676 paneles principales. Actualización acumulativa 122 → 131. Consultar AUDITORIA_131.md y CONTINUIDAD.md. Conservar `.git`, configuración Firebase y progreso.
+
+# WortWald Deutsch 130 — Comic IV (entrega parcial)
+
+27 nuevas asociaciones B1; quedan 59 paneles. 201/676 paneles principales. Actualización acumulativa 122 → 130. Consultar AUDITORIA_130.md y CONTINUIDAD.md. Conservar `.git`, configuración Firebase y progreso.
+
+# WortWald Deutsch 129 — Comic III
+
+90 viñetas nuevas, 45 guiones principales de A2 completos. A1 y A2: 174 paneles. Las nuevas imágenes tienen resolución provisional. Actualización acumulativa 122 → 129. Consultar AUDITORIA_129.md y CONTINUIDAD.md. Conservar `.git`, configuración Firebase y progreso.
+
+# WortWald Deutsch 128 — Comic II
+
+72 viñetas nuevas, 42 guiones principales de A1 completos. Actualización acumulativa 122 → 128. Consultar AUDITORIA_128.md y CONTINUIDAD.md. Conservar `.git`, configuración Firebase y progreso.
+
+# WortWald Deutsch 127 — Comic I
+
+Primera ampliación de las viñetas de A1. 12 viñetas específicas, seis guiones completos. Conserva todas las funciones pedagógicas de v126. Actualizar con el ZIP 122 → 127; conservar `.git`, configuración Firebase y progreso. Consultar AUDITORIA_127.md y CONTINUIDAD.md.
+
+# WortWald Deutsch 126 — Secuencia pedagógica y voces
+
+Base exacta: 125. Paquete completo y actualización acumulativa desde 122. Control universal de presentación antes de evaluación, separación de gramática y vocabulario, dependencias léxicas básicas dentro del fascículo, distractores de vocabulario ya presentado, protección de sesiones y semillas. Se refuerza el cambio de edición del audio sin borrar preferencias válidas. Las pruebas de secuencia adversa abarcan 251 fascículos; la generación completa de las nueve etapas se ha muestreado en seis fascículos. Comprobar físicamente el audio y uso real. No modificar Firebase, sus reglas, .git ni progreso. Las 251 notas culturales y portadas se conservan; fase de cómic pospuesta hasta verificar la secuencia. Consultar AUDITORIA_126.md y PRUEBAS_REGRESION_126.json.
+
+---
+
+# WortWald Deutsch 125 — Kultur VIII
+
+Base verificada: PWA 124. C2 completo: 29/29; totalidad cultural 251/251 notas con imagen local, incluidas las anteriores con esquemas. 25 recreaciones nuevas. Audio: evitar voz predeterminada no alemana, espera acotada de voces, prioridad natural y reintentos alemanes, rutas heredadas protegidas. Pruebas simuladas satisfactorias; falta probar el sonido en teléfonos reales. Usar PWA completo o parche acumulativo 122 → 125. No modificar Firebase, sus reglas, .git ni progreso.
+
+Próxima fase: WortWald Comic; revisar guiones y 676 paneles, recuperar asociaciones existentes; después calidad visual y consolidación definitiva. Revisar también los nueve recortes estrechos de C2 y las imágenes de menor calidad de entregas anteriores. Consultar AUDITORIA_125.md, KULTUR_125.json, INVENTARIO_VISUAL_125.json y PRUEBAS_REGRESION_125.json.
+
+---
+
+# WortWald Deutsch 124 — Kultur VII
+
+39 recreaciones fotorrealistas nuevas de C1, 226/251 notas con imagen local. C1: 46/46. Pendientes: 25 de C2. Se preserva el motor de aprendizaje de la 123, con cambios limitados a la versión y asociaciones culturales. Actualización acumulativa desde 122. Conservar configuración Firebase real y .git.
+
+# WortWald Deutsch 123 — WortWald Kultur VI
+
+37 recreaciones fotorrealistas adicionales; 187/251 notas con imagen local, A1 a B2 completos. Sin cambios en la lógica de aprendizaje, las semillas, el diseño o Firebase. Actualización acumulativa desde 118 y directa desde 122. Conservar configuración real de Firebase, .git y copias de progreso. Consultar AUDITORIA_123.md, INVENTARIO_VISUAL_123.json, KULTUR_123.json y PRUEBAS_REGRESION_123.json.
+
+---
+
 # WortWald Deutsch 122 — WortWald Kultur V
 
 33 recreaciones fotorrealistas adicionales; 150/251 notas con imagen local, A1 y A2 completos, B1 42/43. Sin cambios en la lógica de aprendizaje, las semillas, el diseño o Firebase. Actualización acumulativa desde 118 y directa desde 121. Conservar configuración real de Firebase, .git y copias de progreso. Consultar AUDITORIA_122.md, INVENTARIO_VISUAL_122.json, KULTUR_122.json y PRUEBAS_REGRESION_122.json.

@@ -1,0 +1,3103 @@
+{
+  "local": {
+    "A1-08": {
+      "src": "./media-kultur/kultur-A1-08.webp",
+      "type": "recreacion_generada",
+      "de": "Eine leere Flasche wird in einen Pfandautomaten gesteckt.",
+      "es": "Una botella vacía se introduce en una máquina de devolución.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 505,
+      "height": 248,
+      "sha256": "815f183d18b85b20bfdef56e4d6951cba630afc6c8dac579620fa2d461f2874e"
+    },
+    "A2-41": {
+      "src": "./media-kultur/kultur-A2-41.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Kleingarten mit Laube und Pflanzen.",
+      "es": "Huerto con caseta y plantas; escena representativa, no es el museo de Leipzig.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 407,
+      "height": 296,
+      "sha256": "5760c8a89226c42b048d3faab7a78893ee72a12c4fc6b21a929c87d64af4e31a"
+    },
+    "B1-10": {
+      "src": "./media-kultur/kultur-B1-10.webp",
+      "type": "recreacion_generada",
+      "de": "Verschiedenfarbige Abfallbehälter. Die Zuordnung ist regional unterschiedlich.",
+      "es": "Cubos de distintos colores; su asignación varía según el municipio.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 395,
+      "height": 165,
+      "sha256": "f6329d4c06aa6a072ba22ddb8bfb019a035d5548b67fd3ab8427d6d32e07fd9b"
+    },
+    "C2-12": {
+      "src": "./media-kultur/kultur-C2-12.webp",
+      "type": "recreacion_generada",
+      "de": "Eine historische Altstadt mit Gastronomie und Fußgängern.",
+      "es": "Casco histórico con terrazas y peatones; no representa un lugar documentado.",
+      "origin": "generación 118, recorte independiente",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 360,
+      "height": 360,
+      "sha256": "db30958cbbd8ee14022382a1b92ff424780e3563981bf5d1be02b4db642bc479"
+    },
+    "A1-06": {
+      "src": "./media-kultur/kultur-A1-06.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Familie verbringt Zeit im Park.",
+      "es": "Una familia pasa tiempo en un parque; ejemplo de una de las muchas formas de familia.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/b6877cddb0dea8ee270c8c95.webp",
+      "width": 660,
+      "height": 268,
+      "sha256": "7686946b0289eef2997b2b463ec01ea2a7142ee4b077cfaa3ff6680d0b8eba9e"
+    },
+    "A1-18": {
+      "src": "./media37/89965a0b29a5eda806f078df.webp",
+      "type": "recorte_reutilizado",
+      "de": "Rotes Apotheken-A an einer Fassade.",
+      "es": "A roja de una farmacia en la fachada.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/89965a0b29a5eda806f078df.webp",
+      "width": 309,
+      "height": 310,
+      "sha256": "89965a0b29a5eda806f078df5159378c9d397dfe19f3a4026897c52c32336749"
+    },
+    "A1-31": {
+      "src": "./media-kultur/kultur-A1-31.webp",
+      "type": "recorte_reutilizado",
+      "de": "Zwei Menschen begrüßen einander.",
+      "es": "Dos personas se saludan; la imagen no determina si se tutean.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/44258b8980b22500ea5c0d32.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "67720754cb36b7bd19ddc4131eec7d301c3deebadd9e46e5bb566324ee067323"
+    },
+    "A2-13": {
+      "src": "./media37/868ef702aa19b4139d829ae8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Gespräch unter Erwachsenen im beruflichen Umfeld.",
+      "es": "Conversación entre adultos en un entorno profesional.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/868ef702aa19b4139d829ae8.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "868ef702aa19b4139d829ae87bec52d9e3d035061e0c392aeb8710fd15b61830"
+    },
+    "A2-43": {
+      "src": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Fernzug am Bahnsteig; illustrative Szene.",
+      "es": "Tren de larga distancia en un andén; escena ilustrativa, no es una foto verificada de Fráncfort.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/9c82b78e27bf69d8c206c1f9.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "9c82b78e27bf69d8c206c1f9efea25c4b34904025a4513e513810e38bbb6a36b"
+    },
+    "B1-03": {
+      "src": "./media37/14fe52da3a11d25813930af8.webp",
+      "type": "recorte_reutilizado",
+      "de": "Radfahrer auf einem Weg am Wasser; kein Foto der Promenade in Münster.",
+      "es": "Ciclistas en un camino junto al agua; no es una fotografía de la Promenade de Münster.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/14fe52da3a11d25813930af8.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "14fe52da3a11d25813930af8c84cc4fc786e3e3cc6932147ea6b17683ca16085"
+    },
+    "B1-18": {
+      "src": "./media37/a2978195634c7d268048df81.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Vortrag vor einem Publikum.",
+      "es": "Conferencia ante un público.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/a2978195634c7d268048df81.webp",
+      "width": 310,
+      "height": 310,
+      "sha256": "a2978195634c7d268048df818def947350dcf516577dc48f57d5b3871fcdc8b7"
+    },
+    "B2-10": {
+      "src": "./media-kultur/kultur-B2-10.webp",
+      "type": "recorte_reutilizado",
+      "de": "Bücherregale und Leseplätze in einer Bibliothek.",
+      "es": "Estanterías y puestos de lectura de una biblioteca.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/4ec8eed6857f1e668663804b.webp",
+      "width": 433,
+      "height": 400,
+      "sha256": "b628d9c0021cb9b78d35d6cdbd5bc1033ac707b90fab0071c903357cb87baca9"
+    },
+    "B2-25": {
+      "src": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Bus an einer Haltestelle im Stadtverkehr.",
+      "es": "Autobús en una parada de transporte urbano.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/caf42ff14868222bdfa3f3ca.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "caf42ff14868222bdfa3f3ca41aee6a1774fb65eb1b5e8d3c0d13124b327afb7"
+    },
+    "C1-35": {
+      "src": "./media37/7ed9c6be736f80169aa53705.webp",
+      "type": "recorte_reutilizado",
+      "de": "Forschende bei der Arbeit in einem Labor.",
+      "es": "Personal investigador trabajando en un laboratorio.",
+      "origin": "recurso fotorrealista histórico, procedencia documental no acreditada",
+      "original": "./media37/7ed9c6be736f80169aa53705.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "7ed9c6be736f80169aa53705e05715f6abae4d4aad5e318988ef29e358819c2a"
+    },
+    "A1-19": {
+      "src": "./media-kultur/kultur-A1-19.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Familie feiert einen Geburtstag mit Kuchen und Kerzen.",
+      "es": "Una familia celebra un cumpleaños con tarta y velas.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 1,
+      "width": 348,
+      "height": 348,
+      "sha256": "48faadd3296580662a009aa4a9f8b48739a8f85365874643fe4558209448e188"
+    },
+    "A1-22": {
+      "src": "./media-kultur/kultur-A1-22.webp",
+      "type": "recreacion_generada",
+      "de": "Zuschauer sitzen in einem Kinosaal.",
+      "es": "Espectadores en una sala de cine; la imagen no indica si la película está doblada.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 2,
+      "width": 348,
+      "height": 348,
+      "sha256": "ab086f2412813dcbd552fe13a0fce76e34c1978fd70c1ac9772068e8ade154cd"
+    },
+    "A1-29": {
+      "src": "./media-kultur/kultur-A1-29.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person holt ein Paket an einer automatischen Paketstation ab.",
+      "es": "Una persona recoge un paquete de una estación automática.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 3,
+      "width": 348,
+      "height": 348,
+      "sha256": "ab9c0fdb0f14793d19efaafbf2774bb16d484587be05f5cfd2d6fbb1a30f6654"
+    },
+    "A1-33": {
+      "src": "./media-kultur/kultur-A1-33.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Straßenbahn hält an einer Haltestelle in einer Stadt.",
+      "es": "Un tranvía se detiene en una parada urbana; escena ilustrativa, sin ubicación concreta.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 4,
+      "width": 348,
+      "height": 348,
+      "sha256": "b0c2e8cd2472727e488c563c6c3a6532152ec99b7ad2f86e75ff8201bc254e64"
+    },
+    "A1-35": {
+      "src": "./media-kultur/kultur-A1-35.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Kundin probiert einen Pullover in einem Bekleidungsgeschäft an.",
+      "es": "Una clienta se prueba un jersey en una tienda de ropa.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 5,
+      "width": 348,
+      "height": 348,
+      "sha256": "e83a4b6ab8f6e6aae743822f4ded2f252d1667fff083d9aebaa51ee7aa3c1966"
+    },
+    "A1-36": {
+      "src": "./media-kultur/kultur-A1-36.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Park mit buntem Herbstlaub.",
+      "es": "Un parque con hojas otoñales.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 6,
+      "width": 348,
+      "height": 348,
+      "sha256": "7e45fa5740f4748d6cc3326eed2df33b22db95ad21fcf06a2fe60481782613cc"
+    },
+    "A1-37": {
+      "src": "./media-kultur/kultur-A1-37.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Fahrgast zeigt einen QR-Code auf seinem Handy.",
+      "es": "Un viajero muestra un código QR en su móvil durante un control.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 7,
+      "width": 348,
+      "height": 348,
+      "sha256": "e50fb3ecc4be00edb4373475dcd4097bd15b838b2ee4c8d7d015c11e1e29f014"
+    },
+    "A1-38": {
+      "src": "./media-kultur/kultur-A1-38.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Auszubildende arbeitet mit einem erfahrenen Kollegen in einer Werkstatt.",
+      "es": "Una aprendiz trabaja con un compañero experimentado en un taller.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 8,
+      "width": 348,
+      "height": 348,
+      "sha256": "b8148ed0a18ec88d1755a72122ec4d2be03444f470ac401a1d9848d797f0ffc5"
+    },
+    "A1-39": {
+      "src": "./media-kultur/kultur-A1-39.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Gruppe spielt auf einem Fußballplatz.",
+      "es": "Un grupo juega al fútbol en un campo deportivo.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 9,
+      "width": 348,
+      "height": 348,
+      "sha256": "4710edee134caa651164fcf7c04a0ef59cc5caf62a6450b37d95cb92d66556aa"
+    },
+    "A1-40": {
+      "src": "./media-kultur/kultur-A1-40.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Patient spricht mit einer Ärztin in einer Praxis.",
+      "es": "Un paciente habla con una médica en una consulta.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 10,
+      "width": 348,
+      "height": 348,
+      "sha256": "ff1fc9964f0a30c9c4db35e66fc7c9686064e8bd7c98620499e0e38082aefb05"
+    },
+    "A2-02": {
+      "src": "./media-kultur/kultur-A2-02.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person legt Unterlagen an einem Schalter vor.",
+      "es": "Una persona presenta documentos en una oficina; no es un trámite real documentado.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 11,
+      "width": 348,
+      "height": 348,
+      "sha256": "9d2612e200a3c5c2d083fa7fdc283557b4706a6809b10d6e37aff96f0bf76011"
+    },
+    "A2-03": {
+      "src": "./media-kultur/kultur-A2-03.webp",
+      "type": "recreacion_generada",
+      "de": "Ein aufgeschlagenes Märchenbuch mit Illustrationen.",
+      "es": "Un libro de cuentos abierto con grabados; recreación, no es una edición histórica acreditada.",
+      "origin": "generación 119, cuadrícula de 12 escenas independientes",
+      "original": "a_single_large_composite_image_collage_of_12_pho.png",
+      "panel": 12,
+      "width": 348,
+      "height": 348,
+      "sha256": "86cd5e444e90de07af25013cfbd0aae9386965b4b901d4e89cf589396ebe1ff5"
+    },
+    "A1-42": {
+      "src": "./media-kultur/kultur-A1-42.webp",
+      "type": "recorte_reutilizado",
+      "de": "Sandstrand und Küstenlandschaft; illustrative Darstellung ohne bestimmten Ort.",
+      "es": "Playa de arena y paisaje costero; recreación sin localización concreta, no una fotografía del mar de Frisia.",
+      "origin": "recorte de generación 118 no utilizado antes",
+      "original": "a_detailed_photo_realistic_collage_illustration_s.png",
+      "width": 768,
+      "height": 230,
+      "sha256": "68150417fbc3fbe11fa529dba8ead436a919bcd4ef1eaea70da7c9267aaaefdb"
+    },
+    "A1-20": {
+      "src": "./media-kultur/kultur-A1-20.webp",
+      "type": "recreacion_generada",
+      "de": "Eine KI-Rekonstruktion des Chinesischen Turms mit Biergarten im Grünen.",
+      "es": "Recreación de la Torre China y una cervecería al aire libre en un parque; no documenta el lugar real.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_style_release_notes_poster.png [recorte (12, 446, 234, 607)]",
+      "width": 222,
+      "height": 161,
+      "sha256": "af77f666e6cd02fa9a072911b884f51a6bc65608b785e7bc59899ff843b6d87e"
+    },
+    "A1-23": {
+      "src": "./media-kultur/kultur-A1-23.webp",
+      "type": "recreacion_generada",
+      "de": "Die vier Bremer Stadtmusikanten als nachgestellte Bronzefigur.",
+      "es": "Recreación de la figura de bronce de los cuatro músicos de Bremen; no es una fotografía de la obra original.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_style_release_notes_poster.png [recorte (251, 446, 415, 607)]",
+      "width": 164,
+      "height": 161,
+      "sha256": "48841817c20de8b39d71e9820780afe77b532bc2a51155f899ba9c0d33c1aef4"
+    },
+    "A1-30": {
+      "src": "./media-kultur/kultur-A1-30.webp",
+      "type": "recorte_reutilizado",
+      "de": "Menschen auf einem Platz vor einer gotischen Kathedrale; eine frühere Illustration zu Köln.",
+      "es": "Personas en una plaza ante una catedral gótica; recreación anterior relacionada con Colonia, no una toma documental.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/f6d62075c17d0e1b29c9ff81.webp",
+      "width": 356,
+      "height": 266,
+      "sha256": "65fc76026e1a56dac18eb6a9f415eeb851a846ea205517a9b22a5af351440138"
+    },
+    "A2-06": {
+      "src": "./media-kultur/kultur-A2-06.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Skulptur in einem Kunstmuseum.",
+      "es": "Una escultura en una sala de museo de arte; escena representativa.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (1259, 20, 1632, 187)]",
+      "width": 373,
+      "height": 167,
+      "sha256": "b72ac1edbe5a495cdddd8fab2937df31203bec19e87c3d5e3727b13b6d4c2c61"
+    },
+    "A2-30": {
+      "src": "./media-kultur/kultur-A2-30.webp",
+      "type": "recorte_reutilizado",
+      "de": "Erwachsene besuchen einen Unterricht in einem Hörsaal.",
+      "es": "Personas adultas asisten a una clase; escena educativa representativa, no una Volkshochschule identificada.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/3d7e572fea00e781ebb95eb6.webp [recorte (3, 3, 408, 397)]",
+      "width": 405,
+      "height": 394,
+      "sha256": "70ac714b72200d7812897c58a6303c0d0c5bfdaacbc3ede327f1ee4c85192d33"
+    },
+    "A2-40": {
+      "src": "./media-kultur/kultur-A2-40.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Alpenlandschaft mit Schloss und Bergen.",
+      "es": "Paisaje alpino recreado con montañas y un castillo; no representa una ruta de senderismo acreditada.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (451, 411, 868, 630)]",
+      "width": 417,
+      "height": 219,
+      "sha256": "b1361ae98eb025a18fab603b384243891ce09886e19c4279463f915fa6d19001"
+    },
+    "B1-09": {
+      "src": "./media-kultur/kultur-B1-09.webp",
+      "type": "recreacion_generada",
+      "de": "Menschen treffen sich an einem Tisch im Freien.",
+      "es": "Personas conversando en una mesa al aire libre; encuentro informal.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (7, 400, 259, 624)]",
+      "width": 252,
+      "height": 224,
+      "sha256": "75a335e608cf70efab3b2612bfa1806e7ce8b53f5a2df509dedffbe503f6093c"
+    },
+    "B1-29": {
+      "src": "./media-kultur/kultur-B1-29.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine öffentliche Gesprächsrunde mit Zuhörenden.",
+      "es": "Debate público con asistentes; recreación de una forma de participación, no una sesión municipal identificada.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-03.webp",
+      "width": 553,
+      "height": 310,
+      "sha256": "a5ac1b494633476379d1038852418453623ce45bc93a80def24cb668e714f64b"
+    },
+    "B1-40": {
+      "src": "./media-kultur/kultur-B1-40.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein historisches Bauwerk mit Säulen, an das Brandenburger Tor angelehnt.",
+      "es": "Edificio monumental histórico inspirado en la Puerta de Brandeburgo; recreación, no fotografía documental.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/4582e45646be6d976248af09.webp",
+      "width": 309,
+      "height": 309,
+      "sha256": "bb30ef6ecf1760adffdff0cf18ae115e44201b54605ea9afd5fad6fe2e012358"
+    },
+    "B2-01": {
+      "src": "./media-kultur/kultur-B2-01.webp",
+      "type": "recreacion_generada",
+      "de": "Ein belebter Stadtplatz mit Gastronomie und Fußgängern.",
+      "es": "Plaza urbana con terrazas, comercio y peatones; escena representativa.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_dashboard_poster_in_warm_cr.png [recorte (376, 562, 679, 702)]",
+      "width": 303,
+      "height": 140,
+      "sha256": "ca360835aa11789be123062f9d6da8db9dd2503814baff3e2d69cb01fa79bdca"
+    },
+    "B2-03": {
+      "src": "./media-kultur/kultur-B2-03.webp",
+      "type": "recreacion_generada",
+      "de": "Ältere Fachwerkhäuser an einer Straße.",
+      "es": "Casas antiguas de entramado de madera en una calle; recreación sin lugar identificado.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_richly_detailed_educational_cultural_a.png [recorte (1396, 231, 1657, 415)]",
+      "width": 261,
+      "height": 184,
+      "sha256": "e80f361e7accbaef4c4a871ef7850f4b0fc5a06a883b885bde034a1e8969e7c4"
+    },
+    "B2-26": {
+      "src": "./media-kultur/kultur-B2-26.webp",
+      "type": "recreacion_generada",
+      "de": "Bäume, Grünflächen und ein Gewässer im öffentlichen Raum.",
+      "es": "Árboles, praderas y agua en un espacio público; ejemplo visual de zonas verdes.",
+      "origin": "Recorte fotográfico independiente de una generación de IA; el resto del montaje se descarta.",
+      "original": "a_polished_infographic_dashboard_poster_in_warm_cr.png [recorte (376, 344, 679, 481)]",
+      "width": 303,
+      "height": 137,
+      "sha256": "de8ff89a0efb0421ff7340fd5acf80d5c4a9f3c26e4dba60829ceb30353fe005"
+    },
+    "B2-33": {
+      "src": "./media-kultur/kultur-B2-33.webp",
+      "type": "recorte_reutilizado",
+      "de": "Abfallbehälter in verschiedenen Farben.",
+      "es": "Contenedores de residuos de distintos colores; las reglas de separación dependen del municipio.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/68282a4cc86b9511de02e2e4.webp",
+      "width": 309,
+      "height": 309,
+      "sha256": "14c3f257ec8cbe8c09d9f87f3b5888d06cbf034ceb62bb3f75189524d97071e6"
+    },
+    "B2-46": {
+      "src": "./media-kultur/kultur-B2-46.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Journalistin führt ein Gespräch auf einem öffentlichen Platz.",
+      "es": "Una periodista entrevista a una persona en un espacio público; escena ilustrativa.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-06.webp",
+      "width": 553,
+      "height": 309,
+      "sha256": "8791eda7baee58d2f913cce3ac8e0b6eb4f9cb01f056e5606af123825a66cd82"
+    },
+    "C1-25": {
+      "src": "./media-kultur/kultur-C1-25.webp",
+      "type": "recorte_reutilizado",
+      "de": "Eine Person arbeitet mit Büchern in einer Bibliothek.",
+      "es": "Una persona estudia con libros en una biblioteca; escena relacionada con los lugares de estudio.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-05.webp",
+      "width": 554,
+      "height": 309,
+      "sha256": "053748c9238e2ff77ac93f2e5f95dce94aa3fcbf7347220293a442f9c6079521"
+    },
+    "C1-40": {
+      "src": "./media-kultur/kultur-C1-40.webp",
+      "type": "recorte_reutilizado",
+      "de": "Haushaltsgeräte werden in einer technischen Prüfumgebung untersucht.",
+      "es": "Electrodomésticos en un entorno de ensayo técnico; una fase posible de la evaluación de productos.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-02.webp",
+      "width": 554,
+      "height": 310,
+      "sha256": "964ddf4eecf3665f5ac364d891f522d8487351c260e740aa4a2c582f8d34f439"
+    },
+    "C1-17": {
+      "src": "./media-kultur/kultur-C1-17.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein Fernzug an einem Bahnsteig.",
+      "es": "Tren de larga distancia en una estación; ilustración de una red de transporte.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/047a7c9737099b6a34fe6b25.webp [recorte (227, 3, 657, 397)]",
+      "width": 430,
+      "height": 394,
+      "sha256": "b96c83558327ee2e3da45067034b4f922c445eec761091f969343fdad8fac2c8"
+    },
+    "C1-14": {
+      "src": "./media-kultur/kultur-C1-14.webp",
+      "type": "recorte_reutilizado",
+      "de": "Frische Lebensmittel an einem Marktstand.",
+      "es": "Alimentos frescos en un puesto de mercado, punto de venta de una cadena de suministro.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/477df0e16fd4daf85b3d9f47.webp [recorte (4, 4, 408, 397)]",
+      "width": 404,
+      "height": 393,
+      "sha256": "882b04e73f5de55e9c4697e5536b9f8eb6b5eecba795cb55a1b124ea30eb04bf"
+    },
+    "C2-06": {
+      "src": "./media-kultur/kultur-C2-06.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein leerer Gerichtssaal mit Richterbank und Büchern.",
+      "es": "Sala de vistas judicial vacía; escena ilustrativa del contexto de las declaraciones de testigos.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media70/C2-08.webp",
+      "width": 554,
+      "height": 310,
+      "sha256": "f4ae9decedc247feea59ca15492fb8702413fbb250d63950a3f96ac6e16e7f28"
+    },
+    "C2-20": {
+      "src": "./media-kultur/kultur-C2-20.webp",
+      "type": "recorte_reutilizado",
+      "de": "Ein alpines Gebäude mit blumengeschmückten Balkonen vor einem Gebirge.",
+      "es": "Edificio de estilo alpino con balcones floridos ante montañas; recreación, no alojamiento acreditado.",
+      "origin": "Archivo fotorrealista histórico del proyecto, sin procedencia documental acreditada.",
+      "original": "./media37/776209047691df395dd50c38.webp [recorte (3, 3, 436, 397)]",
+      "width": 433,
+      "height": 394,
+      "sha256": "ae951a536464f9e7efaeb4eec6af47802cd8d240971978d7ace47d277d2174ee"
+    },
+    "A1-41": {
+      "src": "./media-kultur/kultur-A1-41.webp",
+      "type": "esquema_didactico",
+      "de": "Deutschland, Österreich, Schweiz, Luxemburg, Liechtenstein und Südtirol in Italien. Markierungen zeigen Beispiele aus dem Text, keine Sprachgrenzen.",
+      "es": "Alemania, Austria, Suiza, Luxemburgo, Liechtenstein y Tirol del Sur en Italia. Los colores y puntos marcan ejemplos del texto, no áreas lingüísticas.",
+      "origin": "Cartografía original a partir de Natural Earth lowres (dominio público), nota cultural 119.",
+      "original": "Natural Earth 1:110m, polígonos de países; puntos aproximados para microestados y región mencionada.",
+      "width": 780,
+      "height": 780,
+      "sha256": "15fd400c48239f2685e8d9ae15e402f932323d6c6414f0f4fb3dee81073b1b28"
+    },
+    "A2-10": {
+      "src": "./media-kultur/kultur-A2-10.webp",
+      "type": "esquema_didactico",
+      "de": "Deutschland grenzt an Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
+      "es": "Alemania y sus nueve vecinos: Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos.",
+      "origin": "Cartografía original a partir de Natural Earth lowres (dominio público), nota cultural 119.",
+      "original": "Natural Earth 1:110m, polígonos de países; puntos aproximados para microestados y región mencionada.",
+      "width": 780,
+      "height": 780,
+      "sha256": "854445fca4bca760aa3364543f116a4588bf8e7bd7607eea5f630df335c64ea8"
+    },
+    "A2-08": {
+      "src": "./media-kultur/kultur-A2-08.webp",
+      "type": "esquema_didactico",
+      "de": "Postkarte: Gruß links, Adresse rechts, Briefmarke oben rechts.",
+      "es": "Modelo ficticio: saludo a la izquierda, dirección a la derecha y sello arriba a la derecha.",
+      "origin": "Esquema original basado en la nota cultural. Datos ficticios.",
+      "original": "nota A2-08",
+      "width": 960,
+      "height": 580,
+      "sha256": "84aefb6028423f86bc8fee71fb498f5d49bccb16a1e4915e171fc43dda2e9d17"
+    },
+    "A2-18": {
+      "src": "./media-kultur/kultur-A2-18.webp",
+      "type": "esquema_didactico",
+      "de": "Der Briefumschlag. Briefmarke oben rechts, Empfängeranschrift rechts unten, Postleitzahl vor dem Ort.",
+      "es": "Modelo ficticio: remitente arriba a la izquierda, sello arriba a la derecha, destinatario abajo a la derecha y código postal antes de la localidad.",
+      "origin": "Esquema original basado en la nota cultural. Datos ficticios.",
+      "original": "nota A2-18",
+      "width": 960,
+      "height": 580,
+      "sha256": "0365298f16e838639262f77f52355008c0b6888be73de42e22f671f2f968f5c7"
+    },
+    "A2-05": {
+      "src": "./media-kultur/kultur-A2-05.webp",
+      "type": "esquema_didactico",
+      "de": "Die 16 Bundesländer: Berlin, Bremen, Hamburg, Baden-Württemberg, Bayern, Brandenburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen. Berlin, Bremen und Hamburg sind Stadtstaaten.",
+      "es": "Los 16 estados federados; en verde las tres ciudades-estado: Berlín, Bremen y Hamburgo.",
+      "origin": "Esquema original, lista completa basada en el tema de la nota.",
+      "original": "nota A2-05",
+      "width": 960,
+      "height": 580,
+      "sha256": "0826b4f1d1237a1ba5754214440b52c15cd028620bb2af2847f291ad0f1b5b52"
+    },
+    "A2-12": {
+      "src": "./media-kultur/kultur-A2-12.webp",
+      "type": "esquema_didactico",
+      "de": "Wetter und Klima. Wetter: Zustand der Atmosphäre an einem Ort und Tag.. Klima: Typische Bedingungen über viele Jahre.. Küste: Im Westen wirkt der Atlantik stärker.. Gebirge: In höheren Lagen ist es meist kälter..",
+      "es": "Tiempo: situación en un lugar y día; clima: condiciones típicas de muchos años. Influencia atlántica y altitud.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-12",
+      "width": 960,
+      "height": 580,
+      "sha256": "1a5e8dc1a566620fa5c5cfdb47f584c4f291f5d05ef8b8a5e3e05aed1df90a90",
+      "nodes": [
+        [
+          "Wetter",
+          "Zustand der Atmosphäre an einem Ort und Tag."
+        ],
+        [
+          "Klima",
+          "Typische Bedingungen über viele Jahre."
+        ],
+        [
+          "Küste",
+          "Im Westen wirkt der Atlantik stärker."
+        ],
+        [
+          "Gebirge",
+          "In höheren Lagen ist es meist kälter."
+        ]
+      ]
+    },
+    "A2-14": {
+      "src": "./media-kultur/kultur-A2-14.webp",
+      "type": "esquema_didactico",
+      "de": "Sprachprüfungen. A1 · A2: Elementare Sprachverwendung. B1 · B2: Selbstständige Sprachverwendung. C1 · C2: Kompetente Sprachverwendung. Vier Fertigkeiten: Hören · Lesen · Schreiben · Sprechen.",
+      "es": "Seis niveles del MCER y cuatro destrezas que pueden evaluarse. Los requisitos dependen de la entidad.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-14",
+      "width": 960,
+      "height": 580,
+      "sha256": "d9de3bd5fa2a4f23112be67d5cbaf71f1ae8cdddfb3f273b703527805963b5ef",
+      "nodes": [
+        [
+          "A1 · A2",
+          "Elementare Sprachverwendung"
+        ],
+        [
+          "B1 · B2",
+          "Selbstständige Sprachverwendung"
+        ],
+        [
+          "C1 · C2",
+          "Kompetente Sprachverwendung"
+        ],
+        [
+          "Vier Fertigkeiten",
+          "Hören · Lesen · Schreiben · Sprechen"
+        ]
+      ]
+    },
+    "A2-16": {
+      "src": "./media-kultur/kultur-A2-16.webp",
+      "type": "esquema_didactico",
+      "de": "Formeller Brief mit Absender, Empfänger, Datum, Betreff, Anrede, konkreter Frage und Grußformel.",
+      "es": "Modelo de carta formal ficticia: remitente, destinatario, fecha, asunto, saludo, pregunta concreta y despedida.",
+      "origin": "Esquema original basado en la nota.",
+      "original": "nota A2-16",
+      "width": 960,
+      "height": 580,
+      "sha256": "c75330240c8734b13e7058bbedf373eaaed76bba485cee1b099e9de40cff993a"
+    },
+    "A2-17": {
+      "src": "./media-kultur/kultur-A2-17.webp",
+      "type": "esquema_didactico",
+      "de": "Naturpark oder Nationalpark?. Naturpark: Naturschutz, Erholung und regionale Entwicklung verbinden.. Nationalpark: Natürliche Prozesse möglichst wenig beeinflussen..",
+      "es": "Un parque natural combina protección, ocio y desarrollo regional; un parque nacional busca procesos naturales con mínima intervención.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-17",
+      "width": 960,
+      "height": 580,
+      "sha256": "2ad9237ddc9ce607587c40a86c0f4a377d33c8c98e55fe35deaa03ec93e7ba1c",
+      "nodes": [
+        [
+          "Naturpark",
+          "Naturschutz, Erholung und regionale Entwicklung verbinden."
+        ],
+        [
+          "Nationalpark",
+          "Natürliche Prozesse möglichst wenig beeinflussen."
+        ]
+      ]
+    },
+    "A2-19": {
+      "src": "./media-kultur/kultur-A2-19.webp",
+      "type": "esquema_didactico",
+      "de": "Fiktive Speisekarte: Buchstaben verweisen auf eine Allergen-Legende. Die Kennzeichnung kann je nach Betrieb anders sein.",
+      "es": "Carta ficticia: las letras remiten a la leyenda de alérgenos; el sistema de códigos puede variar según el establecimiento.",
+      "origin": "Esquema didáctico original con datos ficticios.",
+      "original": "nota A2-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "3f3a76f9f3ae5e16c9c2d4293df8a8a8b1d90d85d02a1dff46b49d18043d13aa"
+    },
+    "A2-21": {
+      "src": "./media-kultur/kultur-A2-21.webp",
+      "type": "esquema_didactico",
+      "de": "Beispiel einer Abfahrtstafel mit Abfahrtszeit, Ziel, Zugnummer und Gleis. Keine tatsächlichen Abfahrten.",
+      "es": "Panel de salidas ficticio con hora, destino, número de tren y vía. No es un horario real.",
+      "origin": "Esquema original de datos ficticios.",
+      "original": "nota A2-21",
+      "width": 960,
+      "height": 580,
+      "sha256": "8ebee0af908004fbbc49c2d008caee7f26160a3920067d58e01c1320e90d9263"
+    },
+    "A2-22": {
+      "src": "./media-kultur/kultur-A2-22.webp",
+      "type": "esquema_didactico",
+      "de": "Gesundheitskarte und Medikamente. Praxis: Elektronische Gesundheitskarte vorzeigen.. Behandlung: Ärztliches Gespräch und Untersuchung.. Rezept: Wenn nötig, Verordnung erhalten.. Apotheke: Verordnetes Arzneimittel abholen..",
+      "es": "Consulta: mostrar tarjeta sanitaria, atención, receta si procede y retirada del medicamento.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-22",
+      "width": 960,
+      "height": 580,
+      "sha256": "aa2ae934591a19f65a88cc3cfc95d97f3879792c10e6dec7e09763e9458c82c5",
+      "nodes": [
+        [
+          "Praxis",
+          "Elektronische Gesundheitskarte vorzeigen."
+        ],
+        [
+          "Behandlung",
+          "Ärztliches Gespräch und Untersuchung."
+        ],
+        [
+          "Rezept",
+          "Wenn nötig, Verordnung erhalten."
+        ],
+        [
+          "Apotheke",
+          "Verordnetes Arzneimittel abholen."
+        ]
+      ]
+    },
+    "A2-25": {
+      "src": "./media-kultur/kultur-A2-25.webp",
+      "type": "esquema_didactico",
+      "de": "Kaltmiete und Nebenkosten. Kaltmiete: 600 € Grundmiete. Nebenkosten: 150 € vereinbarte Vorauszahlung. Warmmiete: 750 € in diesem Beispiel. Wichtig: Welche Kosten enthalten sind, steht im Vertrag..",
+      "es": "Ejemplo ficticio: alquiler base de 600 €, gastos de 150 €, total de 750 € en este caso; comprobar el contrato.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-25",
+      "width": 960,
+      "height": 580,
+      "sha256": "57383efacff730631ea499495f898be1b1b1a9e17bd7b11dcab36fac946bd356",
+      "nodes": [
+        [
+          "Kaltmiete",
+          "600 € Grundmiete"
+        ],
+        [
+          "Nebenkosten",
+          "150 € vereinbarte Vorauszahlung"
+        ],
+        [
+          "Warmmiete",
+          "750 € in diesem Beispiel"
+        ],
+        [
+          "Wichtig",
+          "Welche Kosten enthalten sind, steht im Vertrag."
+        ]
+      ]
+    },
+    "A2-26": {
+      "src": "./media-kultur/kultur-A2-26.webp",
+      "type": "esquema_didactico",
+      "de": "Bahn oder Flugzeug?. Bahn: Bahnhof → Zug → Bahnhof; oft von Zentrum zu Zentrum.. Flug: Anreise zum Flughafen → Flug → Weiterfahrt zum Ziel..",
+      "es": "Comparar todo el trayecto, incluidos acceso a estación/aeropuerto y desplazamiento hasta el destino.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-26",
+      "width": 960,
+      "height": 580,
+      "sha256": "26a75fbe1f4dfa5416f1fba534d46868c7aca5268fe65fd841b2175a1f63a68e",
+      "nodes": [
+        [
+          "Bahn",
+          "Bahnhof → Zug → Bahnhof; oft von Zentrum zu Zentrum."
+        ],
+        [
+          "Flug",
+          "Anreise zum Flughafen → Flug → Weiterfahrt zum Ziel."
+        ]
+      ]
+    },
+    "A2-28": {
+      "src": "./media-kultur/kultur-A2-28.webp",
+      "type": "esquema_didactico",
+      "de": "Bürgeramt und Standesamt. Bürgeramt: Anmeldung und Ausweisdokumente, je nach Gemeinde.. Standesamt: Personenstand: Geburt und Eheschließung.. Termin: Vorher erforderliche Unterlagen prüfen..",
+      "es": "Ejemplos de competencias: oficina ciudadana y registro civil; verificar trámite y documentos.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-28",
+      "width": 960,
+      "height": 580,
+      "sha256": "693b533c8c0af05fd8daa72349fd2112aaf5b9811cc8b7b3d8384975579ad079",
+      "nodes": [
+        [
+          "Bürgeramt",
+          "Anmeldung und Ausweisdokumente, je nach Gemeinde."
+        ],
+        [
+          "Standesamt",
+          "Personenstand: Geburt und Eheschließung."
+        ],
+        [
+          "Termin",
+          "Vorher erforderliche Unterlagen prüfen."
+        ]
+      ]
+    },
+    "A2-37": {
+      "src": "./media-kultur/kultur-A2-37.webp",
+      "type": "esquema_didactico",
+      "de": "Umtausch oder Mangel?. Gefällt nicht mehr: Umtausch im Laden oft freiwillig; Bedingungen prüfen.. Ware ist mangelhaft: Gesetzliche Mängelrechte können bestehen.. Beleg: Kaufnachweis und Beschreibung helfen..",
+      "es": "Distinguir cambio por preferencia del comprador de reclamación por defecto; conservar justificante.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-37",
+      "width": 960,
+      "height": 580,
+      "sha256": "fc225e65bd3f3c35e1fc41a3d3558d8156c99371bf006ba7e297ca623fe6bf80",
+      "nodes": [
+        [
+          "Gefällt nicht mehr",
+          "Umtausch im Laden oft freiwillig; Bedingungen prüfen."
+        ],
+        [
+          "Ware ist mangelhaft",
+          "Gesetzliche Mängelrechte können bestehen."
+        ],
+        [
+          "Beleg",
+          "Kaufnachweis und Beschreibung helfen."
+        ]
+      ]
+    },
+    "A2-44": {
+      "src": "./media-kultur/kultur-A2-44.webp",
+      "type": "esquema_didactico",
+      "de": "Wohnungsübergabe. Räume: Zustand und vorhandene Schäden. Zähler: Abgelesene Zählerstände. Schlüssel: Anzahl der übergebenen Schlüssel. Protokoll: Datum, Feststellungen und Beteiligte.",
+      "es": "Acta de entrega: estado, daños, lecturas de contadores, llaves y fecha; lista ilustrativa.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-44",
+      "width": 960,
+      "height": 580,
+      "sha256": "4b7f96bb3164736c9211f17b2ead141d6c9f8c3c07fb0bee89fe0274be9055c6",
+      "nodes": [
+        [
+          "Räume",
+          "Zustand und vorhandene Schäden"
+        ],
+        [
+          "Zähler",
+          "Abgelesene Zählerstände"
+        ],
+        [
+          "Schlüssel",
+          "Anzahl der übergebenen Schlüssel"
+        ],
+        [
+          "Protokoll",
+          "Datum, Feststellungen und Beteiligte"
+        ]
+      ]
+    },
+    "A2-45": {
+      "src": "./media-kultur/kultur-A2-45.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Wetterwarnung verstehen. Was?: Gewitter oder starker Regen. Wo?: Betroffenes Gebiet. Wann?: Beginn und Ende der Warnung. Was tun?: Aktualisierungen und lokale Hinweise beachten..",
+      "es": "Cómo leer una alerta: fenómeno, zona, periodo e indicaciones. No es un aviso meteorológico vigente.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural A2-45",
+      "width": 960,
+      "height": 580,
+      "sha256": "f50144709804770eebf1fb6b8f282b6109f5514e1cdd803eba2f326175aed071",
+      "nodes": [
+        [
+          "Was?",
+          "Gewitter oder starker Regen"
+        ],
+        [
+          "Wo?",
+          "Betroffenes Gebiet"
+        ],
+        [
+          "Wann?",
+          "Beginn und Ende der Warnung"
+        ],
+        [
+          "Was tun?",
+          "Aktualisierungen und lokale Hinweise beachten."
+        ]
+      ]
+    },
+    "B1-01": {
+      "src": "./media-kultur/kultur-B1-01.webp",
+      "type": "esquema_didactico",
+      "de": "Die duale Ausbildung. Betrieb: Praktische Ausbildung im Unternehmen.. Berufsschule: Unterricht und fachtheoretisches Wissen.. Ausbildungsvertrag: Regelt das Ausbildungsverhältnis..",
+      "es": "Formación dual: aprendizaje práctico en empresa, enseñanza en escuela profesional y contrato formativo.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-01",
+      "width": 960,
+      "height": 580,
+      "sha256": "32f6b1eba67c9cfc503a2d81c9bef79517cf916d9d03cc1bf0c525c4ba62df58",
+      "nodes": [
+        [
+          "Betrieb",
+          "Praktische Ausbildung im Unternehmen."
+        ],
+        [
+          "Berufsschule",
+          "Unterricht und fachtheoretisches Wissen."
+        ],
+        [
+          "Ausbildungsvertrag",
+          "Regelt das Ausbildungsverhältnis."
+        ]
+      ]
+    },
+    "B1-02": {
+      "src": "./media-kultur/kultur-B1-02.webp",
+      "type": "esquema_didactico",
+      "de": "Öffentlich-rechtlicher Rundfunk. WDR: Westdeutscher Rundfunk. NDR: Norddeutscher Rundfunk. BR: Bayerischer Rundfunk. Gemeinsam: Regionale Angebote und gemeinsame Programme..",
+      "es": "Ejemplos de organismos regionales de la ARD: WDR, NDR y BR, con producción regional y programas comunes.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-02",
+      "width": 960,
+      "height": 580,
+      "sha256": "f0e30b26c7dda79ad5f9824d6a856cceb3d5a0f4ae39dfaa627b04ca7b72303c",
+      "nodes": [
+        [
+          "WDR",
+          "Westdeutscher Rundfunk"
+        ],
+        [
+          "NDR",
+          "Norddeutscher Rundfunk"
+        ],
+        [
+          "BR",
+          "Bayerischer Rundfunk"
+        ],
+        [
+          "Gemeinsam",
+          "Regionale Angebote und gemeinsame Programme."
+        ]
+      ]
+    },
+    "B1-05": {
+      "src": "./media-kultur/kultur-B1-05.webp",
+      "type": "esquema_didactico",
+      "de": "Besprechung und Protokoll. Tagesordnung: Themen vor der Sitzung festlegen.. Besprechung: Themen beraten und Entscheidungen treffen.. Protokoll: Beschlüsse, Zuständigkeiten und Fristen festhalten..",
+      "es": "Orden del día, reunión y acta: documentar decisiones, responsables y plazos.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-05",
+      "width": 960,
+      "height": 580,
+      "sha256": "f0aba38f9896fff6fdb5c3f07bca4f99984b5d134ca0c053d38c08189aaeb79d",
+      "nodes": [
+        [
+          "Tagesordnung",
+          "Themen vor der Sitzung festlegen."
+        ],
+        [
+          "Besprechung",
+          "Themen beraten und Entscheidungen treffen."
+        ],
+        [
+          "Protokoll",
+          "Beschlüsse, Zuständigkeiten und Fristen festhalten."
+        ]
+      ]
+    },
+    "B1-12": {
+      "src": "./media-kultur/kultur-B1-12.webp",
+      "type": "esquema_didactico",
+      "de": "Mitglied in einem Verein. Satzung: Regelt Zweck und Organisation des Vereins.. Mitgliedschaft: Beitritt und Rechte nach den Vereinsregeln.. Mitgliederversammlung: Mitglieder beraten und entscheiden nach der Satzung..",
+      "es": "Asociación: estatutos, adhesión y asamblea de socios; comprobar sus reglas concretas.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-12",
+      "width": 960,
+      "height": 580,
+      "sha256": "7a2f6e0e2f9032976267142d7f90fa696d9b897d0e0cb6235bbb2a4128c538da",
+      "nodes": [
+        [
+          "Satzung",
+          "Regelt Zweck und Organisation des Vereins."
+        ],
+        [
+          "Mitgliedschaft",
+          "Beitritt und Rechte nach den Vereinsregeln."
+        ],
+        [
+          "Mitgliederversammlung",
+          "Mitglieder beraten und entscheiden nach der Satzung."
+        ]
+      ]
+    },
+    "B1-15": {
+      "src": "./media-kultur/kultur-B1-15.webp",
+      "type": "esquema_didactico",
+      "de": "Bewerbungsunterlagen. Lebenslauf: Stationen, Ausbildung und Erfahrung.. Zeugnisse: Nachweise über Qualifikation und Tätigkeit.. Anschreiben: Motivation und Bezug zur Stelle, wenn verlangt.. Gespräch: Konkrete Beispiele aus der Praxis erläutern..",
+      "es": "Candidatura: currículo, certificados, carta si se pide y ejemplos de experiencia en la entrevista.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-15",
+      "width": 960,
+      "height": 580,
+      "sha256": "21d1d7a333b872cf6a353332320bd36882f6d5402ea1d885cb35c00d7e4fd084",
+      "nodes": [
+        [
+          "Lebenslauf",
+          "Stationen, Ausbildung und Erfahrung."
+        ],
+        [
+          "Zeugnisse",
+          "Nachweise über Qualifikation und Tätigkeit."
+        ],
+        [
+          "Anschreiben",
+          "Motivation und Bezug zur Stelle, wenn verlangt."
+        ],
+        [
+          "Gespräch",
+          "Konkrete Beispiele aus der Praxis erläutern."
+        ]
+      ]
+    },
+    "B1-19": {
+      "src": "./media-kultur/kultur-B1-19.webp",
+      "type": "esquema_didactico",
+      "de": "Mietvertrag lesen. Miete: Grundmiete und vereinbarte Nebenkosten.. Kaution: Vereinbarte Sicherheit für das Mietverhältnis.. Nutzung: Wohnung, Rechte und Pflichten.. Änderungen: Staffel- oder Indexmiete nur nach konkreter Vereinbarung..",
+      "es": "Lectura de contrato de alquiler: renta, fianza, uso y posibles cambios pactados.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "da1c7f54a762a9bf47d3a55817be06623a9afc72ed02bd1b9a3571731ff3c080",
+      "nodes": [
+        [
+          "Miete",
+          "Grundmiete und vereinbarte Nebenkosten."
+        ],
+        [
+          "Kaution",
+          "Vereinbarte Sicherheit für das Mietverhältnis."
+        ],
+        [
+          "Nutzung",
+          "Wohnung, Rechte und Pflichten."
+        ],
+        [
+          "Änderungen",
+          "Staffel- oder Indexmiete nur nach konkreter Vereinbarung."
+        ]
+      ]
+    },
+    "B1-21": {
+      "src": "./media-kultur/kultur-B1-21.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Nachricht überprüfen. Quelle: Originalbericht und Urheber suchen.. Datum: Zeitpunkt und Zusammenhang prüfen.. Vergleich: Unabhängige Berichte heranziehen.. Bewertung: Nachricht und Kommentar unterscheiden..",
+      "es": "Verificación de noticias: fuente, fecha, contexto, otras publicaciones independientes y género.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-21",
+      "width": 960,
+      "height": 580,
+      "sha256": "7a96eace469a4d806bcf5acf70abef93c88a26978d6ca57018cf73b640c23db3",
+      "nodes": [
+        [
+          "Quelle",
+          "Originalbericht und Urheber suchen."
+        ],
+        [
+          "Datum",
+          "Zeitpunkt und Zusammenhang prüfen."
+        ],
+        [
+          "Vergleich",
+          "Unabhängige Berichte heranziehen."
+        ],
+        [
+          "Bewertung",
+          "Nachricht und Kommentar unterscheiden."
+        ]
+      ]
+    },
+    "B1-24": {
+      "src": "./media-kultur/kultur-B1-24.webp",
+      "type": "esquema_didactico",
+      "de": "Eine Reklamation vorbereiten. Kauf: Datum und Kaufbeleg sammeln.. Problem: Mangel objektiv beschreiben.. Lösung: Gewünschte Abhilfe benennen.. Beratung: Bei Bedarf Verbraucherzentrale fragen..",
+      "es": "Reclamación: fecha y justificante, problema objetivo, solución solicitada y asesoramiento si hace falta.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-24",
+      "width": 960,
+      "height": 580,
+      "sha256": "e678ef13c18dd00b91cf62cbadcd85e36431f0ea05f5d23492dfe508b890c0e6",
+      "nodes": [
+        [
+          "Kauf",
+          "Datum und Kaufbeleg sammeln."
+        ],
+        [
+          "Problem",
+          "Mangel objektiv beschreiben."
+        ],
+        [
+          "Lösung",
+          "Gewünschte Abhilfe benennen."
+        ],
+        [
+          "Beratung",
+          "Bei Bedarf Verbraucherzentrale fragen."
+        ]
+      ]
+    },
+    "B1-37": {
+      "src": "./media-kultur/kultur-B1-37.webp",
+      "type": "esquema_didactico",
+      "de": "Welche Stelle ist zuständig?. Bürgeramt: Meldung und Ausweisdokumente.. Standesamt: Geburten und Eheschließungen.. Ausländerbehörde: Aufenthaltsrechtliche Fragen.. Bescheid: Enthält eine Entscheidung, nicht nur den Eingang..",
+      "es": "Competencias orientativas: oficina ciudadana, registro civil y extranjería. Una resolución no es solo el acuse de recibo.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural B1-37",
+      "width": 960,
+      "height": 580,
+      "sha256": "446efd94033eb6c210f1cbf3868b4942041696b1c5dcb7cffc49c9dce813de82",
+      "nodes": [
+        [
+          "Bürgeramt",
+          "Meldung und Ausweisdokumente."
+        ],
+        [
+          "Standesamt",
+          "Geburten und Eheschließungen."
+        ],
+        [
+          "Ausländerbehörde",
+          "Aufenthaltsrechtliche Fragen."
+        ],
+        [
+          "Bescheid",
+          "Enthält eine Entscheidung, nicht nur den Eingang."
+        ]
+      ]
+    },
+    "B2-24": {
+      "src": "./media-kultur/kultur-B2-24.webp",
+      "type": "esquema_didactico",
+      "de": "Fiktive Nährwerttabellen für zwei Produkte je 100 g. Gleiche Bezugsmenge erleichtert den Vergleich.",
+      "es": "Tablas nutricionales ficticias de dos productos por 100 g: una misma cantidad de referencia permite comparar.",
+      "origin": "Esquema original con cifras ficticias coherentes.",
+      "original": "nota B2-24",
+      "width": 960,
+      "height": 580,
+      "sha256": "9d906f60c9d38dd7e91130007e79dc39b4104ed63d95f88d30df3e0c6d982923"
+    },
+    "C1-19": {
+      "src": "./media-kultur/kultur-C1-19.webp",
+      "type": "esquema_didactico",
+      "de": "Rückverfolgbarkeit von Lebensmitteln. Herstellung: Charge eindeutig dokumentieren.. Lieferung: Lieferdokumente zuordnen.. Handel: Betroffene Charge identifizieren.. Bewertung: Vorsorgemaßnahme und bestätigten Befund unterscheiden..",
+      "es": "Trazabilidad alimentaria: lote, documentos de entrega, identificación de partida y distinción entre medidas preventivas y hallazgos confirmados.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural C1-19",
+      "width": 960,
+      "height": 580,
+      "sha256": "b9a101c33454d9b5babf88bf6766cfb17faa90fdd4278c6826bbaf434ef63de8",
+      "nodes": [
+        [
+          "Herstellung",
+          "Charge eindeutig dokumentieren."
+        ],
+        [
+          "Lieferung",
+          "Lieferdokumente zuordnen."
+        ],
+        [
+          "Handel",
+          "Betroffene Charge identifizieren."
+        ],
+        [
+          "Bewertung",
+          "Vorsorgemaßnahme und bestätigten Befund unterscheiden."
+        ]
+      ]
+    },
+    "C1-45": {
+      "src": "./media-kultur/kultur-C1-45.webp",
+      "type": "esquema_didactico",
+      "de": "Eine wissenschaftliche Korrektur. Originalartikel: Welche Aussage stand ursprünglich im Text?. Korrekturhinweis: Welche Tabelle, Zahl oder Aussage wird geändert?. Auswirkung: Was ändert sich tatsächlich an der Schlussfolgerung?.",
+      "es": "Corrección científica: distinguir afirmación original, aviso de corrección y efectos en conclusiones.",
+      "origin": "Esquema didáctico original, elaborado a partir del contenido de la nota cultural 119.",
+      "original": "nota cultural C1-45",
+      "width": 960,
+      "height": 580,
+      "sha256": "3b26a8c09137f97cdb1ee664eff4c1d69183966bd0d7b818a8d676e72bc9ccf3",
+      "nodes": [
+        [
+          "Originalartikel",
+          "Welche Aussage stand ursprünglich im Text?"
+        ],
+        [
+          "Korrekturhinweis",
+          "Welche Tabelle, Zahl oder Aussage wird geändert?"
+        ],
+        [
+          "Auswirkung",
+          "Was ändert sich tatsächlich an der Schlussfolgerung?"
+        ]
+      ]
+    },
+    "A2-04": {
+      "src": "./media-kultur/kultur-A2-04.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Mitarbeiterin betrachtet historische Stadtfotos im Archiv.",
+      "es": "Una trabajadora examina fotografías antiguas de una ciudad en un archivo.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "34d0233d0eabaf61db8eb5a664e16a315fa04f16740157383da3d40c1e1916e0"
+    },
+    "A2-07": {
+      "src": "./media-kultur/kultur-A2-07.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Beratungsgespräch im Büro; an der Wand hängt eine Uhr.",
+      "es": "Una cita de asesoramiento en una oficina, con un reloj en la pared.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "fb80a5a9df3f391760e70ceca71e1bc6e7f4ff1d82eb62d63e152f3375f476e4"
+    },
+    "A2-09": {
+      "src": "./media-kultur/kultur-A2-09.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Orchester spielt auf einem belebten Marktplatz.",
+      "es": "Una orquesta toca ante el público en una plaza.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "0679779f9c7c29aadca1e59d00aef09ba1304a26ac39e4346113c1cb141659d4"
+    },
+    "A2-11": {
+      "src": "./media-kultur/kultur-A2-11.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Varianten von Kartoffelsalat, mit Essig und Öl sowie mit einer cremigen Soße.",
+      "es": "Dos variantes de ensalada de patata: con vinagre y aceite, y con salsa cremosa.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "26d88ebba791ee0a97699e021d72259400c60c4a68109060f78d62562bae8195"
+    },
+    "A2-15": {
+      "src": "./media-kultur/kultur-A2-15.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person trägt Mütze, Schal, Handschuhe und Winterjacke.",
+      "es": "Una persona lleva gorro, bufanda, guantes y chaqueta de invierno.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 324,
+      "sha256": "eb424cd18a80afdf58e1df7ea13e037ef68d73eb85cd84bb6b4b1ae51b3547a6"
+    },
+    "A2-20": {
+      "src": "./media-kultur/kultur-A2-20.webp",
+      "type": "recreacion_generada",
+      "de": "Eine kleine Pension mit Blumenschmuck am Eingang.",
+      "es": "Una pequeña pensión con flores en la entrada.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 324,
+      "sha256": "b9a9a63cb1937c8b90ac8a8f6888508a6354b0eadb976922a9bdb2571bec1064"
+    },
+    "A2-23": {
+      "src": "./media-kultur/kultur-A2-23.webp",
+      "type": "recreacion_generada",
+      "de": "Ein altes Familienalbum mit Fotos und Briefen.",
+      "es": "Un álbum familiar antiguo con fotos y cartas.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 324,
+      "sha256": "65fbac7d25a06fe37a6b1381e8709f358126cb6079f676a938c0a79ce219b3b0"
+    },
+    "A2-24": {
+      "src": "./media-kultur/kultur-A2-24.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Gast bringt seiner Gastgeberin einen Blumenstrauß mit.",
+      "es": "Un invitado entrega un ramo de flores a su anfitriona.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 324,
+      "sha256": "b2238107d9f82ba0bb6819309f995d63e96dee9c0f577a648e44ac00ba553f16"
+    },
+    "A2-29": {
+      "src": "./media-kultur/kultur-A2-29.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Hallenbad mit Schwimmbahnen.",
+      "es": "Una piscina cubierta con calles de natación.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "8df783486c577a54dcac4d6bc4e2ec803204c11ed8010f50fd4c177ed337d2cd"
+    },
+    "A2-31": {
+      "src": "./media-kultur/kultur-A2-31.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Mannschaften spielen Handball in einer Sporthalle.",
+      "es": "Dos equipos juegan al balonmano en un pabellón.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "e481be5e6f8dc4de9cffe0595750e3581e903ea94bf3dbf66f382a3343e02dab"
+    },
+    "A2-32": {
+      "src": "./media-kultur/kultur-A2-32.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Auszubildender lernt unter Anleitung an einer Werkzeugmaschine.",
+      "es": "Un aprendiz recibe instrucciones en una máquina herramienta.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "38b03478bb35713bbf8afe4d932f715cbee9cee8c6aab064d0f5e27e0176af62"
+    },
+    "A2-34": {
+      "src": "./media-kultur/kultur-A2-34.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Reh steht in einem lichten Wald.",
+      "es": "Un corzo en un bosque luminoso.",
+      "origin": "Recreación fotorrealista generada para la v121; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_clean_high_resolution_4_3_photo_collage_tw.png",
+      "width": 366,
+      "height": 323,
+      "sha256": "8a834ccdcc7ba892fccd2d5dac9540c78e1445a8234515bea00712150f73e3d0"
+    },
+    "A2-36": {
+      "src": "./media-kultur/kultur-A2-36.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Frau telefoniert und hält ein Smartphone in der Hand.",
+      "es": "Una mujer habla por teléfono y sostiene un móvil.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 375,
+      "height": 120,
+      "sha256": "df0eb3ba5738faaf427a11de99d28ae35b8ab313e0dfb5b344b5475686e17807"
+    },
+    "A2-38": {
+      "src": "./media-kultur/kultur-A2-38.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Fußballmannschaften spielen vor Zuschauern auf einem Sportplatz.",
+      "es": "Dos equipos de fútbol juegan ante espectadores en un campo deportivo.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 372,
+      "height": 120,
+      "sha256": "d944f653ad5b1ed776e4873a685accf791392a2efbde06da6228648ab9c62978"
+    },
+    "A2-39": {
+      "src": "./media-kultur/kultur-A2-39.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Patient reicht einer Mitarbeiterin am Empfang eine Gesundheitskarte.",
+      "es": "Un paciente entrega una tarjeta sanitaria en recepción.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 373,
+      "height": 120,
+      "sha256": "2967062ae1a91edca12c9f5bcdd23020e4e691e78a973d4ca30a7ef912f41579"
+    },
+    "A2-42": {
+      "src": "./media-kultur/kultur-A2-42.webp",
+      "type": "recreacion_generada",
+      "de": "Ein begrünter Friedhof mit Bäumen, Wegen und Grabsteinen.",
+      "es": "Un cementerio verde con árboles, caminos y lápidas.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 374,
+      "height": 120,
+      "sha256": "6997771defe69c35bbad18b7c024aeada9757cb0864e3ea6698faf6b84816b3e"
+    },
+    "B1-06": {
+      "src": "./media-kultur/kultur-B1-06.webp",
+      "type": "recreacion_generada",
+      "de": "Wandernde stehen neben rautenförmigen Wegmarkierungen.",
+      "es": "Dos senderistas junto a señales de ruta en forma de rombo.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 375,
+      "height": 120,
+      "sha256": "59442098c5dee1e919595743f47d66244e72feee53404d1cb96a1e2ccb28d27f"
+    },
+    "B1-07": {
+      "src": "./media-kultur/kultur-B1-07.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Hausbewohner reinigen gemeinsam das Treppenhaus.",
+      "es": "Dos vecinos limpian juntos la escalera del edificio.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 372,
+      "height": 120,
+      "sha256": "63e2a080a7b779cca932b11702bc18a0cd558f3f52882c0ea192f52a551bfa41"
+    },
+    "B1-08": {
+      "src": "./media-kultur/kultur-B1-08.webp",
+      "type": "recreacion_generada",
+      "de": "Besucher betrachten Gemälde in einer historischen Galerie; symbolische Szene, kein dokumentarisches Bild aus Dresden.",
+      "es": "Visitantes contemplan pinturas en una galería histórica; escena ilustrativa, no fotografía documental de Dresde.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 373,
+      "height": 120,
+      "sha256": "991073976382bd77a09e64fa4de65d58dea3c25b80d4405b0605fc475f37c9f6"
+    },
+    "B1-11": {
+      "src": "./media-kultur/kultur-B1-11.webp",
+      "type": "recreacion_generada",
+      "de": "Ein erfahrener Handwerker erklärt einem jüngeren Kollegen die Arbeit mit Holz.",
+      "es": "Un artesano experimentado enseña a un compañero joven a trabajar la madera.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 374,
+      "height": 120,
+      "sha256": "77976c9f4353ee204f6eb793f27eeec196f58f43e4fb98ff2ae32aebb5372983"
+    },
+    "B1-13": {
+      "src": "./media-kultur/kultur-B1-13.webp",
+      "type": "recreacion_generada",
+      "de": "Erwachsene unterschiedlicher Herkunft lernen gemeinsam in einem Sprachkurs.",
+      "es": "Adultos de distintas procedencias aprenden juntos en un curso de idiomas.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 375,
+      "height": 120,
+      "sha256": "fa53bae0f71166dfc8f6a4cc287bde6bb24692c208e83ef14c3c62f76ac8c144"
+    },
+    "B1-14": {
+      "src": "./media-kultur/kultur-B1-14.webp",
+      "type": "recreacion_generada",
+      "de": "Freiwillige arbeiten gemeinsam in einem Gartenprojekt.",
+      "es": "Voluntarios colaboran en un proyecto de jardinería.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 372,
+      "height": 120,
+      "sha256": "878f6c8175bc5f4ed7389a79b19c4b2cb09f16afec81248b4db9141c108632d9"
+    },
+    "B1-16": {
+      "src": "./media-kultur/kultur-B1-16.webp",
+      "type": "recreacion_generada",
+      "de": "Eine ruhige Wohnstraße bei Nacht.",
+      "es": "Una calle residencial tranquila de noche.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 373,
+      "height": 120,
+      "sha256": "81a5ca997d5a4d50e2f3ff1d077b75391000f4a93b4d8403885d44de8eaed5a3"
+    },
+    "B1-17": {
+      "src": "./media-kultur/kultur-B1-17.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Beratungsgespräch mit Formularen in einem Büro.",
+      "es": "Una consulta con formularios en una oficina, como ejemplo de atención administrativa.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_large_composite_image_made_of_three_separate_con.png",
+      "width": 374,
+      "height": 120,
+      "sha256": "6440d3e351439256af64c6dffa6001a0b3881c3578d2e4a7c83bb94003152985"
+    },
+    "B1-20": {
+      "src": "./media-kultur/kultur-B1-20.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Studentin arbeitet mit Laptop und Kopfhörern am Schreibtisch.",
+      "es": "Una estudiante trabaja con portátil y auriculares en su escritorio.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 373,
+      "height": 325,
+      "sha256": "ffafe0737cb449e6e4e0dd7c79b6663fd31ceb0928f25cb23bc0f912a4269de0"
+    },
+    "B1-22": {
+      "src": "./media-kultur/kultur-B1-22.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Carsharing-Fahrzeug steht an einem gekennzeichneten Stellplatz.",
+      "es": "Un vehículo de uso compartido ocupa una plaza señalizada.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 370,
+      "height": 325,
+      "sha256": "9c965be6ed3bf17367941791e422238bfef0c46c9ccc9f3e62b210fd0a9f2c77"
+    },
+    "B1-23": {
+      "src": "./media-kultur/kultur-B1-23.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Beraterin bespricht berufliche Möglichkeiten mit einem jungen Erwachsenen.",
+      "es": "Una orientadora conversa con un joven sobre posibilidades profesionales.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 374,
+      "height": 325,
+      "sha256": "34566cb7f66cdb3ec0dc22449f7b161bb7fc0248049898f8a7cb4886f70fb6b4"
+    },
+    "B1-25": {
+      "src": "./media-kultur/kultur-B1-25.webp",
+      "type": "recreacion_generada",
+      "de": "Ein gemeinschaftlicher Waschraum mit Waschmaschinen und einem Aushang.",
+      "es": "Una lavandería comunitaria con lavadoras y un tablón de avisos.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 369,
+      "height": 325,
+      "sha256": "0b86950e0c0e4be1f0c938dc8a386122e2c4b28bf72b286e980247edcde65ea8"
+    },
+    "B1-26": {
+      "src": "./media-kultur/kultur-B1-26.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei gedruckte Publikationen mit lokalen Nachrichten auf einem Tisch.",
+      "es": "Dos publicaciones impresas con noticias locales sobre una mesa.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 373,
+      "height": 326,
+      "sha256": "e65cce41ff468ad711075bc5a4aceba682deffb264d37e3373097bb2339e7213"
+    },
+    "B1-27": {
+      "src": "./media-kultur/kultur-B1-27.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Fachkräfte arbeiten in einer kleinen industriellen Werkstatt.",
+      "es": "Dos profesionales trabajan en un pequeño taller industrial.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 370,
+      "height": 326,
+      "sha256": "852784fc2c45a1f6dbfa8046d7bce048a7612a350dcafc99d1b073d9e7970e12"
+    },
+    "B1-28": {
+      "src": "./media-kultur/kultur-B1-28.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Wissenschaftlerin zeigt Besuchern ein Experiment im Labor.",
+      "es": "Una científica muestra un experimento a visitantes en un laboratorio.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 374,
+      "height": 326,
+      "sha256": "3ebd989e9182c3cdb0f8fd05eda0dd37a8f5f455f365a1d8cf0a6e1ea705f17e"
+    },
+    "B1-30": {
+      "src": "./media-kultur/kultur-B1-30.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Mann arbeitet am Laptop in einem häuslichen Arbeitszimmer.",
+      "es": "Un hombre teletrabaja con un portátil en casa.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 369,
+      "height": 326,
+      "sha256": "86b398ef756b1853721c73bd2c84713329e36f3bd302539ae5a02279bca90646"
+    },
+    "B1-31": {
+      "src": "./media-kultur/kultur-B1-31.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Sprecher lesen ein Manuskript an Studiomikrofonen.",
+      "es": "Dos locutores leen un guion ante micrófonos de estudio.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 373,
+      "height": 333,
+      "sha256": "83c741ff7c9dfc63bddddea77e11a0d783691f81633469867600e42b46701927"
+    },
+    "B1-32": {
+      "src": "./media-kultur/kultur-B1-32.webp",
+      "type": "recreacion_generada",
+      "de": "Photovoltaikmodule und Windkraftanlagen in einer Landschaft.",
+      "es": "Paneles fotovoltaicos y aerogeneradores en un paisaje.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 370,
+      "height": 333,
+      "sha256": "99f5cb703c1cf418094c9dfb34aaeff8ed5b18a55c1c14d63a3958cfc12df7f7"
+    },
+    "B1-33": {
+      "src": "./media-kultur/kultur-B1-33.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Reisende bedient einen digitalen Fahrkartenautomaten.",
+      "es": "Una viajera utiliza una máquina digital de billetes.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 374,
+      "height": 333,
+      "sha256": "bdf4e12cdc44d526133a1b8f3514046ea8ed480e58d8926fbb7200f2e1b1fb5d"
+    },
+    "B1-34": {
+      "src": "./media-kultur/kultur-B1-34.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Frau spricht in einem ruhigen Raum mit einer Beraterin.",
+      "es": "Una mujer conversa con una orientadora en una sala tranquila.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_photographic_collage_a_wide_composite_of_12_sce.png",
+      "width": 369,
+      "height": 333,
+      "sha256": "30849e1c731af48dfe24a15a8975a54b03b2c54073874b516f8ca1c6a94d59e2"
+    },
+    "B1-35": {
+      "src": "./media-kultur/kultur-B1-35.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Mehrbettzimmer mit Etagenbetten in einer Jugendherberge.",
+      "es": "Una habitación de albergue juvenil con literas.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 353,
+      "height": 350,
+      "sha256": "4349c9e80760c799b923bfe35e4cbf873b8c65b5100c006299f984beea669588"
+    },
+    "B1-38": {
+      "src": "./media-kultur/kultur-B1-38.webp",
+      "type": "recreacion_generada",
+      "de": "Ehrenamtliche organisieren einen Sportbetrieb am Spielfeldrand.",
+      "es": "Voluntarios organizan actividades deportivas junto al campo.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 352,
+      "height": 350,
+      "sha256": "32473cf3ecacfbc08f841dac44efe7bf1d823d0cd9641833a91721f957850c03"
+    },
+    "B1-39": {
+      "src": "./media-kultur/kultur-B1-39.webp",
+      "type": "recreacion_generada",
+      "de": "Teilnehmende üben Wiederbelebung an einer Trainingspuppe.",
+      "es": "Participantes practican reanimación en un maniquí de formación.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 355,
+      "height": 350,
+      "sha256": "8b7a2f313ed5e47ba13c75d122d0b3327cf3da24a906933fdadbdc32d7ba359e"
+    },
+    "B1-41": {
+      "src": "./media-kultur/kultur-B1-41.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Reisender spricht mit einer Mitarbeiterin an einem Flughafenschalter.",
+      "es": "Un viajero habla con una empleada en un mostrador de aeropuerto.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 353,
+      "height": 352,
+      "sha256": "84e4898717b0ec091290af3ccb9866f4a3e2428b7220fa5f8002301cdb54eb09"
+    },
+    "B1-42": {
+      "src": "./media-kultur/kultur-B1-42.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Fußballspieler hilft einem Gegenspieler beim Aufstehen.",
+      "es": "Un futbolista ayuda a levantarse a un rival.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 352,
+      "height": 352,
+      "sha256": "55875e9df2132c14e4ff97bd59a808d10c9f3af07c38f11c0928032ce57f09c4"
+    },
+    "B1-43": {
+      "src": "./media-kultur/kultur-B1-43.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Sozialberaterin spricht mit einer Ratsuchenden am Schreibtisch.",
+      "es": "Una asesora social conversa con una persona en su despacho.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 352,
+      "height": 352,
+      "sha256": "0ccab2c3837dccb052ac7de1e6cd5aea95da8df8bb634c248bf19169198a4c9f"
+    },
+    "B2-08": {
+      "src": "./media-kultur/kultur-B2-08.webp",
+      "type": "recreacion_generada",
+      "de": "Drei Mitbewohner unterhalten sich an einem gemeinsamen Küchentisch.",
+      "es": "Tres compañeros de piso conversan en la cocina compartida.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 355,
+      "height": 352,
+      "sha256": "0a8fd3e82edc90f291bee74c62b457ff4e6bf7cc83dee758fe6dea3497605400"
+    },
+    "B2-32": {
+      "src": "./media-kultur/kultur-B2-32.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Redner diskutiert mit Bürgern in einer öffentlichen Versammlung.",
+      "es": "Un ponente dialoga con ciudadanos en una reunión pública.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 353,
+      "height": 353,
+      "sha256": "4f4bab74baab69a10381e9167eeb64ce89f1dc17925ca809c44b13aec3e96459"
+    },
+    "C2-17": {
+      "src": "./media-kultur/kultur-C2-17.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Restauratorin untersucht und bearbeitet ein Gemälde mit Vergrößerungshilfe.",
+      "es": "Una restauradora examina y trabaja sobre una pintura con ayuda de aumento.",
+      "origin": "Recreación fotorrealista generada para la v122; no es una fotografía documental. Recorte de una cuadrícula independiente.",
+      "original": "a_composite_collage_of_twelve_realistic_photos_arr.png",
+      "width": 352,
+      "height": 353,
+      "sha256": "448daf4b6b6f26181f25f32f212f0f306d36e27f35e90ef244ee8aff24aff140"
+    },
+    "B1-36": {
+      "src": "./media-kultur/kultur-B1-36.webp",
+      "type": "recreacion_generada",
+      "de": "Eine lächelnde Frau hält die geschlossene Hand als Zeichen der Ermutigung hoch.",
+      "es": "Una mujer sonriente levanta el puño cerrado como gesto de ánimo.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "ritratto_sorridente_con_pugno_in_primo_piano.png",
+      "width": 1000,
+      "height": 750,
+      "sha256": "c8ecf061bd4d41d586f2dd3b782c8f4a2efadbcec3968d999c66f1d4d037e0b9"
+    },
+    "B2-02": {
+      "src": "./media-kultur/kultur-B2-02.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Glas wird am Wasserhahn gefüllt.",
+      "es": "Un vaso se llena de agua del grifo.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 328,
+      "sha256": "97a1008825ab05f670dfce436991215adfaa84a0054753542d42fe68103b666c"
+    },
+    "B2-04": {
+      "src": "./media-kultur/kultur-B2-04.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Besucher betrachten einen industriellen Prototyp auf einer Messe.",
+      "es": "Dos visitantes observan un prototipo industrial en una feria.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 328,
+      "sha256": "61bc9e0d3f572deb958b0c1e7e9cd162c0d4b5acb7bd656927acb3be7c5e301d"
+    },
+    "B2-05": {
+      "src": "./media-kultur/kultur-B2-05.webp",
+      "type": "recreacion_generada",
+      "de": "Reisende wechseln zwischen Bahn und Bus.",
+      "es": "Viajeros hacen transbordo entre tren y autobús.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 328,
+      "sha256": "d560e0f15c3711794099c6119d88e0c65027d60e9d16467db97e61e29c58ad86"
+    },
+    "B2-06": {
+      "src": "./media-kultur/kultur-B2-06.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person wird auf der Straße befragt.",
+      "es": "Una persona responde a una entrevista en la calle.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 328,
+      "sha256": "c2e6a5921c60d1310f32b9fdf9efc73fcb5141a65f0a5aff64896768096ad694"
+    },
+    "B2-07": {
+      "src": "./media-kultur/kultur-B2-07.webp",
+      "type": "recreacion_generada",
+      "de": "Eine ehemalige Backsteinfabrik wird als öffentlicher Treffpunkt genutzt.",
+      "es": "Una antigua fábrica de ladrillo reutilizada como lugar de encuentro.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 329,
+      "sha256": "adf9276f99574183fa81abce9e10e470943620f2674e45f52c423fd142bdb6a9"
+    },
+    "B2-09": {
+      "src": "./media-kultur/kultur-B2-09.webp",
+      "type": "recreacion_generada",
+      "de": "Freiwillige des Katastrophenschutzes arbeiten mit Sandsäcken.",
+      "es": "Voluntarios de protección civil trabajan con sacos de arena.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 329,
+      "sha256": "e6768d4386ed0c32aae3c6f4b613ec814d3b77f621977e395925bd75a1e26400"
+    },
+    "B2-11": {
+      "src": "./media-kultur/kultur-B2-11.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Beraterin prüft Unterlagen zu einer beruflichen Qualifikation.",
+      "es": "Una asesora revisa documentación de una cualificación profesional.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 329,
+      "sha256": "1adb3db6a4f792aef470fb01547677b916911b72c300e24136c41d3a9a97d344"
+    },
+    "B2-12": {
+      "src": "./media-kultur/kultur-B2-12.webp",
+      "type": "recreacion_generada",
+      "de": "Jugendliche unterhalten sich bei einem Schüleraustausch.",
+      "es": "Jóvenes conversan durante un intercambio escolar.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 329,
+      "sha256": "49f0f686b8ce5f96a9db445e08304210fa76b87f161ef2eadb75a2d8d2d3822f"
+    },
+    "B2-13": {
+      "src": "./media-kultur/kultur-B2-13.webp",
+      "type": "recreacion_generada",
+      "de": "Wohnungsunterlagen, Schlüssel und ein Stift liegen auf einem Tisch.",
+      "es": "Documentación de vivienda, llaves y bolígrafo sobre una mesa.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 329,
+      "sha256": "9cd403e54d8648df9708e4f7ea8941bd55ba32a9817a4a0e934e09b82b12fa75"
+    },
+    "B2-14": {
+      "src": "./media-kultur/kultur-B2-14.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Lehrkräfte beobachten eine Unterrichtsstunde.",
+      "es": "Dos docentes observan una clase.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 329,
+      "sha256": "18dc117e9f5aaa1389b7e83f00e21aca6e903efb8f2be1e5b85b5af28c48acc3"
+    },
+    "B2-15": {
+      "src": "./media-kultur/kultur-B2-15.webp",
+      "type": "recreacion_generada",
+      "de": "Beschäftigte besprechen betriebliche Angelegenheiten an einem Tisch.",
+      "es": "Trabajadores debaten asuntos de la empresa en una reunión.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 373,
+      "height": 329,
+      "sha256": "bb9118c5a61b72de1cf27320a8a9e45dc728a697041004f2f3c0419b3e3b1152"
+    },
+    "B2-16": {
+      "src": "./media-kultur/kultur-B2-16.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Techniker kontrolliert eine industrielle Anlage.",
+      "es": "Un técnico comprueba una instalación industrial.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_composite_collage_image_a_4x3_grid_of_photograp.png",
+      "width": 371,
+      "height": 329,
+      "sha256": "00d92e34e6022fa4180261d9b94ce4e13d5ee59efb65bd1a8f6a128f3669a761"
+    },
+    "B2-17": {
+      "src": "./media-kultur/kultur-B2-17.webp",
+      "type": "recreacion_generada",
+      "de": "Freiwillige geben Essen bei einem Nachbarschaftsfest aus.",
+      "es": "Voluntarios sirven comida en una fiesta vecinal.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 178,
+      "height": 154,
+      "sha256": "d0bed014aa4cd4d30ddbb924d47480444858b8ed61bc66961e5c42dd47e0795d"
+    },
+    "B2-18": {
+      "src": "./media-kultur/kultur-B2-18.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Journalistin interviewt einen Sportler am Spielfeld.",
+      "es": "Una periodista entrevista a un deportista junto al campo.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 181,
+      "height": 154,
+      "sha256": "e2470d6ffd80efd34b544549dddbdf32c1da0f29f2f3385f397127390022af9b"
+    },
+    "B2-19": {
+      "src": "./media-kultur/kultur-B2-19.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Rollstuhlnutzerin betrachtet Skulpturen in einem Museum.",
+      "es": "Una visitante en silla de ruedas contempla esculturas en un museo.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 154,
+      "sha256": "881448d0a7488f4216aabb360c988b8ef0d8f21e51646aff7dfbe047d4aa1407"
+    },
+    "B2-20": {
+      "src": "./media-kultur/kultur-B2-20.webp",
+      "type": "recreacion_generada",
+      "de": "Mehrere Sportler trainieren in einer Halle.",
+      "es": "Varios deportistas entrenan en un pabellón.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 154,
+      "sha256": "c2c7155fa2441c155c59e43d36168391d20f3c766219bf846e63d2b7d2a38c54"
+    },
+    "B2-21": {
+      "src": "./media-kultur/kultur-B2-21.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Techniker kontrolliert die Heizungsanlage eines Gebäudes.",
+      "es": "Un técnico revisa la calefacción de un edificio.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 178,
+      "height": 150,
+      "sha256": "bfcb02c5592ac3503bd372f77d886b55513dc409565a452f8bf829db0280207f"
+    },
+    "B2-22": {
+      "src": "./media-kultur/kultur-B2-22.webp",
+      "type": "recreacion_generada",
+      "de": "Jugendliche beraten an einem Tisch mit Mikrofonen.",
+      "es": "Jóvenes debaten en una mesa con micrófonos.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 181,
+      "height": 150,
+      "sha256": "99de199334199cf2a0ae1c07c2ec1c59c735b68da0b7bd2cfbdac2c276560f90"
+    },
+    "B2-23": {
+      "src": "./media-kultur/kultur-B2-23.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Geschäftsleute vergleichen schriftliche Angebote.",
+      "es": "Dos profesionales comparan ofertas por escrito.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 150,
+      "sha256": "e9dec868bf3a2292746738ffdd98632af0463e611d17962bc1a4456d47b01796"
+    },
+    "B2-27": {
+      "src": "./media-kultur/kultur-B2-27.webp",
+      "type": "recreacion_generada",
+      "de": "Solarmodule auf einem Wohnhausdach.",
+      "es": "Paneles solares sobre el tejado de una vivienda.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 150,
+      "sha256": "284a6007199d37e968bc56fc90f3b5eaee0817cfa56a45e04eb4677b6f9bb963"
+    },
+    "B2-28": {
+      "src": "./media-kultur/kultur-B2-28.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Mitarbeiter nimmt an einer Videokonferenz teil.",
+      "es": "Un trabajador participa en una videoconferencia.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 178,
+      "height": 170,
+      "sha256": "691889937408d7a9e8cb2957b111bd4ce32c4b700310d1dbdc059d2a5e7b7151"
+    },
+    "B2-29": {
+      "src": "./media-kultur/kultur-B2-29.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Fachmann untersucht die Dämmung einer Wand.",
+      "es": "Un especialista examina el aislamiento de una pared.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 181,
+      "height": 170,
+      "sha256": "070b07b23260a3c9417ca9aec9e56bc998cc70595ffe2830f29e0be7f0397709"
+    },
+    "B2-30": {
+      "src": "./media-kultur/kultur-B2-30.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person prüft ein Foto auf einem Computerbildschirm.",
+      "es": "Una persona examina una fotografía en un ordenador.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 170,
+      "sha256": "16b9f1fdbff753ee2316e69562698caee04a3bd8f3f86511b8688ec047ec89c4"
+    },
+    "B2-31": {
+      "src": "./media-kultur/kultur-B2-31.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Paar betrachtet einen Wohnungsgrundriss.",
+      "es": "Una pareja examina un plano de vivienda.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_collage_image_with_three_distinc.png",
+      "width": 180,
+      "height": 170,
+      "sha256": "3579dab0e20ee872a257e55d1657c4a6cf1ab4ddcad53021c92abda8d595c93d"
+    },
+    "B2-34": {
+      "src": "./media-kultur/kultur-B2-34.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Familie bespricht ihre Ausgaben am Tisch.",
+      "es": "Una familia revisa sus gastos en una mesa.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 214,
+      "height": 142,
+      "sha256": "807610edaab1782454eb67f011cc24ea7ea155d128570fdb010ae39ac8584f17"
+    },
+    "B2-35": {
+      "src": "./media-kultur/kultur-B2-35.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Besucherin betrachtet ein farbintensives, expressionistisch inspiriertes Gemälde; kein historisches Original.",
+      "es": "Una visitante observa una pintura de inspiración expresionista; no es una obra histórica original.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 216,
+      "height": 142,
+      "sha256": "a28ae5bdbb04a8722dd75232c6e6edfb7330b96b7d3a077e6404f957c1d21ec6"
+    },
+    "B2-36": {
+      "src": "./media-kultur/kultur-B2-36.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Personen reparieren ein Gerät in einer Werkstatt.",
+      "es": "Dos personas reparan un aparato en un taller.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 198,
+      "height": 142,
+      "sha256": "3552892863e812c0b3446c456f23e12a2b18fad37aa1065d2f41f7befc7d6988"
+    },
+    "B2-37": {
+      "src": "./media-kultur/kultur-B2-37.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Ärztin berät einen Beschäftigten in Arbeitskleidung.",
+      "es": "Una médica asesora a un trabajador con ropa laboral.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 215,
+      "height": 142,
+      "sha256": "8cf19f89946c278b79742b7f354b6da98c8607b4125a1d6fb67f83db716396b4"
+    },
+    "B2-38": {
+      "src": "./media-kultur/kultur-B2-38.webp",
+      "type": "recreacion_generada",
+      "de": "Eine ältere Frau bespricht Unterlagen mit einer Pflegekraft.",
+      "es": "Una mujer mayor revisa documentación con una cuidadora.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 214,
+      "height": 152,
+      "sha256": "071f57ad58d863e6d591e1d5a4f99e75a2fb62413e812c5d9fa262417ec499b5"
+    },
+    "B2-39": {
+      "src": "./media-kultur/kultur-B2-39.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Auszubildender lernt unter Anleitung an einer Maschine.",
+      "es": "Un aprendiz recibe formación práctica junto a una máquina.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 216,
+      "height": 152,
+      "sha256": "4594ac19c9a3f080bd5e6a4679ec1dedd4969020fe9eced3802214ce83246c6b"
+    },
+    "B2-40": {
+      "src": "./media-kultur/kultur-B2-40.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person betrachtet Einstellungen auf einem Smartphone.",
+      "es": "Una persona consulta los ajustes de un teléfono móvil.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 198,
+      "height": 152,
+      "sha256": "4bd0333ab4aa9ba19262f944d20ff3bb57a545c516d51d0265498a314c243a66"
+    },
+    "B2-41": {
+      "src": "./media-kultur/kultur-B2-41.webp",
+      "type": "recreacion_generada",
+      "de": "Drei Personen sprechen miteinander in einem Beratungsraum.",
+      "es": "Tres personas conversan en una sala de atención.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 215,
+      "height": 152,
+      "sha256": "f924d3aef5f258e630dc600a70e2614b1a72ffcc55d2f47a82947faf302e2f9d"
+    },
+    "B2-42": {
+      "src": "./media-kultur/kultur-B2-42.webp",
+      "type": "recreacion_generada",
+      "de": "Wandernde bleiben auf einem markierten Waldweg.",
+      "es": "Senderistas siguen un camino señalizado en el bosque.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 214,
+      "height": 150,
+      "sha256": "5a81185def5a9e510dbb2f740c29f766b9b5dd0ca095a3774c546d1f10789f26"
+    },
+    "B2-43": {
+      "src": "./media-kultur/kultur-B2-43.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Arzt erklärt einer Patientin eine Aufnahme.",
+      "es": "Un médico explica una imagen clínica a una paciente.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 216,
+      "height": 150,
+      "sha256": "97c97970565b85018055d68794efcccfb92cfb8e99c8f2b99880c0130fc9e22a"
+    },
+    "B2-44": {
+      "src": "./media-kultur/kultur-B2-44.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Wanderer liest eine Karte vor einem Bergtal.",
+      "es": "Un senderista consulta un mapa ante un valle de montaña.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 198,
+      "height": 150,
+      "sha256": "e60d95e7694ebc2f2c0d6ecfb83240d0c56270220874520629046151f3b4cf7c"
+    },
+    "B2-45": {
+      "src": "./media-kultur/kultur-B2-45.webp",
+      "type": "recreacion_generada",
+      "de": "Besucher betrachten eine nachgestellte historische Ausstellung; die abgebildeten Dokumente sind keine historischen Quellen.",
+      "es": "Visitantes observan una exposición histórica recreada; los documentos representados no son fuentes históricas reales.",
+      "origin": "Recreación fotorrealista generada para la v123; no es una fotografía documental.",
+      "original": "a_large_composite_image_with_three_separate_photog.png",
+      "width": 215,
+      "height": 150,
+      "sha256": "f7cbffa1f48c6a99145e813603b59f411bdba0ae8d48c99409f886c0be321e14"
+    },
+    "C1-01": {
+      "src": "./media-kultur/kultur-C1-01.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Paar füllt Unterlagen in einer neuen Wohnung zwischen Umzugskartons aus.",
+      "es": "Una pareja rellena documentación en una vivienda recién ocupada, entre cajas de mudanza.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 1,
+      "width": 347,
+      "height": 344,
+      "sha256": "43c9f3880ab59dfcd3ed5d316cbe2aef79e0510f4eebf72c8ffa937a71ba6649"
+    },
+    "C1-02": {
+      "src": "./media-kultur/kultur-C1-02.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Techniker bedient ein Gerät zur Umweltmessung im Stadtraum.",
+      "es": "Un técnico maneja un equipo de medición ambiental en el espacio urbano.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 2,
+      "width": 346,
+      "height": 344,
+      "sha256": "8bc6a8e14fdf64a0043adaf6a9eb2b36d08bfda1fd3a889968c1957b67cd7e3a"
+    },
+    "C1-03": {
+      "src": "./media-kultur/kultur-C1-03.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Restauratorin reinigt steinerne Ornamente an einem historischen Bauwerk.",
+      "es": "Una restauradora limpia elementos de piedra en un edificio histórico.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 3,
+      "width": 344,
+      "height": 344,
+      "sha256": "71b2f779fb85bf7b3d63f0f29bfa5961393e8f7e3cea2ca8ce0360ae72da7ee9"
+    },
+    "C1-04": {
+      "src": "./media-kultur/kultur-C1-04.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Viertel zeigt neue Wohnbauten, ältere Industriebauten und laufende Stadtentwicklung.",
+      "es": "Un barrio muestra viviendas nuevas, edificios industriales antiguos y transformación urbana en marcha.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 4,
+      "width": 347,
+      "height": 344,
+      "sha256": "7c19b49916509b8ed6042110dccc46e5ef5539b142db3656c85cc9572a499b0e"
+    },
+    "C1-05": {
+      "src": "./media-kultur/kultur-C1-05.webp",
+      "type": "recreacion_generada",
+      "de": "Ein ehemaliger Industriekomplex wird als öffentlich zugänglicher Kulturort genutzt.",
+      "es": "Un antiguo complejo industrial se reutiliza como espacio cultural abierto al público.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 5,
+      "width": 347,
+      "height": 329,
+      "sha256": "76b77d238bbb69a69735bc1a17895e66c77270d40107d1ede6fac2e077217e5b"
+    },
+    "C1-06": {
+      "src": "./media-kultur/kultur-C1-06.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Frau beantwortet Fragen bei einem Straßeninterview.",
+      "es": "Una mujer responde a preguntas en una entrevista de calle.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 6,
+      "width": 346,
+      "height": 329,
+      "sha256": "8ab50b89ec3879bcbd4967a14873e2ef0b10a60227ea7078b1e80692acf2a7cc"
+    },
+    "C1-07": {
+      "src": "./media-kultur/kultur-C1-07.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person nutzt eine digitale Plattform am Laptop.",
+      "es": "Una persona utiliza una plataforma digital en un portátil.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 7,
+      "width": 344,
+      "height": 329,
+      "sha256": "5057e46d591be95523f9b86d746ec5a7971722334117b75aa8d93408359873b2"
+    },
+    "C1-08": {
+      "src": "./media-kultur/kultur-C1-08.webp",
+      "type": "recreacion_generada",
+      "de": "Lebensmittel werden an einem offenen Kühlschrank oder Ausgabepunkt weitergegeben.",
+      "es": "Se reparten alimentos en un frigorífico comunitario o punto de intercambio.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 8,
+      "width": 347,
+      "height": 329,
+      "sha256": "6f2e26222df903532ca34b3beb0c472674b3e6b5c201dcaa8de6226a4b30cd38"
+    },
+    "C1-09": {
+      "src": "./media-kultur/kultur-C1-09.webp",
+      "type": "recreacion_generada",
+      "de": "Ein älterer Mann repariert ein Haushaltsgerät in einer Werkstatt für Wiederverwendung.",
+      "es": "Un hombre mayor repara un electrodoméstico en un taller de reutilización.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 9,
+      "width": 347,
+      "height": 365,
+      "sha256": "608efae26e104001754d7ffd704796c59c69f585274893ab4f10d0aece2c7d34"
+    },
+    "C1-10": {
+      "src": "./media-kultur/kultur-C1-10.webp",
+      "type": "recreacion_generada",
+      "de": "Eine junge Frau liest einen Kriminalroman in einer Bibliothek.",
+      "es": "Una mujer joven lee una novela policíaca en una biblioteca.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 10,
+      "width": 346,
+      "height": 365,
+      "sha256": "a1cce8a35a16095f9ce2d4225d208cd898dde8fd2393df9b29cf4bb0b02b15f1"
+    },
+    "C1-11": {
+      "src": "./media-kultur/kultur-C1-11.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Besucher betrachtet historische wissenschaftliche Instrumente in einem Museum.",
+      "es": "Un visitante observa instrumentos científicos históricos en un museo.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 11,
+      "width": 344,
+      "height": 365,
+      "sha256": "07575c586d33f6ee34cbe7cc1c4beb2049d70207bcbc88686264af03b737553f"
+    },
+    "C1-12": {
+      "src": "./media-kultur/kultur-C1-12.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Personen untersuchen alte Fotografien und Archivmaterial zur Familiengeschichte.",
+      "es": "Dos personas revisan fotografías antiguas y material de archivo sobre historia familiar.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_e_cultura_quotidiana_in_germania.png",
+      "panel": 12,
+      "width": 347,
+      "height": 365,
+      "sha256": "4724fc8cb29c25a9510fde96c170dc519f7d6108580084c8f375d9eca277b6c8"
+    },
+    "C1-13": {
+      "src": "./media-kultur/kultur-C1-13.webp",
+      "type": "recreacion_generada",
+      "de": "Studierende besprechen Dokumente zu einem Lernabkommen an einer Universität.",
+      "es": "Estudiantes revisan documentos de un acuerdo de aprendizaje en la universidad.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 1,
+      "width": 345,
+      "height": 344,
+      "sha256": "7d32265a8bb20ec5de412b4582dcfbbed89ed09bd7558fc1c52f296a5dfe0ed0"
+    },
+    "C1-15": {
+      "src": "./media-kultur/kultur-C1-15.webp",
+      "type": "recreacion_generada",
+      "de": "Besucher sitzen in einem Planetarium unter einer projizierten Sternenkuppel.",
+      "es": "Visitantes se sientan en un planetario bajo una cúpula estrellada proyectada.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 2,
+      "width": 348,
+      "height": 344,
+      "sha256": "382ea14e4042d6e7fa58b5c0b19b87d3d68914177797dbab3e5d2b176e76b19e"
+    },
+    "C1-16": {
+      "src": "./media-kultur/kultur-C1-16.webp",
+      "type": "recreacion_generada",
+      "de": "Ein öffentlicher Trinkbrunnen läuft auf einem Platz.",
+      "es": "Una fuente pública de agua corre en una plaza.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 3,
+      "width": 344,
+      "height": 344,
+      "sha256": "602df1e140a6c6d787623233946bc9410b3ca44528369e4dc00e9b41fe3178a5"
+    },
+    "C1-18": {
+      "src": "./media-kultur/kultur-C1-18.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Fachkräfte kontrollieren die Unterseite einer Brücke.",
+      "es": "Dos profesionales inspeccionan la parte inferior de un puente.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 4,
+      "width": 347,
+      "height": 344,
+      "sha256": "5a77cc4d0ea916800b70eb30691e2a0819de4c49a1d67dc8b469a1f0c1487c7d"
+    },
+    "C1-20": {
+      "src": "./media-kultur/kultur-C1-20.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Gruppe Beschäftigter erhält eine Sicherheitseinweisung in einer Werkhalle.",
+      "es": "Un grupo de trabajadores recibe instrucciones de seguridad en una nave industrial.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 5,
+      "width": 345,
+      "height": 347,
+      "sha256": "435a199318fc83d6688acc3a944df101e16dd2a2697138fb2f0bfd3d5059ba90"
+    },
+    "C1-21": {
+      "src": "./media-kultur/kultur-C1-21.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Kabarettist spricht auf einer kleinen Bühne vor Publikum.",
+      "es": "Un artista de cabaret actúa en un pequeño escenario ante el público.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 6,
+      "width": 348,
+      "height": 347,
+      "sha256": "ec686a9eeeda86f669cb087623d8ae83fb4f14e1272133ceff3df92ba05279ed"
+    },
+    "C1-22": {
+      "src": "./media-kultur/kultur-C1-22.webp",
+      "type": "recreacion_generada",
+      "de": "Forschende diskutieren in einer Sitzung über Fragen der Forschungsethik.",
+      "es": "Investigadores debaten en una reunión sobre ética de la investigación.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 7,
+      "width": 344,
+      "height": 347,
+      "sha256": "c296407fc60efa1f740723246e573e1264c04c57bf57ec6b137ff5edefa54903"
+    },
+    "C1-23": {
+      "src": "./media-kultur/kultur-C1-23.webp",
+      "type": "recreacion_generada",
+      "de": "Eine ältere Frau betrachtet private Erinnerungsfotos an einem Wohnzimmertisch.",
+      "es": "Una mujer mayor contempla fotografías personales de recuerdo en casa.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 8,
+      "width": 347,
+      "height": 347,
+      "sha256": "af31d23be8cc3691327b07c7af1c46e874f2613e7cd4d0e2ac3568ab92c4a6b0"
+    },
+    "C1-24": {
+      "src": "./media-kultur/kultur-C1-24.webp",
+      "type": "recreacion_generada",
+      "de": "Eine kleine Gruppe bespricht Bedeutungsnuancen und Übersetzungen an einem Bildschirm.",
+      "es": "Un pequeño grupo comenta matices de significado y traducción ante una pantalla.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 9,
+      "width": 345,
+      "height": 347,
+      "sha256": "1da6bb3b45c0d2daa935154fbec3ff8048571922d10ed29cf91b430920c96ff2"
+    },
+    "C1-26": {
+      "src": "./media-kultur/kultur-C1-26.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei colegas sprechen in einem Büro über Arbeitsabläufe.",
+      "es": "Dos colegas conversan en una oficina sobre cuestiones de trabajo.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 10,
+      "width": 348,
+      "height": 347,
+      "sha256": "50b1bbab49ba98485d0ef44e60ed26676992658d1f1b9b9534aaedacc7921970"
+    },
+    "C1-27": {
+      "src": "./media-kultur/kultur-C1-27.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person plant Wege mit Smartphone und öffentlichem Verkehr an einer Haltestelle.",
+      "es": "Una persona planifica desplazamientos con el móvil y el transporte público en una parada.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 11,
+      "width": 344,
+      "height": 347,
+      "sha256": "b3087422a1b37dd43f349496632b85375a1d7999892449a3ca8053822cbda6b9"
+    },
+    "C1-28": {
+      "src": "./media-kultur/kultur-C1-28.webp",
+      "type": "recreacion_generada",
+      "de": "Nachgestellte Fassade eines historischen Theaters bei Abendlicht.",
+      "es": "Recreación de la fachada de un teatro histórico al atardecer; no es una fotografía documental.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "collage_della_germania_contemporanea_e_storica.png",
+      "panel": 12,
+      "width": 347,
+      "height": 347,
+      "sha256": "e8f6331c69a3d6026ddd939f123a0fdd0d6b8b4bdf8b2e21cc3d2c1e6a81b015"
+    },
+    "C1-29": {
+      "src": "./media-kultur/kultur-C1-29.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Verwaltungsmitarbeiterin erklärt einem Bürger Formulare am Schalter.",
+      "es": "Una empleada de la administración explica formularios a un ciudadano en ventanilla.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 1,
+      "width": 346,
+      "height": 346,
+      "sha256": "7f9eb7a296b48e88017a305e0e4b3af787076af4ae8353922743cd64243e4d34"
+    },
+    "C1-30": {
+      "src": "./media-kultur/kultur-C1-30.webp",
+      "type": "recreacion_generada",
+      "de": "Menschen unterhalten sich in geselliger Runde in einem alpinen Ort.",
+      "es": "Varias personas conversan en una reunión informal en una localidad alpina; la imagen no permite identificar su dialecto.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 2,
+      "width": 346,
+      "height": 346,
+      "sha256": "aef3e2915b06686d253de9a63d907bde4eaf705f836338c430ac6d43f2594c73"
+    },
+    "C1-31": {
+      "src": "./media-kultur/kultur-C1-31.webp",
+      "type": "recreacion_generada",
+      "de": "Forschende bearbeiten Proben an Bord eines Forschungsschiffes.",
+      "es": "Investigadoras manipulan muestras a bordo de un buque de investigación.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 3,
+      "width": 345,
+      "height": 346,
+      "sha256": "3c2821727bcbdcafc5805565feb03d0fa14f0bf49f23303533c152a7f3473512"
+    },
+    "C1-32": {
+      "src": "./media-kultur/kultur-C1-32.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Wettermoderator steht vor einer fiktiven Wetterkarte.",
+      "es": "Un presentador del tiempo ante un mapa meteorológico ficticio; no es una previsión real.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 4,
+      "width": 347,
+      "height": 346,
+      "sha256": "627654859095dcace722624eb37efdd0c3585226dff3e2165de5eacf210cc1c3"
+    },
+    "C1-33": {
+      "src": "./media-kultur/kultur-C1-33.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Lokaljournalistin interviewt einen Bewohner vor Ort.",
+      "es": "Una periodista local entrevista a un vecino sobre el terreno.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 5,
+      "width": 346,
+      "height": 346,
+      "sha256": "2e4fe3ebac675c4729050f549df32250522afe525aea0493719100a279e92708"
+    },
+    "C1-34": {
+      "src": "./media-kultur/kultur-C1-34.webp",
+      "type": "recreacion_generada",
+      "de": "Mitglieder eines Vereins sitzen zu einer Besprechung zusammen.",
+      "es": "Miembros de una asociación se reúnen para una sesión de trabajo.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 6,
+      "width": 346,
+      "height": 346,
+      "sha256": "72f1621ed01f96282ee38ca9fa9177211721b963fe32d7aa18a59be993c51543"
+    },
+    "C1-36": {
+      "src": "./media-kultur/kultur-C1-36.webp",
+      "type": "recreacion_generada",
+      "de": "Vertreter verschiedener Seiten verhandeln an einem Konferenztisch.",
+      "es": "Representantes de distintas partes negocian en una mesa de reunión.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 7,
+      "width": 345,
+      "height": 346,
+      "sha256": "43193d9bbeaf415dde3ef75506ad4f899ece006d05181ee421b58165406d263e"
+    },
+    "C1-37": {
+      "src": "./media-kultur/kultur-C1-37.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Fachkraft im Gesundheitswesen unterstützt eine ältere Patientin im Klinikbereich.",
+      "es": "Una profesional sanitaria atiende a una paciente mayor en una zona clínica.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 8,
+      "width": 347,
+      "height": 346,
+      "sha256": "4088441d0c2910d69150fd2416182c81ea8ad8ef3ba1866da31383e02e001ffc"
+    },
+    "C1-38": {
+      "src": "./media-kultur/kultur-C1-38.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Arzt erklärt gesundheitliche Informationen anhand einer Bilddarstellung.",
+      "es": "Un médico explica información sanitaria con apoyo de una imagen clínica.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 9,
+      "width": 346,
+      "height": 346,
+      "sha256": "6294f9fb81e8d16aeeaaf05ee477fe325e911a917a6f57a4091e0dbc224ba69a"
+    },
+    "C1-39": {
+      "src": "./media-kultur/kultur-C1-39.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Planungsteam bespricht im Freien einen Stadtplan mit Grün- und Wasserflächen.",
+      "es": "Un equipo de planificación revisa al aire libre un plano urbano con zonas verdes y agua.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 10,
+      "width": 346,
+      "height": 346,
+      "sha256": "5c5cab94d6591b8f54b074b11d9f916fe4a02962a19f236df6a4170ea3e32daf"
+    },
+    "C1-41": {
+      "src": "./media-kultur/kultur-C1-41.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Frau steigt an einer ländlichen Haltestelle in einen Bus ein.",
+      "es": "Una mujer sube a un autobús en una parada rural.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 11,
+      "width": 345,
+      "height": 346,
+      "sha256": "77756771cb277ff4dd2740c3d0c4659384f89ad591f3cd3f02342518c3c41c11"
+    },
+    "C1-42": {
+      "src": "./media-kultur/kultur-C1-42.webp",
+      "type": "recreacion_generada",
+      "de": "Wandernde erreichen eine Berghütte vor alpiner Landschaft.",
+      "es": "Senderistas avanzan hacia una cabaña de montaña en paisaje alpino.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_pubblica_tedesca_in_dodici_scene.png",
+      "panel": 12,
+      "width": 347,
+      "height": 346,
+      "sha256": "0c37bbdc6a32d8984c2540937ecade7c553e641924810002e0244d7a35619c4d"
+    },
+    "C1-43": {
+      "src": "./media-kultur/kultur-C1-43.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Frau bedient eine automatische Paketstation und hält ein Paket in den Armen.",
+      "es": "Una mujer usa una estación automática de paquetería mientras sostiene un paquete.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_quotidiana_in_germania_tecnologia_contratti.png",
+      "panel": 1,
+      "width": 708,
+      "height": 708,
+      "sha256": "f66feb54eed9bd4795eee53b14a988f166196f6dfa30ce16259dd048935c149f"
+    },
+    "C1-44": {
+      "src": "./media-kultur/kultur-C1-44.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Personen prüfen gemeinsam Unterlagen für einen alltäglichen Vertrag.",
+      "es": "Dos personas revisan juntas documentos de un contrato cotidiano.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_quotidiana_in_germania_tecnologia_contratti.png",
+      "panel": 2,
+      "width": 710,
+      "height": 708,
+      "sha256": "2ac962af66da7a35b1668e3587a9e653ed0ab8971afcb504a48eb932a62f6942"
+    },
+    "C1-46": {
+      "src": "./media-kultur/kultur-C1-46.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Ärztin spricht mit einem Patienten; im Hintergrund ist eine regionale Karte zu sehen.",
+      "es": "Una médica habla con un paciente; al fondo se ve un mapa regional.",
+      "origin": "Recreación fotorrealista generada para la v124; no es una fotografía documental.",
+      "original": "vita_quotidiana_in_germania_tecnologia_contratti.png",
+      "panel": 3,
+      "width": 706,
+      "height": 708,
+      "sha256": "2673e418e8080679d1fabfa82ddb987a431b80af37716efd5807fdfad428f678"
+    },
+    "C2-01": {
+      "src": "./media-kultur/kultur-C2-01.webp",
+      "type": "recreacion_generada",
+      "de": "Kollegen lachen gemeinsam im Büro.",
+      "es": "Compañeros de trabajo ríen juntos en la oficina.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 1,
+      "crop": [
+        8,
+        8,
+        182,
+        334
+      ],
+      "width": 174,
+      "height": 326,
+      "sha256": "ce76d50c9d47794e8b6c55d17f25d6e5230f653bccc96a4619e160fa794ccb43"
+    },
+    "C2-02": {
+      "src": "./media-kultur/kultur-C2-02.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Erwachsene vergleichen Versicherungsunterlagen.",
+      "es": "Dos adultos comparan documentos de seguros.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 2,
+      "crop": [
+        190,
+        8,
+        353,
+        334
+      ],
+      "width": 163,
+      "height": 326,
+      "sha256": "edb7a833274d9da2fe4cfb9c1da1054679763f5e0e473e1a42d2ad1586311357"
+    },
+    "C2-03": {
+      "src": "./media-kultur/kultur-C2-03.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Kundin vergleicht Angaben auf Lebensmittelverpackungen.",
+      "es": "Una compradora compara información de envases de alimentos.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 3,
+      "crop": [
+        362,
+        8,
+        499,
+        334
+      ],
+      "width": 137,
+      "height": 326,
+      "sha256": "d0e78597e22955278d737189639e54f8deea1a2b2d59652310bd58aa584b68b1"
+    },
+    "C2-04": {
+      "src": "./media-kultur/kultur-C2-04.webp",
+      "type": "recreacion_generada",
+      "de": "Museumsmitarbeitende bereiten ein Gemälde für den Transport vor.",
+      "es": "Personal de museo prepara un cuadro para su transporte.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 4,
+      "crop": [
+        8,
+        344,
+        182,
+        672
+      ],
+      "width": 174,
+      "height": 328,
+      "sha256": "b345add983e270bfe65ed7e5f80ea2115395d5f514895e6e4e3fcb9c5b1b8f58"
+    },
+    "C2-05": {
+      "src": "./media-kultur/kultur-C2-05.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Lesegruppe diskutiert über Bücher.",
+      "es": "Un club de lectura comenta libros.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 5,
+      "crop": [
+        190,
+        344,
+        353,
+        672
+      ],
+      "width": 163,
+      "height": 328,
+      "sha256": "ded2a254f4cda53ff23554f58be9c2e355b685d70d4ef6fd3219e63d9aa905e9"
+    },
+    "C2-07": {
+      "src": "./media-kultur/kultur-C2-07.webp",
+      "type": "recreacion_generada",
+      "de": "Forschende sprechen vor Mikrofonen über ihre Arbeit.",
+      "es": "Investigadores hablan ante micrófonos sobre su trabajo.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 6,
+      "crop": [
+        362,
+        344,
+        499,
+        672
+      ],
+      "width": 137,
+      "height": 328,
+      "sha256": "c0aa1272131ae19ba04e8ee29bf3b556ddcdbe5d645b092d3b2565e5612f8fa2"
+    },
+    "C2-08": {
+      "src": "./media-kultur/kultur-C2-08.webp",
+      "type": "recreacion_generada",
+      "de": "Gäste und ein Mitarbeiter sprechen auf einer Terrasse.",
+      "es": "Visitantes y un empleado conversan en una terraza.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 7,
+      "crop": [
+        8,
+        683,
+        182,
+        1013
+      ],
+      "width": 174,
+      "height": 330,
+      "sha256": "8041ab411a759366ecb8b72a7344ce65d7dba37dd51be49731e807bf6011be9b"
+    },
+    "C2-09": {
+      "src": "./media-kultur/kultur-C2-09.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Mitarbeiter betrachtet historische Industriefotografien in einem Archiv.",
+      "es": "Un empleado observa fotografías industriales históricas en un archivo.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 8,
+      "crop": [
+        190,
+        683,
+        353,
+        1013
+      ],
+      "width": 163,
+      "height": 330,
+      "sha256": "a2268f4c653d85752e8cd69f4dd4b3b42e6820d50a0836209feed961504796a5"
+    },
+    "C2-10": {
+      "src": "./media-kultur/kultur-C2-10.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Lernende vergleichen Karten in einem Buch.",
+      "es": "Dos estudiantes comparan mapas de un libro.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_wide_collage_image_made_of_three_vertical_panels.png",
+      "panel": 9,
+      "crop": [
+        362,
+        683,
+        499,
+        1013
+      ],
+      "width": 137,
+      "height": 330,
+      "sha256": "9153a05ee4def583598a65616895a2c3797f7ead704d2d7e00d268bb0ff97b58"
+    },
+    "C2-11": {
+      "src": "./media-kultur/kultur-C2-11.webp",
+      "type": "recreacion_generada",
+      "de": "Eigentümer besprechen mit einem Fachmann Arbeiten an einem Gebäude.",
+      "es": "Propietarios consultan a un profesional sobre obras en un edificio.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 1,
+      "crop": [
+        8,
+        8,
+        508,
+        336
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "8aef94668cf071c7ff4ce346ab872ba433eec20da3c180b3c0a5e822144797ba"
+    },
+    "C2-13": {
+      "src": "./media-kultur/kultur-C2-13.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Familie prüft gemeinsam Unterlagen und Ausgaben.",
+      "es": "Una familia revisa conjuntamente documentación y gastos.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 2,
+      "crop": [
+        519,
+        8,
+        1018,
+        336
+      ],
+      "width": 499,
+      "height": 328,
+      "sha256": "c4e22f9cdd2bf320f5ce78ab597fe1925d7c88081b03023d078657976ad3b47d"
+    },
+    "C2-14": {
+      "src": "./media-kultur/kultur-C2-14.webp",
+      "type": "recreacion_generada",
+      "de": "Beschäftigte und ein Moderator beraten an einem Tisch.",
+      "es": "Trabajadores y un moderador conversan en una mesa.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 3,
+      "crop": [
+        1028,
+        8,
+        1528,
+        336
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "12a27c02a84dc876a961bcb63aff47fa9654531ddea56a97ff026336734f64cd"
+    },
+    "C2-15": {
+      "src": "./media-kultur/kultur-C2-15.webp",
+      "type": "recreacion_generada",
+      "de": "Angehörige tauschen sich in einer Gesprächsgruppe aus.",
+      "es": "Familiares comparten experiencias en un grupo de conversación.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 4,
+      "crop": [
+        8,
+        346,
+        508,
+        674
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "dfbac0942e98a6442c1f0f5198a42b83fc15b72b12cab7eab6b4c8c5c8a32d9f"
+    },
+    "C2-16": {
+      "src": "./media-kultur/kultur-C2-16.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Personalmitarbeiterin prüft Bewerbungen am Computer.",
+      "es": "Una profesional de recursos humanos revisa candidaturas en el ordenador.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 5,
+      "crop": [
+        519,
+        346,
+        1018,
+        674
+      ],
+      "width": 499,
+      "height": 328,
+      "sha256": "b6ee1aedfa14e47d33125565831e822ae7f79e0e01e3a882b3be31dd8038cbf2"
+    },
+    "C2-18": {
+      "src": "./media-kultur/kultur-C2-18.webp",
+      "type": "recreacion_generada",
+      "de": "Reisende orientieren sich an mehrsprachigen Hinweisen im Bahnhof.",
+      "es": "Viajeros se orientan mediante indicaciones multilingües en una estación.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 6,
+      "crop": [
+        1028,
+        346,
+        1528,
+        674
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "177b9730a32f7a4b14d12907f49c740504b3b6e8c0d1c28fc517d771a634d3ae"
+    },
+    "C2-19": {
+      "src": "./media-kultur/kultur-C2-19.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Radiomoderatoren sprechen und lachen vor Mikrofonen.",
+      "es": "Dos locutores de radio conversan y ríen ante micrófonos.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 7,
+      "crop": [
+        8,
+        685,
+        508,
+        1013
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "3197b5d8497ba83270a142e5e1a16c61360954307939fe8e08b5a8d84c889ec8"
+    },
+    "C2-21": {
+      "src": "./media-kultur/kultur-C2-21.webp",
+      "type": "recreacion_generada",
+      "de": "Ein Arzt erläutert einer Patientin Unterlagen.",
+      "es": "Un médico explica documentos a una paciente.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 8,
+      "crop": [
+        519,
+        685,
+        1018,
+        1013
+      ],
+      "width": 499,
+      "height": 328,
+      "sha256": "38b230819ee673b3293a67916212d7fb1f7df14064af2701d48d77e3f6ebb527"
+    },
+    "C2-22": {
+      "src": "./media-kultur/kultur-C2-22.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Person überprüft Berechtigungen auf einem Smartphone.",
+      "es": "Una persona revisa permisos en un teléfono móvil.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_crisp_realistic_9_panel_collage_3_3_grid_of.png",
+      "panel": 9,
+      "crop": [
+        1028,
+        685,
+        1528,
+        1013
+      ],
+      "width": 500,
+      "height": 328,
+      "sha256": "eb04201e274614be9eac934d0cd5baa8335bc9c8b79a67abe828415096729244"
+    },
+    "C2-23": {
+      "src": "./media-kultur/kultur-C2-23.webp",
+      "type": "recreacion_generada",
+      "de": "Erwachsene diskutieren in einem Klassenraum.",
+      "es": "Adultos debaten en un aula.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 1,
+      "crop": [
+        3,
+        3,
+        508,
+        337
+      ],
+      "width": 505,
+      "height": 334,
+      "sha256": "ca141143f2b69f9606a2bb27c7cb911f745feb9ed87ae4b4a96a3d9e2bb95018"
+    },
+    "C2-24": {
+      "src": "./media-kultur/kultur-C2-24.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Autorin liest vor Publikum aus einem Buch.",
+      "es": "Una autora lee un libro ante el público.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 2,
+      "crop": [
+        517,
+        3,
+        1019,
+        337
+      ],
+      "width": 502,
+      "height": 334,
+      "sha256": "63a67ae9790b83e48839dcb2fa1a8e9d8b8a55fe390ad53f2a8c74a600b95e8c"
+    },
+    "C2-25": {
+      "src": "./media-kultur/kultur-C2-25.webp",
+      "type": "recreacion_generada",
+      "de": "Zwei Personen sprechen freundlich an einer Haustür.",
+      "es": "Dos personas conversan amablemente en una puerta.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 3,
+      "crop": [
+        1028,
+        3,
+        1533,
+        337
+      ],
+      "width": 505,
+      "height": 334,
+      "sha256": "1dacafbec36f604a526943db4bd43124fd4ab3fbde72086f6bf8cb5c3b540a01"
+    },
+    "C2-26": {
+      "src": "./media-kultur/kultur-C2-26.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Journalistin macht sich bei einem Außentermin Notizen.",
+      "es": "Una periodista toma notas durante una cobertura en exteriores.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 4,
+      "crop": [
+        3,
+        345,
+        508,
+        678
+      ],
+      "width": 505,
+      "height": 333,
+      "sha256": "bd051eef06e6f3a875346eccd0575a0f4437bbafce44aa7fb6ff0b5e58eb2184"
+    },
+    "C2-27": {
+      "src": "./media-kultur/kultur-C2-27.webp",
+      "type": "recreacion_generada",
+      "de": "Mitglieder eines Sportvereins ehren einen Kollegen.",
+      "es": "Miembros de un club deportivo homenajean a un compañero.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 5,
+      "crop": [
+        517,
+        422,
+        1019,
+        678
+      ],
+      "width": 502,
+      "height": 256,
+      "sha256": "0f581687a0ffff8326330dac287c42be1e4aeb25d65324542578b34bd98ed393"
+    },
+    "C2-28": {
+      "src": "./media-kultur/kultur-C2-28.webp",
+      "type": "recreacion_generada",
+      "de": "Eine Gruppe berät anhand von Karten über die Ortsplanung.",
+      "es": "Un grupo delibera sobre planificación local con ayuda de mapas.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 6,
+      "crop": [
+        1028,
+        345,
+        1533,
+        678
+      ],
+      "width": 505,
+      "height": 333,
+      "sha256": "4a99a79aa2e72c39543c65691683a3ffbf035015f07ae0877049b84d21aec5e3"
+    },
+    "C2-29": {
+      "src": "./media-kultur/kultur-C2-29.webp",
+      "type": "recreacion_generada",
+      "de": "Ein ehemaliges Fabrikgebäude wird umgebaut.",
+      "es": "Un antiguo edificio industrial se rehabilita.",
+      "origin": "Recreación fotorrealista generada para la v125; no es una fotografía documental.",
+      "original": "a_composite_3_3_photo_collage_showing_various_comm.png",
+      "panel": 7,
+      "crop": [
+        3,
+        686,
+        508,
+        1021
+      ],
+      "width": 505,
+      "height": 335,
+      "sha256": "44bdb6c2f08360665deeee3d563bd3496a80be6c6f4f2f850ea240cc3a569ff6"
+    }
+  },
+  "documentaryLinks": {
+    "A1-20": {
+      "author": "User: Bbb at wikivoyage shared",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+      "de": "Chinesischer Turm im Englischen Garten",
+      "es": "Torre China del Jardín Inglés",
+      "url": "https://commons.wikimedia.org/wiki/File:EnglischerGarten_chinesischerTurm.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-23": {
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "de": "Denkmal der Bremer Stadtmusikanten",
+      "es": "Monumento a los músicos de Bremen",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Bremer_Stadtmusikanten_Bremen_2026-02-01_02.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-30": {
+      "author": "Anne Offermanns",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Kölner Dom und Hohenzollernbrücke",
+      "es": "Catedral y puente Hohenzollern de Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hohenzollernbr%C3%BCcke.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A1-42": {
+      "author": "Wolfgang Gross Bochum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Wattenmeer bei Ebbe",
+      "es": "Mar de Frisia durante la bajamar",
+      "url": "https://commons.wikimedia.org/wiki/File:Wattenmeer_Nordfriesland.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-40": {
+      "author": "Michael Fiegle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Gipfel der Zugspitze",
+      "es": "Cima de la Zugspitze",
+      "url": "https://commons.wikimedia.org/wiki/File:Alpen_Zugspitze.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-41": {
+      "author": "Andreas Wolf 01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "Historischer Kleingarten im Museum",
+      "es": "Huerto histórico en el museo de Leipzig",
+      "url": "https://commons.wikimedia.org/wiki/File:Kleingarten_um_1900.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "A2-43": {
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "de": "ICE am Frankfurter Hauptbahnhof",
+      "es": "ICE en la estación central de Fráncfort",
+      "url": "https://commons.wikimedia.org/wiki/File:20230124_ICE_Train_Frankfurt_(Main)_Hauptbahnhof.jpg",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    },
+    "B1-03": {
+      "author": "Felix Hoffmann",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "de": "Promenade in Münster",
+      "es": "Promenade de Münster",
+      "url": "https://commons.wikimedia.org/wiki/File:Promenade_M%C3%BCnster.JPG",
+      "status": "enlace documental; archivo no descargado",
+      "verified": "2026-11-29"
+    }
+  }
+}

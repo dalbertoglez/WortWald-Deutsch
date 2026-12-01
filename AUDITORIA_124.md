@@ -1,0 +1,52 @@
+# WortWald Deutsch 124 — Auditoría Kultur VII
+
+- Base real: PWA 123. Parche acumulativo desde el PWA 122.
+- 39 nuevas recreaciones fotorrealistas, todas para C1. 226/251 notas con imagen local, 46/46 en C1; quedan 25 en C2.
+- 868 recursos multimedia y 14 archivos de aplicación en el inventario de instalación (882 en total).
+- Se corrigió el borrador interrumpido: dos láminas estaban intercambiadas y la integración se había añadido fuera del ámbito del motor. El bloque definitivo se inserta dentro del motor siguiendo el patrón probado de la 123. Se restauró la documentación histórica.
+- 36 recortes de aproximadamente 340–365 píxeles de lado y tres de aproximadamente 700 píxeles: resolución moderada, recomendable revisar en pantallas grandes. No son fotografías documentales.
+- Chromium: interfaz real cargada con scripts locales inyectados y almacenamiento simulado, navegación a la URL de prueba bloqueada por el entorno. 251 portadas, 226 asociaciones culturales verificadas contra inventario, 11.263 acepciones, 42.178 filas gramaticales con hash idéntico al de 123, 128 semillas distintas. Sin errores JS en esa prueba. No se repitió la batería completa de regeneración/abandono: comparación exacta del código de aprendizaje con 123.
+- Verificación estática: rutas, inventario, SHA-256 de archivos centrales e imágenes, hashes de inventarios 122/123, versiones y sintaxis JS. No se ejecutó el service worker real ni Firebase en producción.
+- Configuración Firebase real excluida, reglas, perfiles, sesión y datos educativos byte a byte idénticos a 123.
+- Parche calculado por diferencia exacta de bytes frente a 122, no por una lista manual.
+
+## Nuevas asociaciones
+- C1-01: Una pareja rellena documentación en una vivienda recién ocupada, entre cajas de mudanza.
+- C1-02: Un técnico maneja un equipo de medición ambiental en el espacio urbano.
+- C1-03: Una restauradora limpia elementos de piedra en un edificio histórico.
+- C1-04: Un barrio muestra viviendas nuevas, edificios industriales antiguos y transformación urbana en marcha.
+- C1-05: Un antiguo complejo industrial se reutiliza como espacio cultural abierto al público.
+- C1-06: Una mujer responde a preguntas en una entrevista de calle.
+- C1-07: Una persona utiliza una plataforma digital en un portátil.
+- C1-08: Se reparten alimentos en un frigorífico comunitario o punto de intercambio.
+- C1-09: Un hombre mayor repara un electrodoméstico en un taller de reutilización.
+- C1-10: Una mujer joven lee una novela policíaca en una biblioteca.
+- C1-11: Un visitante observa instrumentos científicos históricos en un museo.
+- C1-12: Dos personas revisan fotografías antiguas y material de archivo sobre historia familiar.
+- C1-13: Estudiantes revisan documentos de un acuerdo de aprendizaje en la universidad.
+- C1-15: Visitantes se sientan en un planetario bajo una cúpula estrellada proyectada.
+- C1-16: Una fuente pública de agua corre en una plaza.
+- C1-18: Dos profesionales inspeccionan la parte inferior de un puente.
+- C1-20: Un grupo de trabajadores recibe instrucciones de seguridad en una nave industrial.
+- C1-21: Un artista de cabaret actúa en un pequeño escenario ante el público.
+- C1-22: Investigadores debaten en una reunión sobre ética de la investigación.
+- C1-23: Una mujer mayor contempla fotografías personales de recuerdo en casa.
+- C1-24: Un pequeño grupo comenta matices de significado y traducción ante una pantalla.
+- C1-26: Dos colegas conversan en una oficina sobre cuestiones de trabajo.
+- C1-27: Una persona planifica desplazamientos con el móvil y el transporte público en una parada.
+- C1-28: Recreación de la fachada de un teatro histórico al atardecer; no es una fotografía documental.
+- C1-29: Una empleada de la administración explica formularios a un ciudadano en ventanilla.
+- C1-30: Varias personas conversan en una reunión informal en una localidad alpina; la imagen no permite identificar su dialecto.
+- C1-31: Investigadoras manipulan muestras a bordo de un buque de investigación.
+- C1-32: Un presentador del tiempo ante un mapa meteorológico ficticio; no es una previsión real.
+- C1-33: Una periodista local entrevista a un vecino sobre el terreno.
+- C1-34: Miembros de una asociación se reúnen para una sesión de trabajo.
+- C1-36: Representantes de distintas partes negocian en una mesa de reunión.
+- C1-37: Una profesional sanitaria atiende a una paciente mayor en una zona clínica.
+- C1-38: Un médico explica información sanitaria con apoyo de una imagen clínica.
+- C1-39: Un equipo de planificación revisa al aire libre un plano urbano con zonas verdes y agua.
+- C1-41: Una mujer sube a un autobús en una parada rural.
+- C1-42: Senderistas avanzan hacia una cabaña de montaña en paisaje alpino.
+- C1-43: Una mujer usa una estación automática de paquetería mientras sostiene un paquete.
+- C1-44: Dos personas revisan juntas documentos de un contrato cotidiano.
+- C1-46: Una médica habla con un paciente; al fondo se ve un mapa regional.

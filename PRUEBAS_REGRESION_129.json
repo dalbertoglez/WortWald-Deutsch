@@ -1,0 +1,1178 @@
+{
+  "scope": "Chromium con scripts reales insertados directamente, almacenamiento aislado, nube y auth no iniciados, PWA adaptado únicamente en el entorno de prueba para resolver la URL. Asociación y DOM verificados; imágenes decodificadas por separado. Service worker simulado en Node.",
+  "stats": {
+    "version": "129",
+    "chapters": 251,
+    "title": "WortWald Deutsch 129"
+  },
+  "mainPanelCount": 676,
+  "mainCovered": 174,
+  "fullyCoveredMain": 87,
+  "dom": [
+    {
+      "id": "A1-01",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-01-1ewmy19-1.webp",
+          "text": "🦊 Fina\nHallo, ich bin Fina."
+        },
+        {
+          "src": "./media71/comic-A1-01-1ewmy19-2.webp",
+          "text": "🐰 Leni\nIch komme aus Bremen."
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-02-y6rlew-1.webp",
+          "text": "🦊 Fina\nDas Brot ist frisch."
+        },
+        {
+          "src": "./media71/comic-A1-02-y6rlew-2.webp",
+          "text": "🐻 Bruno\nHier ist die Milch."
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-03-1twpo2w-1.webp",
+          "text": "🦊 Fina\nDas ist meine Mutter."
+        },
+        {
+          "src": "./media71/comic-A1-03-1twpo2w-2.webp",
+          "text": "🐻 Bruno\nMein Bruder heißt Paul."
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-04-1m7x0dz-1.webp",
+          "text": "🦊 Fina\nWoher kommst du?"
+        },
+        {
+          "src": "./media71/comic-A1-04-1m7x0dz-2.webp",
+          "text": "🐻 Bruno\nIch wohne in Berlin."
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-05-19ylal4-1.webp",
+          "text": "🦊 Fina\nUnsere Wohnung ist klein."
+        },
+        {
+          "src": "./media71/comic-A1-05-19ylal4-2.webp",
+          "text": "🐰 Leni\nWir haben einen Balkon."
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-06-15eorq4-1.webp",
+          "text": "🦊 Fina\nIch lerne Deutsch."
+        },
+        {
+          "src": "./media71/comic-A1-06-15eorq4-2.webp",
+          "text": "🐻 Bruno\nWir sprechen langsam."
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-07-qie3xb-1.webp",
+          "text": "🦊 Fina\nDer Zug fährt um halb neun."
+        },
+        {
+          "src": "./media71/comic-A1-07-qie3xb-2.webp",
+          "text": "🐻 Bruno\nEs ist acht Uhr zehn."
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-08-18py6i0-1.webp",
+          "text": "🦊 Fina\nIch kaufe einen Apfel."
+        },
+        {
+          "src": "./media71/comic-A1-08-18py6i0-2.webp",
+          "text": "🐻 Bruno\nWo ist die Kasse?"
+        }
+      ]
+    },
+    {
+      "id": "A1-09",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-09-kq2kst-1.webp",
+          "text": "🦊 Fina\nIch möchte ein Wasser."
+        },
+        {
+          "src": "./media71/comic-A1-09-kq2kst-2.webp",
+          "text": "🐻 Bruno\nDer Salat ist lecker."
+        }
+      ]
+    },
+    {
+      "id": "A1-10",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-10-u5qsjl-1.webp",
+          "text": "🦊 Fina\nDie Eulen sind braun."
+        },
+        {
+          "src": "./media71/comic-A1-10-u5qsjl-2.webp",
+          "text": "🐻 Bruno\nZwei Hunde spielen."
+        }
+      ]
+    },
+    {
+      "id": "A1-11",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-11-17mcf69-1.webp",
+          "text": "🦊 Fina\nIch habe keine Jacke."
+        },
+        {
+          "src": "./media71/comic-A1-11-17mcf69-2.webp",
+          "text": "🐻 Bruno\nMeine Jacke ist gelb."
+        }
+      ]
+    },
+    {
+      "id": "A1-12",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-12-1p8m35n-1.webp",
+          "text": "🦊 Fina\nHeute lerne ich Deutsch."
+        },
+        {
+          "src": "./media71/comic-A1-12-1p8m35n-2.webp",
+          "text": "🐻 Bruno\nDanach schreibt Fina."
+        }
+      ]
+    },
+    {
+      "id": "A1-13",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-13-c7fc2u-1.webp",
+          "text": "🐻 Bruno\nWo ist der Bahnhof?"
+        },
+        {
+          "src": "./media71/comic-A1-13-c7fc2u-2.webp",
+          "text": "🦉 Otto\nGehen Sie geradeaus."
+        }
+      ]
+    },
+    {
+      "id": "A1-14",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-14-1tdaikm-1.webp",
+          "text": "🦊 Fina\nIch fahre mit dem Bus."
+        },
+        {
+          "src": "./media71/comic-A1-14-1tdaikm-2.webp",
+          "text": "🐻 Bruno\nKann ich Ihnen helfen?"
+        }
+      ]
+    },
+    {
+      "id": "A1-15",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-15-131qmwu-1.webp",
+          "text": "🦊 Fina\nKann ich die Tasche sehen?"
+        },
+        {
+          "src": "./media71/comic-A1-15-131qmwu-2.webp",
+          "text": "🐻 Bruno\nIch muss bezahlen."
+        }
+      ]
+    },
+    {
+      "id": "A1-16",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-16-16ta35g-1.webp",
+          "text": "🦊 Fina\nIch rufe Fina an."
+        },
+        {
+          "src": "./media71/comic-A1-16-16ta35g-2.webp",
+          "text": "🐻 Bruno\nLeni steht früh auf."
+        }
+      ]
+    },
+    {
+      "id": "A1-17",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-17-1az817f-1.webp",
+          "text": "🦊 Fina\nIm Winter schneit es."
+        },
+        {
+          "src": "./media71/comic-A1-17-1az817f-2.webp",
+          "text": "🐻 Bruno\nIch liebe den Sommer."
+        }
+      ]
+    },
+    {
+      "id": "A1-18",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-18-17znkxn-1.webp",
+          "text": "🦊 Fina\nTrinken Sie viel Wasser."
+        },
+        {
+          "src": "./media71/comic-A1-18-17znkxn-2.webp",
+          "text": "🐻 Bruno\nRuhen Sie sich aus."
+        }
+      ]
+    },
+    {
+      "id": "A1-19",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-19-121qcw2-1.webp",
+          "text": "🦊 Fina\nAlles Gute zum Geburtstag!"
+        },
+        {
+          "src": "./media71/comic-A1-19-121qcw2-2.webp",
+          "text": "🐻 Bruno\nLeni kommt später, weil sie arbeitet."
+        }
+      ]
+    },
+    {
+      "id": "A1-20",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-20-hrau33-1.webp",
+          "text": "🦊 Fina\nHaben Sie ein Zimmer?"
+        },
+        {
+          "src": "./media71/comic-A1-20-hrau33-2.webp",
+          "text": "🐻 Bruno\nWir möchten Frühstück."
+        }
+      ]
+    },
+    {
+      "id": "A1-21",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-21-1ka5ojh-1.webp",
+          "text": "🦊 Fina\nWir haben Berlin besucht."
+        },
+        {
+          "src": "./media71/comic-A1-21-1ka5ojh-2.webp",
+          "text": "🐻 Bruno\nWir sind mit der U-Bahn gefahren."
+        }
+      ]
+    },
+    {
+      "id": "A1-22",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-22-j6byxz-1.webp",
+          "text": "🦊 Fina\nIch will zeichnen."
+        },
+        {
+          "src": "./media71/comic-A1-22-j6byxz-2.webp",
+          "text": "🐻 Bruno\nWir können ins Kino gehen."
+        }
+      ]
+    },
+    {
+      "id": "A1-23",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-23-1w3krsf-1.webp",
+          "text": "🦊 Fina\nWir sind nach Bremen gefahren."
+        },
+        {
+          "src": "./media71/comic-A1-23-1w3krsf-2.webp",
+          "text": "🐻 Bruno\nWir haben Kuchen gegessen."
+        }
+      ]
+    },
+    {
+      "id": "A1-24",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-24-1vpzo2e-1.webp",
+          "text": "🦊 Fina\nWir verstehen Deutsch."
+        },
+        {
+          "src": "./media71/comic-A1-24-1vpzo2e-2.webp",
+          "text": "🐻 Bruno\nÜbung macht den Meister."
+        }
+      ]
+    },
+    {
+      "id": "A1-25",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-25-1rqomyr-1.webp",
+          "text": "🦊 Fina\nMila möchte ein Buch lesen."
+        },
+        {
+          "src": "./media71/comic-A1-25-1rqomyr-2.webp",
+          "text": "🐻 Bruno\nWo bekomme ich eine Karte?"
+        }
+      ]
+    },
+    {
+      "id": "A1-26",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-26-yssup4-1.webp",
+          "text": "🦊 Fina\nIch brauche etwas gegen Kopfschmerzen."
+        },
+        {
+          "src": "./media71/comic-A1-26-yssup4-2.webp",
+          "text": "🐻 Bruno\nAm Morgen geht es mir besser."
+        }
+      ]
+    },
+    {
+      "id": "A1-27",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-27-g9y0wl-1.webp",
+          "text": "🦊 Fina\nWir fahren an einen See."
+        },
+        {
+          "src": "./media71/comic-A1-27-g9y0wl-2.webp",
+          "text": "🐻 Bruno\nDas Wasser ist noch kalt."
+        }
+      ]
+    },
+    {
+      "id": "A1-28",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-28-1osf16-1.webp",
+          "text": "🦊 Fina\nLeni muss heute lernen."
+        },
+        {
+          "src": "./media71/comic-A1-28-1osf16-2.webp",
+          "text": "🐻 Bruno\nWir helfen beim Aufräumen."
+        }
+      ]
+    },
+    {
+      "id": "A1-29",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-29-1gyjlmo-1.webp",
+          "text": "🦊 Fina\nDas Paket liegt in einer Filiale."
+        },
+        {
+          "src": "./media71/comic-A1-29-1gyjlmo-2.webp",
+          "text": "🐻 Bruno\nIch brauche meinen Ausweis."
+        }
+      ]
+    },
+    {
+      "id": "A1-30",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-30-1y2c7p7-1.webp",
+          "text": "🦊 Fina\nWir wollen ins Museum gehen."
+        },
+        {
+          "src": "./media71/comic-A1-30-1y2c7p7-2.webp",
+          "text": "🐻 Bruno\nAlle freuen sich auf den Ausflug."
+        }
+      ]
+    },
+    {
+      "id": "A1-31",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-31-1px83go-1.webp",
+          "text": "🦊 Fina\nFina trifft Mila am Morgen."
+        },
+        {
+          "src": "./media71/comic-A1-31-1px83go-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-32",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-32-1auvwo-1.webp",
+          "text": "🦊 Fina\nBruno kocht heute mit Leni."
+        },
+        {
+          "src": "./media71/comic-A1-32-1auvwo-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-33",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-33-1dr1xfl-1.webp",
+          "text": "🦊 Fina\nFina und Leni fahren mit der Bahn."
+        },
+        {
+          "src": "./media71/comic-A1-33-1dr1xfl-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-34",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-34-fv1qhd-1.webp",
+          "text": "🦊 Fina\nMila richtet ihr neues Zimmer ein."
+        },
+        {
+          "src": "./media71/comic-A1-34-fv1qhd-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-35",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-35-1863tgi-1.webp",
+          "text": "🦊 Fina\nLeni sucht Kleidung für eine Feier."
+        },
+        {
+          "src": "./media71/comic-A1-35-1863tgi-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-36",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-36-jreqdv-1.webp",
+          "text": "🦊 Fina\nOtto beobachtet das Wetter und die Natur."
+        },
+        {
+          "src": "./media71/comic-A1-36-jreqdv-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-37",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-37-nnzyvd-1.webp",
+          "text": "🦊 Fina\nMila prüft eine technische Lösung."
+        },
+        {
+          "src": "./media71/comic-A1-37-nnzyvd-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-38",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-38-geyaks-1.webp",
+          "text": "🦊 Fina\nBruno beginnt eine neue Aufgabe bei der Arbeit."
+        },
+        {
+          "src": "./media71/comic-A1-38-geyaks-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A1-39",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-39-14yh5gn-1.webp",
+          "text": "🦊 Fina\nDer Torwart hält den Ball."
+        },
+        {
+          "src": "./media71/comic-A1-39-14yh5gn-2.webp",
+          "text": "🐻 Bruno\nWir spielen heute Fußball."
+        }
+      ]
+    },
+    {
+      "id": "A1-40",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-40-r295dr-1.webp",
+          "text": "🦊 Fina\nIch habe Halsschmerzen."
+        },
+        {
+          "src": "./media71/comic-A1-40-r295dr-2.webp",
+          "text": "🐻 Bruno\nMein Bauch tut weh."
+        }
+      ]
+    },
+    {
+      "id": "A1-41",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-41-1ltxt0k-1.webp",
+          "text": "🦊 Fina\nSlowenien liegt in Europa."
+        },
+        {
+          "src": "./media71/comic-A1-41-1ltxt0k-2.webp",
+          "text": "🐻 Bruno\nWir fahren nach Kroatien."
+        }
+      ]
+    },
+    {
+      "id": "A1-42",
+      "panels": [
+        {
+          "src": "./media71/comic-A1-42-u0o1m0-1.webp",
+          "text": "🦊 Fina\nDie Klippe ist sehr hoch."
+        },
+        {
+          "src": "./media71/comic-A1-42-u0o1m0-2.webp",
+          "text": "🐻 Bruno\nAm Strand gibt es viele Muscheln."
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-01-19kbo8u-1.webp",
+          "text": "🦊 Fina\nIch habe ein Buch gelesen."
+        },
+        {
+          "src": "./media71/comic-A2-01-19kbo8u-2.webp",
+          "text": "🐻 Bruno\nBruno ist in die Berge gefahren."
+        }
+      ]
+    },
+    {
+      "id": "A2-02",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-02-qpj53w-1.webp",
+          "text": "🦊 Fina\nIch stelle das Buch ins Regal."
+        },
+        {
+          "src": "./media71/comic-A2-02-qpj53w-2.webp",
+          "text": "🐻 Bruno\nDas Buch steht im Regal."
+        }
+      ]
+    },
+    {
+      "id": "A2-03",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-03-1g2msob-1.webp",
+          "text": "🦊 Fina\nAls ich klein war, las ich viel."
+        },
+        {
+          "src": "./media71/comic-A2-03-1g2msob-2.webp",
+          "text": "🐻 Bruno\nWenn es regnet, bleibe ich zu Hause."
+        }
+      ]
+    },
+    {
+      "id": "A2-04",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-04-1knjodt-1.webp",
+          "text": "🦊 Fina\nFrüher war ich schüchtern."
+        },
+        {
+          "src": "./media71/comic-A2-04-1knjodt-2.webp",
+          "text": "🐻 Bruno\nIch hatte viele Bücher."
+        }
+      ]
+    },
+    {
+      "id": "A2-05",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-05-1wc8kv1-1.webp",
+          "text": "🦊 Fina\nBremen ist kleiner als Berlin."
+        },
+        {
+          "src": "./media71/comic-A2-05-1wc8kv1-2.webp",
+          "text": "🐻 Bruno\nAm liebsten mag ich Tee."
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-06-1rmcjew-1.webp",
+          "text": "🦊 Fina\nIch glaube, dass er kommt."
+        },
+        {
+          "src": "./media71/comic-A2-06-1rmcjew-2.webp",
+          "text": "🐻 Bruno\nIch bleibe hier, weil es regnet."
+        }
+      ]
+    },
+    {
+      "id": "A2-07",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-07-1ykhi37-1.webp",
+          "text": "🦊 Fina\nIch ziehe mich an."
+        },
+        {
+          "src": "./media71/comic-A2-07-1ykhi37-2.webp",
+          "text": "🐻 Bruno\nIch beeile mich."
+        }
+      ]
+    },
+    {
+      "id": "A2-08",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-08-19wbadp-1.webp",
+          "text": "🦊 Fina\nIch gebe dir das Buch."
+        },
+        {
+          "src": "./media71/comic-A2-08-19wbadp-2.webp",
+          "text": "🐻 Bruno\nMila schickt Otto eine Karte."
+        }
+      ]
+    },
+    {
+      "id": "A2-09",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-09-1dqonwa-1.webp",
+          "text": "🦊 Fina\nDas ist der Hund, der hier spielt."
+        },
+        {
+          "src": "./media71/comic-A2-09-1dqonwa-2.webp",
+          "text": "🐻 Bruno\nSie hat ein Klavier, das alt ist."
+        }
+      ]
+    },
+    {
+      "id": "A2-10",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-10-nusth3-1.webp",
+          "text": "🦊 Fina\nIch werde Deutsch lernen."
+        },
+        {
+          "src": "./media71/comic-A2-10-nusth3-2.webp",
+          "text": "🐻 Bruno\nWir werden reisen."
+        }
+      ]
+    },
+    {
+      "id": "A2-11",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-11-pagn6p-1.webp",
+          "text": "🦊 Fina\nIch versuche, Deutsch zu lernen."
+        },
+        {
+          "src": "./media71/comic-A2-11-pagn6p-2.webp",
+          "text": "🐻 Bruno\nEs ist leicht, das zu machen."
+        }
+      ]
+    },
+    {
+      "id": "A2-12",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-12-11olnoe-1.webp",
+          "text": "🦊 Fina\nObwohl es regnet, gehen wir raus."
+        },
+        {
+          "src": "./media71/comic-A2-12-11olnoe-2.webp",
+          "text": "🐻 Bruno\nEs regnet. Trotzdem gehe ich."
+        }
+      ]
+    },
+    {
+      "id": "A2-13",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-13-1vmfx31-1.webp",
+          "text": "🦊 Fina\nKönnten Sie mir helfen?"
+        },
+        {
+          "src": "./media71/comic-A2-13-1vmfx31-2.webp",
+          "text": "🐻 Bruno\nIch hätte gern einen Tee."
+        }
+      ]
+    },
+    {
+      "id": "A2-14",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-14-a0fur3-1.webp",
+          "text": "🦊 Fina\nIch warte auf den Bus."
+        },
+        {
+          "src": "./media71/comic-A2-14-a0fur3-2.webp",
+          "text": "🐰 Leni\nWorauf wartest du?"
+        }
+      ]
+    },
+    {
+      "id": "A2-15",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-15-lzw9jx-1.webp",
+          "text": "🦊 Fina\nDer schwarze Mantel ist warm."
+        },
+        {
+          "src": "./media71/comic-A2-15-lzw9jx-2.webp",
+          "text": "🐻 Bruno\nIch suche einen warmen Mantel."
+        }
+      ]
+    },
+    {
+      "id": "A2-16",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-16-2kuzd6-1.webp",
+          "text": "🦊 Fina\nKönnten Sie mir bitte helfen?"
+        },
+        {
+          "src": "./media71/comic-A2-16-2kuzd6-2.webp",
+          "text": "🐻 Bruno\nVielen Dank im Voraus."
+        }
+      ]
+    },
+    {
+      "id": "A2-17",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-17-158p628-1.webp",
+          "text": "🦊 Fina\nObwohl es am Morgen regnet, gehen Fina und Leni wandern."
+        },
+        {
+          "src": "./media71/comic-A2-17-158p628-2.webp",
+          "text": "🐻 Bruno\nNach einer Pause erreichen sie einen schönen Aussichtspunkt."
+        }
+      ]
+    },
+    {
+      "id": "A2-18",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-18-1s6p46t-1.webp",
+          "text": "🦊 Fina\nMila möchte Otto ein Paket schicken."
+        },
+        {
+          "src": "./media71/comic-A2-18-1s6p46t-2.webp",
+          "text": "🐻 Bruno\nIn der Postfiliale fragt sie nach dem Liefertermin."
+        }
+      ]
+    },
+    {
+      "id": "A2-19",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-19-ndznle-1.webp",
+          "text": "🦊 Fina\nLeni lädt ihre Freunde zum Essen ein."
+        },
+        {
+          "src": "./media71/comic-A2-19-ndznle-2.webp",
+          "text": "🐻 Bruno\nSie bereitet ein Gericht zu, das alle essen können."
+        }
+      ]
+    },
+    {
+      "id": "A2-20",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-20-1hq0e26-1.webp",
+          "text": "🦊 Fina\nFina hat ein Hotelzimmer reserviert."
+        },
+        {
+          "src": "./media71/comic-A2-20-1hq0e26-2.webp",
+          "text": "🐻 Bruno\nSie fragt höflich nach einer Alternative."
+        }
+      ]
+    },
+    {
+      "id": "A2-21",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-21-1jq2q9u-1.webp",
+          "text": "🦊 Fina\nBruno wartet am Bahnhof auf seinen Zug."
+        },
+        {
+          "src": "./media71/comic-A2-21-1jq2q9u-2.webp",
+          "text": "🐻 Bruno\nBruno fragt nach einer anderen Verbindung."
+        }
+      ]
+    },
+    {
+      "id": "A2-22",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-22-15o3q0k-1.webp",
+          "text": "🦊 Fina\nBruno fühlt sich seit gestern nicht gut."
+        },
+        {
+          "src": "./media71/comic-A2-22-15o3q0k-2.webp",
+          "text": "🐻 Bruno\nNach der Untersuchung soll er viel trinken und sich ausruhen."
+        }
+      ]
+    },
+    {
+      "id": "A2-23",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-23-1tqicpm-1.webp",
+          "text": "🦊 Fina\nMila findet ein altes Fotoalbum im Schrank."
+        },
+        {
+          "src": "./media71/comic-A2-23-1tqicpm-2.webp",
+          "text": "🐻 Bruno\nAuf einem Foto spielt sie mit ihren Freunden im Garten."
+        }
+      ]
+    },
+    {
+      "id": "A2-24",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-24-1dzrpzv-1.webp",
+          "text": "🦊 Fina\nDie Freunde planen eine kleine Abschiedsfeier."
+        },
+        {
+          "src": "./media71/comic-A2-24-1dzrpzv-2.webp",
+          "text": "🐻 Bruno\nFina hat vergessen, rechtzeitig Einladungen zu verschicken."
+        }
+      ]
+    },
+    {
+      "id": "A2-25",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-25-1bvtu1k-1.webp",
+          "text": "🦊 Fina\nDie Heizung funktioniert nicht."
+        },
+        {
+          "src": "./media71/comic-A2-25-1bvtu1k-2.webp",
+          "text": "🐻 Bruno\nEin Techniker kommt morgen."
+        }
+      ]
+    },
+    {
+      "id": "A2-26",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-26-1v2zrxj-1.webp",
+          "text": "🦊 Fina\nMein Koffer ist nicht angekommen."
+        },
+        {
+          "src": "./media71/comic-A2-26-1v2zrxj-2.webp",
+          "text": "🐻 Bruno\nIch möchte den Verlust melden."
+        }
+      ]
+    },
+    {
+      "id": "A2-27",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-27-4sp7a8-1.webp",
+          "text": "🦊 Fina\nWir müssen die Mengen ändern."
+        },
+        {
+          "src": "./media71/comic-A2-27-4sp7a8-2.webp",
+          "text": "🐻 Bruno\nDieses Gemüse kommt aus der Region."
+        }
+      ]
+    },
+    {
+      "id": "A2-28",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-28-3c28yv-1.webp",
+          "text": "🦊 Fina\nIch möchte einen Termin vereinbaren."
+        },
+        {
+          "src": "./media71/comic-A2-28-3c28yv-2.webp",
+          "text": "🐻 Bruno\nWelche Unterlagen brauche ich?"
+        }
+      ]
+    },
+    {
+      "id": "A2-29",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-29-6iv975-1.webp",
+          "text": "🦊 Fina\nObwohl es regnet, gehen wir hinaus."
+        },
+        {
+          "src": "./media71/comic-A2-29-6iv975-2.webp",
+          "text": "🐻 Bruno\nWir könnten ins Museum gehen."
+        }
+      ]
+    },
+    {
+      "id": "A2-30",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-30-obnuol-1.webp",
+          "text": "🦊 Fina\nKönnten Sie mir bitte helfen?"
+        },
+        {
+          "src": "./media71/comic-A2-30-obnuol-2.webp",
+          "text": "🐻 Bruno\nIch hätte gern eine Bestätigung."
+        }
+      ]
+    },
+    {
+      "id": "A2-31",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-31-1jyo66x-1.webp",
+          "text": "🦊 Fina\nDie Freunde treffen sich im Sportverein."
+        },
+        {
+          "src": "./media71/comic-A2-31-1jyo66x-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-32",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-32-geyaks-1.webp",
+          "text": "🦊 Fina\nBruno beginnt eine neue Aufgabe bei der Arbeit."
+        },
+        {
+          "src": "./media71/comic-A2-32-geyaks-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-33",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-33-1lgvgc5-1.webp",
+          "text": "🦊 Fina\nMila vergleicht mehrere Angebote."
+        },
+        {
+          "src": "./media71/comic-A2-33-1lgvgc5-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-34",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-34-jreqdv-1.webp",
+          "text": "🦊 Fina\nOtto beobachtet das Wetter und die Natur."
+        },
+        {
+          "src": "./media71/comic-A2-34-jreqdv-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-35",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-35-1y2sfqm-1.webp",
+          "text": "🦊 Fina\nOtto bereitet eine Unterrichtsstunde vor."
+        },
+        {
+          "src": "./media71/comic-A2-35-1y2sfqm-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-36",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-36-uyitkz-1.webp",
+          "text": "🦊 Fina\nFina liest zwei unterschiedliche Berichte über dasselbe Ereignis."
+        },
+        {
+          "src": "./media71/comic-A2-36-uyitkz-2.webp",
+          "text": "🐻 Bruno\nWir sprechen über dieses Thema."
+        }
+      ]
+    },
+    {
+      "id": "A2-37",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-37-mysew-1.webp",
+          "text": "🦊 Fina\nDie Kopfhörer funktionieren leider nicht."
+        },
+        {
+          "src": "./media71/comic-A2-37-mysew-2.webp",
+          "text": "🐻 Bruno\nIch habe die Quittung dabei."
+        }
+      ]
+    },
+    {
+      "id": "A2-38",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-38-1ssl90b-1.webp",
+          "text": "🦊 Fina\nDer Schiedsrichter gibt einen Elfmeter."
+        },
+        {
+          "src": "./media71/comic-A2-38-1ssl90b-2.webp",
+          "text": "🐻 Bruno\nDas Spiel endet zwei zu eins."
+        }
+      ]
+    },
+    {
+      "id": "A2-39",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-39-14u2k2e-1.webp",
+          "text": "🦊 Fina\nSeit wann haben Sie diese Beschwerden?"
+        },
+        {
+          "src": "./media71/comic-A2-39-14u2k2e-2.webp",
+          "text": "🐻 Bruno\nBitte atmen Sie tief ein."
+        }
+      ]
+    },
+    {
+      "id": "A2-40",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-40-1077db1-1.webp",
+          "text": "🦊 Fina\nDer Wanderweg führt ins Tal."
+        },
+        {
+          "src": "./media71/comic-A2-40-1077db1-2.webp",
+          "text": "🐻 Bruno\nWir machen an der Hütte eine Pause."
+        }
+      ]
+    },
+    {
+      "id": "A2-41",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-41-1dicczl-1.webp",
+          "text": "🦊 Fina\nWir gießen die Pflanzen am Morgen."
+        },
+        {
+          "src": "./media71/comic-A2-41-1dicczl-2.webp",
+          "text": "🐻 Bruno\nDie Tomaten sind schon reif."
+        }
+      ]
+    },
+    {
+      "id": "A2-42",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-42-ivi76m-1.webp",
+          "text": "🦊 Fina\nWir legen Blumen auf das Grab."
+        },
+        {
+          "src": "./media71/comic-A2-42-ivi76m-2.webp",
+          "text": "🐻 Bruno\nDie Familie erinnert sich an sie."
+        }
+      ]
+    },
+    {
+      "id": "A2-43",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-43-1mowlg2-1.webp",
+          "text": "🦊 Fina\nDer Zug hat zwanzig Minuten Verspätung."
+        },
+        {
+          "src": "./media71/comic-A2-43-1mowlg2-2.webp",
+          "text": "🐻 Bruno\nAn welchem Gleis fährt der Zug ab?"
+        }
+      ]
+    },
+    {
+      "id": "A2-44",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-44-16co64w-1.webp",
+          "text": "🦊 Fina\nWir müssen die Möbel aufbauen."
+        },
+        {
+          "src": "./media71/comic-A2-44-16co64w-2.webp",
+          "text": "🐻 Bruno\nDer Wasserhahn tropft."
+        }
+      ]
+    },
+    {
+      "id": "A2-45",
+      "panels": [
+        {
+          "src": "./media71/comic-A2-45-18zbis8-1.webp",
+          "text": "🦊 Fina\nHeute gibt es ein Gewitter."
+        },
+        {
+          "src": "./media71/comic-A2-45-18zbis8-2.webp",
+          "text": "🐻 Bruno\nMorgen wird es sonniger."
+        }
+      ]
+    }
+  ],
+  "fourViewports": true,
+  "threeModes": true,
+  "errors": [],
+  "serviceWorker": {
+    "ok": true,
+    "total": 1081,
+    "damagedRecovered": "./media69/ww100-B2-06.webp",
+    "networkFetches": 281,
+    "reused": 800,
+    "simulation": true
+  },
+  "engineUnchangedExceptMappingAndRelease": true,
+  "imagesDecoded": 174,
+  "covers": 251,
+  "culture": 251,
+  "newPanels": 90,
+  "nativeResolutionRange": {
+    "width": [
+      107,
+      241
+    ],
+    "height": [
+      90,
+      170
+    ]
+  },
+  "newMediaBytes": 869566,
+  "production": {
+    "acceptedPanels": 90,
+    "sourceCompositesUsed": 3,
+    "promotionalPosters": 0,
+    "discardedHumanCharacterSheets": 2,
+    "quality": "provisional, small native resolution; no artificial upscaling"
+  }
+}
