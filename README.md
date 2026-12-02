@@ -1,3 +1,131 @@
+# WortWald Deutsch 143 — Ampliación editorial
+
+41.392 preguntas gramaticales activas, 9.045 recuperadas y 439 nuevas. Consultar AUDITORIA_143.md y CONTINUIDAD.md. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 142 — Correcciones pedagógicas autorizadas
+
+Desafío de dominio con 100 preguntas del fascículo y 16 bancos diversificados. Consultar AUDITORIA_142.md y CONTINUIDAD.md. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 141 — Auditoría conjunta final
+
+Versión de auditoría conservadora; consultar AUDITORIA_141.md. Interfaz y lógica de aprendizaje sin modificaciones. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 140 — Grammatik IV
+
+Microlecciones más cortas y repaso anterior exclusivamente en Consolidación. Conservar configuración Firebase real y .git. Consultar AUDITORIA_140.md.
+
+---
+
+# WortWald Deutsch 139 — Grammatik III
+
+Base: PWA 138; actualización acumulativa desde 131. Auditoría estructural de todos los bancos y revisión editorial dirigida. No es certificación MCER ni revisión lingüística individual de todas las filas.
+
+## Resultados
+- 161 notas y 372 vinculaciones en 251 fascículos, sin cambios de ruta ni de explicaciones. 18 bancos intervenidos; 42.407 filas antes, 40.825 activas ahora. Se añaden 89 filas editoriales, se retiran 1.671 de la selección activa y se conservan en GRAMATICA_CUARENTENA_139.json para revisión posterior. No se eliminan del historial de contenidos.
+- 839 preguntas de a2-dass y 832 de a2-obwohl utilizaban la pasiva de proceso anticipada respecto de B1. Se retiran esas familias de A2, con 141 y 145 filas activas restantes respectivamente. Los bancos de B1 dedicados a la pasiva permanecen. Se añaden ejercicios de conjunción, verbo final, V2, contraste y coma. No quedan referencias a werden/wird/wurde/worden en enunciados/respuestas de esos dos bancos A2 tras la revisión.
+- 400 contrastes de mayúscula/minúscula, en seis notas, se conservan y señalan explícitamente. Se fuerzan opciones cerradas en la práctica y exámenes nuevos y se compara la grafía literalmente, sin neutralizar la mayúscula ni otorgar corrección parcial en estos contrastes. Se reemplazan 32 distractores inventados en -ent por participios reales, contando también las variantes de oración completa.
+- Se diversifica la selección con familia de consigna y exposición acumulada dentro de cada bloque. Si hay una familia aún no practicada y una fila disponible, se selecciona antes de repetir. La semilla mantiene el orden variable de candidatos; se preservan las cuotas obligatorias y los paradigmas. También se usa en la cuota gramatical de los exámenes que pasan por ww137ExamGrammar. No se afirma que todas las rutas antiguas de repaso empleen este selector.
+- 89 nuevas filas repartidas en 12 bancos: subordinación, concesión, infinitivo con zu, finalidad, interrogativas indirectas, futuro, Perfekt, adverbios pronominales, lassen, numerales, subordinadas sustantivas y comparativas. No se generan cientos de variantes superficiales. Se corrige un referente ambiguo de sie.
+- A1-11: Es ist regnerisch. A1-22: Es ist Sonntag. Se corrigen cinco apariciones en datos y una en el motor; solo cambian los relatos de esos dos fascículos en el volcado, no los diálogos. Se conserva deliberadamente el ejemplo incorrecto citado como error en la nota de es impersonal.
+
+
+Consultar AUDITORIA_139.md, GRAMATICA_139.json, GRAMATICA_RUTA_139.json, GRAMATICA_CUARENTENA_139.json y PRUEBAS_REGRESION_139.json. Próxima fase: duración de microlecciones, recuperación y evaluación acumulativa. Conservar configuración real de Firebase, .git, dominio y progreso.
+
+---
+
+# WortWald Deutsch 138 — Grammatik II
+
+Base: PWA 137; actualización acumulativa desde 131. Segunda revisión editorial dirigida y revisión estructural de todas las notas, sin pretender certificación MCER ni auditoría semántica individual de cada pregunta.
+
+## Resultados
+- 161 notas (159 antes), 42.407 filas (42.271 antes), 372 vinculaciones (360 antes), 95 fascículos con varias notas (91 antes), máximo 5. 25 notas reformuladas de manera sustantiva (incluidas las dos nuevas); 45 párrafos de consignas genéricas repetidas retirados de C1/C2. Ocho bancos intervenidos.
+- Pronombres de acusativo A1-08 y de dativo A1-14: nuevas notas separadas de los artículos y casos, con 57 y 56 filas respectivamente (54 nuevas por nota y filas preexistentes reasignadas). Primer contacto: nueve ejercicios obligatorios, con los nueve referentes personales, selección por semilla y recuperación posterior.
+- Plural desde A1-05; es impersonal desde A1-07. Diferenciación entre ubicación/destino y caso, entre Perfekt básico/avanzado y entre relativas A2/B1. Modales ampliados, incluidos mögen y möchten, 20 filas nuevas; relativas B1, 8 filas nuevas.
+- Declinación débil en A2 limitada a acusativo/dativo, 72 filas de genitivo trasladadas a la nota de flexión débil/mixta de B1-19 (tras la introducción formal del genitivo). Se conserva el identificador de las notas existentes. No se suprime material del banco para eliminar redundancias superficiales.
+- Infinitivo con zu: actualización de la coma conforme a la norma alemana de 2024. Fuentes consultadas: https://www.duden.de/sprachwissen/rechtschreibregeln/komma y https://www.duden.de/sprachwissen/sprachratgeber/Das-Komma-bei-Infinitivgruppen y https://www.duden.de/sprachwissen/sprachratgeber/Kein-Komma-bei-Infinitivgruppen . Se diferencia el grupo subordinado del predicado único y del infinitivo no ampliado.
+- Restricción adicional de ejercicios de posesivos tempranos y de Perfekt A2 con subordinación explícita antes de A2-06. No se cambia texto narrativo ni identificadores de diálogos.
+
+
+Consultar AUDITORIA_138.md, GRAMATICA_138.json, GRAMATICA_RUTA_138.json y PRUEBAS_REGRESION_138.json. Siguiente fase: auditoría intensiva de preguntas y distractores. Conservar configuración real de Firebase, .git, dominio y progreso.
+
+---
+
+# WortWald Deutsch 137 — Grammatik I
+
+Base: PWA 136. Parche acumulativo desde 131. Primera auditoría curricular estructural con correcciones editoriales dirigidas, no certificación MCER ni revisión individual exhaustiva del banco.
+
+## Resultados
+- 159 notas (antes 157); 42,271 filas (antes 42.178); 360 vinculaciones de 251 fascículos, 91 con más de una nota; máximo 4.
+- 12 notas editadas o nuevas, 6 bancos intervenidos, 26 reasignaciones de nota principal. Dos nuevas notas: sein y preguntas indirectas A2.
+- A1-01: pronombres, sein, presente y V2. A1-02: artículos, indefinidos y preguntas. A1-03: haben, acusativo y posesivos. Se conserva el identificador histórico sein-haben para haben, sin convertirlo en una segunda nota de sein ni borrar datos del usuario.
+- Adelanto de separables e irregulares (A1-06), modales (A1-09), dativo/preposiciones y contracciones (A1-13); pasado A2-03 y pluscuamperfecto B1-05. Las preguntas indirectas A2 se distinguen de la ampliación B1. Se diferencian lassen I y II.
+- Orden de biblioteca por primera aparición; vínculos principal/secundarios y primera introducción alineados. Catálogo y ruta completos en GRAMATICA_137.json y GRAMATICA_RUTA_137.json.
+
+
+Consultar AUDITORIA_137.md, GRAMATICA_137.json, GRAMATICA_RUTA_137.json y PRUEBAS_REGRESION_137.json. Próxima fase: auditoría semántica por objetivo y validación de la práctica en todos los niveles. Conservar configuración real de Firebase, .git, dominio y progreso.
+
+---
+
+# WortWald Deutsch 136 — Comic X
+
+- Base exacta: ZIP completo 135. Actualización acumulativa desde 131.
+- 44 nuevas viñetas de C2-19–29, cuatro láminas narrativas válidas de 12 escenas; cuatro celdas de reserva excluidas. 676/676 viñetas principales y 251/251 guiones completos. Sin carteles promocionales incorporados. Los cuatro interlocutores aparecen en el orden previsto; algunos dibujos incluyen personajes humanos secundarios y símbolos de pensamiento, sin diálogo incrustado. Revisión fina de calidad y continuidad de todas las viñetas pendiente. No se afirma que todas las variantes narrativas estén ilustradas.
+- Se conservan datos didácticos, gramática, aleatorización, semillas, audio, perfiles y Firebase. Únicos cambios del motor: registro visual y versión. Conservar configuración real de Firebase, .git, dominio y progreso.
+- Próxima fase: auditoría gramatical profunda; separar sein y haben en notas independientes, introducir sein desde A1-01, garantizar práctica de objetivos obligatorios, vincular múltiples notas cuando proceda y comprobar cobertura efectiva de los seis niveles. Preservar semillas, progreso y separación entre vocabulario y gramática. Después: revisión visual y consolidación técnica.
+- Pruebas: sintaxis JS, ejecución aislada del registro, decodificación y hashes de 676 viñetas, hashes de archivos de instalación y equivalencia de parche desde 131. Chromium bloqueó la navegación por política del entorno (ERR_BLOCKED_BY_ADMINISTRATOR); no se ha probado el visor completo ni el service worker en ejecución, Firebase real ni dispositivos físicos.
+
+---
+
+# WortWald Deutsch 135 — Comic IX
+
+- Base exacta: ZIP completo 134. Actualización acumulativa desde 131.
+- Se incorporan 72 viñetas contextuales de C2-01–18 (6 láminas válidas de 12 escenas), 632/676 en total y 240/251 guiones principales completos. Quedan C2-19–29: 44 viñetas.
+- Los intentos posteriores produjeron escenas aisladas y una infografía con datos ficticios; no se incorporan. No se confunde el contexto narrativo con la identificación exacta del hablante: varias escenas centran a otro personaje. Revisión fina pendiente.
+- Se mantienen íntegros datos didácticos, gramática, aleatorización, semillas, audio, perfiles y Firebase. Únicos cambios del motor: registro visual y versión. Conservar configuración real de Firebase, .git, dominio y progreso.
+- Próxima fase: completar 44 viñetas de C2; después auditoría gramatical (sein desde A1-01, separar sein y haben, cobertura obligatoria de objetivos y notas múltiples).
+- Pruebas: sintaxis JS, ejecución aislada del registro, decodificación y hashes de 632 viñetas, hashes de archivos de instalación y equivalencia de parche desde 131. No se ha probado Chromium real, Firebase ni dispositivos físicos.
+
+---
+
+# WortWald Deutsch 134 — Comic VIII
+
+- Base de trabajo: 133. Parche acumulativo desde el ZIP completo 131.
+- 150 viñetas nuevas de C1-01 a C1-46. C1 completo: 150/150 paneles y 46/46 guiones principales. Total: 560/676 paneles, 222/251 guiones completos; quedan 116 paneles (C2: 116).
+- Diez láminas narrativas de 15 celdas; el flujo visual se ha ajustado al sistema que permite más de 60 viñetas por versión.
+- 150 WebP nuevos recortados desde las nuevas láminas. 560 imágenes de cómic decodificadas. 1453 recursos multimedia.
+- Motor 133 actualizado únicamente para incorporar asociaciones de panel, inventario, versión y caché PWA.
+
+## Verificación definitiva de entrega
+- 150 viñetas principales C1 (46 fascículos), 560/676 en total. 222/251 guiones principales completos. Las asociaciones se han contrastado con el registro JS y el inventario; 560 imágenes decodificadas y hashes únicos.
+- El parche 131 → 134 se calcula por diferencia de contenido e incluye las versiones 132 y 133, además de la 134. Se conserva el fichero Firebase real fuera del paquete, así como `.git`, y no se cambia el código de datos, perfiles, sesiones, autenticación ni nube.
+- Se sincroniza el identificador alternativo de versión del motor y se habilita reutilizar el inventario 133 verificado.
+- Las ilustraciones son contextuales: pueden mostrar otro interlocutor o un gesto no literal; quedan pendientes la continuidad fina y la revisión en dispositivo real. No se afirma que todas las variantes alternativas estén ilustradas.
+- Validación de archivos y sintaxis JS completada. Chromium bloqueó la navegación en el entorno de pruebas; no se ha verificado el renderizado completo, el service worker real ni Firebase en producción.
+
+---
+
+# WortWald Deutsch 133 — Comic VII
+
+- Base de trabajo: 132. Parche acumulativo desde el ZIP completo 131, última instalación confirmada.
+- 89 viñetas nuevas de B2-19 a B2-46. B2 completo: 150/150 paneles y 46/46 guiones principales. Total: 410/676 paneles, 176/251 guiones completos; quedan 266 paneles (C1: 150, C2: 116).
+- Ocho láminas narrativas; siete cuadros de reserva excluidos. Las ilustraciones representan el contexto del diálogo, no necesariamente cada detalle literal, interlocutor o gesto. Algunos cuadros son repetitivos en composición; revisar continuidad, protagonismo y precisión en la fase de calidad visual. Texto alemán y audio independientes. No se incluyen todas las variantes.
+- 89 WebP nuevos de 346 × 346 px. 410 imágenes de cómic decodificadas, hashes distintos. 1303 recursos multimedia, 1317 recursos de instalación. 748 hashes de ilustraciones acumulados.
+- Motor 132 idéntico salvo registro de imágenes y versión (incluido identificador residual corregido). Gramática, datos, semillas, audio, Firebase, perfiles, progreso y manifiesto de identidad intactos.
+- Prueba Chromium aislada: 251 guiones contrastados, 176 cómics renderizados con sus textos y asociaciones, tres modos de lectura y cuatro tamaños de pantalla comprobados. Service worker simulado desde 131: 1317 recursos y recuperación de imagen dañada. No equivale a prueba en producción o teléfono físico.
+- Conservar .git, configuración Firebase real y dominio/ruta. Siguiente fase: C1. Tras las viñetas, auditoría gramatical: separar sein y haben, sein desde A1-01, práctica obligatoria y varias notas cuando proceda.
+
+---
+
+# WortWald Deutsch 132 — Comic VI
+
+60 viñetas nuevas B2-01–18. Actualización 131 → 132. Consultar AUDITORIA_132.md y CONTINUIDAD.md. Conservar configuración Firebase real, .git y progreso.
+
 # WortWald Deutsch 131 — Comic V
 
 60 viñetas nuevas; B1 completo. 261/676 paneles principales. Actualización acumulativa 122 → 131. Consultar AUDITORIA_131.md y CONTINUIDAD.md. Conservar `.git`, configuración Firebase y progreso.

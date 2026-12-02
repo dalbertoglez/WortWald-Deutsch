@@ -1,0 +1,100 @@
+# WortWald Deutsch 133 — Comic VII
+
+- Base de trabajo: 132. Parche acumulativo desde el ZIP completo 131, última instalación confirmada.
+- 89 viñetas nuevas de B2-19 a B2-46. B2 completo: 150/150 paneles y 46/46 guiones principales. Total: 410/676 paneles, 176/251 guiones completos; quedan 266 paneles (C1: 150, C2: 116).
+- Ocho láminas narrativas; siete cuadros de reserva excluidos. Las ilustraciones representan el contexto del diálogo, no necesariamente cada detalle literal, interlocutor o gesto. Algunos cuadros son repetitivos en composición; revisar continuidad, protagonismo y precisión en la fase de calidad visual. Texto alemán y audio independientes. No se incluyen todas las variantes.
+- 89 WebP nuevos de 346 × 346 px. 410 imágenes de cómic decodificadas, hashes distintos. 1303 recursos multimedia, 1317 recursos de instalación. 748 hashes de ilustraciones acumulados.
+- Motor 132 idéntico salvo registro de imágenes y versión (incluido identificador residual corregido). Gramática, datos, semillas, audio, Firebase, perfiles, progreso y manifiesto de identidad intactos.
+- Prueba Chromium aislada: 251 guiones contrastados, 176 cómics renderizados con sus textos y asociaciones, tres modos de lectura y cuatro tamaños de pantalla comprobados. Service worker simulado desde 131: 1317 recursos y recuperación de imagen dañada. No equivale a prueba en producción o teléfono físico.
+- Conservar .git, configuración Firebase real y dominio/ruta. Siguiente fase: C1. Tras las viñetas, auditoría gramatical: separar sein y haben, sein desde A1-01, práctica obligatoria y varias notas cuando proceda.
+
+## Asociaciones nuevas
+- comic:B2-19:1f3kbl7:1: Gibt es eine Führung, an der alle teilnehmen können? — ./media71/comic-B2-19-1f3kbl7-1.webp
+- comic:B2-19:1f3kbl7:2: Der Aufzug, mit dem wir nach oben fahren, ist defekt. — ./media71/comic-B2-19-1f3kbl7-2.webp
+- comic:B2-19:1f3kbl7:3: Das ist der Eingang, über den Besucher stufenfrei ins Museum gelangen. — ./media71/comic-B2-19-1f3kbl7-3.webp
+- comic:B2-20:z0gqzq:1: Schreiben wir doch einmal unsere Einschränkungen auf. — ./media71/comic-B2-20-z0gqzq-1.webp
+- comic:B2-20:z0gqzq:2: Frag bitte erst nach, ob der Termin passt. — ./media71/comic-B2-20-z0gqzq-2.webp
+- comic:B2-20:z0gqzq:3: Frag doch erst einmal nach, was gemeint war. — ./media71/comic-B2-20-z0gqzq-3.webp
+- comic:B2-21:1czedv2:1: Wir ziehen die Öffnungstage in Betracht. — ./media71/comic-B2-21-1czedv2-1.webp
+- comic:B2-21:1czedv2:2: Der Ausschuss gibt eine Untersuchung in Auftrag. — ./media71/comic-B2-21-1czedv2-2.webp
+- comic:B2-21:1czedv2:3: Wir sollten die Einsparungen einer Prüfung unterziehen. — ./media71/comic-B2-21-1czedv2-3.webp
+- comic:B2-22:alo5lv:1: Nicht nur die Anschaffung, sondern auch der Betrieb kostet Geld. — ./media71/comic-B2-22-alo5lv-1.webp
+- comic:B2-22:alo5lv:2: Wir sollten die Folgekosten berücksichtigen. — ./media71/comic-B2-22-alo5lv-2.webp
+- comic:B2-22:alo5lv:3: Wir müssen sowohl die Anschaffung als auch den Betrieb finanzieren. — ./media71/comic-B2-22-alo5lv-3.webp
+- comic:B2-23:y2nbp5:1: Könnten Sie uns den Gesamtpreis mitteilen? — ./media71/comic-B2-23-y2nbp5-1.webp
+- comic:B2-23:y2nbp5:2: Ist der Aufbau im Angebot enthalten? — ./media71/comic-B2-23-y2nbp5-2.webp
+- comic:B2-23:y2nbp5:3: Wären Sie so freundlich, die Zusatzkosten gesondert anzugeben? — ./media71/comic-B2-23-y2nbp5-3.webp
+- comic:B2-24:15il9m0:1: Je größer die Portion ist, desto größer kann die verzehrte Menge sein. — ./media71/comic-B2-24-15il9m0-1.webp
+- comic:B2-24:15il9m0:2: Wir vergleichen die Angaben pro hundert Gramm. — ./media71/comic-B2-24-15il9m0-2.webp
+- comic:B2-24:15il9m0:3: Je genauer ich plane, desto weniger kaufe ich spontan. — ./media71/comic-B2-24-15il9m0-3.webp
+- comic:B2-24:15il9m0:4: Das Angebot lohnt sich nur, wenn wir alles verbrauchen. — ./media71/comic-B2-24-15il9m0-4.webp
+- comic:B2-25:fci1mg:1: Die Ermittlung des Bedarfs ist der erste Schritt. — ./media71/comic-B2-25-fci1mg-1.webp
+- comic:B2-25:fci1mg:2: Die Verlängerung der Linie würde hier wenig ändern. — ./media71/comic-B2-25-fci1mg-2.webp
+- comic:B2-25:fci1mg:3: Die Erhöhung der Taktfrequenz wird geprüft. — ./media71/comic-B2-25-fci1mg-3.webp
+- comic:B2-26:k9m9u9:1: Zwar entstehen Pflegekosten, dennoch lohnt sich der Versuch. — ./media71/comic-B2-26-k9m9u9-1.webp
+- comic:B2-26:k9m9u9:2: Welche Einwände können berücksichtigt werden? — ./media71/comic-B2-26-k9m9u9-2.webp
+- comic:B2-26:k9m9u9:3: Zugegeben, die Pflege kostet Geld, dennoch ist Schatten wichtig. — ./media71/comic-B2-26-k9m9u9-3.webp
+- comic:B2-27:lzmmg2:1: Die Beraterin erklärt, der Ertrag hänge von mehreren Faktoren ab. — ./media71/comic-B2-27-lzmmg2-1.webp
+- comic:B2-27:lzmmg2:2: Ein konkretes Angebot liege noch nicht vor. — ./media71/comic-B2-27-lzmmg2-2.webp
+- comic:B2-27:lzmmg2:3: Die Beraterin erklärte, der Ertrag schwanke je nach Wetterlage. — ./media71/comic-B2-27-lzmmg2-3.webp
+- comic:B2-28:1oupyjb:1: Die gestern verschickte Datei ist nicht mehr aktuell. — ./media71/comic-B2-28-1oupyjb-1.webp
+- comic:B2-28:1oupyjb:2: Bitte verwenden Sie die freigegebene Fassung. — ./media71/comic-B2-28-1oupyjb-2.webp
+- comic:B2-28:1oupyjb:3: Die schriftlich vereinbarten Zeiten gelten für das ganze Team. — ./media71/comic-B2-28-1oupyjb-3.webp
+- comic:B2-29:p5475s:1: Je besser die Dämmung ist, desto geringer kann der Wärmeverlust sein. — ./media71/comic-B2-29-p5475s-1.webp
+- comic:B2-29:p5475s:2: Wir möchten zuerst die Ursache klären. — ./media71/comic-B2-29-p5475s-2.webp
+- comic:B2-29:p5475s:3: Je besser das Gebäude gedämmt ist, desto geringer kann der Wärmeverlust ausfallen. — ./media71/comic-B2-29-p5475s-3.webp
+- comic:B2-30:36weff:1: Einerseits ist das Foto echt, andererseits ist die Beschreibung falsch. — ./media71/comic-B2-30-36weff-1.webp
+- comic:B2-30:36weff:2: Das Bild wurde aus seinem Zusammenhang gerissen. — ./media71/comic-B2-30-36weff-2.webp
+- comic:B2-30:36weff:3: Weder das Datum noch der Aufnahmeort sind belegt. — ./media71/comic-B2-30-36weff-3.webp
+- comic:B2-31:15xnjye:1: Könnten wir uns doch den Grundriss ansehen? — ./media71/comic-B2-31-15xnjye-1.webp
+- comic:B2-31:15xnjye:2: Wie groß ist die nutzbare Fläche genau? — ./media71/comic-B2-31-15xnjye-2.webp
+- comic:B2-31:15xnjye:3: Frag doch nach, welche Fläche tatsächlich vermietet wird. — ./media71/comic-B2-31-15xnjye-3.webp
+- comic:B2-32:8636ob:1: Ich halte eine Prüfung beider Möglichkeiten für sinnvoll. — ./media71/comic-B2-32-8636ob-1.webp
+- comic:B2-32:8636ob:2: Was spricht gegen den vorgeschlagenen Standort? — ./media71/comic-B2-32-8636ob-2.webp
+- comic:B2-32:8636ob:3: Für diesen Vorschlag spricht die bessere Erreichbarkeit. — ./media71/comic-B2-32-8636ob-3.webp
+- comic:B2-33:1dr85d1:1: Die Verringerung des Volumens kann Platz schaffen. — ./media71/comic-B2-33-1dr85d1-1.webp
+- comic:B2-33:1dr85d1:2: Die Abholung erfolgt nach Anmeldung. — ./media71/comic-B2-33-1dr85d1-2.webp
+- comic:B2-33:1dr85d1:3: Die örtlichen Hinweise sind zu beachten. — ./media71/comic-B2-33-1dr85d1-3.webp
+- comic:B2-33:1dr85d1:4: Die Übersicht sollte anhand häufiger Fragen ergänzt werden. — ./media71/comic-B2-33-1dr85d1-4.webp
+- comic:B2-34:1e9fqzr:1: Hätte ich die Beträge notiert, könnte ich sie leichter vergleichen. — ./media71/comic-B2-34-1e9fqzr-1.webp
+- comic:B2-34:1e9fqzr:2: Wir sollten eine Rücklage einplanen. — ./media71/comic-B2-34-1e9fqzr-2.webp
+- comic:B2-34:1e9fqzr:3: Hätten wir nur die Summe betrachtet, hätten wir wenig erkannt. — ./media71/comic-B2-34-1e9fqzr-3.webp
+- comic:B2-34:1e9fqzr:4: Wir sollten auch unvorhergesehene Ausgaben einplanen. — ./media71/comic-B2-34-1e9fqzr-4.webp
+- comic:B2-35:11mqezp:1: Das ist das Werk, über das wir gesprochen haben. — ./media71/comic-B2-35-11mqezp-1.webp
+- comic:B2-35:11mqezp:2: Welche Wirkung entsteht durch die Farben? — ./media71/comic-B2-35-11mqezp-2.webp
+- comic:B2-35:11mqezp:3: Das ist das Werk, über dessen Farbgebung wir gesprochen haben. — ./media71/comic-B2-35-11mqezp-3.webp
+- comic:B2-36:1vfbpvt:1: Das Gerät ist geöffnet, aber noch nicht repariert. — ./media71/comic-B2-36-1vfbpvt-1.webp
+- comic:B2-36:1vfbpvt:2: Die Ursache wird zuerst festgestellt. — ./media71/comic-B2-36-1vfbpvt-2.webp
+- comic:B2-36:1vfbpvt:3: Das Gerät wird repariert; danach ist es wieder einsatzbereit. — ./media71/comic-B2-36-1vfbpvt-3.webp
+- comic:B2-37:89j88:1: Die Ausfälle könnten verschiedene Ursachen haben. — ./media71/comic-B2-37-89j88-1.webp
+- comic:B2-37:89j88:2: Das lässt sich aus den Angaben nicht ableiten. — ./media71/comic-B2-37-89j88-2.webp
+- comic:B2-37:89j88:3: Die Ursache könnte mit dem Arbeitsablauf zusammenhängen. — ./media71/comic-B2-37-89j88-3.webp
+- comic:B2-38:gik9gq:1: Zwar kann ich dienstags helfen, aber morgens arbeite ich. — ./media71/comic-B2-38-gik9gq-1.webp
+- comic:B2-38:gik9gq:2: Wir möchten zuerst ihre Wünsche klären. — ./media71/comic-B2-38-gik9gq-2.webp
+- comic:B2-38:gik9gq:3: Welche Unterstützung wünschst du dir? — ./media71/comic-B2-38-gik9gq-3.webp
+- comic:B2-38:gik9gq:4: Wir passen den Plan an deinen Bedarf an. — ./media71/comic-B2-38-gik9gq-4.webp
+- comic:B2-39:fia5w5:1: Zwar interessiert mich die Theorie, aber ich möchte auch praktisch arbeiten. — ./media71/comic-B2-39-fia5w5-1.webp
+- comic:B2-39:fia5w5:2: Welche Zugangsvoraussetzungen gelten? — ./media71/comic-B2-39-fia5w5-2.webp
+- comic:B2-39:fia5w5:3: Zwar dauert die Ausbildung mehrere Jahre, jedoch sammelt man praktische Erfahrung. — ./media71/comic-B2-39-fia5w5-3.webp
+- comic:B2-40:ys0opl:1: Könnten Sie mir den Zweck dieser Berechtigung erläutern? — ./media71/comic-B2-40-ys0opl-1.webp
+- comic:B2-40:ys0opl:2: Ist die Freigabe für den Kauf erforderlich? — ./media71/comic-B2-40-ys0opl-2.webp
+- comic:B2-40:ys0opl:3: Könnten Sie mir die Zahlungsaufforderung bestätigen? — ./media71/comic-B2-40-ys0opl-3.webp
+- comic:B2-40:ys0opl:4: Ich möchte die Angaben unabhängig überprüfen. — ./media71/comic-B2-40-ys0opl-4.webp
+- comic:B2-41:1zqyb2:1: Schauen wir doch gemeinsam auf den Plan. — ./media71/comic-B2-41-1zqyb2-1.webp
+- comic:B2-41:1zqyb2:2: Könnten Sie mir sagen, welchen Eingang Sie meinen? — ./media71/comic-B2-41-1zqyb2-2.webp
+- comic:B2-41:1zqyb2:3: Sagen Sie doch bitte, welche Information noch unklar ist. — ./media71/comic-B2-41-1zqyb2-3.webp
+- comic:B2-42:fio087:1: Dann bleiben wir eben auf dem markierten Weg. — ./media71/comic-B2-42-fio087-1.webp
+- comic:B2-42:fio087:2: Warum ist dieser Abschnitt gesperrt? — ./media71/comic-B2-42-fio087-2.webp
+- comic:B2-42:fio087:3: Bleib bitte auf dem markierten Weg. — ./media71/comic-B2-42-fio087-3.webp
+- comic:B2-43:1m353ag:1: Könnten Sie mir das doch noch einmal erklären? — ./media71/comic-B2-43-1m353ag-1.webp
+- comic:B2-43:1m353ag:2: Habe ich den nächsten Schritt richtig verstanden? — ./media71/comic-B2-43-1m353ag-2.webp
+- comic:B2-43:1m353ag:3: Könnten Sie das bitte noch einmal anders erklären? — ./media71/comic-B2-43-1m353ag-3.webp
+- comic:B2-44:e9lm4y:1: Schau doch mal auf die Höhenlinien. — ./media71/comic-B2-44-e9lm4y-1.webp
+- comic:B2-44:e9lm4y:2: Die Strecke ist kurz, aber ziemlich steil. — ./media71/comic-B2-44-e9lm4y-2.webp
+- comic:B2-44:e9lm4y:3: Schau mal, hier mündet der Bach in den Fluss. — ./media71/comic-B2-44-e9lm4y-3.webp
+- comic:B2-45:1vv3pl2:1: Das sind ja ganz unterschiedliche Quellen. — ./media71/comic-B2-45-1vv3pl2-1.webp
+- comic:B2-45:1vv3pl2:2: Welche Geschichte verbindet sich mit diesem Ort? — ./media71/comic-B2-45-1vv3pl2-2.webp
+- comic:B2-45:1vv3pl2:3: Man sieht ja noch die alten Straßenverläufe. — ./media71/comic-B2-45-1vv3pl2-3.webp
+- comic:B2-46:z5u95j:1: Rufen wir doch bei der Verwaltung an. — ./media71/comic-B2-46-z5u95j-1.webp
+- comic:B2-46:z5u95j:2: Liegt bereits ein verbindlicher Beschluss vor? — ./media71/comic-B2-46-z5u95j-2.webp
+- comic:B2-46:z5u95j:3: Frag doch nach, woher diese Angabe stammt. — ./media71/comic-B2-46-z5u95j-3.webp

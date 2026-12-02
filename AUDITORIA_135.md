@@ -1,0 +1,83 @@
+# WortWald Deutsch 135 — Comic IX
+
+- Base exacta: ZIP completo 134. Actualización acumulativa desde 131.
+- Se incorporan 72 viñetas contextuales de C2-01–18 (6 láminas válidas de 12 escenas), 632/676 en total y 240/251 guiones principales completos. Quedan C2-19–29: 44 viñetas.
+- Los intentos posteriores produjeron escenas aisladas y una infografía con datos ficticios; no se incorporan. No se confunde el contexto narrativo con la identificación exacta del hablante: varias escenas centran a otro personaje. Revisión fina pendiente.
+- Se mantienen íntegros datos didácticos, gramática, aleatorización, semillas, audio, perfiles y Firebase. Únicos cambios del motor: registro visual y versión. Conservar configuración real de Firebase, .git, dominio y progreso.
+- Próxima fase: completar 44 viñetas de C2; después auditoría gramatical (sein desde A1-01, separar sein y haben, cobertura obligatoria de objetivos y notas múltiples).
+- Pruebas: sintaxis JS, ejecución aislada del registro, decodificación y hashes de 632 viñetas, hashes de archivos de instalación y equivalencia de parche desde 131. No se ha probado Chromium real, Firebase ni dispositivos físicos.
+
+## Nuevas asociaciones
+
+- comic:C2-01:159zchp:1: ./media71/comic-C2-01-159zchp-1.webp — Das war nicht wörtlich gemeint.
+- comic:C2-01:159zchp:2: ./media71/comic-C2-01-159zchp-2.webp — Der Scherz ging auf seine Kosten.
+- comic:C2-01:159zchp:3: ./media71/comic-C2-01-159zchp-3.webp — Das lässt sich auch anders auffassen.
+- comic:C2-01:159zchp:4: ./media71/comic-C2-01-159zchp-4.webp — Könnten Sie die Bemerkung erläutern?
+- comic:C2-02:18iougf:1: ./media71/comic-C2-02-18iougf-1.webp — Welche Schäden sind ausdrücklich ausgeschlossen?
+- comic:C2-02:18iougf:2: ./media71/comic-C2-02-18iougf-2.webp — Das ist keineswegs gleichbedeutend mit einer Vollversicherung.
+- comic:C2-02:18iougf:3: ./media71/comic-C2-02-18iougf-3.webp — Ich möchte die Selbstbeteiligung berücksichtigen.
+- comic:C2-02:18iougf:4: ./media71/comic-C2-02-18iougf-4.webp — Welche Leistung ist im Beitrag enthalten?
+- comic:C2-03:61xfrr:1: ./media71/comic-C2-03-61xfrr-1.webp — Mag das Produkt auch ansprechend wirken, entscheidend sind die Angaben.
+- comic:C2-03:61xfrr:2: ./media71/comic-C2-03-61xfrr-2.webp — Das trifft auf einen Bestandteil zu, nicht auf das Ganze.
+- comic:C2-03:61xfrr:3: ./media71/comic-C2-03-61xfrr-3.webp — Wir sollten vergleichbare Mengen heranziehen.
+- comic:C2-03:61xfrr:4: ./media71/comic-C2-03-61xfrr-4.webp — Die Aussage lässt sich anhand der Zutatenliste überprüfen.
+- comic:C2-04:1k7w6iq:1: ./media71/comic-C2-04-1k7w6iq-1.webp — Wir wären Ihnen für eine vorläufige Einschätzung dankbar.
+- comic:C2-04:1k7w6iq:2: ./media71/comic-C2-04-1k7w6iq-2.webp — Eine verbindliche Zusage setzen wir nicht voraus.
+- comic:C2-04:1k7w6iq:3: ./media71/comic-C2-04-1k7w6iq-3.webp — Könnten wir den Zeitplan gemeinsam abstimmen?
+- comic:C2-04:1k7w6iq:4: ./media71/comic-C2-04-1k7w6iq-4.webp — Wäre eine spätere Anlieferung denkbar?
+- comic:C2-05:v5z1te:1: ./media71/comic-C2-05-v5z1te-1.webp — Es ist die Perspektive, die unsere Deutung verändert.
+- comic:C2-05:v5z1te:2: ./media71/comic-C2-05-v5z1te-2.webp — Der Text lässt diese Frage bewusst offen.
+- comic:C2-05:v5z1te:3: ./media71/comic-C2-05-v5z1te-3.webp — Im Rückblick erhält die Bemerkung eine andere Bedeutung.
+- comic:C2-05:v5z1te:4: ./media71/comic-C2-05-v5z1te-4.webp — Welche Textstelle stützt Ihre Lesart?
+- comic:C2-06:tqm10a:1: ./media71/comic-C2-06-tqm10a-1.webp — Die Zeugin gab an, sie habe den Wagen gesehen.
+- comic:C2-06:tqm10a:2: ./media71/comic-C2-06-tqm10a-2.webp — Daraus lässt sich keine eindeutige Unfallursache ableiten.
+- comic:C2-06:tqm10a:3: ./media71/comic-C2-06-tqm10a-3.webp — Die Entscheidung bleibt dem Gericht vorbehalten.
+- comic:C2-06:tqm10a:4: ./media71/comic-C2-06-tqm10a-4.webp — Die Aussage ist nicht mit einem Sachverständigengutachten gleichzusetzen.
+- comic:C2-07:1lmi2oi:1: ./media71/comic-C2-07-1lmi2oi-1.webp — Es kommt darauf an, Störfaktoren zu berücksichtigen.
+- comic:C2-07:1lmi2oi:2: ./media71/comic-C2-07-1lmi2oi-2.webp — Die Daten belegen einen Zusammenhang, aber keine Ursache.
+- comic:C2-07:1lmi2oi:3: ./media71/comic-C2-07-1lmi2oi-3.webp — Darauf sollten wir bei der Auswertung achten.
+- comic:C2-07:1lmi2oi:4: ./media71/comic-C2-07-1lmi2oi-4.webp — Die Untersuchung erlaubt nur eine begrenzte Schlussfolgerung.
+- comic:C2-08:g5imy1:1: ./media71/comic-C2-08-g5imy1-1.webp — Die zu prüfenden Beschwerden betreffen zwei Bereiche.
+- comic:C2-08:g5imy1:2: ./media71/comic-C2-08-g5imy1-2.webp — Wir sollten die Auswirkungen dokumentieren.
+- comic:C2-08:g5imy1:3: ./media71/comic-C2-08-g5imy1-3.webp — Die Maßnahme muss den unterschiedlichen Interessen Rechnung tragen.
+- comic:C2-08:g5imy1:4: ./media71/comic-C2-08-g5imy1-4.webp — Wir könnten die Maßnahme zunächst befristet erproben.
+- comic:C2-09:159kla7:1: ./media71/comic-C2-09-159kla7-1.webp — Die Halle war zuvor erheblich beschädigt worden.
+- comic:C2-09:159kla7:2: ./media71/comic-C2-09-159kla7-2.webp — Die Briefe zeichnen ein differenzierteres Bild.
+- comic:C2-09:159kla7:3: ./media71/comic-C2-09-159kla7-3.webp — Die Erinnerung ist nicht unabhängig belegt.
+- comic:C2-09:159kla7:4: ./media71/comic-C2-09-159kla7-4.webp — Die Herkunft der Quelle sollte angegeben werden.
+- comic:C2-10:1ndfoco:1: ./media71/comic-C2-10-1ndfoco-1.webp — Ist dieser Ausdruck hier üblich?
+- comic:C2-10:1ndfoco:2: ./media71/comic-C2-10-1ndfoco-2.webp — Das ist eine regionale Standardvariante.
+- comic:C2-10:1ndfoco:3: ./media71/comic-C2-10-1ndfoco-3.webp — Habe ich Sie richtig verstanden?
+- comic:C2-10:1ndfoco:4: ./media71/comic-C2-10-1ndfoco-4.webp — Diese Form ist in der Schweiz standardsprachlich üblich.
+- comic:C2-11:sq23ek:1: ./media71/comic-C2-11-sq23ek-1.webp — Wäre die Konstruktion beschädigt, müsste neu kalkuliert werden.
+- comic:C2-11:sq23ek:2: ./media71/comic-C2-11-sq23ek-2.webp — Unter dieser Voraussetzung wäre die Lösung vertretbar.
+- comic:C2-11:sq23ek:3: ./media71/comic-C2-11-sq23ek-3.webp — Wir sollten die Angebote auf gleicher Grundlage vergleichen.
+- comic:C2-11:sq23ek:4: ./media71/comic-C2-11-sq23ek-4.webp — Der Beschluss steht unter einem Finanzierungsvorbehalt.
+- comic:C2-12:lwblb9:1: ./media71/comic-C2-12-lwblb9-1.webp — Nicht die Besucher an sich sind das Problem.
+- comic:C2-12:lwblb9:2: ./media71/comic-C2-12-lwblb9-2.webp — Das gilt nicht für jeden einzelnen Betrieb.
+- comic:C2-12:lwblb9:3: ./media71/comic-C2-12-lwblb9-3.webp — Worauf stützt sich diese Einschätzung?
+- comic:C2-12:lwblb9:4: ./media71/comic-C2-12-lwblb9-4.webp — Nicht jede Veränderung ist auf den Tourismus zurückzuführen.
+- comic:C2-13:ljgqqu:1: ./media71/comic-C2-13-ljgqqu-1.webp — Ein Drittel des verfügbaren Betrags bleibt liquide.
+- comic:C2-13:ljgqqu:2: ./media71/comic-C2-13-ljgqqu-2.webp — Die Bezugsgröße muss ausdrücklich genannt werden.
+- comic:C2-13:ljgqqu:3: ./media71/comic-C2-13-ljgqqu-3.webp — Eine pauschale Empfehlung wäre hier fehl am Platz.
+- comic:C2-13:ljgqqu:4: ./media71/comic-C2-13-ljgqqu-4.webp — Welche Annahmen liegen der Berechnung zugrunde?
+- comic:C2-14:1x9ptbi:1: ./media71/comic-C2-14-1x9ptbi-1.webp — Statt Schuld zuzuweisen, sollten wir Bedürfnisse benennen.
+- comic:C2-14:1x9ptbi:2: ./media71/comic-C2-14-1x9ptbi-2.webp — Damit niemand benachteiligt wird, brauchen wir Transparenz.
+- comic:C2-14:1x9ptbi:3: ./media71/comic-C2-14-1x9ptbi-3.webp — Eine Vereinbarung setzt keine vollständige Einigkeit voraus.
+- comic:C2-14:1x9ptbi:4: ./media71/comic-C2-14-1x9ptbi-4.webp — Wir sollten die Regelung nach der Probephase überprüfen.
+- comic:C2-15:1en6vog:1: ./media71/comic-C2-15-1en6vog-1.webp — Das Annehmen von Hilfe ist kein Zeichen von Gleichgültigkeit.
+- comic:C2-15:1en6vog:2: ./media71/comic-C2-15-1en6vog-2.webp — Welche Entlastung wäre tatsächlich erwünscht?
+- comic:C2-15:1en6vog:3: ./media71/comic-C2-15-1en6vog-3.webp — Das selbstständige Entscheiden soll erhalten bleiben.
+- comic:C2-15:1en6vog:4: ./media71/comic-C2-15-1en6vog-4.webp — Welche Aufgaben möchtest du weiterhin selbst übernehmen?
+- comic:C2-16:ifqjk7:1: ./media71/comic-C2-16-ifqjk7-1.webp — Die Bewerberin hätte eingeladen werden können.
+- comic:C2-16:ifqjk7:2: ./media71/comic-C2-16-ifqjk7-2.webp — Wir hätten das Ergebnis genauer prüfen müssen.
+- comic:C2-16:ifqjk7:3: ./media71/comic-C2-16-ifqjk7-3.webp — Die Rangfolge ersetzt keine begründete Entscheidung.
+- comic:C2-16:ifqjk7:4: ./media71/comic-C2-16-ifqjk7-4.webp — Ein atypischer Berufsverlauf sollte gesondert geprüft werden.
+- comic:C2-17:n9fyws:1: ./media71/comic-C2-17-n9fyws-1.webp — Die später hinzugefügte Schicht ist gesondert zu beurteilen.
+- comic:C2-17:n9fyws:2: ./media71/comic-C2-17-n9fyws-2.webp — Eine Freilegung ist noch nicht beschlossen.
+- comic:C2-17:n9fyws:3: ./media71/comic-C2-17-n9fyws-3.webp — Die Wortwahl legt bereits eine Bewertung nahe.
+- comic:C2-17:n9fyws:4: ./media71/comic-C2-17-n9fyws-4.webp — Der Eingriff muss nachvollziehbar dokumentiert werden.
+- comic:C2-18:17fhsv:1: ./media71/comic-C2-18-17fhsv-1.webp — Worauf bezieht sich diese Anweisung?
+- comic:C2-18:17fhsv:2: ./media71/comic-C2-18-17fhsv-2.webp — Darauf kommt es in der Übersetzung an.
+- comic:C2-18:17fhsv:3: ./media71/comic-C2-18-17fhsv-3.webp — Wir sollten den Bezug ausdrücklich benennen.
+- comic:C2-18:17fhsv:4: ./media71/comic-C2-18-17fhsv-4.webp — Welche Handlung soll der Hinweis auslösen?

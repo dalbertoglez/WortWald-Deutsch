@@ -1,0 +1,4686 @@
+{
+  "version": "137",
+  "notes": 159,
+  "bankRows": 42271,
+  "chapters": 251,
+  "coverage": [
+    {
+      "id": "A1-01",
+      "ids": [
+        "pronombres",
+        "sein",
+        "presente",
+        "orden"
+      ],
+      "length": 50,
+      "required": 18,
+      "counts": {
+        "pronombres": 4,
+        "sein": 6,
+        "presente": 4,
+        "orden": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 10,
+        "ww10Transform": 3
+      }
+    },
+    {
+      "id": "A1-02",
+      "ids": [
+        "articulos",
+        "indefinidos",
+        "preguntas"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "articulos": 4,
+        "indefinidos": 4,
+        "preguntas": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-03",
+      "ids": [
+        "sein-haben",
+        "acusativo",
+        "posesivos"
+      ],
+      "length": 50,
+      "required": 14,
+      "counts": {
+        "sein-haben": 6,
+        "acusativo": 4,
+        "posesivos": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-04",
+      "ids": [
+        "preguntas",
+        "ww19-a1-wo-wohin"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "preguntas": 4,
+        "ww19-a1-wo-wohin": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-05",
+      "ids": [
+        "sein-haben",
+        "acusativo",
+        "sein"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "sein-haben": 4,
+        "acusativo": 4,
+        "sein": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-06",
+      "ids": [
+        "presente",
+        "ww58-irregular",
+        "separables"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "presente": 4,
+        "ww58-irregular": 4,
+        "separables": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-07",
+      "ids": [
+        "horas"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "horas": 4
+      },
+      "kinds": {
+        "ww10Lab": 41,
+        "ww10Detect": 6,
+        "ww10Transform": 2
+      }
+    },
+    {
+      "id": "A1-08",
+      "ids": [
+        "acusativo",
+        "indefinidos"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "acusativo": 4,
+        "indefinidos": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-09",
+      "ids": [
+        "indefinidos",
+        "modales"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "indefinidos": 4,
+        "modales": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-10",
+      "ids": [
+        "plurales"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "plurales": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Detect": 7,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "A1-11",
+      "ids": [
+        "negacion",
+        "ww32-negacion-foco"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "negacion": 4,
+        "ww32-negacion-foco": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 11,
+        "ww10Transform": 5
+      }
+    },
+    {
+      "id": "A1-12",
+      "ids": [
+        "orden"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "orden": 4
+      },
+      "kinds": {
+        "ww10Lab": 36,
+        "ww10Detect": 7,
+        "ww10Transform": 6
+      }
+    },
+    {
+      "id": "A1-13",
+      "ids": [
+        "dativo",
+        "preposiciones",
+        "ww58-contractions"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "dativo": 4,
+        "preposiciones": 4,
+        "ww58-contractions": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "A1-14",
+      "ids": [
+        "dativo"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "dativo": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-15",
+      "ids": [
+        "modales"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "modales": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-16",
+      "ids": [
+        "separables"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "separables": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-17",
+      "ids": [
+        "preposiciones",
+        "ww58-impersonal"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "preposiciones": 4,
+        "ww58-impersonal": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-18",
+      "ids": [
+        "imperativo",
+        "ww58-irregular"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "imperativo": 4,
+        "ww58-irregular": 4
+      },
+      "kinds": {
+        "ww10Lab": 34,
+        "ww10Detect": 3,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-19",
+      "ids": [
+        "conectores"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "conectores": 4
+      },
+      "kinds": {
+        "ww10Lab": 34,
+        "ww10Detect": 9,
+        "ww10Transform": 6
+      }
+    },
+    {
+      "id": "A1-20",
+      "ids": [
+        "preguntas",
+        "ww58-contractions"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "preguntas": 4,
+        "ww58-contractions": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 9,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-21",
+      "ids": [
+        "perfekt",
+        "ww32-satzklammer"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "perfekt": 4,
+        "ww32-satzklammer": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-22",
+      "ids": [
+        "modales"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "modales": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-23",
+      "ids": [
+        "perfekt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-24",
+      "ids": [
+        "conectores",
+        "perfekt"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "conectores": 4,
+        "perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 9,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-25",
+      "ids": [
+        "preguntas"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "preguntas": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "A1-26",
+      "ids": [
+        "sein-haben",
+        "ww58-impersonal",
+        "articulos"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "sein-haben": 4,
+        "ww58-impersonal": 4,
+        "articulos": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-27",
+      "ids": [
+        "presente"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "presente": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-28",
+      "ids": [
+        "modales"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "modales": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-29",
+      "ids": [
+        "dativo"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "dativo": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-30",
+      "ids": [
+        "separables",
+        "perfekt"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "separables": 4,
+        "perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-31",
+      "ids": [
+        "pronombres",
+        "sein",
+        "dativo"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "pronombres": 4,
+        "sein": 4,
+        "dativo": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-32",
+      "ids": [
+        "articulos"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "articulos": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-33",
+      "ids": [
+        "ww19-a1-wo-wohin",
+        "ww58-contractions"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "ww19-a1-wo-wohin": 4,
+        "ww58-contractions": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-34",
+      "ids": [
+        "ww19-a1-esgibt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-a1-esgibt": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-35",
+      "ids": [
+        "negacion",
+        "posesivos",
+        "separables"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "negacion": 4,
+        "posesivos": 4,
+        "separables": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-36",
+      "ids": [
+        "plurales",
+        "ww58-impersonal"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "plurales": 4,
+        "ww58-impersonal": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 7,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-37",
+      "ids": [
+        "sein-haben"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "sein-haben": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 10,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-38",
+      "ids": [
+        "presente",
+        "sein"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "presente": 4,
+        "sein": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A1-39",
+      "ids": [
+        "acusativo"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "acusativo": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A1-40",
+      "ids": [
+        "sein-haben",
+        "separables"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "sein-haben": 4,
+        "separables": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-41",
+      "ids": [
+        "preposiciones"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "preposiciones": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "A1-42",
+      "ids": [
+        "acusativo"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "acusativo": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-01",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-02",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-03",
+      "ids": [
+        "a2-praeteritum",
+        "a2-alswenn"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-praeteritum": 4,
+        "a2-alswenn": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A2-04",
+      "ids": [
+        "a2-praeteritum"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-praeteritum": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-05",
+      "ids": [
+        "a2-vergleich",
+        "ww59-posspron"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-vergleich": 4,
+        "ww59-posspron": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-06",
+      "ids": [
+        "a2-dass",
+        "ww32-satzklammer"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-dass": 4,
+        "ww32-satzklammer": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-07",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-08",
+      "ids": [
+        "a2-akkdat"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-akkdat": 4
+      },
+      "kinds": {
+        "ww10Lab": 40,
+        "ww10Detect": 5,
+        "ww10Transform": 4
+      }
+    },
+    {
+      "id": "A2-09",
+      "ids": [
+        "a2-relativ"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-relativ": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-10",
+      "ids": [
+        "a2-futur"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-futur": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-11",
+      "ids": [
+        "a2-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-12",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-13",
+      "ids": [
+        "a2-konj"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-konj": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-14",
+      "ids": [
+        "a2-verprep"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-verprep": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "A2-15",
+      "ids": [
+        "ww58-adj-nom",
+        "a2-adjend"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "ww58-adj-nom": 4,
+        "a2-adjend": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-16",
+      "ids": [
+        "a2-formal",
+        "ww59-adverbtypes"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-formal": 4,
+        "ww59-adverbtypes": 4
+      },
+      "kinds": {
+        "ww10Lab": 40,
+        "ww10Detect": 8
+      }
+    },
+    {
+      "id": "A2-17",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-18",
+      "ids": [
+        "a2-akkdat",
+        "ww58-dat-plural",
+        "ww59-numerals",
+        "ww58-n-decl"
+      ],
+      "length": 50,
+      "required": 16,
+      "counts": {
+        "a2-akkdat": 4,
+        "ww58-dat-plural": 4,
+        "ww59-numerals": 4,
+        "ww58-n-decl": 4
+      },
+      "kinds": {
+        "ww10Lab": 40,
+        "ww10Detect": 1,
+        "ww10Transform": 5
+      }
+    },
+    {
+      "id": "A2-19",
+      "ids": [
+        "a2-relativ"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-relativ": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-20",
+      "ids": [
+        "a2-konj"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-konj": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-21",
+      "ids": [
+        "a2-dass"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-dass": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-22",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-23",
+      "ids": [
+        "a2-alswenn"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-alswenn": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Transform": 10,
+        "ww10Detect": 8
+      }
+    },
+    {
+      "id": "A2-24",
+      "ids": [
+        "a2-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-25",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-26",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-27",
+      "ids": [
+        "a2-zu",
+        "ww59-numerals"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-zu": 4,
+        "ww59-numerals": 4
+      },
+      "kinds": {
+        "ww10Lab": 36,
+        "ww10Detect": 11,
+        "ww10Transform": 1
+      }
+    },
+    {
+      "id": "A2-28",
+      "ids": [
+        "ww19-a2-termin-beratung",
+        "a2-preguntas-indirectas"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "ww19-a2-termin-beratung": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "kinds": {
+        "ww10Lab": 38,
+        "ww10Detect": 9,
+        "ww10Transform": 1
+      }
+    },
+    {
+      "id": "A2-29",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-30",
+      "ids": [
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "kinds": {
+        "ww10Lab": 36,
+        "ww10Detect": 11,
+        "ww10Transform": 1
+      }
+    },
+    {
+      "id": "A2-31",
+      "ids": [
+        "a2-perfekt",
+        "ww58-indefinite"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-perfekt": 4,
+        "ww58-indefinite": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-32",
+      "ids": [
+        "ww19-a2-seit-vor"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-a2-seit-vor": 4
+      },
+      "kinds": {
+        "ww10Lab": 39,
+        "ww10Transform": 7,
+        "ww10Detect": 3
+      }
+    },
+    {
+      "id": "A2-33",
+      "ids": [
+        "a2-perfekt",
+        "ww58-demonstrative"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-perfekt": 4,
+        "ww58-demonstrative": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-34",
+      "ids": [
+        "a2-obwohl",
+        "ww58-adj-nom"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-obwohl": 4,
+        "ww58-adj-nom": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-35",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-36",
+      "ids": [
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "kinds": {
+        "ww10Lab": 36,
+        "ww10Detect": 11,
+        "ww10Transform": 1
+      }
+    },
+    {
+      "id": "A2-37",
+      "ids": [
+        "a2-obwohl",
+        "ww58-n-decl",
+        "a2-preguntas-indirectas"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "a2-obwohl": 4,
+        "ww58-n-decl": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "kinds": {
+        "ww10Lab": 34,
+        "ww10Detect": 6,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "A2-38",
+      "ids": [
+        "ww58-adj-nom"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww58-adj-nom": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-39",
+      "ids": [
+        "ww19-a2-seit-vor",
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "ww19-a2-seit-vor": 4,
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "kinds": {
+        "ww10Lab": 36,
+        "ww10Detect": 5,
+        "ww10Transform": 6
+      }
+    },
+    {
+      "id": "A2-40",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-41",
+      "ids": [
+        "a2-alswenn",
+        "a2-wechsel"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-alswenn": 4,
+        "a2-wechsel": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Transform": 12,
+        "ww10Detect": 8
+      }
+    },
+    {
+      "id": "A2-42",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-43",
+      "ids": [
+        "a2-perfekt",
+        "a2-dass"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-perfekt": 4,
+        "a2-dass": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-44",
+      "ids": [
+        "a2-zu",
+        "a2-wechsel"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-zu": 4,
+        "a2-wechsel": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "A2-45",
+      "ids": [
+        "a2-futur",
+        "a2-obwohl"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "a2-futur": 4,
+        "a2-obwohl": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 11,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-01",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-02",
+      "ids": [
+        "b1-indirekte-fragen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-fragen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-03",
+      "ids": [
+        "b1-praeteritum"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-praeteritum": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-04",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B1-05",
+      "ids": [
+        "ww58-plusquam",
+        "b1-temporals"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "ww58-plusquam": 4,
+        "b1-temporals": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-06",
+      "ids": [
+        "b1-konj2"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-konj2": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-07",
+      "ids": [
+        "b1-relativpron"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-relativpron": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-08",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-09",
+      "ids": [
+        "b1-praep-verben",
+        "ww58-dagen"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-praep-verben": 4,
+        "ww58-dagen": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 9,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-10",
+      "ids": [
+        "b1-trotzdem",
+        "ww59-mixednoun"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-trotzdem": 4,
+        "ww59-mixednoun": 4
+      },
+      "kinds": {
+        "ww10Lab": 34,
+        "ww10Detect": 12,
+        "ww10Transform": 2
+      }
+    },
+    {
+      "id": "B1-11",
+      "ids": [
+        "b1-adjektivendungen",
+        "ww59-strongmixed"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-adjektivendungen": 4,
+        "ww59-strongmixed": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-12",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Transform": 7,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B1-13",
+      "ids": [
+        "b1-lassen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-lassen": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-14",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B1-15",
+      "ids": [
+        "b1-weil-deshalb",
+        "ww59-reciprocal"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-weil-deshalb": 4,
+        "ww59-reciprocal": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B1-16",
+      "ids": [
+        "b1-relativpron",
+        "ww59-articles-zero"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-relativpron": 4,
+        "ww59-articles-zero": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Detect": 11,
+        "ww10Transform": 2
+      }
+    },
+    {
+      "id": "B1-17",
+      "ids": [
+        "b1-temporals"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-temporals": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-18",
+      "ids": [
+        "b1-indirekte-rede",
+        "ww59-diminutive"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-indirekte-rede": 4,
+        "ww59-diminutive": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Transform": 12,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B1-19",
+      "ids": [
+        "ww19-b1-genitiv",
+        "ww58-genprep"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "ww19-b1-genitiv": 4,
+        "ww58-genprep": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-20",
+      "ids": [
+        "b1-konj2"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-konj2": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-21",
+      "ids": [
+        "b1-indirekte-rede",
+        "ww32-negacion-foco"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-indirekte-rede": 4,
+        "ww32-negacion-foco": 4
+      },
+      "kinds": {
+        "ww10Lab": 37,
+        "ww10Transform": 5,
+        "ww10Detect": 6
+      }
+    },
+    {
+      "id": "B1-22",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-23",
+      "ids": [
+        "ww19-b1-lassen-konstruktionen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-b1-lassen-konstruktionen": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-24",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-25",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-26",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Transform": 7,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B1-27",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-28",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-29",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B1-30",
+      "ids": [
+        "b1-indirekte-fragen",
+        "ww58-correlation"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-indirekte-fragen": 4,
+        "ww58-correlation": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 12,
+        "ww10Transform": 4
+      }
+    },
+    {
+      "id": "B1-31",
+      "ids": [
+        "b1-praeteritum",
+        "ww58-plusquam"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-praeteritum": 4,
+        "ww58-plusquam": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-32",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-33",
+      "ids": [
+        "b1-adjektivendungen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-adjektivendungen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-34",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B1-35",
+      "ids": [
+        "ww19-b1-berichten-behaupten",
+        "ww32-tekamolo",
+        "ww58-plusquam"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "ww19-b1-berichten-behaupten": 4,
+        "ww32-tekamolo": 4,
+        "ww58-plusquam": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 8,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "B1-36",
+      "ids": [
+        "b1-indirekte-fragen",
+        "b1-um-zu"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b1-indirekte-fragen": 4,
+        "b1-um-zu": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "B1-37",
+      "ids": [
+        "b1-indirekte-fragen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-fragen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-38",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-39",
+      "ids": [
+        "b1-temporals"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-temporals": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-40",
+      "ids": [
+        "b1-adjektivendungen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-adjektivendungen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B1-41",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Transform": 7,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B1-42",
+      "ids": [
+        "ww59-reciprocal"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww59-reciprocal": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B1-43",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Transform": 7,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B2-01",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B2-02",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 12,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "B2-03",
+      "ids": [
+        "b2-passiv-modal"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-passiv-modal": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-04",
+      "ids": [
+        "b2-partizipial"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-partizipial": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-05",
+      "ids": [
+        "b2-konj2-vergangen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-konj2-vergangen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-06",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-07",
+      "ids": [
+        "b2-relativ-praep"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-relativ-praep": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-08",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B2-09",
+      "ids": [
+        "b2-funktionsverb"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-funktionsverb": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 8,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-10",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-11",
+      "ids": [
+        "b2-register",
+        "ww59-infbare"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-register": 4,
+        "ww59-infbare": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 11,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-12",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 10,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "B2-13",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-14",
+      "ids": [
+        "b2-nominalisierung",
+        "ww59-subjectclauses"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-nominalisierung": 4,
+        "ww59-subjectclauses": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-15",
+      "ids": [
+        "b2-passiv-modal"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-passiv-modal": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-16",
+      "ids": [
+        "b2-partizipial",
+        "ww59-complementadj"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-partizipial": 4,
+        "ww59-complementadj": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-17",
+      "ids": [
+        "b2-konj2-vergangen",
+        "ww58-infperfect"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-konj2-vergangen": 4,
+        "ww58-infperfect": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-18",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-19",
+      "ids": [
+        "b2-relativ-praep",
+        "ww59-unless"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-relativ-praep": 4,
+        "ww59-unless": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-20",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B2-21",
+      "ids": [
+        "b2-funktionsverb"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-funktionsverb": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 8,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-22",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-23",
+      "ids": [
+        "b2-register"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-register": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 10,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "B2-24",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 10,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "B2-25",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 12,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "B2-26",
+      "ids": [
+        "ww19-b2-einraeumung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-b2-einraeumung": 4
+      },
+      "kinds": {
+        "ww10Lab": 38,
+        "ww10Transform": 8,
+        "ww10Detect": 3
+      }
+    },
+    {
+      "id": "B2-27",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-28",
+      "ids": [
+        "b2-partizipial"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-partizipial": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-29",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 10,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "B2-30",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-31",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "B2-32",
+      "ids": [
+        "ww19-b2-standpunkt"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-b2-standpunkt": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-33",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 12,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "B2-34",
+      "ids": [
+        "b2-konj2-vergangen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-konj2-vergangen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-35",
+      "ids": [
+        "b2-relativ-praep",
+        "ww58-relgen"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-relativ-praep": 4,
+        "ww58-relgen": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-36",
+      "ids": [
+        "ww19-b2-zustandspassiv"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-b2-zustandspassiv": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-37",
+      "ids": [
+        "ww19-b2-modalverben-subjektiv"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-b2-modalverben-subjektiv": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Transform": 9,
+        "ww10Detect": 10
+      }
+    },
+    {
+      "id": "B2-38",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B2-39",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "B2-40",
+      "ids": [
+        "b2-register",
+        "ww58-es"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-register": 4,
+        "ww58-es": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-41",
+      "ids": [
+        "b2-modalpartikeln",
+        "b2-register"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-modalpartikeln": 4,
+        "b2-register": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 8,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "B2-42",
+      "ids": [
+        "b2-modalpartikeln",
+        "ww59-unless"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-modalpartikeln": 4,
+        "ww59-unless": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 8,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "B2-43",
+      "ids": [
+        "b2-register",
+        "ww58-valence",
+        "b1-indirekte-fragen"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "b2-register": 4,
+        "ww58-valence": 4,
+        "b1-indirekte-fragen": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-44",
+      "ids": [
+        "b2-relativ-praep"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "b2-relativ-praep": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "B2-45",
+      "ids": [
+        "ww58-plusquam"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww58-plusquam": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "B2-46",
+      "ids": [
+        "b2-konj1-einstieg",
+        "b2-modalpartikeln"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "b2-konj1-einstieg": 4,
+        "b2-modalpartikeln": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 12,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C1-01",
+      "ids": [
+        "c1-konj1-fein"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-konj1-fein": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C1-02",
+      "ids": [
+        "c1-nominalstil"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-nominalstil": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 11,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "C1-03",
+      "ids": [
+        "c1-sofern-soweit"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-sofern-soweit": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-04",
+      "ids": [
+        "c1-zumal-zudem"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-zumal-zudem": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-05",
+      "ids": [
+        "c1-partizipialgruppen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-partizipialgruppen": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C1-06",
+      "ids": [
+        "c1-modalvermutung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-modalvermutung": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Transform": 10,
+        "ww10Detect": 9
+      }
+    },
+    {
+      "id": "C1-07",
+      "ids": [
+        "c1-passiversatz"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-passiversatz": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 10,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C1-08",
+      "ids": [
+        "c1-redewendungen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-redewendungen": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Transform": 11,
+        "ww10Detect": 10
+      }
+    },
+    {
+      "id": "C1-09",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-10",
+      "ids": [
+        "c1-implizit",
+        "c1-modalvermutung",
+        "c1-konj1-fein"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "c1-implizit": 4,
+        "c1-modalvermutung": 4,
+        "c1-konj1-fein": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 8,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-11",
+      "ids": [
+        "c1-textkohaerenz"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-textkohaerenz": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-12",
+      "ids": [
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-13",
+      "ids": [
+        "c1-c1-abschluss"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-c1-abschluss": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 9,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "C1-14",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-modalvermutung"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-modalvermutung": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-15",
+      "ids": [
+        "c1-nominalstil",
+        "ww59-apposition"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww59-apposition": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-16",
+      "ids": [
+        "ww19-c1-insofern"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-c1-insofern": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-17",
+      "ids": [
+        "c1-zumal-zudem",
+        "ww59-particleverbs"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-zumal-zudem": 4,
+        "ww59-particleverbs": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Transform": 12,
+        "ww10Detect": 10
+      }
+    },
+    {
+      "id": "C1-18",
+      "ids": [
+        "c1-partizipialgruppen",
+        "ww58-nachfeld"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-partizipialgruppen": 4,
+        "ww58-nachfeld": 4
+      },
+      "kinds": {
+        "ww10Lab": 37,
+        "ww10Detect": 10,
+        "ww10Transform": 1
+      }
+    },
+    {
+      "id": "C1-19",
+      "ids": [
+        "c1-modalvermutung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-modalvermutung": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Transform": 10,
+        "ww10Detect": 9
+      }
+    },
+    {
+      "id": "C1-20",
+      "ids": [
+        "c1-passiversatz",
+        "ww59-indirectcommands"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-passiversatz": 4,
+        "ww59-indirectcommands": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 10,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-21",
+      "ids": [
+        "c1-redewendungen"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-redewendungen": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Transform": 11,
+        "ww10Detect": 10
+      }
+    },
+    {
+      "id": "C1-22",
+      "ids": [
+        "c1-argumentieren",
+        "ww59-coordination"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-argumentieren": 4,
+        "ww59-coordination": 4
+      },
+      "kinds": {
+        "ww10Lab": 41,
+        "ww10Transform": 1,
+        "ww10Detect": 6
+      }
+    },
+    {
+      "id": "C1-23",
+      "ids": [
+        "ww19-c1-als-ob"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-c1-als-ob": 4
+      },
+      "kinds": {
+        "ww10Lab": 38,
+        "ww10Transform": 6,
+        "ww10Detect": 5
+      }
+    },
+    {
+      "id": "C1-24",
+      "ids": [
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-25",
+      "ids": [
+        "c1-modalvermutung",
+        "c1-argumentieren"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-modalvermutung": 4,
+        "c1-argumentieren": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Transform": 10,
+        "ww10Detect": 10
+      }
+    },
+    {
+      "id": "C1-26",
+      "ids": [
+        "c1-textkohaerenz",
+        "ww58-verbless"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "ww58-verbless": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 8,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-27",
+      "ids": [
+        "c1-zumal-zudem"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-zumal-zudem": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-28",
+      "ids": [
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-29",
+      "ids": [
+        "c1-nominalstil",
+        "ww58-comparative"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww58-comparative": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C1-30",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-31",
+      "ids": [
+        "c1-nominalstil",
+        "ww58-wordformation",
+        "c1-partizipialgruppen"
+      ],
+      "length": 50,
+      "required": 12,
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww58-wordformation": 4,
+        "c1-partizipialgruppen": 4
+      },
+      "kinds": {
+        "ww10Lab": 29,
+        "ww10Detect": 11,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "C1-32",
+      "ids": [
+        "c1-nominalstil",
+        "c1-modalvermutung"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-nominalstil": 4,
+        "c1-modalvermutung": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-33",
+      "ids": [
+        "ww19-c1-register"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-c1-register": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 10,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C1-34",
+      "ids": [
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-35",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-36",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-redewendungen"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-redewendungen": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C1-37",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-nominalstil"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-nominalstil": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 12,
+        "ww10Transform": 6
+      }
+    },
+    {
+      "id": "C1-38",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-argumentieren"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-argumentieren": 4
+      },
+      "kinds": {
+        "ww10Lab": 26,
+        "ww10Detect": 12,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-39",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-sofern-soweit"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-sofern-soweit": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C1-40",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-passiversatz"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-passiversatz": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 12,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-41",
+      "ids": [
+        "ww19-c1-textverknuepfung"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "ww19-c1-textverknuepfung": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C1-42",
+      "ids": [
+        "c1-konj1-fein",
+        "ww19-c1-textverknuepfung"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-konj1-fein": 4,
+        "ww19-c1-textverknuepfung": 4
+      },
+      "kinds": {
+        "ww10Lab": 24,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C1-43",
+      "ids": [
+        "c1-sofern-soweit"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-sofern-soweit": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Transform": 10,
+        "ww10Detect": 7
+      }
+    },
+    {
+      "id": "C1-44",
+      "ids": [
+        "c1-textkohaerenz",
+        "c1-sofern-soweit"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "c1-sofern-soweit": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 7,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C1-45",
+      "ids": [
+        "c1-textkohaerenz",
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 8,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "C1-46",
+      "ids": [
+        "c1-textkohaerenz"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c1-textkohaerenz": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-01",
+      "ids": [
+        "c2-01"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-01": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-02",
+      "ids": [
+        "c2-02"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-02": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 9,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-03",
+      "ids": [
+        "c2-03"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-03": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-04",
+      "ids": [
+        "c2-04"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-04": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 9,
+        "ww10Transform": 7
+      }
+    },
+    {
+      "id": "C2-05",
+      "ids": [
+        "c2-05",
+        "ww59-extraposition"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c2-05": 4,
+        "ww59-extraposition": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 7,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-06",
+      "ids": [
+        "c2-06",
+        "c1-mediation"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c2-06": 4,
+        "c1-mediation": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 12,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-07",
+      "ids": [
+        "c2-07"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-07": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-08",
+      "ids": [
+        "c2-08"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-08": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 10,
+        "ww10Transform": 6
+      }
+    },
+    {
+      "id": "C2-09",
+      "ids": [
+        "c2-09"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-09": 4
+      },
+      "kinds": {
+        "ww10Lab": 25,
+        "ww10Detect": 12,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C2-10",
+      "ids": [
+        "c2-10"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-10": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Transform": 9,
+        "ww10Detect": 9
+      }
+    },
+    {
+      "id": "C2-11",
+      "ids": [
+        "c2-11"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-11": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-12",
+      "ids": [
+        "c2-12"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-12": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 9,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-13",
+      "ids": [
+        "c2-13"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-13": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 10,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-14",
+      "ids": [
+        "c2-14"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-14": 4
+      },
+      "kinds": {
+        "ww10Lab": 35,
+        "ww10Detect": 6,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-15",
+      "ids": [
+        "c2-15"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-15": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 7,
+        "ww10Transform": 12
+      }
+    },
+    {
+      "id": "C2-16",
+      "ids": [
+        "c2-16"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-16": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 7,
+        "ww10Transform": 10
+      }
+    },
+    {
+      "id": "C2-17",
+      "ids": [
+        "c2-17"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-17": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C2-18",
+      "ids": [
+        "c2-18"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-18": 4
+      },
+      "kinds": {
+        "ww10Lab": 32,
+        "ww10Detect": 9,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-19",
+      "ids": [
+        "c2-19"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-19": 4
+      },
+      "kinds": {
+        "ww10Lab": 34,
+        "ww10Transform": 6,
+        "ww10Detect": 9
+      }
+    },
+    {
+      "id": "C2-20",
+      "ids": [
+        "c2-20"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-20": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Transform": 10,
+        "ww10Detect": 9
+      }
+    },
+    {
+      "id": "C2-21",
+      "ids": [
+        "c2-21",
+        "c1-modalvermutung"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c2-21": 4,
+        "c1-modalvermutung": 4
+      },
+      "kinds": {
+        "ww10Lab": 31,
+        "ww10Detect": 8,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-22",
+      "ids": [
+        "c2-22"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-22": 4
+      },
+      "kinds": {
+        "ww10Lab": 37,
+        "ww10Detect": 7,
+        "ww10Transform": 5
+      }
+    },
+    {
+      "id": "C2-23",
+      "ids": [
+        "c2-23"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-23": 4
+      },
+      "kinds": {
+        "ww10Lab": 30,
+        "ww10Detect": 8,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C2-24",
+      "ids": [
+        "c2-24"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-24": 4
+      },
+      "kinds": {
+        "ww10Lab": 37,
+        "ww10Detect": 4,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-25",
+      "ids": [
+        "c2-25"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-25": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 11
+      }
+    },
+    {
+      "id": "C2-26",
+      "ids": [
+        "c2-26",
+        "c2-12"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c2-26": 4,
+        "c2-12": 4
+      },
+      "kinds": {
+        "ww10Lab": 28,
+        "ww10Detect": 12,
+        "ww10Transform": 8
+      }
+    },
+    {
+      "id": "C2-27",
+      "ids": [
+        "c2-27"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-27": 4
+      },
+      "kinds": {
+        "ww10Lab": 33,
+        "ww10Detect": 7,
+        "ww10Transform": 9
+      }
+    },
+    {
+      "id": "C2-28",
+      "ids": [
+        "c2-28"
+      ],
+      "length": 50,
+      "required": 4,
+      "counts": {
+        "c2-28": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Transform": 11,
+        "ww10Detect": 11
+      }
+    },
+    {
+      "id": "C2-29",
+      "ids": [
+        "c2-29",
+        "c1-sofern-soweit"
+      ],
+      "length": 50,
+      "required": 8,
+      "counts": {
+        "c2-29": 4,
+        "c1-sofern-soweit": 4
+      },
+      "kinds": {
+        "ww10Lab": 27,
+        "ww10Detect": 11,
+        "ww10Transform": 10
+      }
+    }
+  ],
+  "sampleReal": [
+    {
+      "id": "A1-01",
+      "parts": [
+        {
+          "length": 140,
+          "required": 18,
+          "counts": {
+            "pronombres": 4,
+            "sein": 6,
+            "presente": 4,
+            "orden": 4
+          },
+          "kinds": {
+            "ww10Lab": 12,
+            "ww10Detect": 3,
+            "ww10Transform": 3
+          }
+        },
+        {
+          "length": 114,
+          "required": 8,
+          "counts": {
+            "pronombres": 2,
+            "sein": 2,
+            "presente": 2,
+            "orden": 2
+          },
+          "kinds": {
+            "ww10Lab": 8
+          }
+        },
+        {
+          "length": 121,
+          "required": 8,
+          "counts": {
+            "pronombres": 2,
+            "sein": 2,
+            "presente": 2,
+            "orden": 2
+          },
+          "kinds": {
+            "ww10Lab": 8
+          }
+        },
+        {
+          "length": 121,
+          "required": 8,
+          "counts": {
+            "pronombres": 2,
+            "sein": 2,
+            "presente": 2,
+            "orden": 2
+          },
+          "kinds": {
+            "ww10Lab": 8
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "A1-03",
+      "parts": [
+        {
+          "length": 111,
+          "required": 14,
+          "counts": {
+            "sein-haben": 6,
+            "acusativo": 4,
+            "posesivos": 4
+          },
+          "kinds": {
+            "ww10Lab": 10,
+            "ww10Detect": 3,
+            "ww10Transform": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "A1-13",
+      "parts": [
+        {
+          "length": 117,
+          "required": 12,
+          "counts": {
+            "dativo": 4,
+            "preposiciones": 4,
+            "ww58-contractions": 4
+          },
+          "kinds": {
+            "ww10Lab": 13,
+            "ww10Detect": 6,
+            "ww10Transform": 6
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "A2-28",
+      "parts": [
+        {
+          "length": 97,
+          "required": 8,
+          "counts": {
+            "ww19-a2-termin-beratung": 4,
+            "a2-preguntas-indirectas": 4
+          },
+          "kinds": {
+            "ww10Lab": 13,
+            "ww10Detect": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "B1-35",
+      "parts": [
+        {
+          "length": 92,
+          "required": 12,
+          "counts": {
+            "ww19-b1-berichten-behaupten": 4,
+            "ww32-tekamolo": 4,
+            "ww58-plusquam": 4
+          },
+          "kinds": {
+            "ww10Lab": 10,
+            "ww10Detect": 3,
+            "ww10Transform": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "B2-43",
+      "parts": [
+        {
+          "length": 103,
+          "required": 12,
+          "counts": {
+            "b2-register": 4,
+            "ww58-valence": 4,
+            "b1-indirekte-fragen": 4
+          },
+          "kinds": {
+            "ww10Lab": 9,
+            "ww10Detect": 4,
+            "ww10Transform": 2
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "C1-31",
+      "parts": [
+        {
+          "length": 91,
+          "required": 12,
+          "counts": {
+            "c1-nominalstil": 4,
+            "ww58-wordformation": 4,
+            "c1-partizipialgruppen": 4
+          },
+          "kinds": {
+            "ww10Lab": 8,
+            "ww10Detect": 3,
+            "ww10Transform": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "C2-29",
+      "parts": [
+        {
+          "length": 106,
+          "required": 8,
+          "counts": {
+            "c2-29": 4,
+            "c1-sofern-soweit": 4
+          },
+          "kinds": {
+            "ww10Lab": 10,
+            "ww10Detect": 3,
+            "ww10Transform": 4
+          }
+        }
+      ],
+      "reseed": true
+    }
+  ],
+  "exams": [
+    {
+      "id": "A1-01",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "pronombres",
+        "sein",
+        "orden",
+        "presente"
+      ]
+    },
+    {
+      "id": "A1-03",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "posesivos",
+        "acusativo",
+        "sein-haben"
+      ]
+    },
+    {
+      "id": "A2-28",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "ww19-a2-termin-beratung",
+        "a2-preguntas-indirectas"
+      ]
+    },
+    {
+      "id": "B1-35",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "ww58-plusquam",
+        "ww19-b1-berichten-behaupten",
+        "ww32-tekamolo"
+      ]
+    },
+    {
+      "id": "B2-43",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "ww58-valence",
+        "b1-indirekte-fragen",
+        "b2-register"
+      ]
+    },
+    {
+      "id": "C1-31",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "c1-nominalstil",
+        "c1-partizipialgruppen",
+        "ww58-wordformation"
+      ]
+    },
+    {
+      "id": "C2-29",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "c2-29",
+        "c1-sofern-soweit"
+      ]
+    }
+  ],
+  "errors": [],
+  "first": {
+    "articulos": "A1-02",
+    "indefinidos": "A1-02",
+    "pronombres": "A1-01",
+    "sein-haben": "A1-03",
+    "presente": "A1-01",
+    "orden": "A1-01",
+    "preguntas": "A1-02",
+    "negacion": "A1-11",
+    "acusativo": "A1-03",
+    "posesivos": "A1-03",
+    "dativo": "A1-13",
+    "preposiciones": "A1-13",
+    "separables": "A1-06",
+    "modales": "A1-09",
+    "imperativo": "A1-18",
+    "perfekt": "A1-21",
+    "horas": "A1-07",
+    "plurales": "A1-10",
+    "conectores": "A1-19",
+    "a2-perfekt": "A2-01",
+    "a2-wechsel": "A2-02",
+    "a2-alswenn": "A2-03",
+    "a2-praeteritum": "A2-03",
+    "a2-vergleich": "A2-05",
+    "a2-dass": "A2-06",
+    "a2-reflexiv": "A2-07",
+    "a2-akkdat": "A2-08",
+    "a2-relativ": "A2-09",
+    "a2-futur": "A2-10",
+    "a2-zu": "A2-11",
+    "a2-obwohl": "A2-12",
+    "a2-konj": "A2-13",
+    "a2-verprep": "A2-14",
+    "a2-adjend": "A2-15",
+    "a2-formal": "A2-16",
+    "b1-weil-deshalb": "B1-01",
+    "b1-indirekte-fragen": "B1-02",
+    "b1-praeteritum": "B1-03",
+    "b1-um-zu": "B1-04",
+    "b1-temporals": "B1-05",
+    "b1-konj2": "B1-06",
+    "b1-relativpron": "B1-07",
+    "b1-passiv-werden": "B1-08",
+    "b1-praep-verben": "B1-09",
+    "b1-trotzdem": "B1-10",
+    "b1-adjektivendungen": "B1-11",
+    "b1-indirekte-rede": "B1-12",
+    "b1-lassen": "B1-13",
+    "b2-zwar-aber": "B2-01",
+    "b2-nominalisierung": "B2-02",
+    "b2-passiv-modal": "B2-03",
+    "b2-partizipial": "B2-04",
+    "b2-konj2-vergangen": "B2-05",
+    "b2-konj1-einstieg": "B2-06",
+    "b2-relativ-praep": "B2-07",
+    "b2-modalpartikeln": "B2-08",
+    "b2-funktionsverb": "B2-09",
+    "b2-einerseits": "B2-10",
+    "b2-register": "B2-11",
+    "b2-je-desto": "B2-12",
+    "c1-konj1-fein": "C1-01",
+    "c1-nominalstil": "C1-02",
+    "c1-sofern-soweit": "C1-03",
+    "c1-zumal-zudem": "C1-04",
+    "c1-partizipialgruppen": "C1-05",
+    "c1-modalvermutung": "C1-06",
+    "c1-passiversatz": "C1-07",
+    "c1-redewendungen": "C1-08",
+    "c1-argumentieren": "C1-09",
+    "c1-implizit": "C1-10",
+    "c1-textkohaerenz": "C1-11",
+    "c1-mediation": "C1-12",
+    "c1-c1-abschluss": "C1-13",
+    "c2-01": "C2-01",
+    "c2-02": "C2-02",
+    "c2-03": "C2-03",
+    "c2-04": "C2-04",
+    "c2-05": "C2-05",
+    "c2-06": "C2-06",
+    "c2-07": "C2-07",
+    "c2-08": "C2-08",
+    "c2-09": "C2-09",
+    "c2-10": "C2-10",
+    "c2-11": "C2-11",
+    "c2-12": "C2-12",
+    "c2-13": "C2-13",
+    "c2-14": "C2-14",
+    "c2-15": "C2-15",
+    "c2-16": "C2-16",
+    "c2-17": "C2-17",
+    "c2-18": "C2-18",
+    "c2-19": "C2-19",
+    "c2-20": "C2-20",
+    "c2-21": "C2-21",
+    "c2-22": "C2-22",
+    "c2-23": "C2-23",
+    "c2-24": "C2-24",
+    "c2-25": "C2-25",
+    "c2-26": "C2-26",
+    "c2-27": "C2-27",
+    "c2-28": "C2-28",
+    "c2-29": "C2-29",
+    "ww19-a1-wo-wohin": "A1-04",
+    "ww19-a1-esgibt": "A1-34",
+    "ww19-a2-seit-vor": "A2-32",
+    "ww19-a2-termin-beratung": "A2-28",
+    "ww19-b1-genitiv": "B1-19",
+    "ww19-b1-lassen-konstruktionen": "B1-23",
+    "ww19-b1-berichten-behaupten": "B1-35",
+    "ww19-b2-einraeumung": "B2-26",
+    "ww19-b2-standpunkt": "B2-32",
+    "ww19-b2-zustandspassiv": "B2-36",
+    "ww19-b2-modalverben-subjektiv": "B2-37",
+    "ww19-c1-insofern": "C1-16",
+    "ww19-c1-als-ob": "C1-23",
+    "ww19-c1-register": "C1-33",
+    "ww19-c1-textverknuepfung": "C1-41",
+    "ww32-tekamolo": "B1-35",
+    "ww32-negacion-foco": "A1-11",
+    "ww32-satzklammer": "A1-21",
+    "ww58-irregular": "A1-06",
+    "ww58-impersonal": "A1-17",
+    "ww58-contractions": "A1-13",
+    "ww58-demonstrative": "A2-33",
+    "ww58-indefinite": "A2-31",
+    "ww58-n-decl": "A2-18",
+    "ww58-dat-plural": "A2-18",
+    "ww58-adj-nom": "A2-15",
+    "ww58-plusquam": "B1-05",
+    "ww58-correlation": "B1-30",
+    "ww58-genprep": "B1-19",
+    "ww58-dagen": "B1-09",
+    "ww58-relgen": "B2-35",
+    "ww58-infperfect": "B2-17",
+    "ww58-es": "B2-40",
+    "ww58-valence": "B2-43",
+    "ww58-nachfeld": "C1-18",
+    "ww58-verbless": "C1-26",
+    "ww58-comparative": "C1-29",
+    "ww58-wordformation": "C1-31",
+    "ww59-posspron": "A2-05",
+    "ww59-mixednoun": "B1-10",
+    "ww59-strongmixed": "B1-11",
+    "ww59-infbare": "B2-11",
+    "ww59-reciprocal": "B1-15",
+    "ww59-apposition": "C1-15",
+    "ww59-particleverbs": "C1-17",
+    "ww59-subjectclauses": "B2-14",
+    "ww59-adverbtypes": "A2-16",
+    "ww59-indirectcommands": "C1-20",
+    "ww59-articles-zero": "B1-16",
+    "ww59-complementadj": "B2-16",
+    "ww59-coordination": "C1-22",
+    "ww59-numerals": "A2-18",
+    "ww59-diminutive": "B1-18",
+    "ww59-extraposition": "C2-05",
+    "ww59-unless": "B2-19",
+    "sein": "A1-01",
+    "a2-preguntas-indirectas": "A2-28"
+  },
+  "scope": "Motor JavaScript real en Node VM, DOM y almacenamiento simulados. 251 planes sintéticos de 50 actividades entregados al nuevo constructor; 8 fascículos con planes reales de etapa 4 (11 partes), 7 exámenes reales de fascículo. No es generación exhaustiva de todas las etapas, auditoría semántica de cada fila ni prueba en Chromium.",
+  "exhaustiveFullPlans": "No completado: límite de tiempo del entorno.",
+  "integrity": {
+    "mediaUnchanged": 1569,
+    "protectedFilesUnchanged": true,
+    "syntaxChecked": [
+      "wortwald-engine.js",
+      "pwa.js",
+      "sw.js"
+    ],
+    "coreHashes": 13,
+    "artHashes": 1014
+  }
+}

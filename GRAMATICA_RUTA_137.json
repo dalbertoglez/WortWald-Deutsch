@@ -1,0 +1,3959 @@
+{
+  "version": "137",
+  "fasciculos": [
+    {
+      "id": "A1-01",
+      "titulo": "¡Hallo, Fina!",
+      "nivel": "A1",
+      "principal": "pronombres",
+      "objetivos": [
+        {
+          "id": "pronombres",
+          "introduccion": true,
+          "titulo": "Pronombres personales y concordancia"
+        },
+        {
+          "id": "sein",
+          "introduccion": true,
+          "titulo": "Sein: ser y estar en presente"
+        },
+        {
+          "id": "presente",
+          "introduccion": true,
+          "titulo": "Presente de verbos regulares"
+        },
+        {
+          "id": "orden",
+          "introduccion": true,
+          "titulo": "Orden de palabras: verbo en segundo lugar"
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "titulo": "La cafetería de Bruno",
+      "nivel": "A1",
+      "principal": "articulos",
+      "objetivos": [
+        {
+          "id": "articulos",
+          "introduccion": true,
+          "titulo": "Los artículos: der, die, das"
+        },
+        {
+          "id": "indefinidos",
+          "introduccion": true,
+          "titulo": "Artículos indefinidos: ein, eine"
+        },
+        {
+          "id": "preguntas",
+          "introduccion": true,
+          "titulo": "Preguntas: sí/no y palabras W"
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "titulo": "La familia de Mila",
+      "nivel": "A1",
+      "principal": "posesivos",
+      "objetivos": [
+        {
+          "id": "sein-haben",
+          "introduccion": true,
+          "titulo": "Haben: tener en presente"
+        },
+        {
+          "id": "acusativo",
+          "introduccion": true,
+          "titulo": "Acusativo: objeto directo"
+        },
+        {
+          "id": "posesivos",
+          "introduccion": true,
+          "titulo": "Posesivos: mein, dein, sein, ihr"
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "titulo": "¿De dónde viene Otto?",
+      "nivel": "A1",
+      "principal": "preguntas",
+      "objetivos": [
+        {
+          "id": "preguntas",
+          "introduccion": false,
+          "titulo": "Preguntas: sí/no y palabras W"
+        },
+        {
+          "id": "ww19-a1-wo-wohin",
+          "introduccion": true,
+          "titulo": "¿Dónde y adónde? wo, wohin y woher"
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "titulo": "Nuestro piso compartido",
+      "nivel": "A1",
+      "principal": "sein-haben",
+      "objetivos": [
+        {
+          "id": "sein-haben",
+          "introduccion": false,
+          "titulo": "Haben: tener en presente"
+        },
+        {
+          "id": "acusativo",
+          "introduccion": false,
+          "titulo": "Acusativo: objeto directo"
+        },
+        {
+          "id": "sein",
+          "introduccion": false,
+          "titulo": "Sein: ser y estar en presente"
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "titulo": "Una mañana de estudio",
+      "nivel": "A1",
+      "principal": "presente",
+      "objetivos": [
+        {
+          "id": "presente",
+          "introduccion": false,
+          "titulo": "Presente de verbos regulares"
+        },
+        {
+          "id": "ww58-irregular",
+          "introduccion": true,
+          "titulo": "Presente: cambio vocálico e/i y a/ä"
+        },
+        {
+          "id": "separables",
+          "introduccion": true,
+          "titulo": "Verbos separables"
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "titulo": "El reloj de la estación",
+      "nivel": "A1",
+      "principal": "horas",
+      "objetivos": [
+        {
+          "id": "horas",
+          "introduccion": true,
+          "titulo": "Expresiones temporales: hora, fecha y ordinales"
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "titulo": "La lista de la compra",
+      "nivel": "A1",
+      "principal": "acusativo",
+      "objetivos": [
+        {
+          "id": "acusativo",
+          "introduccion": false,
+          "titulo": "Acusativo: objeto directo"
+        },
+        {
+          "id": "indefinidos",
+          "introduccion": false,
+          "titulo": "Artículos indefinidos: ein, eine"
+        }
+      ]
+    },
+    {
+      "id": "A1-09",
+      "titulo": "La cena de los amigos",
+      "nivel": "A1",
+      "principal": "indefinidos",
+      "objetivos": [
+        {
+          "id": "indefinidos",
+          "introduccion": false,
+          "titulo": "Artículos indefinidos: ein, eine"
+        },
+        {
+          "id": "modales",
+          "introduccion": true,
+          "titulo": "Verbos modales: können, müssen, wollen"
+        }
+      ]
+    },
+    {
+      "id": "A1-10",
+      "titulo": "En el parque de animales",
+      "nivel": "A1",
+      "principal": "plurales",
+      "objetivos": [
+        {
+          "id": "plurales",
+          "introduccion": true,
+          "titulo": "Cómo formar el plural"
+        }
+      ]
+    },
+    {
+      "id": "A1-11",
+      "titulo": "¡No encuentro mi abrigo!",
+      "nivel": "A1",
+      "principal": "negacion",
+      "objetivos": [
+        {
+          "id": "negacion",
+          "introduccion": true,
+          "titulo": "Negación: nicht y kein"
+        },
+        {
+          "id": "ww32-negacion-foco",
+          "introduccion": true,
+          "titulo": "Posición de nicht y alcance de la negación"
+        }
+      ]
+    },
+    {
+      "id": "A1-12",
+      "titulo": "El primer día de clase",
+      "nivel": "A1",
+      "principal": "orden",
+      "objetivos": [
+        {
+          "id": "orden",
+          "introduccion": false,
+          "titulo": "Orden de palabras: verbo en segundo lugar"
+        }
+      ]
+    },
+    {
+      "id": "A1-13",
+      "titulo": "Un paseo por la ciudad",
+      "nivel": "A1",
+      "principal": "preposiciones",
+      "objetivos": [
+        {
+          "id": "dativo",
+          "introduccion": true,
+          "titulo": "Dativo en expresiones frecuentes"
+        },
+        {
+          "id": "preposiciones",
+          "introduccion": true,
+          "titulo": "Preposiciones de lugar y tiempo"
+        },
+        {
+          "id": "ww58-contractions",
+          "introduccion": true,
+          "titulo": "Contracciones de preposición y artículo"
+        }
+      ]
+    },
+    {
+      "id": "A1-14",
+      "titulo": "En autobús con Bruno",
+      "nivel": "A1",
+      "principal": "dativo",
+      "objetivos": [
+        {
+          "id": "dativo",
+          "introduccion": false,
+          "titulo": "Dativo en expresiones frecuentes"
+        }
+      ]
+    },
+    {
+      "id": "A1-15",
+      "titulo": "Una tienda en la plaza",
+      "nivel": "A1",
+      "principal": "modales",
+      "objetivos": [
+        {
+          "id": "modales",
+          "introduccion": false,
+          "titulo": "Verbos modales: können, müssen, wollen"
+        }
+      ]
+    },
+    {
+      "id": "A1-16",
+      "titulo": "El fin de semana de Leni",
+      "nivel": "A1",
+      "principal": "separables",
+      "objetivos": [
+        {
+          "id": "separables",
+          "introduccion": false,
+          "titulo": "Verbos separables"
+        }
+      ]
+    },
+    {
+      "id": "A1-17",
+      "titulo": "Las cuatro estaciones",
+      "nivel": "A1",
+      "principal": "preposiciones",
+      "objetivos": [
+        {
+          "id": "preposiciones",
+          "introduccion": false,
+          "titulo": "Preposiciones de lugar y tiempo"
+        },
+        {
+          "id": "ww58-impersonal",
+          "introduccion": true,
+          "titulo": "Es impersonal: tiempo atmosférico y expresiones fijas"
+        }
+      ]
+    },
+    {
+      "id": "A1-18",
+      "titulo": "Mila se encuentra mal",
+      "nivel": "A1",
+      "principal": "imperativo",
+      "objetivos": [
+        {
+          "id": "imperativo",
+          "introduccion": true,
+          "titulo": "Imperativo: pedir e indicar"
+        },
+        {
+          "id": "ww58-irregular",
+          "introduccion": false,
+          "titulo": "Presente: cambio vocálico e/i y a/ä"
+        }
+      ]
+    },
+    {
+      "id": "A1-19",
+      "titulo": "La fiesta de cumpleaños",
+      "nivel": "A1",
+      "principal": "conectores",
+      "objetivos": [
+        {
+          "id": "conectores",
+          "introduccion": true,
+          "titulo": "Conectores: und, aber, oder, denn, weil"
+        }
+      ]
+    },
+    {
+      "id": "A1-20",
+      "titulo": "Una habitación en el hotel",
+      "nivel": "A1",
+      "principal": "preguntas",
+      "objetivos": [
+        {
+          "id": "preguntas",
+          "introduccion": false,
+          "titulo": "Preguntas: sí/no y palabras W"
+        },
+        {
+          "id": "ww58-contractions",
+          "introduccion": false,
+          "titulo": "Contracciones de preposición y artículo"
+        }
+      ]
+    },
+    {
+      "id": "A1-21",
+      "titulo": "Postales de Berlín",
+      "nivel": "A1",
+      "principal": "perfekt",
+      "objetivos": [
+        {
+          "id": "perfekt",
+          "introduccion": true,
+          "titulo": "Pasado conversacional: Perfekt"
+        },
+        {
+          "id": "ww32-satzklammer",
+          "introduccion": true,
+          "titulo": "Satzklammer: el marco verbal de la oración alemana"
+        }
+      ]
+    },
+    {
+      "id": "A1-22",
+      "titulo": "Planes para hoy",
+      "nivel": "A1",
+      "principal": "modales",
+      "objetivos": [
+        {
+          "id": "modales",
+          "introduccion": false,
+          "titulo": "Verbos modales: können, müssen, wollen"
+        }
+      ]
+    },
+    {
+      "id": "A1-23",
+      "titulo": "El viaje a Bremen",
+      "nivel": "A1",
+      "principal": "perfekt",
+      "objetivos": [
+        {
+          "id": "perfekt",
+          "introduccion": false,
+          "titulo": "Pasado conversacional: Perfekt"
+        }
+      ]
+    },
+    {
+      "id": "A1-24",
+      "titulo": "Nuestro primer gran repaso",
+      "nivel": "A1",
+      "principal": "conectores",
+      "objetivos": [
+        {
+          "id": "conectores",
+          "introduccion": false,
+          "titulo": "Conectores: und, aber, oder, denn, weil"
+        },
+        {
+          "id": "perfekt",
+          "introduccion": false,
+          "titulo": "Pasado conversacional: Perfekt"
+        }
+      ]
+    },
+    {
+      "id": "A1-25",
+      "titulo": "La tarjeta de biblioteca",
+      "nivel": "A1",
+      "principal": "preguntas",
+      "objetivos": [
+        {
+          "id": "preguntas",
+          "introduccion": false,
+          "titulo": "Preguntas: sí/no y palabras W"
+        }
+      ]
+    },
+    {
+      "id": "A1-26",
+      "titulo": "En la farmacia",
+      "nivel": "A1",
+      "principal": "sein-haben",
+      "objetivos": [
+        {
+          "id": "sein-haben",
+          "introduccion": false,
+          "titulo": "Haben: tener en presente"
+        },
+        {
+          "id": "ww58-impersonal",
+          "introduccion": false,
+          "titulo": "Es impersonal: tiempo atmosférico y expresiones fijas"
+        },
+        {
+          "id": "articulos",
+          "introduccion": false,
+          "titulo": "Los artículos: der, die, das"
+        }
+      ]
+    },
+    {
+      "id": "A1-27",
+      "titulo": "Un domingo en el lago",
+      "nivel": "A1",
+      "principal": "presente",
+      "objetivos": [
+        {
+          "id": "presente",
+          "introduccion": false,
+          "titulo": "Presente de verbos regulares"
+        }
+      ]
+    },
+    {
+      "id": "A1-28",
+      "titulo": "El festival del barrio",
+      "nivel": "A1",
+      "principal": "modales",
+      "objetivos": [
+        {
+          "id": "modales",
+          "introduccion": false,
+          "titulo": "Verbos modales: können, müssen, wollen"
+        }
+      ]
+    },
+    {
+      "id": "A1-29",
+      "titulo": "Un paquete para Mila",
+      "nivel": "A1",
+      "principal": "dativo",
+      "objetivos": [
+        {
+          "id": "dativo",
+          "introduccion": false,
+          "titulo": "Dativo en expresiones frecuentes"
+        }
+      ]
+    },
+    {
+      "id": "A1-30",
+      "titulo": "Repaso en la plaza",
+      "nivel": "A1",
+      "principal": "separables",
+      "objetivos": [
+        {
+          "id": "separables",
+          "introduccion": false,
+          "titulo": "Verbos separables"
+        },
+        {
+          "id": "perfekt",
+          "introduccion": false,
+          "titulo": "Pasado conversacional: Perfekt"
+        }
+      ]
+    },
+    {
+      "id": "A1-31",
+      "titulo": "Más saludos y despedidas",
+      "nivel": "A1",
+      "principal": "pronombres",
+      "objetivos": [
+        {
+          "id": "pronombres",
+          "introduccion": false,
+          "titulo": "Pronombres personales y concordancia"
+        },
+        {
+          "id": "sein",
+          "introduccion": false,
+          "titulo": "Sein: ser y estar en presente"
+        },
+        {
+          "id": "dativo",
+          "introduccion": false,
+          "titulo": "Dativo en expresiones frecuentes"
+        }
+      ]
+    },
+    {
+      "id": "A1-32",
+      "titulo": "Utensilios de cocina",
+      "nivel": "A1",
+      "principal": "articulos",
+      "objetivos": [
+        {
+          "id": "articulos",
+          "introduccion": false,
+          "titulo": "Los artículos: der, die, das"
+        }
+      ]
+    },
+    {
+      "id": "A1-33",
+      "titulo": "Paradas y billetes",
+      "nivel": "A1",
+      "principal": "ww19-a1-wo-wohin",
+      "objetivos": [
+        {
+          "id": "ww19-a1-wo-wohin",
+          "introduccion": false,
+          "titulo": "¿Dónde y adónde? wo, wohin y woher"
+        },
+        {
+          "id": "ww58-contractions",
+          "introduccion": false,
+          "titulo": "Contracciones de preposición y artículo"
+        }
+      ]
+    },
+    {
+      "id": "A1-34",
+      "titulo": "La habitación de Mila",
+      "nivel": "A1",
+      "principal": "ww19-a1-esgibt",
+      "objetivos": [
+        {
+          "id": "ww19-a1-esgibt",
+          "introduccion": true,
+          "titulo": "Es gibt, hay y la localización"
+        }
+      ]
+    },
+    {
+      "id": "A1-35",
+      "titulo": "El armario de Leni",
+      "nivel": "A1",
+      "principal": "negacion",
+      "objetivos": [
+        {
+          "id": "negacion",
+          "introduccion": false,
+          "titulo": "Negación: nicht y kein"
+        },
+        {
+          "id": "posesivos",
+          "introduccion": false,
+          "titulo": "Posesivos: mein, dein, sein, ihr"
+        },
+        {
+          "id": "separables",
+          "introduccion": false,
+          "titulo": "Verbos separables"
+        }
+      ]
+    },
+    {
+      "id": "A1-36",
+      "titulo": "El pronóstico de Otto",
+      "nivel": "A1",
+      "principal": "plurales",
+      "objetivos": [
+        {
+          "id": "plurales",
+          "introduccion": false,
+          "titulo": "Cómo formar el plural"
+        },
+        {
+          "id": "ww58-impersonal",
+          "introduccion": false,
+          "titulo": "Es impersonal: tiempo atmosférico y expresiones fijas"
+        }
+      ]
+    },
+    {
+      "id": "A1-37",
+      "titulo": "La tecnología de Fina",
+      "nivel": "A1",
+      "principal": "sein-haben",
+      "objetivos": [
+        {
+          "id": "sein-haben",
+          "introduccion": false,
+          "titulo": "Haben: tener en presente"
+        }
+      ]
+    },
+    {
+      "id": "A1-38",
+      "titulo": "Profesiones a nuestro alrededor",
+      "nivel": "A1",
+      "principal": "presente",
+      "objetivos": [
+        {
+          "id": "presente",
+          "introduccion": false,
+          "titulo": "Presente de verbos regulares"
+        },
+        {
+          "id": "sein",
+          "introduccion": false,
+          "titulo": "Sein: ser y estar en presente"
+        }
+      ]
+    },
+    {
+      "id": "A1-39",
+      "titulo": "Un partido con Bruno",
+      "nivel": "A1",
+      "principal": "acusativo",
+      "objetivos": [
+        {
+          "id": "acusativo",
+          "introduccion": false,
+          "titulo": "Acusativo: objeto directo"
+        }
+      ]
+    },
+    {
+      "id": "A1-40",
+      "titulo": "No me encuentro bien",
+      "nivel": "A1",
+      "principal": "sein-haben",
+      "objetivos": [
+        {
+          "id": "sein-haben",
+          "introduccion": false,
+          "titulo": "Haben: tener en presente"
+        },
+        {
+          "id": "separables",
+          "introduccion": false,
+          "titulo": "Verbos separables"
+        }
+      ]
+    },
+    {
+      "id": "A1-41",
+      "titulo": "Un mapa de Europa",
+      "nivel": "A1",
+      "principal": "preposiciones",
+      "objetivos": [
+        {
+          "id": "preposiciones",
+          "introduccion": false,
+          "titulo": "Preposiciones de lugar y tiempo"
+        }
+      ]
+    },
+    {
+      "id": "A1-42",
+      "titulo": "Junto al mar",
+      "nivel": "A1",
+      "principal": "acusativo",
+      "objetivos": [
+        {
+          "id": "acusativo",
+          "introduccion": false,
+          "titulo": "Acusativo: objeto directo"
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "titulo": "¡Qué bien volver a verte!",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": true,
+          "titulo": "El Perfekt: participios y auxiliares"
+        }
+      ]
+    },
+    {
+      "id": "A2-02",
+      "titulo": "Una mudanza complicada",
+      "nivel": "A2",
+      "principal": "a2-wechsel",
+      "objetivos": [
+        {
+          "id": "a2-wechsel",
+          "introduccion": true,
+          "titulo": "Preposiciones de doble caso"
+        }
+      ]
+    },
+    {
+      "id": "A2-03",
+      "titulo": "Cuando era pequeño",
+      "nivel": "A2",
+      "principal": "a2-alswenn",
+      "objetivos": [
+        {
+          "id": "a2-praeteritum",
+          "introduccion": true,
+          "titulo": "Präteritum de sein, haben y modales"
+        },
+        {
+          "id": "a2-alswenn",
+          "introduccion": true,
+          "titulo": "Als y wenn en el tiempo"
+        }
+      ]
+    },
+    {
+      "id": "A2-04",
+      "titulo": "Una historia de infancia",
+      "nivel": "A2",
+      "principal": "a2-praeteritum",
+      "objetivos": [
+        {
+          "id": "a2-praeteritum",
+          "introduccion": false,
+          "titulo": "Präteritum de sein, haben y modales"
+        }
+      ]
+    },
+    {
+      "id": "A2-05",
+      "titulo": "¿Qué ciudad es más bonita?",
+      "nivel": "A2",
+      "principal": "a2-vergleich",
+      "objetivos": [
+        {
+          "id": "a2-vergleich",
+          "introduccion": true,
+          "titulo": "Comparativo y superlativo"
+        },
+        {
+          "id": "ww59-posspron",
+          "introduccion": true,
+          "titulo": "Pronombres posesivos autónomos"
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "titulo": "Una noticia inesperada",
+      "nivel": "A2",
+      "principal": "a2-dass",
+      "objetivos": [
+        {
+          "id": "a2-dass",
+          "introduccion": true,
+          "titulo": "Subordinadas con dass y weil"
+        },
+        {
+          "id": "ww32-satzklammer",
+          "introduccion": false,
+          "titulo": "Satzklammer: el marco verbal de la oración alemana"
+        }
+      ]
+    },
+    {
+      "id": "A2-07",
+      "titulo": "Una mañana organizada",
+      "nivel": "A2",
+      "principal": "a2-reflexiv",
+      "objetivos": [
+        {
+          "id": "a2-reflexiv",
+          "introduccion": true,
+          "titulo": "Verbos reflexivos y pronombres"
+        }
+      ]
+    },
+    {
+      "id": "A2-08",
+      "titulo": "Un regalo para Otto",
+      "nivel": "A2",
+      "principal": "a2-akkdat",
+      "objetivos": [
+        {
+          "id": "a2-akkdat",
+          "introduccion": true,
+          "titulo": "Dos complementos: dativo y acusativo"
+        }
+      ]
+    },
+    {
+      "id": "A2-09",
+      "titulo": "La vecina que canta",
+      "nivel": "A2",
+      "principal": "a2-relativ",
+      "objetivos": [
+        {
+          "id": "a2-relativ",
+          "introduccion": true,
+          "titulo": "Oraciones de relativo"
+        }
+      ]
+    },
+    {
+      "id": "A2-10",
+      "titulo": "Planes para el próximo año",
+      "nivel": "A2",
+      "principal": "a2-futur",
+      "objetivos": [
+        {
+          "id": "a2-futur",
+          "introduccion": true,
+          "titulo": "Futuro con werden"
+        }
+      ]
+    },
+    {
+      "id": "A2-11",
+      "titulo": "Aprender a cocinar",
+      "nivel": "A2",
+      "principal": "a2-zu",
+      "objetivos": [
+        {
+          "id": "a2-zu",
+          "introduccion": true,
+          "titulo": "Infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "A2-12",
+      "titulo": "Aunque haga frío",
+      "nivel": "A2",
+      "principal": "a2-obwohl",
+      "objetivos": [
+        {
+          "id": "a2-obwohl",
+          "introduccion": true,
+          "titulo": "Contraste con obwohl y trotzdem"
+        }
+      ]
+    },
+    {
+      "id": "A2-13",
+      "titulo": "¿Podría ayudarme?",
+      "nivel": "A2",
+      "principal": "a2-konj",
+      "objetivos": [
+        {
+          "id": "a2-konj",
+          "introduccion": true,
+          "titulo": "Konjunktiv II: cortesía y deseos"
+        }
+      ]
+    },
+    {
+      "id": "A2-14",
+      "titulo": "¿De qué te preocupas?",
+      "nivel": "A2",
+      "principal": "a2-verprep",
+      "objetivos": [
+        {
+          "id": "a2-verprep",
+          "introduccion": true,
+          "titulo": "Verbos con preposiciones fijas"
+        }
+      ]
+    },
+    {
+      "id": "A2-15",
+      "titulo": "El abrigo amarillo",
+      "nivel": "A2",
+      "principal": "a2-adjend",
+      "objetivos": [
+        {
+          "id": "ww58-adj-nom",
+          "introduccion": true,
+          "titulo": "Adjetivo predicativo, atributivo y adverbial"
+        },
+        {
+          "id": "a2-adjend",
+          "introduccion": true,
+          "titulo": "Terminaciones del adjetivo atributivo"
+        }
+      ]
+    },
+    {
+      "id": "A2-16",
+      "titulo": "Una carta importante",
+      "nivel": "A2",
+      "principal": "a2-formal",
+      "objetivos": [
+        {
+          "id": "a2-formal",
+          "introduccion": true,
+          "titulo": "Tratamiento formal: Sie, Ihnen, Ihr e imperativo"
+        },
+        {
+          "id": "ww59-adverbtypes",
+          "introduccion": true,
+          "titulo": "Adverbios temporales, locales, modales y causales"
+        }
+      ]
+    },
+    {
+      "id": "A2-17",
+      "titulo": "La ruta del bosque",
+      "nivel": "A2",
+      "principal": "a2-obwohl",
+      "objetivos": [
+        {
+          "id": "a2-obwohl",
+          "introduccion": false,
+          "titulo": "Contraste con obwohl y trotzdem"
+        }
+      ]
+    },
+    {
+      "id": "A2-18",
+      "titulo": "El paquete de Otto",
+      "nivel": "A2",
+      "principal": "a2-akkdat",
+      "objetivos": [
+        {
+          "id": "a2-akkdat",
+          "introduccion": false,
+          "titulo": "Dos complementos: dativo y acusativo"
+        },
+        {
+          "id": "ww58-dat-plural",
+          "introduccion": true,
+          "titulo": "Dativo plural y terminación del sustantivo"
+        },
+        {
+          "id": "ww59-numerals",
+          "introduccion": true,
+          "titulo": "Numerales cardinales, ordinales y fracciones"
+        },
+        {
+          "id": "ww58-n-decl",
+          "introduccion": true,
+          "titulo": "Declinación débil de sustantivos masculinos"
+        }
+      ]
+    },
+    {
+      "id": "A2-19",
+      "titulo": "La cocina de Leni",
+      "nivel": "A2",
+      "principal": "a2-relativ",
+      "objetivos": [
+        {
+          "id": "a2-relativ",
+          "introduccion": false,
+          "titulo": "Oraciones de relativo"
+        }
+      ]
+    },
+    {
+      "id": "A2-20",
+      "titulo": "Una habitación especial",
+      "nivel": "A2",
+      "principal": "a2-konj",
+      "objetivos": [
+        {
+          "id": "a2-konj",
+          "introduccion": false,
+          "titulo": "Konjunktiv II: cortesía y deseos"
+        }
+      ]
+    },
+    {
+      "id": "A2-21",
+      "titulo": "La estación en obras",
+      "nivel": "A2",
+      "principal": "a2-dass",
+      "objetivos": [
+        {
+          "id": "a2-dass",
+          "introduccion": false,
+          "titulo": "Subordinadas con dass y weil"
+        }
+      ]
+    },
+    {
+      "id": "A2-22",
+      "titulo": "La visita médica",
+      "nivel": "A2",
+      "principal": "a2-reflexiv",
+      "objetivos": [
+        {
+          "id": "a2-reflexiv",
+          "introduccion": false,
+          "titulo": "Verbos reflexivos y pronombres"
+        }
+      ]
+    },
+    {
+      "id": "A2-23",
+      "titulo": "Fotografías antiguas",
+      "nivel": "A2",
+      "principal": "a2-alswenn",
+      "objetivos": [
+        {
+          "id": "a2-alswenn",
+          "introduccion": false,
+          "titulo": "Als y wenn en el tiempo"
+        }
+      ]
+    },
+    {
+      "id": "A2-24",
+      "titulo": "La despedida de curso",
+      "nivel": "A2",
+      "principal": "a2-zu",
+      "objetivos": [
+        {
+          "id": "a2-zu",
+          "introduccion": false,
+          "titulo": "Infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "A2-25",
+      "titulo": "Problemas con la calefacción",
+      "nivel": "A2",
+      "principal": "a2-wechsel",
+      "objetivos": [
+        {
+          "id": "a2-wechsel",
+          "introduccion": false,
+          "titulo": "Preposiciones de doble caso"
+        }
+      ]
+    },
+    {
+      "id": "A2-26",
+      "titulo": "El equipaje perdido",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": false,
+          "titulo": "El Perfekt: participios y auxiliares"
+        }
+      ]
+    },
+    {
+      "id": "A2-27",
+      "titulo": "Una receta para todos",
+      "nivel": "A2",
+      "principal": "a2-zu",
+      "objetivos": [
+        {
+          "id": "a2-zu",
+          "introduccion": false,
+          "titulo": "Infinitivo con zu"
+        },
+        {
+          "id": "ww59-numerals",
+          "introduccion": false,
+          "titulo": "Numerales cardinales, ordinales y fracciones"
+        }
+      ]
+    },
+    {
+      "id": "A2-28",
+      "titulo": "Pedir una cita por Internet",
+      "nivel": "A2",
+      "principal": "ww19-a2-termin-beratung",
+      "objetivos": [
+        {
+          "id": "ww19-a2-termin-beratung",
+          "introduccion": true,
+          "titulo": "Pedir citas y formular solicitudes educadas"
+        },
+        {
+          "id": "a2-preguntas-indirectas",
+          "introduccion": true,
+          "titulo": "Preguntas indirectas básicas: ob, wann y wo"
+        }
+      ]
+    },
+    {
+      "id": "A2-29",
+      "titulo": "Un fin de semana diferente",
+      "nivel": "A2",
+      "principal": "a2-obwohl",
+      "objetivos": [
+        {
+          "id": "a2-obwohl",
+          "introduccion": false,
+          "titulo": "Contraste con obwohl y trotzdem"
+        }
+      ]
+    },
+    {
+      "id": "A2-30",
+      "titulo": "Una llamada importante",
+      "nivel": "A2",
+      "principal": "a2-konj",
+      "objetivos": [
+        {
+          "id": "a2-konj",
+          "introduccion": false,
+          "titulo": "Konjunktiv II: cortesía y deseos"
+        },
+        {
+          "id": "a2-preguntas-indirectas",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas básicas: ob, wann y wo"
+        }
+      ]
+    },
+    {
+      "id": "A2-31",
+      "titulo": "El club de deporte",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": false,
+          "titulo": "El Perfekt: participios y auxiliares"
+        },
+        {
+          "id": "ww58-indefinite",
+          "introduccion": true,
+          "titulo": "Pronombres indefinidos: man, jemand, niemand, etwas, nichts"
+        }
+      ]
+    },
+    {
+      "id": "A2-32",
+      "titulo": "El nuevo turno",
+      "nivel": "A2",
+      "principal": "ww19-a2-seit-vor",
+      "objetivos": [
+        {
+          "id": "ww19-a2-seit-vor",
+          "introduccion": true,
+          "titulo": "Seit, vor y duración temporal"
+        }
+      ]
+    },
+    {
+      "id": "A2-33",
+      "titulo": "La compra con presupuesto",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": false,
+          "titulo": "El Perfekt: participios y auxiliares"
+        },
+        {
+          "id": "ww58-demonstrative",
+          "introduccion": true,
+          "titulo": "Demostrativos, welcher y jener"
+        }
+      ]
+    },
+    {
+      "id": "A2-34",
+      "titulo": "Animales en el bosque",
+      "nivel": "A2",
+      "principal": "a2-obwohl",
+      "objetivos": [
+        {
+          "id": "a2-obwohl",
+          "introduccion": false,
+          "titulo": "Contraste con obwohl y trotzdem"
+        },
+        {
+          "id": "ww58-adj-nom",
+          "introduccion": false,
+          "titulo": "Adjetivo predicativo, atributivo y adverbial"
+        }
+      ]
+    },
+    {
+      "id": "A2-35",
+      "titulo": "Preparando un examen",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": false,
+          "titulo": "El Perfekt: participios y auxiliares"
+        }
+      ]
+    },
+    {
+      "id": "A2-36",
+      "titulo": "Mensajes y servicios",
+      "nivel": "A2",
+      "principal": "a2-konj",
+      "objetivos": [
+        {
+          "id": "a2-konj",
+          "introduccion": false,
+          "titulo": "Konjunktiv II: cortesía y deseos"
+        },
+        {
+          "id": "a2-preguntas-indirectas",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas básicas: ob, wann y wo"
+        }
+      ]
+    },
+    {
+      "id": "A2-37",
+      "titulo": "Cambios, devoluciones y garantías",
+      "nivel": "A2",
+      "principal": "a2-obwohl",
+      "objetivos": [
+        {
+          "id": "a2-obwohl",
+          "introduccion": false,
+          "titulo": "Contraste con obwohl y trotzdem"
+        },
+        {
+          "id": "ww58-n-decl",
+          "introduccion": false,
+          "titulo": "Declinación débil de sustantivos masculinos"
+        },
+        {
+          "id": "a2-preguntas-indirectas",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas básicas: ob, wann y wo"
+        }
+      ]
+    },
+    {
+      "id": "A2-38",
+      "titulo": "Noventa minutos",
+      "nivel": "A2",
+      "principal": "ww58-adj-nom",
+      "objetivos": [
+        {
+          "id": "ww58-adj-nom",
+          "introduccion": false,
+          "titulo": "Adjetivo predicativo, atributivo y adverbial"
+        }
+      ]
+    },
+    {
+      "id": "A2-39",
+      "titulo": "Una cita con la doctora",
+      "nivel": "A2",
+      "principal": "ww19-a2-seit-vor",
+      "objetivos": [
+        {
+          "id": "ww19-a2-seit-vor",
+          "introduccion": false,
+          "titulo": "Seit, vor y duración temporal"
+        },
+        {
+          "id": "a2-konj",
+          "introduccion": false,
+          "titulo": "Konjunktiv II: cortesía y deseos"
+        },
+        {
+          "id": "a2-preguntas-indirectas",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas básicas: ob, wann y wo"
+        }
+      ]
+    },
+    {
+      "id": "A2-40",
+      "titulo": "Montañas y valles",
+      "nivel": "A2",
+      "principal": "a2-wechsel",
+      "objetivos": [
+        {
+          "id": "a2-wechsel",
+          "introduccion": false,
+          "titulo": "Preposiciones de doble caso"
+        }
+      ]
+    },
+    {
+      "id": "A2-41",
+      "titulo": "El jardín de Fina",
+      "nivel": "A2",
+      "principal": "a2-alswenn",
+      "objetivos": [
+        {
+          "id": "a2-alswenn",
+          "introduccion": false,
+          "titulo": "Als y wenn en el tiempo"
+        },
+        {
+          "id": "a2-wechsel",
+          "introduccion": false,
+          "titulo": "Preposiciones de doble caso"
+        }
+      ]
+    },
+    {
+      "id": "A2-42",
+      "titulo": "En el cementerio",
+      "nivel": "A2",
+      "principal": "a2-reflexiv",
+      "objetivos": [
+        {
+          "id": "a2-reflexiv",
+          "introduccion": false,
+          "titulo": "Verbos reflexivos y pronombres"
+        }
+      ]
+    },
+    {
+      "id": "A2-43",
+      "titulo": "Billetes y estaciones",
+      "nivel": "A2",
+      "principal": "a2-perfekt",
+      "objetivos": [
+        {
+          "id": "a2-perfekt",
+          "introduccion": false,
+          "titulo": "El Perfekt: participios y auxiliares"
+        },
+        {
+          "id": "a2-dass",
+          "introduccion": false,
+          "titulo": "Subordinadas con dass y weil"
+        }
+      ]
+    },
+    {
+      "id": "A2-44",
+      "titulo": "El día de la mudanza",
+      "nivel": "A2",
+      "principal": "a2-zu",
+      "objetivos": [
+        {
+          "id": "a2-zu",
+          "introduccion": false,
+          "titulo": "Infinitivo con zu"
+        },
+        {
+          "id": "a2-wechsel",
+          "introduccion": false,
+          "titulo": "Preposiciones de doble caso"
+        }
+      ]
+    },
+    {
+      "id": "A2-45",
+      "titulo": "El tiempo cambia",
+      "nivel": "A2",
+      "principal": "a2-futur",
+      "objetivos": [
+        {
+          "id": "a2-futur",
+          "introduccion": false,
+          "titulo": "Futuro con werden"
+        },
+        {
+          "id": "a2-obwohl",
+          "introduccion": false,
+          "titulo": "Contraste con obwohl y trotzdem"
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "titulo": "El correo de Leni",
+      "nivel": "B1",
+      "principal": "b1-weil-deshalb",
+      "objetivos": [
+        {
+          "id": "b1-weil-deshalb",
+          "introduccion": true,
+          "titulo": "Causa y consecuencia: weil, denn, deshalb"
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "titulo": "Noticias en la radio de Otto",
+      "nivel": "B1",
+      "principal": "b1-indirekte-fragen",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-fragen",
+          "introduccion": true,
+          "titulo": "Preguntas indirectas avanzadas: orden verbal y registro"
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "titulo": "La bicicleta perdida",
+      "nivel": "B1",
+      "principal": "b1-praeteritum",
+      "objetivos": [
+        {
+          "id": "b1-praeteritum",
+          "introduccion": true,
+          "titulo": "Präteritum y Perfekt al contar una historia"
+        }
+      ]
+    },
+    {
+      "id": "B1-04",
+      "titulo": "La biblioteca compartida",
+      "nivel": "B1",
+      "principal": "b1-um-zu",
+      "objetivos": [
+        {
+          "id": "b1-um-zu",
+          "introduccion": true,
+          "titulo": "Finalidad con um … zu e infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "B1-05",
+      "titulo": "El primer día de trabajo",
+      "nivel": "B1",
+      "principal": "b1-temporals",
+      "objetivos": [
+        {
+          "id": "ww58-plusquam",
+          "introduccion": true,
+          "titulo": "Plusquamperfekt: anterioridad en el pasado"
+        },
+        {
+          "id": "b1-temporals",
+          "introduccion": true,
+          "titulo": "Temporales: bevor, nachdem y während"
+        }
+      ]
+    },
+    {
+      "id": "B1-06",
+      "titulo": "Si tuviera tiempo…",
+      "nivel": "B1",
+      "principal": "b1-konj2",
+      "objetivos": [
+        {
+          "id": "b1-konj2",
+          "introduccion": true,
+          "titulo": "Konjunktiv II: deseos y situaciones hipotéticas"
+        }
+      ]
+    },
+    {
+      "id": "B1-07",
+      "titulo": "El vecino que ayuda",
+      "nivel": "B1",
+      "principal": "b1-relativpron",
+      "objetivos": [
+        {
+          "id": "b1-relativpron",
+          "introduccion": true,
+          "titulo": "Oraciones de relativo en nominativo y acusativo"
+        }
+      ]
+    },
+    {
+      "id": "B1-08",
+      "titulo": "Una exposición inesperada",
+      "nivel": "B1",
+      "principal": "b1-passiv-werden",
+      "objetivos": [
+        {
+          "id": "b1-passiv-werden",
+          "introduccion": true,
+          "titulo": "Pasiva de proceso: werden + Partizip II"
+        }
+      ]
+    },
+    {
+      "id": "B1-09",
+      "titulo": "La invitación especial",
+      "nivel": "B1",
+      "principal": "b1-praep-verben",
+      "objetivos": [
+        {
+          "id": "b1-praep-verben",
+          "introduccion": true,
+          "titulo": "Verbos con preposición y preguntas con da(r)-"
+        },
+        {
+          "id": "ww58-dagen",
+          "introduccion": true,
+          "titulo": "Adverbios pronominales y correlatos da(r)-/wo(r)-"
+        }
+      ]
+    },
+    {
+      "id": "B1-10",
+      "titulo": "La ciudad sostenible",
+      "nivel": "B1",
+      "principal": "b1-trotzdem",
+      "objetivos": [
+        {
+          "id": "b1-trotzdem",
+          "introduccion": true,
+          "titulo": "Contraste: obwohl, trotzdem y dennoch"
+        },
+        {
+          "id": "ww59-mixednoun",
+          "introduccion": true,
+          "titulo": "Flexión nominal mixta y genitivos especiales"
+        }
+      ]
+    },
+    {
+      "id": "B1-11",
+      "titulo": "El taller de Otto",
+      "nivel": "B1",
+      "principal": "b1-adjektivendungen",
+      "objetivos": [
+        {
+          "id": "b1-adjektivendungen",
+          "introduccion": true,
+          "titulo": "Declinación del adjetivo: tres patrones"
+        },
+        {
+          "id": "ww59-strongmixed",
+          "introduccion": true,
+          "titulo": "Verbos fuertes, débiles, mixtos y formas básicas"
+        }
+      ]
+    },
+    {
+      "id": "B1-12",
+      "titulo": "Un acuerdo difícil",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": true,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        }
+      ]
+    },
+    {
+      "id": "B1-13",
+      "titulo": "La última semana del curso",
+      "nivel": "B1",
+      "principal": "b1-lassen",
+      "objetivos": [
+        {
+          "id": "b1-lassen",
+          "introduccion": true,
+          "titulo": "Lassen I: permitir y encargar una acción"
+        }
+      ]
+    },
+    {
+      "id": "B1-14",
+      "titulo": "Reunión de voluntarios",
+      "nivel": "B1",
+      "principal": "b1-um-zu",
+      "objetivos": [
+        {
+          "id": "b1-um-zu",
+          "introduccion": false,
+          "titulo": "Finalidad con um … zu e infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "B1-15",
+      "titulo": "La entrevista de Bruno",
+      "nivel": "B1",
+      "principal": "b1-weil-deshalb",
+      "objetivos": [
+        {
+          "id": "b1-weil-deshalb",
+          "introduccion": false,
+          "titulo": "Causa y consecuencia: weil, denn, deshalb"
+        },
+        {
+          "id": "ww59-reciprocal",
+          "introduccion": true,
+          "titulo": "Reciprocidad y reflexividad: einander, sich"
+        }
+      ]
+    },
+    {
+      "id": "B1-16",
+      "titulo": "La discusión por el ruido",
+      "nivel": "B1",
+      "principal": "b1-relativpron",
+      "objetivos": [
+        {
+          "id": "b1-relativpron",
+          "introduccion": false,
+          "titulo": "Oraciones de relativo en nominativo y acusativo"
+        },
+        {
+          "id": "ww59-articles-zero",
+          "introduccion": true,
+          "titulo": "Artículo cero: materia, profesión y nombres propios"
+        }
+      ]
+    },
+    {
+      "id": "B1-17",
+      "titulo": "La gran mudanza",
+      "nivel": "B1",
+      "principal": "b1-temporals",
+      "objetivos": [
+        {
+          "id": "b1-temporals",
+          "introduccion": false,
+          "titulo": "Temporales: bevor, nachdem y während"
+        }
+      ]
+    },
+    {
+      "id": "B1-18",
+      "titulo": "La charla de Otto",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": false,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        },
+        {
+          "id": "ww59-diminutive",
+          "introduccion": true,
+          "titulo": "Diminutivos, sufijos nominales y género"
+        }
+      ]
+    },
+    {
+      "id": "B1-19",
+      "titulo": "El contrato de alquiler",
+      "nivel": "B1",
+      "principal": "ww19-b1-genitiv",
+      "objetivos": [
+        {
+          "id": "ww19-b1-genitiv",
+          "introduccion": true,
+          "titulo": "El genitivo: pertenencia, nombres y expresiones"
+        },
+        {
+          "id": "ww58-genprep",
+          "introduccion": true,
+          "titulo": "Preposiciones de genitivo: wegen, trotz, während, statt"
+        }
+      ]
+    },
+    {
+      "id": "B1-20",
+      "titulo": "El curso en línea",
+      "nivel": "B1",
+      "principal": "b1-konj2",
+      "objetivos": [
+        {
+          "id": "b1-konj2",
+          "introduccion": false,
+          "titulo": "Konjunktiv II: deseos y situaciones hipotéticas"
+        }
+      ]
+    },
+    {
+      "id": "B1-21",
+      "titulo": "Una noticia dudosa",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": false,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        },
+        {
+          "id": "ww32-negacion-foco",
+          "introduccion": false,
+          "titulo": "Posición de nicht y alcance de la negación"
+        }
+      ]
+    },
+    {
+      "id": "B1-22",
+      "titulo": "La bicicleta compartida",
+      "nivel": "B1",
+      "principal": "b1-trotzdem",
+      "objetivos": [
+        {
+          "id": "b1-trotzdem",
+          "introduccion": false,
+          "titulo": "Contraste: obwohl, trotzdem y dennoch"
+        }
+      ]
+    },
+    {
+      "id": "B1-23",
+      "titulo": "La feria de profesiones",
+      "nivel": "B1",
+      "principal": "ww19-b1-lassen-konstruktionen",
+      "objetivos": [
+        {
+          "id": "ww19-b1-lassen-konstruktionen",
+          "introduccion": true,
+          "titulo": "Lassen II: posibilidad, abstención y Perfekt"
+        }
+      ]
+    },
+    {
+      "id": "B1-24",
+      "titulo": "La carta de reclamación",
+      "nivel": "B1",
+      "principal": "b1-weil-deshalb",
+      "objetivos": [
+        {
+          "id": "b1-weil-deshalb",
+          "introduccion": false,
+          "titulo": "Causa y consecuencia: weil, denn, deshalb"
+        }
+      ]
+    },
+    {
+      "id": "B1-25",
+      "titulo": "Un conflicto en el edificio",
+      "nivel": "B1",
+      "principal": "b1-trotzdem",
+      "objetivos": [
+        {
+          "id": "b1-trotzdem",
+          "introduccion": false,
+          "titulo": "Contraste: obwohl, trotzdem y dennoch"
+        }
+      ]
+    },
+    {
+      "id": "B1-26",
+      "titulo": "La noticia que no era cierta",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": false,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        }
+      ]
+    },
+    {
+      "id": "B1-27",
+      "titulo": "El primer presupuesto",
+      "nivel": "B1",
+      "principal": "b1-weil-deshalb",
+      "objetivos": [
+        {
+          "id": "b1-weil-deshalb",
+          "introduccion": false,
+          "titulo": "Causa y consecuencia: weil, denn, deshalb"
+        }
+      ]
+    },
+    {
+      "id": "B1-28",
+      "titulo": "Una feria de investigación",
+      "nivel": "B1",
+      "principal": "b1-passiv-werden",
+      "objetivos": [
+        {
+          "id": "b1-passiv-werden",
+          "introduccion": false,
+          "titulo": "Pasiva de proceso: werden + Partizip II"
+        }
+      ]
+    },
+    {
+      "id": "B1-29",
+      "titulo": "La petición de los vecinos",
+      "nivel": "B1",
+      "principal": "b1-um-zu",
+      "objetivos": [
+        {
+          "id": "b1-um-zu",
+          "introduccion": false,
+          "titulo": "Finalidad con um … zu e infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "B1-30",
+      "titulo": "Aprender a discrepar",
+      "nivel": "B1",
+      "principal": "b1-indirekte-fragen",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-fragen",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas avanzadas: orden verbal y registro"
+        },
+        {
+          "id": "ww58-correlation",
+          "introduccion": true,
+          "titulo": "Conjunciones dobles: sowohl, weder, entweder, nicht nur"
+        }
+      ]
+    },
+    {
+      "id": "B1-31",
+      "titulo": "Relatar con precisión",
+      "nivel": "B1",
+      "principal": "b1-praeteritum",
+      "objetivos": [
+        {
+          "id": "b1-praeteritum",
+          "introduccion": false,
+          "titulo": "Präteritum y Perfekt al contar una historia"
+        },
+        {
+          "id": "ww58-plusquam",
+          "introduccion": false,
+          "titulo": "Plusquamperfekt: anterioridad en el pasado"
+        }
+      ]
+    },
+    {
+      "id": "B1-32",
+      "titulo": "El plan climático",
+      "nivel": "B1",
+      "principal": "b1-trotzdem",
+      "objetivos": [
+        {
+          "id": "b1-trotzdem",
+          "introduccion": false,
+          "titulo": "Contraste: obwohl, trotzdem y dennoch"
+        }
+      ]
+    },
+    {
+      "id": "B1-33",
+      "titulo": "Tecnología en el hogar",
+      "nivel": "B1",
+      "principal": "b1-adjektivendungen",
+      "objetivos": [
+        {
+          "id": "b1-adjektivendungen",
+          "introduccion": false,
+          "titulo": "Declinación del adjetivo: tres patrones"
+        }
+      ]
+    },
+    {
+      "id": "B1-34",
+      "titulo": "Convivencia y emociones",
+      "nivel": "B1",
+      "principal": "b1-um-zu",
+      "objetivos": [
+        {
+          "id": "b1-um-zu",
+          "introduccion": false,
+          "titulo": "Finalidad con um … zu e infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "B1-35",
+      "titulo": "Un viaje de trabajo",
+      "nivel": "B1",
+      "principal": "ww19-b1-berichten-behaupten",
+      "objetivos": [
+        {
+          "id": "ww19-b1-berichten-behaupten",
+          "introduccion": true,
+          "titulo": "Verbos de comunicación con dass y zu"
+        },
+        {
+          "id": "ww32-tekamolo",
+          "introduccion": true,
+          "titulo": "TeKaMoLo: tiempo, causa, modo y lugar"
+        },
+        {
+          "id": "ww58-plusquam",
+          "introduccion": false,
+          "titulo": "Plusquamperfekt: anterioridad en el pasado"
+        }
+      ]
+    },
+    {
+      "id": "B1-36",
+      "titulo": "Expresiones de cortesía",
+      "nivel": "B1",
+      "principal": "b1-indirekte-fragen",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-fragen",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas avanzadas: orden verbal y registro"
+        },
+        {
+          "id": "b1-um-zu",
+          "introduccion": false,
+          "titulo": "Finalidad con um … zu e infinitivo con zu"
+        }
+      ]
+    },
+    {
+      "id": "B1-37",
+      "titulo": "Una gestión en el ayuntamiento",
+      "nivel": "B1",
+      "principal": "b1-indirekte-fragen",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-fragen",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas avanzadas: orden verbal y registro"
+        }
+      ]
+    },
+    {
+      "id": "B1-38",
+      "titulo": "El torneo del barrio",
+      "nivel": "B1",
+      "principal": "b1-passiv-werden",
+      "objetivos": [
+        {
+          "id": "b1-passiv-werden",
+          "introduccion": false,
+          "titulo": "Pasiva de proceso: werden + Partizip II"
+        }
+      ]
+    },
+    {
+      "id": "B1-39",
+      "titulo": "Una emergencia en casa",
+      "nivel": "B1",
+      "principal": "b1-temporals",
+      "objetivos": [
+        {
+          "id": "b1-temporals",
+          "introduccion": false,
+          "titulo": "Temporales: bevor, nachdem y während"
+        }
+      ]
+    },
+    {
+      "id": "B1-40",
+      "titulo": "El museo de historia",
+      "nivel": "B1",
+      "principal": "b1-adjektivendungen",
+      "objetivos": [
+        {
+          "id": "b1-adjektivendungen",
+          "introduccion": false,
+          "titulo": "Declinación del adjetivo: tres patrones"
+        }
+      ]
+    },
+    {
+      "id": "B1-41",
+      "titulo": "Contratiempos en el viaje",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": false,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        }
+      ]
+    },
+    {
+      "id": "B1-42",
+      "titulo": "Jugar limpio",
+      "nivel": "B1",
+      "principal": "ww59-reciprocal",
+      "objetivos": [
+        {
+          "id": "ww59-reciprocal",
+          "introduccion": false,
+          "titulo": "Reciprocidad y reflexividad: einander, sich"
+        }
+      ]
+    },
+    {
+      "id": "B1-43",
+      "titulo": "Cuidar la salud mental",
+      "nivel": "B1",
+      "principal": "b1-indirekte-rede",
+      "objetivos": [
+        {
+          "id": "b1-indirekte-rede",
+          "introduccion": false,
+          "titulo": "Transmitir información con dass y verbos de opinión"
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "titulo": "La calle peatonal y sus comercios",
+      "nivel": "B2",
+      "principal": "b2-zwar-aber",
+      "objetivos": [
+        {
+          "id": "b2-zwar-aber",
+          "introduccion": true,
+          "titulo": "Contrastar argumentos: zwar … aber, hingegen, jedoch"
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "titulo": "El agua que llega a casa",
+      "nivel": "B2",
+      "principal": "b2-nominalisierung",
+      "objetivos": [
+        {
+          "id": "b2-nominalisierung",
+          "introduccion": true,
+          "titulo": "Nominalización: expresar procesos como sustantivos"
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "titulo": "Reformar una vivienda antigua",
+      "nivel": "B2",
+      "principal": "b2-passiv-modal",
+      "objetivos": [
+        {
+          "id": "b2-passiv-modal",
+          "introduccion": true,
+          "titulo": "Pasiva con verbos modales y tiempos"
+        }
+      ]
+    },
+    {
+      "id": "B2-04",
+      "titulo": "Inventos útiles en una feria",
+      "nivel": "B2",
+      "principal": "b2-partizipial",
+      "objetivos": [
+        {
+          "id": "b2-partizipial",
+          "introduccion": true,
+          "titulo": "Participios como adjetivos"
+        }
+      ]
+    },
+    {
+      "id": "B2-05",
+      "titulo": "Un viaje con conexión perdida",
+      "nivel": "B2",
+      "principal": "b2-konj2-vergangen",
+      "objetivos": [
+        {
+          "id": "b2-konj2-vergangen",
+          "introduccion": true,
+          "titulo": "Irrealidad en el pasado: Konjunktiv II compuesto"
+        }
+      ]
+    },
+    {
+      "id": "B2-06",
+      "titulo": "Elecciones y encuestas",
+      "nivel": "B2",
+      "principal": "b2-konj1-einstieg",
+      "objetivos": [
+        {
+          "id": "b2-konj1-einstieg",
+          "introduccion": true,
+          "titulo": "Konjunktiv I en el estilo indirecto"
+        }
+      ]
+    },
+    {
+      "id": "B2-07",
+      "titulo": "Edificios históricos y nuevos usos",
+      "nivel": "B2",
+      "principal": "b2-relativ-praep",
+      "objetivos": [
+        {
+          "id": "b2-relativ-praep",
+          "introduccion": true,
+          "titulo": "Relativas con preposición y pronombres relativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-08",
+      "titulo": "La vida en un piso compartido",
+      "nivel": "B2",
+      "principal": "b2-modalpartikeln",
+      "objetivos": [
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": true,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        }
+      ]
+    },
+    {
+      "id": "B2-09",
+      "titulo": "Voluntariado ante una inundación",
+      "nivel": "B2",
+      "principal": "b2-funktionsverb",
+      "objetivos": [
+        {
+          "id": "b2-funktionsverb",
+          "introduccion": true,
+          "titulo": "Verbos funcionales y colocaciones nominales"
+        }
+      ]
+    },
+    {
+      "id": "B2-10",
+      "titulo": "Libros digitales y bibliotecas",
+      "nivel": "B2",
+      "principal": "b2-einerseits",
+      "objetivos": [
+        {
+          "id": "b2-einerseits",
+          "introduccion": true,
+          "titulo": "Conectores adverbiales correlativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-11",
+      "titulo": "Trabajar con una titulación extranjera",
+      "nivel": "B2",
+      "principal": "b2-register",
+      "objetivos": [
+        {
+          "id": "b2-register",
+          "introduccion": true,
+          "titulo": "Tratamiento formal, Konjunktiv II y complementos"
+        },
+        {
+          "id": "ww59-infbare",
+          "introduccion": true,
+          "titulo": "Infinitivo sin zu: percepción, movimiento y aprendizaje"
+        }
+      ]
+    },
+    {
+      "id": "B2-12",
+      "titulo": "Un intercambio de estudiantes",
+      "nivel": "B2",
+      "principal": "b2-je-desto",
+      "objetivos": [
+        {
+          "id": "b2-je-desto",
+          "introduccion": true,
+          "titulo": "Correlaciones: je … desto / umso"
+        }
+      ]
+    },
+    {
+      "id": "B2-13",
+      "titulo": "Buscar una vivienda de alquiler",
+      "nivel": "B2",
+      "principal": "b2-einerseits",
+      "objetivos": [
+        {
+          "id": "b2-einerseits",
+          "introduccion": false,
+          "titulo": "Conectores adverbiales correlativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-14",
+      "titulo": "Aprender mejor en la escuela",
+      "nivel": "B2",
+      "principal": "b2-nominalisierung",
+      "objetivos": [
+        {
+          "id": "b2-nominalisierung",
+          "introduccion": false,
+          "titulo": "Nominalización: expresar procesos como sustantivos"
+        },
+        {
+          "id": "ww59-subjectclauses",
+          "introduccion": true,
+          "titulo": "Subordinadas sujeto, objeto y predicativo"
+        }
+      ]
+    },
+    {
+      "id": "B2-15",
+      "titulo": "Cambios en el lugar de trabajo",
+      "nivel": "B2",
+      "principal": "b2-passiv-modal",
+      "objetivos": [
+        {
+          "id": "b2-passiv-modal",
+          "introduccion": false,
+          "titulo": "Pasiva con verbos modales y tiempos"
+        }
+      ]
+    },
+    {
+      "id": "B2-16",
+      "titulo": "Máquinas y personas en la fábrica",
+      "nivel": "B2",
+      "principal": "b2-partizipial",
+      "objetivos": [
+        {
+          "id": "b2-partizipial",
+          "introduccion": false,
+          "titulo": "Participios como adjetivos"
+        },
+        {
+          "id": "ww59-complementadj",
+          "introduccion": true,
+          "titulo": "Régimen de adjetivos y complementos predicativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-17",
+      "titulo": "Organizar un festival de barrio",
+      "nivel": "B2",
+      "principal": "b2-konj2-vergangen",
+      "objetivos": [
+        {
+          "id": "b2-konj2-vergangen",
+          "introduccion": false,
+          "titulo": "Irrealidad en el pasado: Konjunktiv II compuesto"
+        },
+        {
+          "id": "ww58-infperfect",
+          "introduccion": true,
+          "titulo": "Infinitivo perfecto y anterioridad de una infinitiva"
+        }
+      ]
+    },
+    {
+      "id": "B2-18",
+      "titulo": "Crónicas y entrevistas deportivas",
+      "nivel": "B2",
+      "principal": "b2-konj1-einstieg",
+      "objetivos": [
+        {
+          "id": "b2-konj1-einstieg",
+          "introduccion": false,
+          "titulo": "Konjunktiv I en el estilo indirecto"
+        }
+      ]
+    },
+    {
+      "id": "B2-19",
+      "titulo": "Visitar un museo accesible",
+      "nivel": "B2",
+      "principal": "b2-relativ-praep",
+      "objetivos": [
+        {
+          "id": "b2-relativ-praep",
+          "introduccion": false,
+          "titulo": "Relativas con preposición y pronombres relativos"
+        },
+        {
+          "id": "ww59-unless",
+          "introduccion": true,
+          "titulo": "Condiciones exceptivas: es sei denn, außer wenn, andernfalls"
+        }
+      ]
+    },
+    {
+      "id": "B2-20",
+      "titulo": "Resolver un conflicto en el club deportivo",
+      "nivel": "B2",
+      "principal": "b2-modalpartikeln",
+      "objetivos": [
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": false,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        }
+      ]
+    },
+    {
+      "id": "B2-21",
+      "titulo": "Ahorrar energía en edificios públicos",
+      "nivel": "B2",
+      "principal": "b2-funktionsverb",
+      "objetivos": [
+        {
+          "id": "b2-funktionsverb",
+          "introduccion": false,
+          "titulo": "Verbos funcionales y colocaciones nominales"
+        }
+      ]
+    },
+    {
+      "id": "B2-22",
+      "titulo": "Un presupuesto para el barrio",
+      "nivel": "B2",
+      "principal": "b2-einerseits",
+      "objetivos": [
+        {
+          "id": "b2-einerseits",
+          "introduccion": false,
+          "titulo": "Conectores adverbiales correlativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-23",
+      "titulo": "Comparar presupuestos de proveedores",
+      "nivel": "B2",
+      "principal": "b2-register",
+      "objetivos": [
+        {
+          "id": "b2-register",
+          "introduccion": false,
+          "titulo": "Tratamiento formal, Konjunktiv II y complementos"
+        }
+      ]
+    },
+    {
+      "id": "B2-24",
+      "titulo": "Alimentación y hábitos de consumo",
+      "nivel": "B2",
+      "principal": "b2-je-desto",
+      "objetivos": [
+        {
+          "id": "b2-je-desto",
+          "introduccion": false,
+          "titulo": "Correlaciones: je … desto / umso"
+        }
+      ]
+    },
+    {
+      "id": "B2-25",
+      "titulo": "Autobuses llenos en hora punta",
+      "nivel": "B2",
+      "principal": "b2-nominalisierung",
+      "objetivos": [
+        {
+          "id": "b2-nominalisierung",
+          "introduccion": false,
+          "titulo": "Nominalización: expresar procesos como sustantivos"
+        }
+      ]
+    },
+    {
+      "id": "B2-26",
+      "titulo": "Un parque para los días de calor",
+      "nivel": "B2",
+      "principal": "ww19-b2-einraeumung",
+      "objetivos": [
+        {
+          "id": "ww19-b2-einraeumung",
+          "introduccion": true,
+          "titulo": "Conceder una objeción sin perder la tesis"
+        }
+      ]
+    },
+    {
+      "id": "B2-27",
+      "titulo": "Energía solar en una casa",
+      "nivel": "B2",
+      "principal": "b2-konj1-einstieg",
+      "objetivos": [
+        {
+          "id": "b2-konj1-einstieg",
+          "introduccion": false,
+          "titulo": "Konjunktiv I en el estilo indirecto"
+        }
+      ]
+    },
+    {
+      "id": "B2-28",
+      "titulo": "Una empresa que trabaja a distancia",
+      "nivel": "B2",
+      "principal": "b2-partizipial",
+      "objetivos": [
+        {
+          "id": "b2-partizipial",
+          "introduccion": false,
+          "titulo": "Participios como adjetivos"
+        }
+      ]
+    },
+    {
+      "id": "B2-29",
+      "titulo": "Calefacción y ahorro en casa",
+      "nivel": "B2",
+      "principal": "b2-je-desto",
+      "objetivos": [
+        {
+          "id": "b2-je-desto",
+          "introduccion": false,
+          "titulo": "Correlaciones: je … desto / umso"
+        }
+      ]
+    },
+    {
+      "id": "B2-30",
+      "titulo": "Una imagen engañosa en las redes",
+      "nivel": "B2",
+      "principal": "b2-einerseits",
+      "objetivos": [
+        {
+          "id": "b2-einerseits",
+          "introduccion": false,
+          "titulo": "Conectores adverbiales correlativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-31",
+      "titulo": "Leer un anuncio inmobiliario",
+      "nivel": "B2",
+      "principal": "b2-modalpartikeln",
+      "objetivos": [
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": false,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        }
+      ]
+    },
+    {
+      "id": "B2-32",
+      "titulo": "Participar en decisiones municipales",
+      "nivel": "B2",
+      "principal": "ww19-b2-standpunkt",
+      "objetivos": [
+        {
+          "id": "ww19-b2-standpunkt",
+          "introduccion": true,
+          "titulo": "Construcciones para expresar una postura: halten für, sprechen gegen/für"
+        }
+      ]
+    },
+    {
+      "id": "B2-33",
+      "titulo": "Separar residuos en casa",
+      "nivel": "B2",
+      "principal": "b2-nominalisierung",
+      "objetivos": [
+        {
+          "id": "b2-nominalisierung",
+          "introduccion": false,
+          "titulo": "Nominalización: expresar procesos como sustantivos"
+        }
+      ]
+    },
+    {
+      "id": "B2-34",
+      "titulo": "El presupuesto familiar y los precios",
+      "nivel": "B2",
+      "principal": "b2-konj2-vergangen",
+      "objetivos": [
+        {
+          "id": "b2-konj2-vergangen",
+          "introduccion": false,
+          "titulo": "Irrealidad en el pasado: Konjunktiv II compuesto"
+        }
+      ]
+    },
+    {
+      "id": "B2-35",
+      "titulo": "El arte expresionista en una exposición",
+      "nivel": "B2",
+      "principal": "b2-relativ-praep",
+      "objetivos": [
+        {
+          "id": "b2-relativ-praep",
+          "introduccion": false,
+          "titulo": "Relativas con preposición y pronombres relativos"
+        },
+        {
+          "id": "ww58-relgen",
+          "introduccion": true,
+          "titulo": "Relativos en genitivo: dessen y deren"
+        }
+      ]
+    },
+    {
+      "id": "B2-36",
+      "titulo": "Reparar antes de comprar",
+      "nivel": "B2",
+      "principal": "ww19-b2-zustandspassiv",
+      "objetivos": [
+        {
+          "id": "ww19-b2-zustandspassiv",
+          "introduccion": true,
+          "titulo": "Vorgangspassiv y Zustandspassiv"
+        }
+      ]
+    },
+    {
+      "id": "B2-37",
+      "titulo": "Prevención y salud en el centro de trabajo",
+      "nivel": "B2",
+      "principal": "ww19-b2-modalverben-subjektiv",
+      "objetivos": [
+        {
+          "id": "ww19-b2-modalverben-subjektiv",
+          "introduccion": true,
+          "titulo": "Verbos modales para hipótesis y rumores"
+        }
+      ]
+    },
+    {
+      "id": "B2-38",
+      "titulo": "Cuidar a un familiar mayor",
+      "nivel": "B2",
+      "principal": "b2-zwar-aber",
+      "objetivos": [
+        {
+          "id": "b2-zwar-aber",
+          "introduccion": false,
+          "titulo": "Contrastar argumentos: zwar … aber, hingegen, jedoch"
+        }
+      ]
+    },
+    {
+      "id": "B2-39",
+      "titulo": "Elegir estudios y formación profesional",
+      "nivel": "B2",
+      "principal": "b2-zwar-aber",
+      "objetivos": [
+        {
+          "id": "b2-zwar-aber",
+          "introduccion": false,
+          "titulo": "Contrastar argumentos: zwar … aber, hingegen, jedoch"
+        }
+      ]
+    },
+    {
+      "id": "B2-40",
+      "titulo": "Proteger nuestros datos en Internet",
+      "nivel": "B2",
+      "principal": "b2-register",
+      "objetivos": [
+        {
+          "id": "b2-register",
+          "introduccion": false,
+          "titulo": "Tratamiento formal, Konjunktiv II y complementos"
+        },
+        {
+          "id": "ww58-es",
+          "introduccion": true,
+          "titulo": "Usos de es: referencia, sujeto formal y correlato"
+        }
+      ]
+    },
+    {
+      "id": "B2-41",
+      "titulo": "Atender a personas de distintas procedencias",
+      "nivel": "B2",
+      "principal": "b2-modalpartikeln",
+      "objetivos": [
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": false,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        },
+        {
+          "id": "b2-register",
+          "introduccion": false,
+          "titulo": "Tratamiento formal, Konjunktiv II y complementos"
+        }
+      ]
+    },
+    {
+      "id": "B2-42",
+      "titulo": "Un paseo por un bosque protegido",
+      "nivel": "B2",
+      "principal": "b2-modalpartikeln",
+      "objetivos": [
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": false,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        },
+        {
+          "id": "ww59-unless",
+          "introduccion": false,
+          "titulo": "Condiciones exceptivas: es sei denn, außer wenn, andernfalls"
+        }
+      ]
+    },
+    {
+      "id": "B2-43",
+      "titulo": "Entender una consulta médica",
+      "nivel": "B2",
+      "principal": "b2-register",
+      "objetivos": [
+        {
+          "id": "b2-register",
+          "introduccion": false,
+          "titulo": "Tratamiento formal, Konjunktiv II y complementos"
+        },
+        {
+          "id": "ww58-valence",
+          "introduccion": true,
+          "titulo": "Valencia verbal: acusativo, dativo y genitivo"
+        },
+        {
+          "id": "b1-indirekte-fragen",
+          "introduccion": false,
+          "titulo": "Preguntas indirectas avanzadas: orden verbal y registro"
+        }
+      ]
+    },
+    {
+      "id": "B2-44",
+      "titulo": "Montañas, ríos y paisajes",
+      "nivel": "B2",
+      "principal": "b2-relativ-praep",
+      "objetivos": [
+        {
+          "id": "b2-relativ-praep",
+          "introduccion": false,
+          "titulo": "Relativas con preposición y pronombres relativos"
+        }
+      ]
+    },
+    {
+      "id": "B2-45",
+      "titulo": "Recorrer la historia de una ciudad",
+      "nivel": "B2",
+      "principal": "ww58-plusquam",
+      "objetivos": [
+        {
+          "id": "ww58-plusquam",
+          "introduccion": false,
+          "titulo": "Plusquamperfekt: anterioridad en el pasado"
+        }
+      ]
+    },
+    {
+      "id": "B2-46",
+      "titulo": "Cómo se hace una noticia local",
+      "nivel": "B2",
+      "principal": "b2-konj1-einstieg",
+      "objetivos": [
+        {
+          "id": "b2-konj1-einstieg",
+          "introduccion": false,
+          "titulo": "Konjunktiv I en el estilo indirecto"
+        },
+        {
+          "id": "b2-modalpartikeln",
+          "introduccion": false,
+          "titulo": "Partículas modales: doch, ja, mal, eben"
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "titulo": "Vivir en otro país",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": true,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-02",
+      "titulo": "Aire limpio en la ciudad",
+      "nivel": "C1",
+      "principal": "c1-nominalstil",
+      "objetivos": [
+        {
+          "id": "c1-nominalstil",
+          "introduccion": true,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        }
+      ]
+    },
+    {
+      "id": "C1-03",
+      "titulo": "Restaurar un edificio histórico",
+      "nivel": "C1",
+      "principal": "c1-sofern-soweit",
+      "objetivos": [
+        {
+          "id": "c1-sofern-soweit",
+          "introduccion": true,
+          "titulo": "Condiciones matizadas: sofern, falls, soweit"
+        }
+      ]
+    },
+    {
+      "id": "C1-04",
+      "titulo": "El alquiler y el barrio",
+      "nivel": "C1",
+      "principal": "c1-zumal-zudem",
+      "objetivos": [
+        {
+          "id": "c1-zumal-zudem",
+          "introduccion": true,
+          "titulo": "Conectores de justificación y adición: zumal, zudem, insofern"
+        }
+      ]
+    },
+    {
+      "id": "C1-05",
+      "titulo": "De fábrica a espacio cultural",
+      "nivel": "C1",
+      "principal": "c1-partizipialgruppen",
+      "objetivos": [
+        {
+          "id": "c1-partizipialgruppen",
+          "introduccion": true,
+          "titulo": "Grupos participiales amplios y reformulación"
+        }
+      ]
+    },
+    {
+      "id": "C1-06",
+      "titulo": "Encuestas y opinión pública",
+      "nivel": "C1",
+      "principal": "c1-modalvermutung",
+      "objetivos": [
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": true,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        }
+      ]
+    },
+    {
+      "id": "C1-07",
+      "titulo": "Trámites accesibles para todos",
+      "nivel": "C1",
+      "principal": "c1-passiversatz",
+      "objetivos": [
+        {
+          "id": "c1-passiversatz",
+          "introduccion": true,
+          "titulo": "Alternativas a la pasiva: sich lassen, -bar y sein + zu"
+        }
+      ]
+    },
+    {
+      "id": "C1-08",
+      "titulo": "Campañas para reducir el desperdicio",
+      "nivel": "C1",
+      "principal": "c1-redewendungen",
+      "objetivos": [
+        {
+          "id": "c1-redewendungen",
+          "introduccion": true,
+          "titulo": "Régimen y flexión en locuciones verbales"
+        }
+      ]
+    },
+    {
+      "id": "C1-09",
+      "titulo": "Ropa usada y consumo responsable",
+      "nivel": "C1",
+      "principal": "c1-argumentieren",
+      "objetivos": [
+        {
+          "id": "c1-argumentieren",
+          "introduccion": true,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-10",
+      "titulo": "Una novela policíaca",
+      "nivel": "C1",
+      "principal": "c1-implizit",
+      "objetivos": [
+        {
+          "id": "c1-implizit",
+          "introduccion": true,
+          "titulo": "Partículas de foco, negación y construcción aufhören + zu"
+        },
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        },
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-11",
+      "titulo": "Biografías de mujeres científicas",
+      "nivel": "C1",
+      "principal": "c1-textkohaerenz",
+      "objetivos": [
+        {
+          "id": "c1-textkohaerenz",
+          "introduccion": true,
+          "titulo": "Cohesión textual: referentes, elipsis y reformulación"
+        }
+      ]
+    },
+    {
+      "id": "C1-12",
+      "titulo": "La historia de una familia emigrante",
+      "nivel": "C1",
+      "principal": "c1-mediation",
+      "objetivos": [
+        {
+          "id": "c1-mediation",
+          "introduccion": true,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C1-13",
+      "titulo": "Intercambios universitarios en Europa",
+      "nivel": "C1",
+      "principal": "c1-c1-abschluss",
+      "objetivos": [
+        {
+          "id": "c1-c1-abschluss",
+          "introduccion": true,
+          "titulo": "Construcciones de síntesis: régimen, pasiva y subordinadas"
+        }
+      ]
+    },
+    {
+      "id": "C1-14",
+      "titulo": "Cuando falta un producto",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        }
+      ]
+    },
+    {
+      "id": "C1-15",
+      "titulo": "Observar el cielo nocturno",
+      "nivel": "C1",
+      "principal": "c1-nominalstil",
+      "objetivos": [
+        {
+          "id": "c1-nominalstil",
+          "introduccion": false,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        },
+        {
+          "id": "ww59-apposition",
+          "introduccion": true,
+          "titulo": "Aposición, títulos y concordancia de caso"
+        }
+      ]
+    },
+    {
+      "id": "C1-16",
+      "titulo": "Agua en tiempos de sequía",
+      "nivel": "C1",
+      "principal": "ww19-c1-insofern",
+      "objetivos": [
+        {
+          "id": "ww19-c1-insofern",
+          "introduccion": true,
+          "titulo": "Insofern y la construcción insofern …, als …"
+        }
+      ]
+    },
+    {
+      "id": "C1-17",
+      "titulo": "El tren de cercanías y los viajeros",
+      "nivel": "C1",
+      "principal": "c1-zumal-zudem",
+      "objetivos": [
+        {
+          "id": "c1-zumal-zudem",
+          "introduccion": false,
+          "titulo": "Conectores de justificación y adición: zumal, zudem, insofern"
+        },
+        {
+          "id": "ww59-particleverbs",
+          "introduccion": true,
+          "titulo": "Prefijos verbales inseparables y derivación verbal"
+        }
+      ]
+    },
+    {
+      "id": "C1-18",
+      "titulo": "Puentes que necesitan reparación",
+      "nivel": "C1",
+      "principal": "c1-partizipialgruppen",
+      "objetivos": [
+        {
+          "id": "c1-partizipialgruppen",
+          "introduccion": false,
+          "titulo": "Grupos participiales amplios y reformulación"
+        },
+        {
+          "id": "ww58-nachfeld",
+          "introduccion": true,
+          "titulo": "Campos topológicos: Vorfeld, Mittelfeld y Nachfeld"
+        }
+      ]
+    },
+    {
+      "id": "C1-19",
+      "titulo": "Seguridad alimentaria y trazabilidad",
+      "nivel": "C1",
+      "principal": "c1-modalvermutung",
+      "objetivos": [
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        }
+      ]
+    },
+    {
+      "id": "C1-20",
+      "titulo": "Seguridad en un taller",
+      "nivel": "C1",
+      "principal": "c1-passiversatz",
+      "objetivos": [
+        {
+          "id": "c1-passiversatz",
+          "introduccion": false,
+          "titulo": "Alternativas a la pasiva: sich lassen, -bar y sein + zu"
+        },
+        {
+          "id": "ww59-indirectcommands",
+          "introduccion": true,
+          "titulo": "Exhortación indirecta y Konjunktiv I de mandato"
+        }
+      ]
+    },
+    {
+      "id": "C1-21",
+      "titulo": "Cabaré y humor político",
+      "nivel": "C1",
+      "principal": "c1-redewendungen",
+      "objetivos": [
+        {
+          "id": "c1-redewendungen",
+          "introduccion": false,
+          "titulo": "Régimen y flexión en locuciones verbales"
+        }
+      ]
+    },
+    {
+      "id": "C1-22",
+      "titulo": "Participar en un estudio médico",
+      "nivel": "C1",
+      "principal": "c1-argumentieren",
+      "objetivos": [
+        {
+          "id": "c1-argumentieren",
+          "introduccion": false,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        },
+        {
+          "id": "ww59-coordination",
+          "introduccion": true,
+          "titulo": "Coordinación de constituyentes, comparaciones y Zeugma"
+        }
+      ]
+    },
+    {
+      "id": "C1-23",
+      "titulo": "Recuerdos y silencios familiares",
+      "nivel": "C1",
+      "principal": "ww19-c1-als-ob",
+      "objetivos": [
+        {
+          "id": "ww19-c1-als-ob",
+          "introduccion": true,
+          "titulo": "Als ob: comparaciones irreales e interpretaciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-24",
+      "titulo": "Interpretación en servicios públicos",
+      "nivel": "C1",
+      "principal": "c1-mediation",
+      "objetivos": [
+        {
+          "id": "c1-mediation",
+          "introduccion": false,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C1-25",
+      "titulo": "Estudiar lejos de casa",
+      "nivel": "C1",
+      "principal": "c1-modalvermutung",
+      "objetivos": [
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        },
+        {
+          "id": "c1-argumentieren",
+          "introduccion": false,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-26",
+      "titulo": "Cambios de horario en el trabajo",
+      "nivel": "C1",
+      "principal": "c1-textkohaerenz",
+      "objetivos": [
+        {
+          "id": "c1-textkohaerenz",
+          "introduccion": false,
+          "titulo": "Cohesión textual: referentes, elipsis y reformulación"
+        },
+        {
+          "id": "ww58-verbless",
+          "introduccion": true,
+          "titulo": "Subordinadas reducidas y elipsis del verbo"
+        }
+      ]
+    },
+    {
+      "id": "C1-27",
+      "titulo": "Baterías y movilidad eléctrica",
+      "nivel": "C1",
+      "principal": "c1-zumal-zudem",
+      "objetivos": [
+        {
+          "id": "c1-zumal-zudem",
+          "introduccion": false,
+          "titulo": "Conectores de justificación y adición: zumal, zudem, insofern"
+        }
+      ]
+    },
+    {
+      "id": "C1-28",
+      "titulo": "El archivo de un teatro histórico",
+      "nivel": "C1",
+      "principal": "c1-mediation",
+      "objetivos": [
+        {
+          "id": "c1-mediation",
+          "introduccion": false,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C1-29",
+      "titulo": "Información municipal comprensible",
+      "nivel": "C1",
+      "principal": "c1-nominalstil",
+      "objetivos": [
+        {
+          "id": "c1-nominalstil",
+          "introduccion": false,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        },
+        {
+          "id": "ww58-comparative",
+          "introduccion": true,
+          "titulo": "Comparación de igualdad, proporción y grado relativo"
+        }
+      ]
+    },
+    {
+      "id": "C1-30",
+      "titulo": "Cómo cambia el alemán entre generaciones",
+      "nivel": "C1",
+      "principal": "c1-argumentieren",
+      "objetivos": [
+        {
+          "id": "c1-argumentieren",
+          "introduccion": false,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-31",
+      "titulo": "Investigar las corrientes marinas",
+      "nivel": "C1",
+      "principal": "c1-nominalstil",
+      "objetivos": [
+        {
+          "id": "c1-nominalstil",
+          "introduccion": false,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        },
+        {
+          "id": "ww58-wordformation",
+          "introduccion": true,
+          "titulo": "Formación de palabras: composición y derivación"
+        },
+        {
+          "id": "c1-partizipialgruppen",
+          "introduccion": false,
+          "titulo": "Grupos participiales amplios y reformulación"
+        }
+      ]
+    },
+    {
+      "id": "C1-32",
+      "titulo": "Pronosticar el tiempo",
+      "nivel": "C1",
+      "principal": "c1-nominalstil",
+      "objetivos": [
+        {
+          "id": "c1-nominalstil",
+          "introduccion": false,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        },
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        }
+      ]
+    },
+    {
+      "id": "C1-33",
+      "titulo": "Cómo se financia un periódico local",
+      "nivel": "C1",
+      "principal": "ww19-c1-register",
+      "objetivos": [
+        {
+          "id": "ww19-c1-register",
+          "introduccion": true,
+          "titulo": "Sintaxis de registro escrito: zufolge, nominalización y sein + zu"
+        }
+      ]
+    },
+    {
+      "id": "C1-34",
+      "titulo": "Presión de grupo entre compañeros",
+      "nivel": "C1",
+      "principal": "c1-mediation",
+      "objetivos": [
+        {
+          "id": "c1-mediation",
+          "introduccion": false,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C1-35",
+      "titulo": "Trabajar en la universidad",
+      "nivel": "C1",
+      "principal": "c1-argumentieren",
+      "objetivos": [
+        {
+          "id": "c1-argumentieren",
+          "introduccion": false,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-36",
+      "titulo": "Negociar salarios y condiciones laborales",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-redewendungen",
+          "introduccion": false,
+          "titulo": "Régimen y flexión en locuciones verbales"
+        }
+      ]
+    },
+    {
+      "id": "C1-37",
+      "titulo": "Organizar un hospital en invierno",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-nominalstil",
+          "introduccion": false,
+          "titulo": "Nominalstil y Verbalstil: densidad frente a claridad"
+        }
+      ]
+    },
+    {
+      "id": "C1-38",
+      "titulo": "Prevención y detección precoz",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-argumentieren",
+          "introduccion": false,
+          "titulo": "Matizar una tesis con concesiones y restricciones"
+        }
+      ]
+    },
+    {
+      "id": "C1-39",
+      "titulo": "Olas de calor y vida urbana",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-sofern-soweit",
+          "introduccion": false,
+          "titulo": "Condiciones matizadas: sofern, falls, soweit"
+        }
+      ]
+    },
+    {
+      "id": "C1-40",
+      "titulo": "La vida de un electrodoméstico",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "c1-passiversatz",
+          "introduccion": false,
+          "titulo": "Alternativas a la pasiva: sich lassen, -bar y sein + zu"
+        }
+      ]
+    },
+    {
+      "id": "C1-41",
+      "titulo": "Transporte en zonas rurales",
+      "nivel": "C1",
+      "principal": "ww19-c1-textverknuepfung",
+      "objetivos": [
+        {
+          "id": "ww19-c1-textverknuepfung",
+          "introduccion": true,
+          "titulo": "Conectores avanzados: indes, hingegen y demgegenüber"
+        }
+      ]
+    },
+    {
+      "id": "C1-42",
+      "titulo": "Turismo en una región de montaña",
+      "nivel": "C1",
+      "principal": "c1-konj1-fein",
+      "objetivos": [
+        {
+          "id": "c1-konj1-fein",
+          "introduccion": false,
+          "titulo": "Discurso referido avanzado: Konjunktiv I y sustituciones"
+        },
+        {
+          "id": "ww19-c1-textverknuepfung",
+          "introduccion": false,
+          "titulo": "Conectores avanzados: indes, hingegen y demgegenüber"
+        }
+      ]
+    },
+    {
+      "id": "C1-43",
+      "titulo": "Decisiones automáticas y revisión humana",
+      "nivel": "C1",
+      "principal": "c1-sofern-soweit",
+      "objetivos": [
+        {
+          "id": "c1-sofern-soweit",
+          "introduccion": false,
+          "titulo": "Condiciones matizadas: sofern, falls, soweit"
+        }
+      ]
+    },
+    {
+      "id": "C1-44",
+      "titulo": "Entender un contrato de servicios",
+      "nivel": "C1",
+      "principal": "c1-textkohaerenz",
+      "objetivos": [
+        {
+          "id": "c1-textkohaerenz",
+          "introduccion": false,
+          "titulo": "Cohesión textual: referentes, elipsis y reformulación"
+        },
+        {
+          "id": "c1-sofern-soweit",
+          "introduccion": false,
+          "titulo": "Condiciones matizadas: sofern, falls, soweit"
+        }
+      ]
+    },
+    {
+      "id": "C1-45",
+      "titulo": "Corregir un artículo científico",
+      "nivel": "C1",
+      "principal": "c1-textkohaerenz",
+      "objetivos": [
+        {
+          "id": "c1-textkohaerenz",
+          "introduccion": false,
+          "titulo": "Cohesión textual: referentes, elipsis y reformulación"
+        },
+        {
+          "id": "c1-mediation",
+          "introduccion": false,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C1-46",
+      "titulo": "Atención sanitaria cerca de casa",
+      "nivel": "C1",
+      "principal": "c1-textkohaerenz",
+      "objetivos": [
+        {
+          "id": "c1-textkohaerenz",
+          "introduccion": false,
+          "titulo": "Cohesión textual: referentes, elipsis y reformulación"
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "titulo": "El humor en el trabajo",
+      "nivel": "C2",
+      "principal": "c2-01",
+      "objetivos": [
+        {
+          "id": "c2-01",
+          "introduccion": true,
+          "titulo": "Partículas modales, foco y entonación"
+        }
+      ]
+    },
+    {
+      "id": "C2-02",
+      "titulo": "Elegir un seguro",
+      "nivel": "C2",
+      "principal": "c2-02",
+      "objetivos": [
+        {
+          "id": "c2-02",
+          "introduccion": true,
+          "titulo": "Gradación y alcance: kaum, fast, durchaus, keineswegs"
+        }
+      ]
+    },
+    {
+      "id": "C2-03",
+      "titulo": "La publicidad de alimentos",
+      "nivel": "C2",
+      "principal": "c2-03",
+      "objetivos": [
+        {
+          "id": "c2-03",
+          "introduccion": true,
+          "titulo": "Concesión con mögen y verbo inicial"
+        }
+      ]
+    },
+    {
+      "id": "C2-04",
+      "titulo": "Organizar una exposición internacional",
+      "nivel": "C2",
+      "principal": "c2-04",
+      "objetivos": [
+        {
+          "id": "c2-04",
+          "introduccion": true,
+          "titulo": "Konjunktiv II y subordinadas de cortesía"
+        }
+      ]
+    },
+    {
+      "id": "C2-05",
+      "titulo": "Una novela sobre una familia",
+      "nivel": "C2",
+      "principal": "c2-05",
+      "objetivos": [
+        {
+          "id": "c2-05",
+          "introduccion": true,
+          "titulo": "Vorfeld, inversión y oraciones escindidas"
+        },
+        {
+          "id": "ww59-extraposition",
+          "introduccion": true,
+          "titulo": "Extrapolación, dislocación y elementos periféricos"
+        }
+      ]
+    },
+    {
+      "id": "C2-06",
+      "titulo": "Un accidente de tráfico ante el juez",
+      "nivel": "C2",
+      "principal": "c2-06",
+      "objetivos": [
+        {
+          "id": "c2-06",
+          "introduccion": true,
+          "titulo": "Discurso referido: Konjunktiv I y Ersatzkonjunktiv"
+        },
+        {
+          "id": "c1-mediation",
+          "introduccion": false,
+          "titulo": "Sintaxis de verbos de comunicación y atribución"
+        }
+      ]
+    },
+    {
+      "id": "C2-07",
+      "titulo": "Dormir bien y estudiar mejor",
+      "nivel": "C2",
+      "principal": "c2-07",
+      "objetivos": [
+        {
+          "id": "c2-07",
+          "introduccion": true,
+          "titulo": "Subordinadas sustantivas y correlatos es/darauf"
+        }
+      ]
+    },
+    {
+      "id": "C2-08",
+      "titulo": "El ruido de un barrio",
+      "nivel": "C2",
+      "principal": "c2-08",
+      "objetivos": [
+        {
+          "id": "c2-08",
+          "introduccion": true,
+          "titulo": "Gerundivo atributivo: zu + Partizip I"
+        }
+      ]
+    },
+    {
+      "id": "C2-09",
+      "titulo": "La historia de una fábrica familiar",
+      "nivel": "C2",
+      "principal": "c2-09",
+      "objetivos": [
+        {
+          "id": "c2-09",
+          "introduccion": true,
+          "titulo": "Pluscuamperfecto y pasiva narrativa"
+        }
+      ]
+    },
+    {
+      "id": "C2-10",
+      "titulo": "Viajar por las regiones germanófonas",
+      "nivel": "C2",
+      "principal": "c2-10",
+      "objetivos": [
+        {
+          "id": "c2-10",
+          "introduccion": true,
+          "titulo": "Concordancia y variantes de la forma estándar"
+        }
+      ]
+    },
+    {
+      "id": "C2-11",
+      "titulo": "Reformar una comunidad de vecinos",
+      "nivel": "C2",
+      "principal": "c2-11",
+      "objetivos": [
+        {
+          "id": "c2-11",
+          "introduccion": true,
+          "titulo": "Condicionales restrictivas e inversión sin wenn"
+        }
+      ]
+    },
+    {
+      "id": "C2-12",
+      "titulo": "El comercio en los centros históricos",
+      "nivel": "C2",
+      "principal": "c2-12",
+      "objetivos": [
+        {
+          "id": "c2-12",
+          "introduccion": true,
+          "titulo": "Alcance de la negación y partículas de foco"
+        }
+      ]
+    },
+    {
+      "id": "C2-13",
+      "titulo": "La pensión y el ahorro a largo plazo",
+      "nivel": "C2",
+      "principal": "c2-13",
+      "objetivos": [
+        {
+          "id": "c2-13",
+          "introduccion": true,
+          "titulo": "Expresiones cuantitativas y genitivo partitivo"
+        }
+      ]
+    },
+    {
+      "id": "C2-14",
+      "titulo": "Un desacuerdo por el reparto de turnos",
+      "nivel": "C2",
+      "principal": "c2-14",
+      "objetivos": [
+        {
+          "id": "c2-14",
+          "introduccion": true,
+          "titulo": "Infinitivas con ohne zu, statt zu y damit"
+        }
+      ]
+    },
+    {
+      "id": "C2-15",
+      "titulo": "Cuidar a familiares y cuidar de uno mismo",
+      "nivel": "C2",
+      "principal": "c2-15",
+      "objetivos": [
+        {
+          "id": "c2-15",
+          "introduccion": true,
+          "titulo": "Nominalizaciones de infinitivos y adjetivos"
+        }
+      ]
+    },
+    {
+      "id": "C2-16",
+      "titulo": "La selección de personal mediante algoritmos",
+      "nivel": "C2",
+      "principal": "c2-16",
+      "objetivos": [
+        {
+          "id": "c2-16",
+          "introduccion": true,
+          "titulo": "Ersatzinfinitiv y orden del grupo verbal"
+        }
+      ]
+    },
+    {
+      "id": "C2-17",
+      "titulo": "Restaurar una pintura antigua",
+      "nivel": "C2",
+      "principal": "c2-17",
+      "objetivos": [
+        {
+          "id": "c2-17",
+          "introduccion": true,
+          "titulo": "Atributos participiales complejos y concordancia"
+        }
+      ]
+    },
+    {
+      "id": "C2-18",
+      "titulo": "Traducir instrucciones para viajeros",
+      "nivel": "C2",
+      "principal": "c2-18",
+      "objetivos": [
+        {
+          "id": "c2-18",
+          "introduccion": true,
+          "titulo": "Régimen verbal y adverbios pronominales"
+        }
+      ]
+    },
+    {
+      "id": "C2-19",
+      "titulo": "Los juegos de palabras en una radio",
+      "nivel": "C2",
+      "principal": "c2-19",
+      "objetivos": [
+        {
+          "id": "c2-19",
+          "introduccion": true,
+          "titulo": "Homónimos separables e inseparables"
+        }
+      ]
+    },
+    {
+      "id": "C2-20",
+      "titulo": "El futuro de una estación de esquí",
+      "nivel": "C2",
+      "principal": "c2-20",
+      "objetivos": [
+        {
+          "id": "c2-20",
+          "introduccion": true,
+          "titulo": "Preposiciones de genitivo y nominalizaciones"
+        }
+      ]
+    },
+    {
+      "id": "C2-21",
+      "titulo": "Decidir sobre un tratamiento médico",
+      "nivel": "C2",
+      "principal": "c2-21",
+      "objetivos": [
+        {
+          "id": "c2-21",
+          "introduccion": true,
+          "titulo": "Comparativas irreales con als, als ob, als wenn"
+        },
+        {
+          "id": "c1-modalvermutung",
+          "introduccion": false,
+          "titulo": "Expresar probabilidad: dürfte, wohl, könnte, offenbar"
+        }
+      ]
+    },
+    {
+      "id": "C2-22",
+      "titulo": "La privacidad en el teléfono móvil",
+      "nivel": "C2",
+      "principal": "c2-22",
+      "objetivos": [
+        {
+          "id": "c2-22",
+          "introduccion": true,
+          "titulo": "Pasiva impersonal, es formal y dativo"
+        }
+      ]
+    },
+    {
+      "id": "C2-23",
+      "titulo": "Una polémica por la reforma de un colegio",
+      "nivel": "C2",
+      "principal": "c2-23",
+      "objetivos": [
+        {
+          "id": "c2-23",
+          "introduccion": true,
+          "titulo": "Relativas libres y relativas con was/worauf"
+        }
+      ]
+    },
+    {
+      "id": "C2-24",
+      "titulo": "Poesía sobre la ciudad y la naturaleza",
+      "nivel": "C2",
+      "principal": "c2-24",
+      "objetivos": [
+        {
+          "id": "c2-24",
+          "introduccion": true,
+          "titulo": "Elipsis, coordinación y paralelismo sintáctico"
+        }
+      ]
+    },
+    {
+      "id": "C2-25",
+      "titulo": "Una invitación que no es tan sencilla",
+      "nivel": "C2",
+      "principal": "c2-25",
+      "objetivos": [
+        {
+          "id": "c2-25",
+          "introduccion": true,
+          "titulo": "Konjunktiv II pasado y modalidad epistémica"
+        }
+      ]
+    },
+    {
+      "id": "C2-26",
+      "titulo": "Una noticia que cambia al recortarla",
+      "nivel": "C2",
+      "principal": "c2-26",
+      "objetivos": [
+        {
+          "id": "c2-26",
+          "introduccion": true,
+          "titulo": "Adversativas con posición verbal contrastada"
+        },
+        {
+          "id": "c2-12",
+          "introduccion": false,
+          "titulo": "Alcance de la negación y partículas de foco"
+        }
+      ]
+    },
+    {
+      "id": "C2-27",
+      "titulo": "El aniversario de un club deportivo",
+      "nivel": "C2",
+      "principal": "c2-27",
+      "objetivos": [
+        {
+          "id": "c2-27",
+          "introduccion": true,
+          "titulo": "Conectores correlativos y subordinación múltiple"
+        }
+      ]
+    },
+    {
+      "id": "C2-28",
+      "titulo": "El futuro de un pueblo pequeño",
+      "nivel": "C2",
+      "principal": "c2-28",
+      "objetivos": [
+        {
+          "id": "c2-28",
+          "introduccion": true,
+          "titulo": "Modales subjetivos: müssen, dürfen, sollen, wollen"
+        }
+      ]
+    },
+    {
+      "id": "C2-29",
+      "titulo": "La transformación de una central energética",
+      "nivel": "C2",
+      "principal": "c2-29",
+      "objetivos": [
+        {
+          "id": "c2-29",
+          "introduccion": true,
+          "titulo": "Futur II, anterioridad y deducción"
+        },
+        {
+          "id": "c1-sofern-soweit",
+          "introduccion": false,
+          "titulo": "Condiciones matizadas: sofern, falls, soweit"
+        }
+      ]
+    }
+  ],
+  "reasignacionesPrincipal": [
+    [
+      "A1-25",
+      "pronombres",
+      "preguntas"
+    ],
+    [
+      "A1-26",
+      "articulos",
+      "sein-haben"
+    ],
+    [
+      "A1-37",
+      "pronombres",
+      "sein-haben"
+    ],
+    [
+      "A1-38",
+      "pronombres",
+      "presente"
+    ],
+    [
+      "A1-39",
+      "pronombres",
+      "acusativo"
+    ],
+    [
+      "A1-40",
+      "pronombres",
+      "sein-haben"
+    ],
+    [
+      "A1-41",
+      "pronombres",
+      "preposiciones"
+    ],
+    [
+      "A1-42",
+      "pronombres",
+      "acusativo"
+    ],
+    [
+      "A2-38",
+      "a2-obwohl",
+      "ww58-adj-nom"
+    ],
+    [
+      "A2-39",
+      "a2-obwohl",
+      "ww19-a2-seit-vor"
+    ],
+    [
+      "A2-40",
+      "a2-obwohl",
+      "a2-wechsel"
+    ],
+    [
+      "A2-41",
+      "a2-obwohl",
+      "a2-alswenn"
+    ],
+    [
+      "A2-42",
+      "a2-obwohl",
+      "a2-reflexiv"
+    ],
+    [
+      "A2-43",
+      "a2-obwohl",
+      "a2-perfekt"
+    ],
+    [
+      "A2-44",
+      "a2-obwohl",
+      "a2-zu"
+    ],
+    [
+      "A2-45",
+      "a2-obwohl",
+      "a2-futur"
+    ],
+    [
+      "B1-38",
+      "b1-indirekte-fragen",
+      "b1-passiv-werden"
+    ],
+    [
+      "B1-39",
+      "b1-indirekte-fragen",
+      "b1-temporals"
+    ],
+    [
+      "B1-40",
+      "b1-indirekte-fragen",
+      "b1-adjektivendungen"
+    ],
+    [
+      "B1-41",
+      "b1-indirekte-fragen",
+      "b1-indirekte-rede"
+    ],
+    [
+      "B1-42",
+      "b1-indirekte-fragen",
+      "ww59-reciprocal"
+    ],
+    [
+      "B1-43",
+      "b1-indirekte-fragen",
+      "b1-indirekte-rede"
+    ],
+    [
+      "B2-43",
+      "b2-modalpartikeln",
+      "b2-register"
+    ],
+    [
+      "B2-44",
+      "b2-modalpartikeln",
+      "b2-relativ-praep"
+    ],
+    [
+      "B2-45",
+      "b2-modalpartikeln",
+      "ww58-plusquam"
+    ],
+    [
+      "B2-46",
+      "b2-modalpartikeln",
+      "b2-konj1-einstieg"
+    ]
+  ],
+  "notasEditadas": [
+    "sein",
+    "sein-haben",
+    "pronombres",
+    "orden",
+    "presente",
+    "preguntas",
+    "a2-alswenn",
+    "ww19-a1-wo-wohin",
+    "b1-lassen",
+    "ww19-b1-lassen-konstruktionen",
+    "a2-preguntas-indirectas",
+    "b1-indirekte-fragen"
+  ]
+}

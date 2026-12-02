@@ -1,0 +1,23 @@
+# WortWald Deutsch 139 — Grammatik III
+
+Base: PWA 138; actualización acumulativa desde 131. Auditoría estructural de todos los bancos y revisión editorial dirigida. No es certificación MCER ni revisión lingüística individual de todas las filas.
+
+## Resultados
+- 161 notas y 372 vinculaciones en 251 fascículos, sin cambios de ruta ni de explicaciones. 18 bancos intervenidos; 42.407 filas antes, 40.825 activas ahora. Se añaden 89 filas editoriales, se retiran 1.671 de la selección activa y se conservan en GRAMATICA_CUARENTENA_139.json para revisión posterior. No se eliminan del historial de contenidos.
+- 839 preguntas de a2-dass y 832 de a2-obwohl utilizaban la pasiva de proceso anticipada respecto de B1. Se retiran esas familias de A2, con 141 y 145 filas activas restantes respectivamente. Los bancos de B1 dedicados a la pasiva permanecen. Se añaden ejercicios de conjunción, verbo final, V2, contraste y coma. No quedan referencias a werden/wird/wurde/worden en enunciados/respuestas de esos dos bancos A2 tras la revisión.
+- 400 contrastes de mayúscula/minúscula, en seis notas, se conservan y señalan explícitamente. Se fuerzan opciones cerradas en la práctica y exámenes nuevos y se compara la grafía literalmente, sin neutralizar la mayúscula ni otorgar corrección parcial en estos contrastes. Se reemplazan 32 distractores inventados en -ent por participios reales, contando también las variantes de oración completa.
+- Se diversifica la selección con familia de consigna y exposición acumulada dentro de cada bloque. Si hay una familia aún no practicada y una fila disponible, se selecciona antes de repetir. La semilla mantiene el orden variable de candidatos; se preservan las cuotas obligatorias y los paradigmas. También se usa en la cuota gramatical de los exámenes que pasan por ww137ExamGrammar. No se afirma que todas las rutas antiguas de repaso empleen este selector.
+- 89 nuevas filas repartidas en 12 bancos: subordinación, concesión, infinitivo con zu, finalidad, interrogativas indirectas, futuro, Perfekt, adverbios pronominales, lassen, numerales, subordinadas sustantivas y comparativas. No se generan cientos de variantes superficiales. Se corrige un referente ambiguo de sie.
+- A1-11: Es ist regnerisch. A1-22: Es ist Sonntag. Se corrigen cinco apariciones en datos y una en el motor; solo cambian los relatos de esos dos fascículos en el volcado, no los diálogos. Se conserva deliberadamente el ejemplo incorrecto citado como error en la nota de es impersonal.
+
+## Pruebas efectivamente realizadas
+- 40.825 filas activas: forma de datos válida y cero duplicados exactos dentro del mismo banco. No es garantía de ausencia de duplicados semánticos o respuestas discutibles.
+- 400 filas de seis notas: prueba individual de respuesta correcta y de todos los distractores en el motor de lección y examen, incluido rechazo de la minúscula incorrecta. No es revisión semántica completa del resto de opciones.
+- 251 fascículos, 372 vinculaciones: bloques sintéticos con el motor real y dos semillas para cada vinculación; explicación antes de práctica, cuotas y opciones válidas. Cuatro paradigmas (sein, haben, acusativo, dativo) con cinco semillas cada uno.
+- Siete bancos con repetición intensa, cinco semillas por banco: 35 muestras de ocho ejercicios, las 35 con ocho familias diferentes según el selector. No es una certificación estadística de toda la experiencia de aprendizaje.
+- Cuatro planes reales de etapa 4: A2-06 (104 actividades), B1-19 (118), C1-31 (91), C2-29 (105); se comprobó persistencia al reanudar y regeneración al repetir. Tres exámenes de fascículo de 100 preguntas, 25 de gramática, con todos sus objetivos vinculados (A2-06, C1-31 y C2-29).
+- 1.569 medios intactos byte a byte; 676 viñetas principales, 251 portadas y 251 notas culturales preservadas. Hashes del arte y núcleo, sintaxis JS, versión 139, archivos de autenticación/perfiles/progreso y diccionario externo sin modificaciones. Sin migración destructiva.
+- No se ha ejecutado una instalación completa de service worker, navegación en Chromium ni Firebase en producción. Las pruebas del motor usan Node VM y almacenamiento simulado.
+
+## Pendiente
+Grammatik IV: duración y distribución de microlecciones (algunas partes superan 100 actividades), recuperación acumulativa, cuotas de exámenes de nivel y pruebas exhaustivas por generación. Continuar revisión semántica dirigida de distractores y bancos restantes, incluyendo repaso legado y plantillas de C1/C2; no equiparar cantidad de filas con calidad. Después, auditoría visual, limpieza del código y estabilidad. Mantener configuración Firebase real y .git, dominio, progreso, semillas y las mejoras anteriores.

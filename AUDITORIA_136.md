@@ -1,0 +1,54 @@
+# WortWald Deutsch 136 — Comic X
+
+- Base exacta: ZIP completo 135. Actualización acumulativa desde 131.
+- 44 nuevas viñetas de C2-19–29, cuatro láminas narrativas válidas de 12 escenas; cuatro celdas de reserva excluidas. 676/676 viñetas principales y 251/251 guiones completos. Sin carteles promocionales incorporados. Los cuatro interlocutores aparecen en el orden previsto; algunos dibujos incluyen personajes humanos secundarios y símbolos de pensamiento, sin diálogo incrustado. Revisión fina de calidad y continuidad de todas las viñetas pendiente. No se afirma que todas las variantes narrativas estén ilustradas.
+- Se conservan datos didácticos, gramática, aleatorización, semillas, audio, perfiles y Firebase. Únicos cambios del motor: registro visual y versión. Conservar configuración real de Firebase, .git, dominio y progreso.
+- Próxima fase: auditoría gramatical profunda; separar sein y haben en notas independientes, introducir sein desde A1-01, garantizar práctica de objetivos obligatorios, vincular múltiples notas cuando proceda y comprobar cobertura efectiva de los seis niveles. Preservar semillas, progreso y separación entre vocabulario y gramática. Después: revisión visual y consolidación técnica.
+- Pruebas: sintaxis JS, ejecución aislada del registro, decodificación y hashes de 676 viñetas, hashes de archivos de instalación y equivalencia de parche desde 131. Chromium bloqueó la navegación por política del entorno (ERR_BLOCKED_BY_ADMINISTRATOR); no se ha probado el visor completo ni el service worker en ejecución, Firebase real ni dispositivos físicos.
+
+## Nuevas asociaciones
+
+- comic:C2-19:9ygf7k:1: ./media71/comic-C2-19-9ygf7k-1.webp — Der Unterschied liegt in der Betonung.
+- comic:C2-19:9ygf7k:2: ./media71/comic-C2-19-9ygf7k-2.webp — Hier wird die Vorsilbe abgetrennt.
+- comic:C2-19:9ygf7k:3: ./media71/comic-C2-19-9ygf7k-3.webp — Beide Lesarten sind zunächst denkbar.
+- comic:C2-19:9ygf7k:4: ./media71/comic-C2-19-9ygf7k-4.webp — Hören Sie auf die Betonung der ersten Silbe.
+- comic:C2-20:5z2e5:1: ./media71/comic-C2-20-5z2e5-1.webp — Angesichts der Kosten ist eine Prüfung erforderlich.
+- comic:C2-20:5z2e5:2: ./media71/comic-C2-20-5z2e5-2.webp — Zugunsten einer Kennzahl dürfen andere Kriterien nicht entfallen.
+- comic:C2-20:5z2e5:3: ./media71/comic-C2-20-5z2e5-3.webp — Wir sollten mehrere Szenarien gegenüberstellen.
+- comic:C2-20:5z2e5:4: ./media71/comic-C2-20-5z2e5-4.webp — Welche Folgen wären außerhalb der Hauptsaison zu erwarten?
+- comic:C2-21:1358v0p:1: ./media71/comic-C2-21-1358v0p-1.webp — Es klingt, als müsste ich sofort entscheiden.
+- comic:C2-21:1358v0p:2: ./media71/comic-C2-21-1358v0p-2.webp — Könnten Sie die Alternativen noch einmal erläutern?
+- comic:C2-21:1358v0p:3: ./media71/comic-C2-21-1358v0p-3.webp — Ich möchte die offenen Fragen zunächst klären.
+- comic:C2-21:1358v0p:4: ./media71/comic-C2-21-1358v0p-4.webp — Ich würde gern wissen, welche Unsicherheiten bestehen.
+- comic:C2-22:1rtqxp1:1: ./media71/comic-C2-22-1rtqxp1-1.webp — Mir wurde der Zweck dieser Berechtigung nicht erläutert.
+- comic:C2-22:1rtqxp1:2: ./media71/comic-C2-22-1rtqxp1-2.webp — Es wird um eine nachvollziehbare Begründung gebeten.
+- comic:C2-22:1rtqxp1:3: ./media71/comic-C2-22-1rtqxp1-3.webp — Lässt sich die Funktion auch ohne Freigabe nutzen?
+- comic:C2-22:1rtqxp1:4: ./media71/comic-C2-22-1rtqxp1-4.webp — Für welchen Zweck werden diese Daten benötigt?
+- comic:C2-23:1alw015:1: ./media71/comic-C2-23-1alw015-1.webp — Was zunächst geplant war, hat sich verändert.
+- comic:C2-23:1alw015:2: ./media71/comic-C2-23-1alw015-2.webp — Wer betroffen ist, soll sich äußern können.
+- comic:C2-23:1alw015:3: ./media71/comic-C2-23-1alw015-3.webp — Darauf haben sich die Beteiligten geeinigt.
+- comic:C2-23:1alw015:4: ./media71/comic-C2-23-1alw015-4.webp — Wir sollten auch schriftliche Rückmeldungen einholen.
+- comic:C2-24:1lpewj5:1: ./media71/comic-C2-24-1lpewj5-1.webp — Die Auslassung verstärkt den Kontrast.
+- comic:C2-24:1lpewj5:2: ./media71/comic-C2-24-1lpewj5-2.webp — Diese Lesart wird durch den folgenden Vers gestützt.
+- comic:C2-24:1lpewj5:3: ./media71/comic-C2-24-1lpewj5-3.webp — Beim Vorlesen tritt der Rhythmus hervor.
+- comic:C2-24:1lpewj5:4: ./media71/comic-C2-24-1lpewj5-4.webp — Welche Wirkung erzielt die parallele Anordnung?
+- comic:C2-25:ede7fg:1: ./media71/comic-C2-25-ede7fg-1.webp — Hätte ich nur den Wortlaut gelesen, hätte ich dich missverstanden.
+- comic:C2-25:ede7fg:2: ./media71/comic-C2-25-ede7fg-2.webp — Wäre dir ein bestimmter Zeitpunkt besonders wichtig?
+- comic:C2-25:ede7fg:3: ./media71/comic-C2-25-ede7fg-3.webp — Ich möchte nichts unterstellen.
+- comic:C2-25:ede7fg:4: ./media71/comic-C2-25-ede7fg-4.webp — Ich möchte lieber nachfragen, als etwas anzunehmen.
+- comic:C2-26:1shnrmr:1: ./media71/comic-C2-26-1shnrmr-1.webp — Die Wörter stimmen zwar, der Sinn hingegen verändert sich.
+- comic:C2-26:1shnrmr:2: ./media71/comic-C2-26-1shnrmr-2.webp — Die Einschränkung darf nicht entfallen.
+- comic:C2-26:1shnrmr:3: ./media71/comic-C2-26-1shnrmr-3.webp — Die Kurzfassung muss den Sinn erhalten.
+- comic:C2-26:1shnrmr:4: ./media71/comic-C2-26-1shnrmr-4.webp — Die Kürzung ist nur vertretbar, wenn der Sinn erhalten bleibt.
+- comic:C2-27:1f0kgwl:1: ./media71/comic-C2-27-1f0kgwl-1.webp — Sowohl die Erfolge als auch die ehrenamtliche Arbeit verdienen Anerkennung.
+- comic:C2-27:1f0kgwl:2: ./media71/comic-C2-27-1f0kgwl-2.webp — Darauf möchte ich im nächsten Abschnitt eingehen.
+- comic:C2-27:1f0kgwl:3: ./media71/comic-C2-27-1f0kgwl-3.webp — Der Bezug dieses Pronomens ist nicht eindeutig.
+- comic:C2-27:1f0kgwl:4: ./media71/comic-C2-27-1f0kgwl-4.webp — An dieser Stelle möchte ich allen Beteiligten danken.
+- comic:C2-28:18ecwuy:1: ./media71/comic-C2-28-18ecwuy-1.webp — Die Gemeinde dürfte unter diesen Annahmen wachsen.
+- comic:C2-28:18ecwuy:2: ./media71/comic-C2-28-18ecwuy-2.webp — Das muss jedoch nicht eintreten.
+- comic:C2-28:18ecwuy:3: ./media71/comic-C2-28-18ecwuy-3.webp — Wir sollten die Entscheidung anpassbar gestalten.
+- comic:C2-28:18ecwuy:4: ./media71/comic-C2-28-18ecwuy-4.webp — Wie empfindlich ist die Planung gegenüber dieser Annahme?
+- comic:C2-29:1t00k0g:1: ./media71/comic-C2-29-1t00k0g-1.webp — Bis dahin werden die Untersuchungen abgeschlossen sein.
+- comic:C2-29:1t00k0g:2: ./media71/comic-C2-29-1t00k0g-2.webp — Die Angaben sind als Prognosen auszuweisen.
+- comic:C2-29:1t00k0g:3: ./media71/comic-C2-29-1t00k0g-3.webp — Wir sollten später Bilanz über die tatsächlichen Veränderungen ziehen.
+- comic:C2-29:1t00k0g:4: ./media71/comic-C2-29-1t00k0g-4.webp — Die angekündigten Ergebnisse sind von den erreichten zu unterscheiden.

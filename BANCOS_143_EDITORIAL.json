@@ -1,0 +1,4529 @@
+{
+  "release": "143",
+  "scope": "439 preguntas editoriales originales activas, con consigna, solución y tres distractores; 3 propuestas omitidas por coincidencia de enunciado y respuesta.",
+  "count": 439,
+  "banks": {
+    "a2-zu": [
+      [
+        "Leni hat vergessen, die Tür ___.",
+        "Infinitivo dependiente de vergessen con el verbo separable abschließen.",
+        "abzuschließen",
+        [
+          "zu abschließen",
+          "abgeschlossen",
+          "abschließen zu"
+        ]
+      ],
+      [
+        "Es fällt mir schwer, diesen Namen ___.",
+        "Infinitivo de aussprechen con zu intercalado.",
+        "auszusprechen",
+        [
+          "zu aussprechen",
+          "ausgesprochen",
+          "ausspreche"
+        ]
+      ],
+      [
+        "Ich habe keine Lust, heute ___.",
+        "Infinitivo con zu de kochen tras Lust haben.",
+        "zu kochen",
+        [
+          "kochte",
+          "gekocht",
+          "kochen zu"
+        ]
+      ],
+      [
+        "Mila bittet Bruno, ihr die Adresse ___.",
+        "Infinitivo dependiente de bitten: schicken con zu.",
+        "zu schicken",
+        [
+          "schickte",
+          "geschickt",
+          "schickt"
+        ]
+      ],
+      [
+        "Wir möchten am Samstag ___.",
+        "Tras möchten se usa el infinitivo sin zu de ausschlafen.",
+        "ausschlafen",
+        [
+          "auszuschlafen",
+          "ausgeschlafen",
+          "schlafen aus"
+        ]
+      ],
+      [
+        "Fina beginnt, das Frühstück ___.",
+        "Infinitivo dependiente de beginnen con el verbo separable vorbereiten.",
+        "vorzubereiten",
+        [
+          "zu vorbereiten",
+          "vorbereitet",
+          "vorbereiten zu"
+        ]
+      ],
+      [
+        "Der Arzt rät mir, weniger Kaffee ___.",
+        "Infinitivo dependiente de raten: trinken con zu.",
+        "zu trinken",
+        [
+          "trinkt",
+          "getrunken",
+          "trinken zu"
+        ]
+      ],
+      [
+        "Bruno versucht, seine Brille wiederzufinden.",
+        "¿Dónde se coloca zu dentro del verbo separable wiederfinden?",
+        "Entre wieder y finden.",
+        [
+          "Antes de wiederfinden.",
+          "Después de finden.",
+          "No aparece en el verbo."
+        ]
+      ],
+      [
+        "Es ist verboten, hier zu parken.",
+        "¿Qué expresa el grupo de infinitivo?",
+        "La acción prohibida.",
+        [
+          "El lugar de residencia.",
+          "Una acción pasada.",
+          "Una pregunta indirecta."
+        ]
+      ],
+      [
+        "Leni soll im Nebenzimmer ___.",
+        "Infinitivo sin zu tras sollen, con la acción de cantar.",
+        "singen",
+        [
+          "zu singen",
+          "gesungen",
+          "singt"
+        ]
+      ],
+      [
+        "Wir haben Angst, den Zug ___.",
+        "Infinitivo con zu de verpassen.",
+        "zu verpassen",
+        [
+          "verzupassen",
+          "verpasst",
+          "verpassen zu"
+        ]
+      ],
+      [
+        "Es macht Spaß, zusammen ___.",
+        "Infinitivo separable de aufräumen con zu.",
+        "aufzuräumen",
+        [
+          "zu aufräumen",
+          "aufgeräumt",
+          "räumt auf"
+        ]
+      ]
+    ],
+    "b1-um-zu": [
+      [
+        "Die Nachbarin spricht leiser, ___ das Baby schlafen kann.",
+        "Finalidad con sujeto diferente: elige el subordinante.",
+        "damit",
+        [
+          "um",
+          "denn",
+          "trotzdem"
+        ]
+      ],
+      [
+        "Otto stellt den Wecker, um morgen rechtzeitig ___.",
+        "Construcción final con el verbo aufwachen.",
+        "aufzuwachen",
+        [
+          "zu aufwachen",
+          "aufgewacht",
+          "wacht auf"
+        ]
+      ],
+      [
+        "Fina trägt eine Brille, um besser sehen zu können.",
+        "¿A quién se refiere el sujeto tácito de sehen?",
+        "A Fina.",
+        [
+          "A la Brille.",
+          "A otra persona no mencionada.",
+          "No se refiere a nadie."
+        ]
+      ],
+      [
+        "Wir wiederholen die Adresse, damit niemand sich ___.",
+        "Conjuga verirren en la subordinada final.",
+        "verirrt",
+        [
+          "verirren",
+          "verirrt sich",
+          "sich verirren"
+        ]
+      ],
+      [
+        "Leni geht früher los, um den Bus nicht ___.",
+        "Finalidad negativa con el infinitivo de verpassen.",
+        "zu verpassen",
+        [
+          "verpasst",
+          "verpassen zu",
+          "verzupassen"
+        ]
+      ],
+      [
+        "Er öffnet die Tür, damit die Gäste hereinkommen können.",
+        "¿Por qué no se mantiene el mismo sujeto en una infinitiva final equivalente?",
+        "Porque la acción final corresponde a los invitados.",
+        [
+          "Porque damit expresa siempre causa.",
+          "Porque die Tür es plural.",
+          "Porque öffnen es inseparable."
+        ]
+      ],
+      [
+        "Ich kaufe Mehl, weil ich Brot backen möchte.",
+        "Identifica la relación explícita de weil.",
+        "Causa",
+        [
+          "Finalidad",
+          "Concesión",
+          "Alternativa"
+        ]
+      ],
+      [
+        "Bruno nimmt einen Stift mit, um die Nummer ___.",
+        "Finalidad con el infinitivo separable aufschreiben.",
+        "aufzuschreiben",
+        [
+          "zu aufschreiben",
+          "aufgeschrieben",
+          "schreibt auf"
+        ]
+      ],
+      [
+        "Damit alle das Bild sehen, rückt Mila zur Seite.",
+        "¿Cuál es el verbo finito de la subordinada final?",
+        "sehen",
+        [
+          "rückt",
+          "zur",
+          "Bild"
+        ]
+      ],
+      [
+        "Wir üben die Aussprache, um uns verständlicher ausdrücken ___.",
+        "Zu se coloca delante del modal en el grupo infinitivo.",
+        "zu können",
+        [
+          "können zu",
+          "gekonnt",
+          "können wir"
+        ]
+      ],
+      [
+        "Er hofft, die Prüfung zu bestehen.",
+        "¿Es una construcción de finalidad con um?",
+        "No, es complemento de hoffen.",
+        [
+          "Sí, es una finalidad con um.",
+          "Es una condición negativa.",
+          "Es una comparación."
+        ]
+      ],
+      [
+        "Otto stellt die Bücher tiefer, damit auch die Kinder sie ___ können.",
+        "Finalidad: elige el infinitivo de erreichen antes del modal.",
+        "erreichen",
+        [
+          "erreicht",
+          "zu erreichen",
+          "erreichte"
+        ]
+      ]
+    ],
+    "b1-lassen": [
+      [
+        "Du ___ mich nie ausreden!",
+        "Presente de lassen para du.",
+        "lässt",
+        [
+          "lasst",
+          "lasse",
+          "lassen"
+        ]
+      ],
+      [
+        "Ihr ___ die Fotos im Laden drucken.",
+        "Presente de lassen para ihr.",
+        "lasst",
+        [
+          "lässt",
+          "lasse",
+          "lassen"
+        ]
+      ],
+      [
+        "Die Mutter lässt das Kind allein spielen.",
+        "¿Quién juega en esta construcción permisiva?",
+        "Das Kind.",
+        [
+          "Die Mutter.",
+          "Ambos necesariamente.",
+          "Nadie."
+        ]
+      ],
+      [
+        "Mila lässt ihre Schuhe ___.",
+        "Encargo con infinitivo sin zu de besohlen.",
+        "besohlen",
+        [
+          "zu besohlen",
+          "besohlt",
+          "besohlte"
+        ]
+      ],
+      [
+        "___ die Kinder bitte zu Ende spielen! (ihr)",
+        "Imperativo de lassen dirigido a varias personas.",
+        "Lasst",
+        [
+          "Lässt",
+          "Lassen",
+          "Ließ"
+        ]
+      ],
+      [
+        "Wir lassen ___ Fachmann die Heizung kontrollieren.",
+        "Agente de la acción en acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Der Lehrer lässt die Schüler Fragen stellen.",
+        "¿Qué sentido tiene lassen aquí?",
+        "Permitir una actividad.",
+        [
+          "Describir una obligación futura.",
+          "Expresar una deducción.",
+          "Indicar que ya terminó la clase."
+        ]
+      ],
+      [
+        "Ich lasse mir einen neuen Schlüssel machen.",
+        "¿Quién realiza la fabricación del duplicado?",
+        "Una persona a quien se encarga.",
+        [
+          "Ich necesariamente.",
+          "El propio Schlüssel.",
+          "Nadie."
+        ]
+      ],
+      [
+        "Lass mich bitte vorbei!",
+        "Interpreta la petición en español.",
+        "Déjame pasar.",
+        [
+          "Pasa detrás de mí.",
+          "Déjame un pasillo.",
+          "No me dejes salir."
+        ]
+      ],
+      [
+        "Die Ärztin lässt den Patienten tief ___.",
+        "Encargo de una acción con el infinitivo de einatmen.",
+        "einatmen",
+        [
+          "einzuatmen",
+          "eingeatmet",
+          "atmet ein"
+        ]
+      ],
+      [
+        "Leni und Fina ___ sich die Haare schneiden.",
+        "Concordancia plural del verbo lassen.",
+        "lassen",
+        [
+          "lässt",
+          "lasst",
+          "lasse"
+        ]
+      ],
+      [
+        "Lassen Sie mich den Vorschlag erklären!",
+        "¿Qué forma de tratamiento se utiliza?",
+        "Formal, Sie.",
+        [
+          "Informal singular, du.",
+          "Informal plural, ihr.",
+          "Tercera persona narrativa."
+        ]
+      ]
+    ],
+    "ww19-b1-lassen-konstruktionen": [
+      [
+        "Der Fleck lässt sich mit Wasser ___.",
+        "Posibilidad con sich lassen e infinitivo sin zu.",
+        "entfernen",
+        [
+          "zu entfernen",
+          "entfernt",
+          "entfernte"
+        ]
+      ],
+      [
+        "Das lässt sich kaum vermeiden.",
+        "Elige la paráfrasis de posibilidad.",
+        "Das kann man kaum vermeiden.",
+        [
+          "Das muss man vermeiden.",
+          "Das hat man vermieden.",
+          "Das will man vermeiden."
+        ]
+      ],
+      [
+        "Mila hat das Kleid ändern ___.",
+        "Ersatzinfinitiv de lassen tras otro infinitivo.",
+        "lassen",
+        [
+          "gelassen",
+          "lässt",
+          "ließ"
+        ]
+      ],
+      [
+        "Ich habe meine Tasche im Zug ___.",
+        "Participio de lassen sin infinitivo dependiente.",
+        "gelassen",
+        [
+          "lassen",
+          "ließ",
+          "lässt"
+        ]
+      ],
+      [
+        "Lass das bitte!",
+        "¿Qué pide el hablante?",
+        "Que se deje de hacer algo.",
+        [
+          "Que se empiece a reparar algo.",
+          "Que se haga una predicción.",
+          "Que se permita entrar a alguien."
+        ]
+      ],
+      [
+        "Bruno hat die Lampe brennen ___.",
+        "Perfekt de lassen con brennen: Ersatzinfinitiv.",
+        "lassen",
+        [
+          "gelassen",
+          "lässt",
+          "ließe"
+        ]
+      ],
+      [
+        "Die Zahlen lassen sich leicht überprüfen.",
+        "¿Qué elemento señala la construcción de posibilidad?",
+        "sich",
+        [
+          "leicht",
+          "die",
+          "Zahlen"
+        ]
+      ],
+      [
+        "Wir haben die Haustür offen ___.",
+        "Perfekt de lassen con predicativo offen, sin otro infinitivo.",
+        "gelassen",
+        [
+          "lassen",
+          "gelasst",
+          "ließ"
+        ]
+      ],
+      [
+        "Dieses Rätsel lässt sich nicht lösen.",
+        "¿Qué significa la negación?",
+        "No se puede resolver el acertijo.",
+        [
+          "No se quiere formular el acertijo.",
+          "No se ha planteado el acertijo.",
+          "Se resuelve inmediatamente."
+        ]
+      ],
+      [
+        "Sie hat den Hund draußen warten ___.",
+        "Ersatzinfinitiv con warten.",
+        "lassen",
+        [
+          "gelassen",
+          "ließ",
+          "lässt"
+        ]
+      ],
+      [
+        "Otto lässt das Rauchen sein.",
+        "Sentido de la expresión etwas sein lassen.",
+        "Deja de fumar.",
+        [
+          "Permite fumar a Otto.",
+          "Hace que otro fume.",
+          "Empieza a fumar."
+        ]
+      ],
+      [
+        "Die Geräte ___ sich getrennt einschalten.",
+        "Concordancia plural en construcción de posibilidad.",
+        "lassen",
+        [
+          "lässt",
+          "lasst",
+          "lasse"
+        ]
+      ]
+    ],
+    "ww58-dagen": [
+      [
+        "Worauf wartest du? — ___, dass die Apotheke öffnet.",
+        "Correlato de warten auf ante dass.",
+        "Darauf",
+        [
+          "Darüber",
+          "Daran",
+          "Davon"
+        ]
+      ],
+      [
+        "Fina freut sich ___, dass Leni morgen zu Besuch kommt.",
+        "Correlato de sich freuen auf ante un acontecimiento futuro; elige auf en forma pronominal.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ],
+      [
+        "___ hast du gestern mit Otto gesprochen? — Über die Reise.",
+        "Pregunta por cosa con sprechen über.",
+        "Worüber",
+        [
+          "Worauf",
+          "Woran",
+          "Womit"
+        ]
+      ],
+      [
+        "___ hast du gesprochen? — Mit meiner Schwester.",
+        "Pregunta por persona con mit.",
+        "Mit wem",
+        [
+          "Womit",
+          "Worüber",
+          "An wen"
+        ]
+      ],
+      [
+        "Ich denke oft ___, wie schön der Urlaub war.",
+        "Correlato de denken an.",
+        "daran",
+        [
+          "darauf",
+          "darunter",
+          "davon"
+        ]
+      ],
+      [
+        "Bruno hat einen neuen Rucksack. Er ist sehr zufrieden ___.",
+        "Adverbio pronominal con zufrieden mit.",
+        "damit",
+        [
+          "davon",
+          "daran",
+          "darüber"
+        ]
+      ],
+      [
+        "___ hängt die Entscheidung ab? — Vom Wetter.",
+        "Pregunta con abhängen von.",
+        "Wovon",
+        [
+          "Woran",
+          "Womit",
+          "Wofür"
+        ]
+      ],
+      [
+        "Wir bestehen ___, dass alle Teilnehmer informiert werden.",
+        "Correlato de bestehen auf.",
+        "darauf",
+        [
+          "daraus",
+          "darunter",
+          "dagegen"
+        ]
+      ],
+      [
+        "Leni interessiert sich für diesen Kurs. Otto interessiert sich auch ___.",
+        "Sustitución de für diesen Kurs.",
+        "dafür",
+        [
+          "dabei",
+          "davor",
+          "daran"
+        ]
+      ],
+      [
+        "Woran erinnerst du dich?",
+        "¿Qué régimen corresponde a sich erinnern?",
+        "an + Akkusativ",
+        [
+          "mit + Dativ",
+          "für + Akkusativ",
+          "bei + Dativ"
+        ]
+      ],
+      [
+        "___ ärgerst du dich? — Über den Fehler im Bericht.",
+        "Pregunta por cosa con sich ärgern über.",
+        "Worüber",
+        [
+          "Woraus",
+          "Woran",
+          "Wobei"
+        ]
+      ],
+      [
+        "Er spricht über seinen Kollegen. Er spricht über ___.",
+        "Referencia personal masculina: no sustituir por darüber.",
+        "ihn",
+        [
+          "ihm",
+          "er",
+          "sein"
+        ]
+      ]
+    ],
+    "ww58-valence": [
+      [
+        "Die neue Regelung bedarf ___ Zustimmung des Ausschusses.",
+        "Bedürfen rige genitivo: artículo determinado femenino.",
+        "der",
+        [
+          "die",
+          "dem",
+          "den"
+        ]
+      ],
+      [
+        "Der Zeuge widersprach ___ Gutachter.",
+        "Widersprechen exige dativo masculino.",
+        "dem",
+        [
+          "den",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Wir unterstützen ___ Verein bei der Suche nach Räumen.",
+        "Unterstützen rige acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Die Organisation gedenkt ___ verstorbenen Mitglieder.",
+        "Gedenken exige genitivo plural.",
+        "der",
+        [
+          "die",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Der Vorschlag entspricht ___ vereinbarten Kriterien.",
+        "Entsprechen exige dativo plural.",
+        "den",
+        [
+          "die",
+          "der",
+          "das"
+        ]
+      ],
+      [
+        "Das Gericht entzieht ___ Fahrer die Fahrerlaubnis.",
+        "Entziehen: destinatario afectado en dativo masculino.",
+        "dem",
+        [
+          "den",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Mila bezweifelt die Angaben.",
+        "¿Qué grupo selecciona bezweifeln como objeto directo?",
+        "die Angaben",
+        [
+          "Mila",
+          "beide Gruppen",
+          "kein Objekt"
+        ]
+      ],
+      [
+        "Die Maßnahme schützt die Bewohner vor Lärm.",
+        "¿Qué caso rige vor en esta construcción de schützen vor?",
+        "Dativ",
+        [
+          "Akkusativ",
+          "Nominativ",
+          "Genitiv"
+        ]
+      ],
+      [
+        "Der Bericht beruht ___ überprüften Daten.",
+        "Régimen de beruhen: selecciona auf.",
+        "auf",
+        [
+          "gegen",
+          "für",
+          "durch"
+        ]
+      ],
+      [
+        "Der Ausschuss verzichtet ___ eine weitere Anhörung.",
+        "Régimen de verzichten.",
+        "auf",
+        [
+          "zu",
+          "von",
+          "bei"
+        ]
+      ],
+      [
+        "Er erinnert seine Kollegin an den Termin.",
+        "¿Qué función tiene seine Kollegin?",
+        "Objeto de acusativo.",
+        [
+          "Objeto de genitivo.",
+          "Sujeto.",
+          "Adjunto temporal."
+        ]
+      ],
+      [
+        "Otto folgt dem Wanderweg. Fina verfolgt die Spur.",
+        "¿Qué diferencia de régimen muestran folgen y verfolgen?",
+        "Dativo frente a acusativo.",
+        [
+          "Genitivo frente a dativo.",
+          "Ambos solo genitivo.",
+          "Ambos sin objeto."
+        ]
+      ]
+    ],
+    "ww58-nachfeld": [
+      [
+        "Gestern hat die Kommission den Antrag geprüft.",
+        "Identifica el Vorfeld de la oración principal.",
+        "Gestern",
+        [
+          "hat",
+          "die Kommission",
+          "geprüft"
+        ]
+      ],
+      [
+        "Die Sitzung wird um acht beginnen.",
+        "Identifica el extremo derecho de la Satzklammer.",
+        "beginnen",
+        [
+          "wird",
+          "um acht",
+          "Die Sitzung"
+        ]
+      ],
+      [
+        "Er hat mehr gelesen, als ich gedacht hatte.",
+        "¿En qué campo se encuentra als ich gedacht hatte?",
+        "Nachfeld",
+        [
+          "Vorfeld",
+          "linke Satzklammer",
+          "Mittelfeld"
+        ]
+      ],
+      [
+        "Hat Mila die Akten abgeholt?",
+        "¿Cómo está ocupado el Vorfeld en esta pregunta V1?",
+        "Está vacío.",
+        [
+          "Contiene Hat.",
+          "Contiene Mila.",
+          "Contiene die Akten."
+        ]
+      ],
+      [
+        "Weil die Straße gesperrt war, mussten wir umkehren.",
+        "Identifica el constituyente que ocupa el Vorfeld de la principal.",
+        "Weil die Straße gesperrt war",
+        [
+          "mussten",
+          "wir",
+          "umkehren"
+        ]
+      ],
+      [
+        "Otto hat zugesagt, morgen zu helfen.",
+        "¿Qué grupo ocupa el Nachfeld?",
+        "morgen zu helfen",
+        [
+          "Otto",
+          "hat",
+          "zugesagt"
+        ]
+      ],
+      [
+        "..., weil niemand den Plan verstanden hat.",
+        "Identifica el extremo izquierdo del marco subordinado.",
+        "weil",
+        [
+          "niemand",
+          "verstanden",
+          "hat"
+        ]
+      ],
+      [
+        "Mila wird den Bericht heute abschicken.",
+        "¿Qué conjunto ocupa el Mittelfeld?",
+        "den Bericht heute",
+        [
+          "Mila",
+          "wird",
+          "abschicken"
+        ]
+      ],
+      [
+        "Dass die Daten fehlen, hat uns überrascht.",
+        "¿Dónde aparece la subordinada de sujeto?",
+        "Vorfeld",
+        [
+          "Nachfeld",
+          "linke Satzklammer",
+          "rechte Satzklammer"
+        ]
+      ],
+      [
+        "Der Preis ist höher, als der Händler angekündigt hatte.",
+        "Identifica la comparativa extrapuesta.",
+        "als der Händler angekündigt hatte",
+        [
+          "Der Preis",
+          "ist",
+          "höher"
+        ]
+      ],
+      [
+        "Rufen Sie morgen an!",
+        "¿Qué campo está vacío en esta exhortativa V1?",
+        "Vorfeld",
+        [
+          "Mittelfeld",
+          "linke Satzklammer",
+          "rechte Satzklammer"
+        ]
+      ],
+      [
+        "Wir haben uns gestern gefragt, ob der Termin feststeht.",
+        "Identifica la forma que cierra el marco verbal principal.",
+        "gefragt",
+        [
+          "haben",
+          "feststeht",
+          "ob"
+        ]
+      ]
+    ],
+    "ww58-verbless": [
+      [
+        "Wenn möglich, schicken Sie uns eine Kopie.",
+        "Recupera el predicado omitido de la reducción.",
+        "wenn es möglich ist",
+        [
+          "wenn es möglich warst",
+          "wenn es mögliche ist",
+          "wenn mögliches"
+        ]
+      ],
+      [
+        "Wie vereinbart, treffen wir uns am Eingang.",
+        "¿Qué función cumple la expresión inicial?",
+        "Referencia a un acuerdo previo.",
+        [
+          "Una pregunta directa.",
+          "Una comparación de superioridad.",
+          "Un mandato independiente."
+        ]
+      ],
+      [
+        "Der Raum wird, falls ___, zusätzlich beheizt.",
+        "Adjetivo predicativo sin terminación atributiva.",
+        "erforderlich",
+        [
+          "erforderliche",
+          "erforderlicher",
+          "erforderlichen"
+        ]
+      ],
+      [
+        "Obwohl erschöpft, setzte die Läuferin ihren Weg fort.",
+        "¿Quién está erschöpft?",
+        "die Läuferin",
+        [
+          "der Weg",
+          "niemand",
+          "eine andere Person notwendig"
+        ]
+      ],
+      [
+        "Die Sitzung endet, wie bereits ___.",
+        "Reducción participial de wie bereits angekündigt worden ist.",
+        "angekündigt",
+        [
+          "ankündigen",
+          "ankündigte",
+          "ankündigender"
+        ]
+      ],
+      [
+        "Wenn nicht anders angegeben, gelten die Preise pro Person.",
+        "Identifica el participio de la construcción reducida.",
+        "angegeben",
+        [
+          "gelten",
+          "anders",
+          "Person"
+        ]
+      ],
+      [
+        "Falls nötig, kann der Termin verschoben werden.",
+        "¿Qué relación lógica expresa falls nötig?",
+        "Condición.",
+        [
+          "Causa.",
+          "Comparación.",
+          "Consecuencia inevitable."
+        ]
+      ],
+      [
+        "Die Unterlagen sind, soweit ___, vollständig.",
+        "Predicativo de bekannt sin flexión.",
+        "bekannt",
+        [
+          "bekannte",
+          "bekannten",
+          "bekannter"
+        ]
+      ],
+      [
+        "Wie erwartet, blieb die Nachfrage hoch.",
+        "La reducción indica una relación con...",
+        "Una expectativa anterior.",
+        [
+          "Un deseo incumplido necesario.",
+          "Una orden de pago.",
+          "Un cambio de sujeto obligatorio."
+        ]
+      ],
+      [
+        "Einmal geöffnet, muss die Packung kühl gelagert werden.",
+        "¿Qué referente se recupera para geöffnet?",
+        "die Packung",
+        [
+          "kühl",
+          "einmal",
+          "werden"
+        ]
+      ],
+      [
+        "Die Strecke ist, verglichen mit der alten Route, kürzer.",
+        "Identifica el elemento participial reducido.",
+        "verglichen mit der alten Route",
+        [
+          "Die Strecke",
+          "ist",
+          "kürzer"
+        ]
+      ],
+      [
+        "Ob gewollt oder nicht, die Entscheidung hat Folgen.",
+        "¿Qué elemento permite una alternativa concesiva?",
+        "ob ... oder nicht",
+        [
+          "die Entscheidung",
+          "hat",
+          "Folgen"
+        ]
+      ]
+    ],
+    "ww58-comparative": [
+      [
+        "Die neue Batterie hält länger ___ das alte Modell.",
+        "Desigualdad tras comparativo.",
+        "als",
+        [
+          "wie",
+          "ob",
+          "dass"
+        ]
+      ],
+      [
+        "Der zweite Versuch war genauso erfolgreich ___ der erste.",
+        "Igualdad con genauso.",
+        "wie",
+        [
+          "als",
+          "denn",
+          "desto"
+        ]
+      ],
+      [
+        "Je später wir losfahren, desto voller ___ die Züge.",
+        "Verbo finito en V2 y concordancia plural.",
+        "sind",
+        [
+          "seid",
+          "ist",
+          "sein"
+        ]
+      ],
+      [
+        "Ein wesentlich ___ Verfahren könnte Zeit sparen.",
+        "Flexión mixta del comparativo de effizient tras ein, nominativo neutro.",
+        "effizienteres",
+        [
+          "effizienterer",
+          "effizienteren",
+          "effizientere"
+        ]
+      ],
+      [
+        "Die Reparatur war günstiger als erwartet.",
+        "¿Qué se ha reducido en als erwartet?",
+        "Una subordinada comparativa.",
+        [
+          "Una relativa de genitivo.",
+          "Una orden indirecta.",
+          "Una condición con wenn."
+        ]
+      ],
+      [
+        "Je genauer man misst, ___ zuverlässiger werden die Ergebnisse.",
+        "Correlato proporcional: utiliza desto.",
+        "desto",
+        [
+          "wie",
+          "denn",
+          "ob"
+        ]
+      ],
+      [
+        "Das Gebäude ist nicht so hoch ___ der benachbarte Turm.",
+        "Igualdad negada con so ... wie.",
+        "wie",
+        [
+          "als",
+          "sodass",
+          "desto"
+        ]
+      ],
+      [
+        "Die Lage ist weit komplizierter, als wir angenommen ___.",
+        "Plusquamperfekt de annehmen en subordinada comparativa.",
+        "hatten",
+        [
+          "hattest",
+          "haben wir",
+          "hatte"
+        ]
+      ],
+      [
+        "Er hat einen deutlich ___ Preis ausgehandelt.",
+        "Flexión mixta de niedrig comparativo, acusativo masculino.",
+        "niedrigeren",
+        [
+          "niedrigerer",
+          "niedrigeres",
+          "niedrigere"
+        ]
+      ],
+      [
+        "Der Weg ist um zwei Kilometer kürzer geworden.",
+        "¿Qué indica um zwei Kilometer?",
+        "La diferencia de longitud.",
+        [
+          "El destino.",
+          "La finalidad.",
+          "La hora de salida."
+        ]
+      ],
+      [
+        "Je weniger Papier verbraucht wird, umso geringer fallen die Kosten aus.",
+        "Identifica el verbo finito de la principal.",
+        "fallen",
+        [
+          "wird",
+          "verbraucht",
+          "aus"
+        ]
+      ],
+      [
+        "Die Aufgabe ist doppelt so schwierig ___ die vorherige.",
+        "Comparación de igualdad con factor multiplicativo.",
+        "wie",
+        [
+          "als",
+          "desto",
+          "denn"
+        ]
+      ]
+    ],
+    "ww59-particleverbs": [
+      [
+        "Die Redaktion hat den Kommentar ___.",
+        "Participio de veröffentlichen sin ge- inicial.",
+        "veröffentlicht",
+        [
+          "geveröffentlicht",
+          "veröffentlichen",
+          "veröffentlichte"
+        ]
+      ],
+      [
+        "Die Fachleute haben das Gebäude ___.",
+        "Participio de untersuchen, inseparable en este sentido.",
+        "untersucht",
+        [
+          "untergesucht",
+          "geuntersucht",
+          "untersuchte"
+        ]
+      ],
+      [
+        "Das Team hat das System neu ___.",
+        "Participio de installieren, verbo en -ieren.",
+        "installiert",
+        [
+          "geinstalliert",
+          "installieren",
+          "installierte"
+        ]
+      ],
+      [
+        "Otto antwortet ___ Kollegin. (die Kollegin)",
+        "Régimen de antworten en dativo.",
+        "der",
+        [
+          "die",
+          "den",
+          "das"
+        ]
+      ],
+      [
+        "Mila beantwortet ___ Frage. (die Frage)",
+        "Régimen de beantworten en acusativo.",
+        "die",
+        [
+          "der",
+          "dem",
+          "des"
+        ]
+      ],
+      [
+        "Der Frost hat die Leitung ___.",
+        "Participio de zerstören sin ge-.",
+        "zerstört",
+        [
+          "zerstören",
+          "gezerstört",
+          "zerstörte"
+        ]
+      ],
+      [
+        "Der Betrieb hat die Kosten falsch ___.",
+        "Participio de berechnen.",
+        "berechnet",
+        [
+          "geberechnet",
+          "berechnen",
+          "berechnete"
+        ]
+      ],
+      [
+        "Die Ärztin hat dem Patienten die Behandlung ___.",
+        "Participio de erklären.",
+        "erklärt",
+        [
+          "geerklärt",
+          "erklären",
+          "erklärte"
+        ]
+      ],
+      [
+        "Die Firma hat den Antrag abgelehnt.",
+        "Welches Element zeigt die Trennbarkeit von ablehnen im Partizip?",
+        "ge zwischen ab und lehnt",
+        [
+          "ge vor ab",
+          "be vor lehn",
+          "ver am Ende"
+        ]
+      ],
+      [
+        "Wir haben die Nachricht sofort missverstanden.",
+        "¿Qué prefijo se mantiene sin ge- adicional?",
+        "miss-",
+        [
+          "auf-",
+          "ein-",
+          "aus-"
+        ]
+      ],
+      [
+        "Die Bibliothek hat das Angebot ___.",
+        "Participio de erweitern.",
+        "erweitert",
+        [
+          "geerweitert",
+          "erweitern",
+          "erweiterte"
+        ]
+      ],
+      [
+        "Der Unfall hat den Plan verändert.",
+        "¿Qué forma de infinitivo corresponde al participio?",
+        "verändern",
+        [
+          "verzuändern",
+          "geändern",
+          "ändert ver"
+        ]
+      ]
+    ],
+    "ww59-subjectclauses": [
+      [
+        "Dass niemand widersprach, überraschte die Vorsitzende.",
+        "¿Qué función tiene Dass niemand widersprach?",
+        "Sujeto.",
+        [
+          "Objeto directo.",
+          "Adjunto de lugar.",
+          "Atributo de un sustantivo."
+        ]
+      ],
+      [
+        "Die Frage bleibt, ob die Mittel ausreichen.",
+        "Función de la interrogativa tras bleibt.",
+        "Predicativo.",
+        [
+          "Adjunto temporal.",
+          "Objeto en genitivo.",
+          "Vocativo."
+        ]
+      ],
+      [
+        "Wir bedauern, dass der Termin ausfällt.",
+        "Función de la subordinada seleccionada por bedauern.",
+        "Objeto directo.",
+        [
+          "Sujeto.",
+          "Complemento local.",
+          "Predicativo de der Termin."
+        ]
+      ],
+      [
+        "Ob der Vertrag verlängert wird, ist unklar.",
+        "¿Qué tipo de subordinada sustantiva abre la oración?",
+        "Interrogativa total.",
+        [
+          "Relativa atributiva.",
+          "Temporal.",
+          "Concesiva."
+        ]
+      ],
+      [
+        "Ich rechne ___, dass die Lieferung später eintrifft.",
+        "Correlato de rechnen mit.",
+        "damit",
+        [
+          "darauf",
+          "daran",
+          "dafür"
+        ]
+      ],
+      [
+        "Es freut mich, dass du gekommen bist.",
+        "¿Qué papel desempeña es?",
+        "Correlato anticipador de la subordinada sujeto.",
+        [
+          "Pronombre referido a una persona concreta.",
+          "Objeto en dativo.",
+          "Adverbio temporal."
+        ]
+      ],
+      [
+        "Wir möchten wissen, ___ das Paket angekommen ist.",
+        "Interrogativa indirecta temporal: queremos conocer la hora.",
+        "wann",
+        [
+          "weil",
+          "obwohl",
+          "damit"
+        ]
+      ],
+      [
+        "Es hängt davon ab, ob genügend Plätze frei sind.",
+        "Identifica el correlato preposicional.",
+        "davon",
+        [
+          "es hängt",
+          "genügend",
+          "frei"
+        ]
+      ],
+      [
+        "Der Sprecher behauptet, die Lage sei stabil.",
+        "¿Cómo se introduce la cláusula de contenido?",
+        "Sin conjunción, con estructura V2.",
+        [
+          "Con una relativa.",
+          "Con una condicional.",
+          "Con una interrogativa directa."
+        ]
+      ],
+      [
+        "Wie die Daten erhoben wurden, ist nicht dokumentiert.",
+        "Función de la interrogativa indirecta inicial en la principal.",
+        "Sujeto.",
+        [
+          "Objeto dativo.",
+          "Complemento de modo.",
+          "Atributo de Daten."
+        ]
+      ],
+      [
+        "Sie erkundigt sich, ob der Zug hält.",
+        "¿Qué respuesta directa correspondería a la pregunta incrustada?",
+        "Ja oder nein.",
+        [
+          "Am Dienstag necesariamente.",
+          "Mit dem Bus.",
+          "Sehr langsam."
+        ]
+      ],
+      [
+        "Er besteht darauf, pünktlich informiert zu werden.",
+        "¿Qué construcción depende de darauf?",
+        "Grupo de infinitivo.",
+        [
+          "Pregunta directa.",
+          "Oración imperativa.",
+          "Grupo nominal de lugar."
+        ]
+      ]
+    ],
+    "ww59-indirectcommands": [
+      [
+        "Der Arzt sagte zu mir: «Warten Sie hier!» — Er sagte, ich ___ dort warten.",
+        "Mandato referido con sollen en Konjunktiv I singular.",
+        "solle",
+        [
+          "sollst",
+          "sollen",
+          "solltet"
+        ]
+      ],
+      [
+        "«Nehmen Sie zwei Eier.» — Man ___ zwei Eier.",
+        "Instrucción de receta en Konjunktiv I de nehmen.",
+        "nehme",
+        [
+          "nimm",
+          "nahm",
+          "genommen"
+        ]
+      ],
+      [
+        "Die Chefin forderte ihn auf, die Datei ___.",
+        "Exhortación indirecta con auffordern y zu.",
+        "zu speichern",
+        [
+          "speicherte",
+          "speichern zu",
+          "gespeichert"
+        ]
+      ],
+      [
+        "«Bleib bitte hier!» sagte Fina zu Bruno. — Sie bat ihn, dort ___.",
+        "Mandato referido con infinitivo dependiente de bitten.",
+        "zu bleiben",
+        [
+          "blieb",
+          "bleiben zu",
+          "geblieben"
+        ]
+      ],
+      [
+        "Man ___ die Lösung vor Gebrauch. (schütteln)",
+        "Konjunktiv I de instrucción con man.",
+        "schüttle",
+        [
+          "schüttelt",
+          "schütteln",
+          "geschüttelt"
+        ]
+      ],
+      [
+        "«Kommt morgen wieder!» — Sie bat die Gäste, am folgenden Tag ___.",
+        "Reproducción mediante bitten y el infinitivo de wiederkommen.",
+        "wiederzukommen",
+        [
+          "zu wiederkommen",
+          "wiedergekommen",
+          "kommen wieder"
+        ]
+      ],
+      [
+        "Es ___ erwähnt, dass die Angaben vorläufig sind.",
+        "Konjunktiv I de sein en fórmula impersonal.",
+        "sei",
+        [
+          "seien",
+          "wären",
+          "sein"
+        ]
+      ],
+      [
+        "«Sei vorsichtig!» — Er ermahnte mich, vorsichtig ___.",
+        "Mandato referido mediante ermahnen + infinitivo.",
+        "zu sein",
+        [
+          "sein zu",
+          "gewesen",
+          "bin"
+        ]
+      ],
+      [
+        "Die Aufschrift lautet: «Nicht betreten!»",
+        "¿Qué forma expresa aquí la prohibición?",
+        "Infinitivo de señalización.",
+        [
+          "Konjunktiv II.",
+          "Präteritum.",
+          "Participio pasado aislado."
+        ]
+      ],
+      [
+        "Man ___ die beiden Ergebnisse. (vergleichen)",
+        "Konjunktiv I de instrucción en tercera persona singular.",
+        "vergleiche",
+        [
+          "vergleicht",
+          "verglichen",
+          "vergleichst"
+        ]
+      ],
+      [
+        "Der Moderator bat, keine Fotos zu machen.",
+        "¿Qué construcción reproduce la petición?",
+        "Infinitivo dependiente de bitten.",
+        [
+          "Imperativo directo.",
+          "Pregunta indirecta con ob.",
+          "Pasiva de estado."
+        ]
+      ]
+    ],
+    "ww59-coordination": [
+      [
+        "Er half ___ und unterstützte sie anschließend.",
+        "Helfen requiere dativo femenino; no se comparte sie acusativo.",
+        "ihr",
+        [
+          "sie",
+          "ihn",
+          "er"
+        ]
+      ],
+      [
+        "Mila trinkt Tee, Bruno Kaffee.",
+        "¿Qué verbo se omite en el segundo miembro?",
+        "trinkt",
+        [
+          "trinken wir",
+          "hat",
+          "wird"
+        ]
+      ],
+      [
+        "Die Gäste kamen und gingen leise.",
+        "¿Qué elemento comparten los dos predicados?",
+        "Die Gäste.",
+        [
+          "leise necesariamente.",
+          "Un objeto directo.",
+          "Una preposición."
+        ]
+      ],
+      [
+        "Sie interessierte sich für Kunst und ___ Geschichte.",
+        "Paralelismo de grupos preposicionales seleccionados por für; repite la preposición.",
+        "für",
+        [
+          "mit",
+          "bei",
+          "zu"
+        ]
+      ],
+      [
+        "Otto vertraute dem Kollegen und informierte ___.",
+        "Informieren rige acusativo masculino.",
+        "ihn",
+        [
+          "ihm",
+          "er",
+          "seiner"
+        ]
+      ],
+      [
+        "Die Wohnung ist hell, aber klein.",
+        "¿Qué categorías se coordinan?",
+        "Dos adjetivos predicativos.",
+        [
+          "Dos sustantivos en genitivo.",
+          "Dos subordinadas relativas.",
+          "Dos objetos directos."
+        ]
+      ],
+      [
+        "Fina hat gekocht und Leni hat aufgeräumt.",
+        "¿Qué elementos no se comparten aquí?",
+        "Los sujetos de ambos miembros.",
+        [
+          "El tiempo Perfekt.",
+          "La coordinación mediante und.",
+          "La posición V2."
+        ]
+      ],
+      [
+        "Er wartet auf den Bus und denkt an ___. (der Termin)",
+        "Conserva an + Akkusativ de denken an.",
+        "den Termin",
+        [
+          "dem Termin",
+          "des Termins",
+          "der Termin"
+        ]
+      ],
+      [
+        "Sie liest nicht nur Romane, ___ auch Essays.",
+        "Segundo miembro de la conjunción doble.",
+        "sondern",
+        [
+          "aber",
+          "denn",
+          "weil"
+        ]
+      ],
+      [
+        "Mila kann zeichnen und malen.",
+        "¿Qué elemento verbal rige ambos infinitivos?",
+        "kann",
+        [
+          "Mila allein",
+          "und",
+          "malen"
+        ]
+      ],
+      [
+        "Die Rednerin dankte den Helfern und lobte ___.",
+        "Loben rige acusativo plural, retoma den Helfern.",
+        "sie",
+        [
+          "ihnen",
+          "ihre",
+          "ihr"
+        ]
+      ],
+      [
+        "Wir nehmen entweder den Zug ___ den Bus.",
+        "Completa la coordinación disyuntiva.",
+        "oder",
+        [
+          "noch",
+          "sondern",
+          "denn"
+        ]
+      ]
+    ],
+    "ww59-numerals": [
+      [
+        "Heute ist der 3. Oktober.",
+        "¿Cómo se lee el ordinal escrito en esta fecha?",
+        "dritte",
+        [
+          "drei",
+          "dritten",
+          "drittel"
+        ]
+      ],
+      [
+        "Das Fest findet am 3. Oktober statt.",
+        "Ordinal con am: elige la forma correcta.",
+        "dritten",
+        [
+          "dritte",
+          "drei",
+          "dritter"
+        ]
+      ],
+      [
+        "Wir teilen den Kuchen in vier gleiche Stücke. Fina nimmt ein ___.",
+        "Nombre de la fracción correspondiente a una de cuatro partes.",
+        "Viertel",
+        [
+          "Vierte",
+          "Vierten",
+          "Vier"
+        ]
+      ],
+      [
+        "Wir brauchen ___ Liter Milch. (1/2)",
+        "Fracción con medio litro en acusativo masculino.",
+        "einen halben",
+        [
+          "ein halbes",
+          "einen halb",
+          "eine halbe"
+        ]
+      ],
+      [
+        "Mila wohnt im 21. Stock.",
+        "¿Cómo se escribe el ordinal que corresponde a 21. en esta expresión?",
+        "einundzwanzigsten",
+        [
+          "einundzwanzigste",
+          "zwanzigeinsten",
+          "einundzwanzig"
+        ]
+      ],
+      [
+        "Otto hat zweimal angerufen.",
+        "¿Qué expresa zweimal?",
+        "Número de repeticiones.",
+        [
+          "Un orden en una lista.",
+          "Una fracción.",
+          "Una hora del día."
+        ]
+      ],
+      [
+        "Der ___ Versuch war erfolgreich. (5.)",
+        "Ordinal nominativo masculino tras der.",
+        "fünfte",
+        [
+          "fünften",
+          "fünf",
+          "fünftel"
+        ]
+      ],
+      [
+        "Sie kauft drei ___ eines Kuchens. (3/4)",
+        "Nombre de la fracción, sin flexión adjetiva.",
+        "Viertel",
+        [
+          "Vierteln",
+          "vierte",
+          "vier"
+        ]
+      ],
+      [
+        "Die Nummer 17 lautet ___.",
+        "Cardinal escrito sin terminación ordinal.",
+        "siebzehn",
+        [
+          "siebzehnte",
+          "siebzig",
+          "siebten"
+        ]
+      ],
+      [
+        "Bruno ist zum zweiten Mal hier.",
+        "¿Qué expresa zum zweiten Mal?",
+        "La segunda ocasión.",
+        [
+          "Dos horas.",
+          "Dos personas.",
+          "La mitad de algo."
+        ]
+      ],
+      [
+        "Die Schule hat ___ Klassen. (20)",
+        "Cardinal escrito.",
+        "zwanzig",
+        [
+          "zwanzigste",
+          "zwölfzig",
+          "zweiundzwanzig"
+        ]
+      ],
+      [
+        "Der Preis wurde um ein Drittel gesenkt.",
+        "¿Qué expresa ein Drittel?",
+        "Una de tres partes iguales.",
+        [
+          "El tercer precio de una lista.",
+          "Tres precios distintos.",
+          "Treinta unidades."
+        ]
+      ]
+    ],
+    "ww59-extraposition": [
+      [
+        "Ich habe mich sehr gefreut, dich wiederzusehen.",
+        "Identifica la infinitiva situada en Nachfeld.",
+        "dich wiederzusehen",
+        [
+          "Ich",
+          "habe",
+          "mich sehr"
+        ]
+      ],
+      [
+        "Den alten Computer, den benutze ich kaum noch.",
+        "¿Qué elemento retoma el constituyente dislocado?",
+        "den",
+        [
+          "ich",
+          "kaum",
+          "noch"
+        ]
+      ],
+      [
+        "Diese beiden Bücher, die habe ich schon gelesen.",
+        "Pronombre resumidor en acusativo plural.",
+        "die",
+        [
+          "habe",
+          "ich",
+          "schon"
+        ]
+      ],
+      [
+        "Den Bericht habe ich gestern gelesen.",
+        "¿Qué distingue esta oración de una dislocación izquierda?",
+        "No hay un segundo elemento resumidor.",
+        [
+          "El verbo finito está al final.",
+          "Tiene dos sujetos.",
+          "Contiene una subordinada relativa."
+        ]
+      ],
+      [
+        "Ich habe ihn endlich erreicht, den Hausmeister.",
+        "¿Qué constituyente aclara a ihn mediante dislocación derecha?",
+        "den Hausmeister",
+        [
+          "endlich",
+          "habe",
+          "erreicht"
+        ]
+      ],
+      [
+        "Sie hat mehr bezahlt, als sie geplant hatte.",
+        "Identifica la comparativa extrapuesta.",
+        "als sie geplant hatte",
+        [
+          "Sie",
+          "hat",
+          "mehr"
+        ]
+      ],
+      [
+        "Dem neuen Kollegen, ___ habe ich den Plan gezeigt.",
+        "Dislocación izquierda con pronombre resumidor dativo masculino.",
+        "dem",
+        [
+          "den",
+          "der",
+          "das"
+        ]
+      ],
+      [
+        "Die Entscheidung, ___ ist noch nicht endgültig.",
+        "Pronombre resumidor nominativo femenino.",
+        "die",
+        [
+          "der",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Wir haben beschlossen, dass der Termin verschoben wird.",
+        "¿Dónde se sitúa la subordinada de contenido?",
+        "Tras el cierre verbal principal beschlossen.",
+        [
+          "Entre haben y beschlossen.",
+          "Antes de Wir.",
+          "Dentro del sujeto."
+        ]
+      ],
+      [
+        "Dieses Thema interessiert mich besonders.",
+        "Identifica el Vorfeld ordinario sin dislocación.",
+        "Dieses Thema",
+        [
+          "interessiert",
+          "mich",
+          "besonders"
+        ]
+      ],
+      [
+        "Den Kindern, ___ hat er die Geschichte erzählt.",
+        "Resumidor dativo plural.",
+        "denen",
+        [
+          "deren",
+          "die",
+          "den"
+        ]
+      ],
+      [
+        "Sie kennt sie schon, die neuen Teilnehmerinnen.",
+        "¿Qué referente explicita el grupo final?",
+        "El objeto sie.",
+        [
+          "El sujeto Sie.",
+          "El adverbio schon.",
+          "El verbo kennt."
+        ]
+      ]
+    ],
+    "ww59-unless": [
+      [
+        "Wir fahren morgen, es sei denn, dass der Zug ___.",
+        "Verbo final tras dass en una excepción: ausfallen.",
+        "ausfällt",
+        [
+          "fällt aus",
+          "ausfallen",
+          "auszufallen"
+        ]
+      ],
+      [
+        "Außer wenn der Weg gesperrt ist, gehen wir zu Fuß.",
+        "¿Qué relación expresa außer wenn?",
+        "Una excepción condicionada.",
+        [
+          "Una consecuencia causal.",
+          "Una finalidad.",
+          "Una comparación."
+        ]
+      ],
+      [
+        "Bitte bezahlen Sie bis Freitag. ___ verfällt die Reservierung.",
+        "Adverbio conectivo de consecuencia si no se cumple la condición.",
+        "Andernfalls",
+        [
+          "Obwohl",
+          "Damit",
+          "Während"
+        ]
+      ],
+      [
+        "Die Ausstellung bleibt geöffnet, es sei denn, es gibt einen Stromausfall.",
+        "¿Qué estructura tiene la cláusula tras es sei denn sin dass?",
+        "V2.",
+        [
+          "Verbo final obligatorio.",
+          "Infinitivo con zu.",
+          "Imperativo."
+        ]
+      ],
+      [
+        "Wir nehmen den kurzen Weg, ___ er gesperrt ist.",
+        "Excepción con außer wenn.",
+        "außer wenn",
+        [
+          "sodass",
+          "damit",
+          "denn"
+        ]
+      ],
+      [
+        "Er muss sich beeilen, sonst ___ er den Zug.",
+        "Tras sonst inicial, verbo finito V2.",
+        "verpasst",
+        [
+          "er verpasst",
+          "verpassen",
+          "zu verpassen"
+        ]
+      ],
+      [
+        "Es ___ denn, dass die Gäste später kommen.",
+        "Fórmula fija de excepción en Konjunktiv I.",
+        "sei",
+        [
+          "seien",
+          "sein",
+          "gewesen"
+        ]
+      ],
+      [
+        "Du darfst das Gerät benutzen, außer wenn die Anzeige rot leuchtet.",
+        "¿En qué situación no se permite usarlo?",
+        "Bei roter Anzeige.",
+        [
+          "Bei grüner Anzeige.",
+          "Immer.",
+          "Nur am Morgen."
+        ]
+      ],
+      [
+        "Wir liefern am Montag, es sei denn, dass die Straße unpassierbar ist.",
+        "¿Qué evento puede impedir la entrega?",
+        "Die Straße ist unpassierbar.",
+        [
+          "Der Montag kommt.",
+          "Die Lieferung ist bestellt.",
+          "Die Straße ist frei."
+        ]
+      ],
+      [
+        "Melde dich rechtzeitig an, ___ kannst du nicht teilnehmen.",
+        "Adverbio de consecuencia negativa en V2; elige sonst.",
+        "sonst",
+        [
+          "ob",
+          "weil",
+          "sobald"
+        ]
+      ],
+      [
+        "Außer wenn es friert, bleibt der Brunnen in Betrieb.",
+        "¿Qué hecho constituye la excepción?",
+        "Es friert.",
+        [
+          "Der Brunnen funktioniert.",
+          "Es ist warm.",
+          "Wasser fließt."
+        ]
+      ],
+      [
+        "Die Zusage gilt, es sei denn, beide Seiten widersprechen.",
+        "¿Qué forma verbal introduce la fórmula de excepción?",
+        "sei",
+        [
+          "widersprechen",
+          "gilt",
+          "beide"
+        ]
+      ]
+    ],
+    "sein": [
+      [
+        "Otto sagt zu Fina: Du ___ heute früh hier.",
+        "Presente de sein: segunda persona singular.",
+        "bist",
+        [
+          "bin",
+          "ist",
+          "seid"
+        ]
+      ],
+      [
+        "Fina und ich ___ hier.",
+        "Presente de sein: primera persona plural.",
+        "sind",
+        [
+          "seid",
+          "ist",
+          "bin"
+        ]
+      ],
+      [
+        "Ich ___ neu in Bremen.",
+        "Presente de sein: primera persona singular.",
+        "bin",
+        [
+          "bist",
+          "ist",
+          "sind"
+        ]
+      ],
+      [
+        "Bruno ___ müde.",
+        "Presente de sein: tercera persona singular.",
+        "ist",
+        [
+          "bin",
+          "seid",
+          "sind"
+        ]
+      ],
+      [
+        "Leni fragt ihre Freunde: Wo ___ ihr?",
+        "Presente de sein: segunda persona plural.",
+        "seid",
+        [
+          "sind",
+          "ist",
+          "bist"
+        ]
+      ],
+      [
+        "Herr Müller, ___ Sie aus Bremen?",
+        "Presente de sein: tratamiento de cortesía.",
+        "sind",
+        [
+          "seid",
+          "bist",
+          "ist"
+        ]
+      ],
+      [
+        "Fina ist 20 Jahre alt.",
+        "¿Qué expresa sein en esta oración?",
+        "Edad.",
+        [
+          "Posesión.",
+          "Procedencia necesariamente.",
+          "Un deseo."
+        ]
+      ],
+      [
+        "Mila ist hier.",
+        "¿Qué verbo corresponde a ist?",
+        "sein",
+        [
+          "haben",
+          "wohnen",
+          "kommen"
+        ]
+      ]
+    ],
+    "sein-haben": [
+      [
+        "Ich ___ drei Brüder.",
+        "Presente de haben: primera persona singular.",
+        "habe",
+        [
+          "hast",
+          "hat",
+          "haben"
+        ]
+      ],
+      [
+        "Fina fragt Bruno: ___ du Zeit?",
+        "Presente de haben: segunda persona singular.",
+        "Hast",
+        [
+          "Hat",
+          "Habe",
+          "Habt"
+        ]
+      ],
+      [
+        "Leni ___ Hunger.",
+        "Presente de haben: tercera persona singular.",
+        "hat",
+        [
+          "hast",
+          "habt",
+          "haben"
+        ]
+      ],
+      [
+        "Meine Eltern und ich ___ ein Haus.",
+        "Presente de haben: primera persona plural.",
+        "haben",
+        [
+          "habt",
+          "hat",
+          "habe"
+        ]
+      ],
+      [
+        "Kinder, ___ ihr Durst?",
+        "Presente de haben: segunda persona plural.",
+        "habt",
+        [
+          "haben",
+          "hast",
+          "hat"
+        ]
+      ],
+      [
+        "Frau Weber, ___ Sie eine Minute?",
+        "Presente de haben: tratamiento formal.",
+        "haben",
+        [
+          "habt",
+          "hat",
+          "hast"
+        ]
+      ],
+      [
+        "Wir haben Glück.",
+        "¿Qué expresa haben en este giro?",
+        "Tenemos suerte.",
+        [
+          "Somos afortunados mañana.",
+          "Estamos en un lugar.",
+          "Nos llamamos Glück."
+        ]
+      ],
+      [
+        "Otto hat eine Schwester.",
+        "¿Qué verbo expresa posesión o relación familiar aquí?",
+        "haben",
+        [
+          "sein",
+          "heißen",
+          "kommen"
+        ]
+      ]
+    ],
+    "pronombres": [
+      [
+        "Leni und Fina kommen aus Bremen. ___ lernen Deutsch.",
+        "Pronombre de sujeto de tercera persona plural.",
+        "Sie",
+        [
+          "Wir",
+          "Ihr",
+          "Er"
+        ]
+      ],
+      [
+        "Das Kind heißt Emil. ___ wohnt in Hamburg.",
+        "Pronombre sujeto para antecedente neutro das Kind.",
+        "Es",
+        [
+          "Er",
+          "Sie (plural)",
+          "Ihr"
+        ]
+      ],
+      [
+        "Der Tisch ist neu. ___ ist groß.",
+        "Pronombre sujeto para der Tisch.",
+        "Er",
+        [
+          "Es",
+          "Wir",
+          "Ihr"
+        ]
+      ],
+      [
+        "Die Lampe ist klein. ___ ist gelb.",
+        "Pronombre sujeto para die Lampe.",
+        "Sie",
+        [
+          "Er",
+          "Es",
+          "Wir"
+        ]
+      ],
+      [
+        "Fina y yo: ___ lernen zusammen.",
+        "Pronombre de primera persona plural.",
+        "Wir",
+        [
+          "Ihr",
+          "Sie",
+          "Ich"
+        ]
+      ],
+      [
+        "Leni y Bruno, os hablo a vosotros: ___ wohnt hier.",
+        "Pronombre informal de segunda persona plural.",
+        "Ihr",
+        [
+          "Wir",
+          "Er",
+          "Du"
+        ]
+      ],
+      [
+        "Señora Weber, me dirijo a usted: ___ kommen aus Bonn.",
+        "Pronombre formal de cortesía.",
+        "Sie",
+        [
+          "Du",
+          "Ihr",
+          "Er"
+        ]
+      ],
+      [
+        "Mila spricht über sich selbst: ___ heiße Mila.",
+        "Pronombre de primera persona singular.",
+        "Ich",
+        [
+          "Du",
+          "Er",
+          "Wir"
+        ]
+      ]
+    ],
+    "presente": [
+      [
+        "Fina und Bruno ___ in Hamburg. (wohnen)",
+        "Conjuga wohnen en tercera persona plural.",
+        "wohnen",
+        [
+          "wohnt",
+          "wohne",
+          "wohnst"
+        ]
+      ],
+      [
+        "Leni, wo ___ du? (wohnen)",
+        "Conjuga wohnen en segunda persona singular.",
+        "wohnst",
+        [
+          "wohnt",
+          "wohne",
+          "wohnen"
+        ]
+      ],
+      [
+        "Ich ___ heute Deutsch. (lernen)",
+        "Conjuga lernen en primera persona singular.",
+        "lerne",
+        [
+          "lernst",
+          "lernt",
+          "lernen"
+        ]
+      ],
+      [
+        "Otto ___ aus Bonn. (kommen)",
+        "Conjuga kommen en tercera persona singular.",
+        "kommt",
+        [
+          "kommen",
+          "komme",
+          "kommst"
+        ]
+      ],
+      [
+        "Kinder, ihr ___ Deutsch. (lernen)",
+        "Conjuga lernen en segunda persona plural.",
+        "lernt",
+        [
+          "lernst",
+          "lerne",
+          "lernen"
+        ]
+      ],
+      [
+        "Wir ___ aus Bremen. (kommen)",
+        "Conjuga kommen en primera persona plural.",
+        "kommen",
+        [
+          "kommt",
+          "komme",
+          "kommst"
+        ]
+      ],
+      [
+        "Wie ___ du? (heißen)",
+        "Conjuga heißen en segunda persona singular.",
+        "heißt",
+        [
+          "heißst",
+          "heiße",
+          "heißen"
+        ]
+      ],
+      [
+        "Ich ___ Mila. (heißen)",
+        "Conjuga heißen en primera persona singular.",
+        "heiße",
+        [
+          "heißt",
+          "heißen",
+          "heißst"
+        ]
+      ]
+    ],
+    "orden": [
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Heute y después el verbo finito.",
+        "Heute lernt Fina Deutsch.",
+        [
+          "Heute Fina lernt Deutsch.",
+          "Heute Deutsch Fina lernt.",
+          "Heute lernen Fina Deutsch."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial In Hamburg y después el verbo finito.",
+        "In Hamburg wohnt Leni.",
+        [
+          "In Hamburg Leni wohnt.",
+          "In wohnt Hamburg Leni.",
+          "In Hamburg Leni wohnen."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Am Morgen y después el verbo finito.",
+        "Am Morgen kommt Bruno.",
+        [
+          "Am Morgen Bruno kommt.",
+          "Am kommt Morgen Bruno.",
+          "Am Morgen kommen Bruno."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Deutsch y después el verbo finito.",
+        "Deutsch lernen wir.",
+        [
+          "Deutsch wir lernen.",
+          "Deutsch wir lernt.",
+          "Deutsch lernt wir."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Morgen y después el verbo finito.",
+        "Morgen komme ich.",
+        [
+          "Morgen ich komme.",
+          "Morgen kommen ich.",
+          "Morgen ich kommen."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Aus Bremen y después el verbo finito.",
+        "Aus Bremen kommt Fina.",
+        [
+          "Aus Bremen Fina kommt.",
+          "Aus kommt Bremen Fina.",
+          "Aus Bremen kommen Fina."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Hier y después el verbo finito.",
+        "Hier wohnt Otto.",
+        [
+          "Hier Otto wohnt.",
+          "Hier wohnen Otto.",
+          "Hier Otto wohnen."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coloca el complemento inicial Jetzt y después el verbo finito.",
+        "Jetzt lerne ich.",
+        [
+          "Jetzt ich lerne.",
+          "Jetzt lernen ich.",
+          "Jetzt ich lernt."
+        ]
+      ]
+    ],
+    "a1-pronombres-acusativo": [
+      [
+        "Fina sieht ___. (a mí)",
+        "Usa el pronombre personal de primera persona singular en acusativo.",
+        "mich",
+        [
+          "mir",
+          "ich",
+          "mein"
+        ]
+      ],
+      [
+        "Bruno, ich suche ___.",
+        "Usa el pronombre personal de segunda persona singular informal en acusativo.",
+        "dich",
+        [
+          "dir",
+          "du",
+          "dein"
+        ]
+      ],
+      [
+        "Wo ist der Schlüssel? Ich finde ___ nicht.",
+        "Usa el pronombre personal de tercera persona singular masculina en acusativo.",
+        "ihn",
+        [
+          "ihm",
+          "er",
+          "sein"
+        ]
+      ],
+      [
+        "Wo ist die Tasche? Leni kauft ___.",
+        "Usa el pronombre personal de tercera persona singular femenina en acusativo.",
+        "sie",
+        [
+          "ihr",
+          "ihn",
+          "es"
+        ]
+      ],
+      [
+        "Das Buch ist interessant. Fina liest ___.",
+        "Usa el pronombre personal de tercera persona singular neutra en acusativo.",
+        "es",
+        [
+          "ihm",
+          "ihn",
+          "sie"
+        ]
+      ],
+      [
+        "Leni und ich warten. Bruno sieht ___.",
+        "Usa el pronombre personal de primera persona plural en acusativo.",
+        "uns",
+        [
+          "wir",
+          "euch",
+          "sie"
+        ]
+      ],
+      [
+        "Kinder, ich höre ___.",
+        "Usa el pronombre personal de segunda persona plural informal en acusativo.",
+        "euch",
+        [
+          "ihr",
+          "uns",
+          "ihnen"
+        ]
+      ],
+      [
+        "Die Gäste kommen. Ich begrüße ___.",
+        "Usa el pronombre personal de tercera persona plural en acusativo.",
+        "sie",
+        [
+          "ihnen",
+          "ihn",
+          "es"
+        ]
+      ],
+      [
+        "Herr Koch, ich verstehe ___ nicht.",
+        "Usa el pronombre personal de tratamiento formal en acusativo.",
+        "Sie",
+        [
+          "Ihnen",
+          "Er",
+          "Ihr"
+        ]
+      ]
+    ],
+    "a1-pronombres-dativo": [
+      [
+        "Kannst du ___ bitte helfen? (yo)",
+        "Usa el pronombre personal de primera persona singular en dativo.",
+        "mir",
+        [
+          "mich",
+          "ich",
+          "mein"
+        ]
+      ],
+      [
+        "Leni, ich danke ___ für das Buch.",
+        "Usa el pronombre personal de segunda persona singular informal en dativo.",
+        "dir",
+        [
+          "dich",
+          "du",
+          "dein"
+        ]
+      ],
+      [
+        "Bruno braucht Hilfe. Fina hilft ___.",
+        "Usa el pronombre personal de tercera persona singular masculina en dativo.",
+        "ihm",
+        [
+          "ihn",
+          "er",
+          "sein"
+        ]
+      ],
+      [
+        "Mila hat Geburtstag. Otto gratuliert ___.",
+        "Usa el pronombre personal de tercera persona singular femenina en dativo.",
+        "ihr",
+        [
+          "sie",
+          "ihm",
+          "ihnen"
+        ]
+      ],
+      [
+        "Das Kind braucht Hilfe. Ich helfe ___.",
+        "Usa el pronombre personal de tercera persona singular neutra en dativo.",
+        "ihm",
+        [
+          "es",
+          "ihn",
+          "ihr"
+        ]
+      ],
+      [
+        "Wir sind neu hier. Kannst du ___ helfen?",
+        "Usa el pronombre personal de primera persona plural en dativo.",
+        "uns",
+        [
+          "wir",
+          "euch",
+          "ihnen"
+        ]
+      ],
+      [
+        "Kinder, ich danke ___ für die Hilfe.",
+        "Usa el pronombre personal de segunda persona plural informal en dativo.",
+        "euch",
+        [
+          "ihr",
+          "uns",
+          "ihm"
+        ]
+      ],
+      [
+        "Die Gäste haben Fragen. Wir antworten ___.",
+        "Usa el pronombre personal de tercera persona plural en dativo.",
+        "ihnen",
+        [
+          "sie",
+          "ihm",
+          "ihr"
+        ]
+      ],
+      [
+        "Frau Koch, ich danke ___.",
+        "Usa el pronombre personal de tratamiento formal en dativo.",
+        "Ihnen",
+        [
+          "Sie",
+          "Ihr",
+          "Er"
+        ]
+      ]
+    ],
+    "acusativo": [
+      [
+        "Bruno kauft ___ Apfel. (der Apfel)",
+        "Artículo determinado en acusativo masculino.",
+        "den",
+        [
+          "der",
+          "dem",
+          "des"
+        ]
+      ],
+      [
+        "Mila liest ___ Zeitung. (die Zeitung)",
+        "Artículo determinado en acusativo femenino.",
+        "die",
+        [
+          "der",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Fina sucht ___ Buch. (das Buch)",
+        "Artículo determinado en acusativo neutro.",
+        "das",
+        [
+          "dem",
+          "den",
+          "des"
+        ]
+      ],
+      [
+        "Leni sieht ___ Kinder. (die Kinder)",
+        "Artículo determinado en acusativo plural.",
+        "die",
+        [
+          "den",
+          "der",
+          "dem"
+        ]
+      ],
+      [
+        "Otto hat ___ Hund. (ein Hund)",
+        "Artículo indefinido en acusativo masculino.",
+        "einen",
+        [
+          "ein",
+          "einem",
+          "eine"
+        ]
+      ],
+      [
+        "Der Lehrer sieht den Schüler.",
+        "Identifica el objeto directo en acusativo.",
+        "den Schüler",
+        [
+          "Der Lehrer",
+          "sieht",
+          "No hay objeto directo."
+        ]
+      ],
+      [
+        "Wir kaufen eine Lampe.",
+        "¿Qué caso tiene eine Lampe en esta frase?",
+        "Akkusativ",
+        [
+          "Nominativ",
+          "Dativ",
+          "Genitiv"
+        ]
+      ],
+      [
+        "Die Katze sieht den Vogel.",
+        "¿Quién es el sujeto nominativo?",
+        "Die Katze",
+        [
+          "den Vogel",
+          "sieht",
+          "Los dos grupos."
+        ]
+      ]
+    ],
+    "dativo": [
+      [
+        "Bruno hilft ___ Mann. (der Mann)",
+        "Artículo determinado en dativo masculino.",
+        "dem",
+        [
+          "den",
+          "der",
+          "des"
+        ]
+      ],
+      [
+        "Fina dankt ___ Frau. (die Frau)",
+        "Artículo determinado en dativo femenino.",
+        "der",
+        [
+          "die",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Otto hilft ___ Kind. (das Kind)",
+        "Artículo determinado en dativo neutro.",
+        "dem",
+        [
+          "das",
+          "den",
+          "des"
+        ]
+      ],
+      [
+        "Leni fährt mit ___ Bus. (der Bus)",
+        "Dativo con mit, artículo determinado masculino.",
+        "dem",
+        [
+          "den",
+          "der",
+          "das"
+        ]
+      ],
+      [
+        "Ich bin bei ___ Freundin. (eine Freundin)",
+        "Dativo femenino con bei.",
+        "einer",
+        [
+          "eine",
+          "einem",
+          "einen"
+        ]
+      ],
+      [
+        "Mila hilft dem Nachbarn.",
+        "¿Qué grupo está en dativo?",
+        "dem Nachbarn",
+        [
+          "Mila",
+          "hilft",
+          "Keiner."
+        ]
+      ],
+      [
+        "Wir kommen aus der Stadt.",
+        "¿Qué preposición exige aquí dativo?",
+        "aus",
+        [
+          "kommen",
+          "wir",
+          "der"
+        ]
+      ],
+      [
+        "Der Hund gehört dem Kind.",
+        "¿Quién es el poseedor expresado por el dativo?",
+        "dem Kind",
+        [
+          "Der Hund",
+          "gehört",
+          "Nadie."
+        ]
+      ]
+    ],
+    "a2-dass": [
+      [
+        "Otto sagt, dass er heute länger ___. (arbeiten)",
+        "Verbo finito al final de subordinada con dass.",
+        "arbeitet",
+        [
+          "arbeiten",
+          "arbeitest",
+          "gearbeitet"
+        ]
+      ],
+      [
+        "Fina ist froh, dass ihre Schwester morgen ___. (ankommen)",
+        "Prefijo separable unido al verbo finito al final.",
+        "ankommt",
+        [
+          "kommt an",
+          "anzukommen",
+          "ankommen"
+        ]
+      ],
+      [
+        "Wir nehmen den Bus, weil es ___. (regnen)",
+        "Tercera persona singular en subordinada causal.",
+        "regnet",
+        [
+          "regnen",
+          "regnest",
+          "regnete es"
+        ]
+      ],
+      [
+        "Leni weiß, dass Bruno gut Deutsch spricht.",
+        "¿Qué conjunción introduce el contenido que Leni conoce?",
+        "dass",
+        [
+          "gut",
+          "spricht",
+          "weiß"
+        ]
+      ],
+      [
+        "Weil der Laden geschlossen ist, gehen wir nach Hause.",
+        "Identifica el verbo finito de la principal tras una subordinada inicial.",
+        "gehen",
+        [
+          "ist",
+          "geschlossen",
+          "Laden"
+        ]
+      ],
+      [
+        "Mila sagt, dass sie heute nicht kommen kann.",
+        "¿Qué verbo finito cierra la subordinada con modal?",
+        "kann",
+        [
+          "kommen",
+          "sagt",
+          "heute"
+        ]
+      ],
+      [
+        "Er lernt Deutsch, weil er in Bonn arbeitet.",
+        "¿Qué relación expresa weil?",
+        "Causa.",
+        [
+          "Concesión.",
+          "Alternativa.",
+          "Finalidad con um."
+        ]
+      ]
+    ],
+    "a2-obwohl": [
+      [
+        "Obwohl es kalt ist, ___ wir spazieren. (gehen)",
+        "Principal V2 tras subordinada concesiva inicial.",
+        "gehen",
+        [
+          "wir gehen",
+          "geht",
+          "gingt"
+        ]
+      ],
+      [
+        "Es regnet. Trotzdem ___ Otto mit dem Rad. (fahren)",
+        "Verbo en segunda posición tras trotzdem.",
+        "fährt",
+        [
+          "Otto fährt",
+          "fahren",
+          "gefahren"
+        ]
+      ],
+      [
+        "Fina ist müde, obwohl sie lange ___. (schlafen)",
+        "Conjuga schlafen en presente de tercera persona al final.",
+        "schläft",
+        [
+          "schlafen",
+          "schläfst",
+          "schlaft"
+        ]
+      ],
+      [
+        "___ der Bus voll ist, steigt Mila ein.",
+        "Conjunción concesiva que expresa un obstáculo no decisivo.",
+        "Obwohl",
+        [
+          "Damit",
+          "Sobald",
+          "Weil"
+        ]
+      ],
+      [
+        "Bruno hat wenig Zeit. Er hilft uns trotzdem.",
+        "¿Qué relación lógica expresa trotzdem?",
+        "Concesión.",
+        [
+          "Causa.",
+          "Finalidad.",
+          "Orden temporal estricto."
+        ]
+      ],
+      [
+        "Obwohl der Laden klein ist, gibt es viel Auswahl.",
+        "¿Qué verbo finito cierra la subordinada?",
+        "ist",
+        [
+          "gibt",
+          "es",
+          "Auswahl"
+        ]
+      ],
+      [
+        "Otto kennt den Weg nicht. Trotzdem findet er das Haus.",
+        "Identifica el sujeto de la segunda oración.",
+        "er",
+        [
+          "Trotzdem",
+          "das Haus",
+          "findet"
+        ]
+      ],
+      [
+        "Die Straße ist laut, obwohl kaum Autos fahren.",
+        "¿Qué tipo de enlace es obwohl?",
+        "Conjunción subordinante.",
+        [
+          "Preposición con dativo.",
+          "Pronombre relativo.",
+          "Verbo separable."
+        ]
+      ]
+    ],
+    "a2-wechsel": [
+      [
+        "Fina hängt das Bild an ___ Wand. (die Wand)",
+        "Cambio de posición: an con acusativo femenino.",
+        "die",
+        [
+          "der",
+          "dem",
+          "den"
+        ]
+      ],
+      [
+        "Das Bild hängt an ___ Wand. (die Wand)",
+        "Ubicación: an con dativo femenino.",
+        "der",
+        [
+          "die",
+          "den",
+          "das"
+        ]
+      ],
+      [
+        "Bruno stellt die Kiste unter ___ Tisch. (der Tisch)",
+        "Destino espacial: unter con acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "der",
+          "des"
+        ]
+      ],
+      [
+        "Die Kiste steht unter ___ Tisch. (der Tisch)",
+        "Ubicación: unter con dativo masculino.",
+        "dem",
+        [
+          "den",
+          "der",
+          "des"
+        ]
+      ],
+      [
+        "Mila legt den Schlüssel in ___ Schublade. (die Schublade)",
+        "Destino del objeto: in con acusativo femenino.",
+        "die",
+        [
+          "der",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Der Schlüssel liegt in ___ Schublade. (die Schublade)",
+        "Posición existente: in con dativo femenino.",
+        "der",
+        [
+          "die",
+          "dem",
+          "den"
+        ]
+      ],
+      [
+        "Die Kinder spielen im Garten.",
+        "¿Por qué aparece dativo aunque los niños se muevan?",
+        "El jardín es el lugar de la actividad.",
+        [
+          "Toda acción exige dativo.",
+          "Spielen rige siempre im.",
+          "Garten es femenino."
+        ]
+      ],
+      [
+        "Leni geht auf den Balkon.",
+        "¿Qué expresa den Balkon con auf?",
+        "Destino de su desplazamiento.",
+        [
+          "Lugar fijo de partida.",
+          "Duración.",
+          "Instrumento."
+        ]
+      ]
+    ],
+    "a2-relativ": [
+      [
+        "Das ist der Mann, ___ hier wohnt.",
+        "Relativo masculino sujeto en nominativo.",
+        "der",
+        [
+          "den",
+          "dem",
+          "die"
+        ]
+      ],
+      [
+        "Das ist die Frau, ___ ich kenne.",
+        "Relativo femenino objeto en acusativo.",
+        "die",
+        [
+          "der",
+          "den",
+          "das"
+        ]
+      ],
+      [
+        "Das ist das Kind, ___ dort spielt.",
+        "Relativo neutro sujeto en nominativo.",
+        "das",
+        [
+          "dem",
+          "den",
+          "die"
+        ]
+      ],
+      [
+        "Das ist der Freund, ___ ich helfe.",
+        "Relativo masculino objeto de dativo.",
+        "dem",
+        [
+          "den",
+          "der",
+          "das"
+        ]
+      ],
+      [
+        "Das sind die Kinder, ___ im Garten spielen.",
+        "Relativo plural sujeto en nominativo.",
+        "die",
+        [
+          "denen",
+          "dem",
+          "der"
+        ]
+      ],
+      [
+        "Das ist die Kollegin, ___ wir danken.",
+        "Relativo femenino en dativo.",
+        "der",
+        [
+          "die",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Ich lese das Buch, das du mir gegeben hast.",
+        "¿Qué antecedente tiene das relativo?",
+        "das Buch",
+        [
+          "du",
+          "mir",
+          "Ich"
+        ]
+      ],
+      [
+        "Die Frau, die hier arbeitet, heißt Mila.",
+        "¿Qué verbo finito cierra la relativa?",
+        "arbeitet",
+        [
+          "heißt",
+          "die",
+          "Mila"
+        ]
+      ]
+    ],
+    "b1-passiv-werden": [
+      [
+        "Der Mechaniker repariert das Rad. — Das Rad ___ repariert.",
+        "Pasiva de proceso en presente: auxiliar singular.",
+        "wird",
+        [
+          "werden",
+          "ist",
+          "war"
+        ]
+      ],
+      [
+        "Die Mitarbeiter prüfen die Anträge. — Die Anträge ___ geprüft.",
+        "Pasiva de proceso en presente: auxiliar plural.",
+        "werden",
+        [
+          "wird",
+          "sind",
+          "war"
+        ]
+      ],
+      [
+        "Der Brief wurde gestern verschickt.",
+        "¿Qué tiempo tiene esta pasiva de proceso?",
+        "Präteritum",
+        [
+          "Präsens",
+          "Futur I",
+          "Plusquamperfekt"
+        ]
+      ],
+      [
+        "Die Tür wird geöffnet.",
+        "¿Qué expresa la oración?",
+        "El proceso de apertura.",
+        [
+          "El estado de estar ya abierta.",
+          "Una petición directa.",
+          "La identidad de la puerta."
+        ]
+      ],
+      [
+        "Die Ärztin untersucht den Patienten. — Der Patient wird von der Ärztin ___.",
+        "Participio de untersuchen en pasiva.",
+        "untersucht",
+        [
+          "untersuchen",
+          "geuntersucht",
+          "untersuchte"
+        ]
+      ],
+      [
+        "Das Paket ist zugestellt ___.",
+        "Perfekt de la pasiva de proceso.",
+        "worden",
+        [
+          "geworden",
+          "werden",
+          "wurde"
+        ]
+      ],
+      [
+        "Die Brücke wurde von der Firma gebaut.",
+        "¿Qué grupo designa al agente de la pasiva?",
+        "von der Firma",
+        [
+          "Die Brücke",
+          "wurde",
+          "gebaut"
+        ]
+      ],
+      [
+        "Die Fenster werden jeden Morgen gereinigt.",
+        "¿Qué forma funciona como participio pasado?",
+        "gereinigt",
+        [
+          "werden",
+          "Morgen",
+          "Fenster"
+        ]
+      ]
+    ],
+    "b1-konj2": [
+      [
+        "Wenn ich mehr Zeit hätte, ___ ich öfter lesen.",
+        "Konjunktiv II perifrástico en primera persona singular.",
+        "würde",
+        [
+          "würden",
+          "wird",
+          "werde"
+        ]
+      ],
+      [
+        "Wenn du hier wärst, ___ wir zusammen kochen.",
+        "Konjunktiv II de können en primera persona plural.",
+        "könnten",
+        [
+          "können",
+          "könntest",
+          "konnte"
+        ]
+      ],
+      [
+        "Ich ___ gern ein größeres Zimmer. (haben)",
+        "Konjunktiv II de haben, primera persona singular.",
+        "hätte",
+        [
+          "hatte",
+          "hättest",
+          "habe"
+        ]
+      ],
+      [
+        "___ ich doch am Meer! (sein)",
+        "Deseo irreal: Konjunktiv II de sein en primera persona singular.",
+        "Wäre",
+        [
+          "War",
+          "Wärst",
+          "Bin"
+        ]
+      ],
+      [
+        "An deiner Stelle würde ich mit Leni sprechen.",
+        "¿Qué función expresa la construcción?",
+        "Consejo hipotético.",
+        [
+          "Relato de un hecho pasado.",
+          "Orden literal de un juez.",
+          "Noticia confirmada."
+        ]
+      ],
+      [
+        "Wenn wir ein Auto hätten, könnten wir früher losfahren.",
+        "¿Cuál es la condición hipotética?",
+        "Que tuviéramos coche.",
+        [
+          "Que ya hubiéramos llegado.",
+          "Que alguien nos llamara.",
+          "Que no supiéramos conducir."
+        ]
+      ],
+      [
+        "Bruno wäre jetzt gern zu Hause.",
+        "¿Qué forma verbal expresa un deseo actual?",
+        "wäre",
+        [
+          "ist",
+          "war",
+          "gewesen"
+        ]
+      ],
+      [
+        "Wenn ihr mehr Platz hättet, ___ ihr einen Tisch kaufen.",
+        "Konjunktiv II de können para ihr.",
+        "könntet",
+        [
+          "könnten",
+          "könnt",
+          "kannst"
+        ]
+      ]
+    ],
+    "b2-konj1-einstieg": [
+      [
+        "Die Sprecherin sagt: «Ich bin zufrieden.» — Sie sagt, sie ___ zufrieden.",
+        "Konjunktiv I singular de sein en estilo indirecto.",
+        "sei",
+        [
+          "seien",
+          "ist",
+          "wäre"
+        ]
+      ],
+      [
+        "Der Zeuge erklärt, er ___ nichts gesehen. (haben)",
+        "Konjunktiv I singular de haben.",
+        "habe",
+        [
+          "hat",
+          "haben",
+          "hätte"
+        ]
+      ],
+      [
+        "Der Bericht meldet, die Lage ___ sich verbessern. (werden)",
+        "Konjunktiv I singular de werden.",
+        "werde",
+        [
+          "wird",
+          "würde",
+          "werden"
+        ]
+      ],
+      [
+        "Die Ministerin erklärt, sie könne noch nichts sagen.",
+        "¿Qué forma señala el estilo indirecto?",
+        "könne",
+        [
+          "erklärt",
+          "sagen",
+          "noch"
+        ]
+      ],
+      [
+        "Der Sprecher sagt, die Sitzung finde morgen statt.",
+        "¿Qué afirma el narrador como hecho de habla?",
+        "Que el portavoz lo dice.",
+        [
+          "Que la reunión se celebró ayer.",
+          "Que la reunión está garantizada.",
+          "Que el portavoz asistió."
+        ]
+      ],
+      [
+        "Die Leitung teilt mit, das Projekt ___ erfolgreich. (sein)",
+        "Konjunktiv I singular de sein.",
+        "sei",
+        [
+          "seien",
+          "sind",
+          "wäre"
+        ]
+      ],
+      [
+        "Er sagt, er müsse arbeiten.",
+        "¿Qué infinitivo corresponde a müsse?",
+        "müssen",
+        [
+          "mögen",
+          "wollen",
+          "dürfen"
+        ]
+      ],
+      [
+        "Die Autorin schreibt, der Text enthalte Fehler.",
+        "¿Qué forma sería el indicativo presente de enthalte en esa persona?",
+        "enthält",
+        [
+          "enthalten",
+          "enthaltene",
+          "enthielt"
+        ]
+      ]
+    ],
+    "b2-konj2-vergangen": [
+      [
+        "Wenn ich früher losgegangen wäre, ___ ich den Bus erreicht.",
+        "Irrealidad pasada: auxiliar haben en Konjunktiv II.",
+        "hätte",
+        [
+          "habe",
+          "hatte",
+          "wäre"
+        ]
+      ],
+      [
+        "Wenn Leni den Weg gekannt hätte, ___ sie nicht umgekehrt.",
+        "Irrealidad pasada con umkehren: auxiliar sein.",
+        "wäre",
+        [
+          "sei",
+          "hätte",
+          "war"
+        ]
+      ],
+      [
+        "Bruno hätte die Rechnung bezahlen können.",
+        "¿Qué tipo de posibilidad se expresa?",
+        "Posibilidad no realizada en el pasado.",
+        [
+          "Obligación presente confirmada.",
+          "Predicción meteorológica.",
+          "Orden en imperativo."
+        ]
+      ],
+      [
+        "Hätte ich doch besser aufgepasst!",
+        "¿Qué expresa la forma compuesta?",
+        "Lamento sobre el pasado.",
+        [
+          "Futuro seguro.",
+          "Petición formal presente.",
+          "Concesión real."
+        ]
+      ],
+      [
+        "Wenn wir die Tickets gekauft hätten, ___ wir hineingekommen.",
+        "Irrealidad pasada con hineinkommen.",
+        "wären",
+        [
+          "hätten",
+          "sind",
+          "waren"
+        ]
+      ],
+      [
+        "Er hätte die E-Mail früher lesen ___.",
+        "Irrealidad pasada con modal: Ersatzinfinitiv de sollen.",
+        "sollen",
+        [
+          "gesollt",
+          "sollte",
+          "soll"
+        ]
+      ],
+      [
+        "Wenn ihr angekommen wärt, hätten wir angefangen.",
+        "¿Qué forma es Konjunktiv II compuesto de ankommen?",
+        "angekommen wärt",
+        [
+          "hätten angefangen",
+          "ihr",
+          "wenn"
+        ]
+      ],
+      [
+        "Sie wäre geblieben, wenn sie mehr Zeit gehabt hätte.",
+        "¿Qué situación se presenta como contraria a lo ocurrido?",
+        "Quedarse si hubiera tenido más tiempo.",
+        [
+          "Que llegó antes de todos.",
+          "Que tiene más tiempo ahora.",
+          "Que se queda necesariamente."
+        ]
+      ]
+    ],
+    "b2-je-desto": [
+      [
+        "Je länger die Reparatur dauert, desto höher ___ die Kosten.",
+        "Concordancia plural y verbo finito en segundo campo.",
+        "sind",
+        [
+          "ist",
+          "seid",
+          "sein"
+        ]
+      ],
+      [
+        "Je besser wir planen, ___ weniger Fehler machen wir.",
+        "Correlación proporcional con desto.",
+        "desto",
+        [
+          "denn",
+          "wie",
+          "als"
+        ]
+      ],
+      [
+        "Je ruhiger du sprichst, umso besser versteht man dich.",
+        "¿Qué forma finita termina el primer miembro?",
+        "sprichst",
+        [
+          "versteht",
+          "ruhiger",
+          "man"
+        ]
+      ],
+      [
+        "Je höher die Nachfrage ist, desto teurer wird das Produkt.",
+        "¿Qué relación presenta la correlación?",
+        "Aumento de una magnitud asociado al aumento de otra.",
+        [
+          "Igualdad absoluta.",
+          "Alternativa excluyente.",
+          "Excepción legal."
+        ]
+      ],
+      [
+        "Je früher Leni ankommt, ___ mehr Zeit haben wir.",
+        "Correlato proporcional: utiliza umso.",
+        "umso",
+        [
+          "denn",
+          "ob",
+          "sobald"
+        ]
+      ],
+      [
+        "Je weniger wir wegwerfen, desto mehr bleibt übrig.",
+        "Identifica el verbo finito de la principal.",
+        "bleibt",
+        [
+          "wegwerfen",
+          "übrig",
+          "wir"
+        ]
+      ],
+      [
+        "Je häufiger Otto übt, desto sicherer ___ er. (werden)",
+        "Verbo en V2 del segundo miembro.",
+        "wird",
+        [
+          "er wird",
+          "werden",
+          "geworden"
+        ]
+      ],
+      [
+        "Je kälter es draußen ist, desto wärmer muss die Jacke sein.",
+        "¿Qué elemento cierra el grupo verbal de la principal?",
+        "sein",
+        [
+          "muss",
+          "ist",
+          "draußen"
+        ]
+      ]
+    ],
+    "c1-passiversatz": [
+      [
+        "Der Antrag ist bis Freitag einzureichen.",
+        "¿Qué lectura expresa sein + zu con un plazo de entrega obligatorio?",
+        "Obligación de entregarlo.",
+        [
+          "Hecho ya cumplido.",
+          "Deseo hipotético.",
+          "Permiso de omitirlo."
+        ]
+      ],
+      [
+        "Das Problem lässt sich mit wenig Aufwand ___.",
+        "Alternativa de posibilidad: infinitivo de beheben.",
+        "beheben",
+        [
+          "zu beheben",
+          "behoben",
+          "behebt"
+        ]
+      ],
+      [
+        "Der Text ist gut lesbar.",
+        "¿Qué paráfrasis conserva el sentido de posibilidad?",
+        "Man kann den Text gut lesen.",
+        [
+          "Man muss den Text gut lesen.",
+          "Man hat den Text bereits gelesen.",
+          "Man liest den Text nie."
+        ]
+      ],
+      [
+        "Die Frist ist unbedingt einzuhalten.",
+        "Infinitivo separable en construcción sein + zu.",
+        "einzuhalten",
+        [
+          "zu einhalten",
+          "eingehalten",
+          "einhält"
+        ]
+      ],
+      [
+        "Diese Folge ist vermeidbar.",
+        "¿Qué verbo subyace al adjetivo con -bar?",
+        "vermeiden",
+        [
+          "meiden lassen",
+          "vermitteln",
+          "vermerken"
+        ]
+      ],
+      [
+        "Die Ursache lässt sich nicht eindeutig feststellen.",
+        "¿Qué significa la negación?",
+        "No se puede determinar inequívocamente.",
+        [
+          "No se quiere formular ninguna causa.",
+          "Ya se determinó con certeza.",
+          "La causa desapareció."
+        ]
+      ],
+      [
+        "Der Fehler ist leicht zu korrigieren.",
+        "En este contexto, ¿qué lectura aporta leicht?",
+        "Facilidad de corrección.",
+        [
+          "Prohibición de corregir.",
+          "Obligación de esperar.",
+          "Corrección pasada garantizada."
+        ]
+      ],
+      [
+        "Die Anweisungen ___ zu beachten.",
+        "Concordancia plural en construcción de obligación.",
+        "sind",
+        [
+          "ist",
+          "seid",
+          "sein"
+        ]
+      ]
+    ],
+    "c1-sofern-soweit": [
+      [
+        "___ die Genehmigung vorliegt, kann der Bau beginnen.",
+        "Condición mediante sofern.",
+        "Sofern",
+        [
+          "Obwohl",
+          "Zumal",
+          "Währenddessen"
+        ]
+      ],
+      [
+        "Soweit ich weiß, ist der Termin unverändert.",
+        "¿Qué limita soweit ich weiß?",
+        "El alcance del conocimiento del hablante.",
+        [
+          "La distancia física recorrida.",
+          "La duración del contrato.",
+          "La certeza de todos los testigos."
+        ]
+      ],
+      [
+        "Falls der Zug ausfällt, ___ wir ein Taxi. (nehmen)",
+        "Verbo finito tras condicional inicial.",
+        "nehmen",
+        [
+          "wir nehmen",
+          "nimmt",
+          "genommen"
+        ]
+      ],
+      [
+        "Die Regel gilt nur, soweit sie mit höherrangigem Recht vereinbar ist.",
+        "¿Qué introduce soweit en este contexto?",
+        "Una limitación del ámbito de aplicación.",
+        [
+          "Una causa inevitable.",
+          "Un propósito futuro.",
+          "Una comparación cuantitativa."
+        ]
+      ],
+      [
+        "Sofern die Daten vollständig sind, lässt sich die Frage klären.",
+        "¿Qué condición se exige?",
+        "Die Daten sind vollständig.",
+        [
+          "Die Frage ist schon geklärt.",
+          "Die Daten fehlen.",
+          "Die Klärung ist unmöglich."
+        ]
+      ],
+      [
+        "Falls Änderungen nötig ___, melden wir uns.",
+        "Concordancia y verbo final en condicional plural.",
+        "sind",
+        [
+          "ist",
+          "sein",
+          "seid"
+        ]
+      ],
+      [
+        "Wir können teilnehmen, sofern die Kosten übernommen werden.",
+        "¿Qué verbo finito cierra la subordinada?",
+        "werden",
+        [
+          "übernommen",
+          "können",
+          "teilnehmen"
+        ]
+      ],
+      [
+        "Soweit ersichtlich, gab es keine Beschwerden.",
+        "¿Con qué intención se emplea soweit ersichtlich?",
+        "Limitar la afirmación a lo que puede apreciarse.",
+        [
+          "Presentar una verdad ilimitada.",
+          "Dar una orden.",
+          "Expresar una comparación de precios."
+        ]
+      ]
+    ],
+    "c1-partizipialgruppen": [
+      [
+        "Die gestern vom Stadtrat ___ Regelung tritt in Kraft.",
+        "Participio II atributivo femenino nominativo de beschließen.",
+        "beschlossene",
+        [
+          "beschlossenen",
+          "beschlossen",
+          "beschließende"
+        ]
+      ],
+      [
+        "Die seit Stunden vor dem Gebäude ___ Menschen brauchen Wasser.",
+        "Participio I atributivo plural de warten.",
+        "wartenden",
+        [
+          "gewarteten",
+          "wartend",
+          "wartet"
+        ]
+      ],
+      [
+        "Ein von mehreren Fachleuten ___ Gutachten liegt vor.",
+        "Participio II atributivo neutro con ein de erstellen.",
+        "erstelltes",
+        [
+          "erstellte",
+          "erstellter",
+          "erstellten"
+        ]
+      ],
+      [
+        "Die im vergangenen Jahr renovierte Schule ist wieder geöffnet.",
+        "¿Qué sustantivo modifica renovierte?",
+        "Schule",
+        [
+          "Jahr",
+          "vergangenen",
+          "wieder"
+        ]
+      ],
+      [
+        "Der am Eingang stehende Mitarbeiter hilft uns.",
+        "Paráfrasis relativa que conserva la acción activa.",
+        "Der Mitarbeiter, der am Eingang steht, hilft uns.",
+        [
+          "Der Mitarbeiter, der am Eingang gestellt wurde, hilft uns.",
+          "Der Eingang, der dem Mitarbeiter hilft, steht.",
+          "Der Mitarbeiter, dem der Eingang gehört, hilft uns."
+        ]
+      ],
+      [
+        "Die von der Redaktion geprüften Angaben sind korrekt.",
+        "¿Quién realiza la comprobación?",
+        "die Redaktion",
+        [
+          "die Angaben",
+          "korrekt",
+          "niemand"
+        ]
+      ],
+      [
+        "Mit einem sorgfältig ___ Bericht lässt sich die Entscheidung begründen.",
+        "Participio II atributivo dativo masculino de verfassen.",
+        "verfassten",
+        [
+          "verfasster",
+          "verfasstes",
+          "verfasst"
+        ]
+      ],
+      [
+        "Der mehrere Sprachen sprechende Dolmetscher unterstützt die Gäste.",
+        "¿Qué tipo de participio es sprechende?",
+        "Partizip I",
+        [
+          "Partizip II",
+          "Infinitiv mit zu",
+          "Konjunktiv I"
+        ]
+      ]
+    ],
+    "c2-16": [
+      [
+        "Er hat früher gehen ___.",
+        "Ersatzinfinitiv del modal müssen en Perfekt.",
+        "müssen",
+        [
+          "gemusst",
+          "musste",
+          "müsste"
+        ]
+      ],
+      [
+        "Sie hat das Auto reparieren ___.",
+        "Ersatzinfinitiv de lassen tras infinitivo dependiente.",
+        "lassen",
+        [
+          "gelassen",
+          "ließ",
+          "lässt"
+        ]
+      ],
+      [
+        "Wir haben die Kinder im Garten spielen ___.",
+        "Ersatzinfinitiv de sehen en Perfekt con infinitivo dependiente.",
+        "sehen",
+        [
+          "gesehen",
+          "sahen",
+          "sieht"
+        ]
+      ],
+      [
+        "Elige la subordinada estándar con Ersatzinfinitiv.",
+        "En Perfekt con modal, haben precede al grupo de infinitivos subordinado.",
+        "..., weil er hat länger arbeiten müssen.",
+        [
+          "..., weil er länger arbeiten gemusst hat.",
+          "..., weil er hat länger gearbeitet müssen.",
+          "..., weil er hat länger arbeiten gemusst."
+        ]
+      ],
+      [
+        "Mila hat es nicht gewollt.",
+        "¿Por qué aparece el participio gewollt y no el Ersatzinfinitiv wollen?",
+        "No hay otro infinitivo dependiente.",
+        [
+          "Wollen nunca admite Ersatzinfinitiv.",
+          "El sujeto es femenino.",
+          "La oración está en Präteritum."
+        ]
+      ],
+      [
+        "Ich hätte früher kommen können.",
+        "¿Cuál es el Ersatzinfinitiv?",
+        "können",
+        [
+          "hätte",
+          "früher",
+          "kommen allein"
+        ]
+      ],
+      [
+        "Der Bericht hätte genauer geprüft werden müssen.",
+        "¿Qué forma expresa la modalidad del grupo infinitivo final?",
+        "müssen",
+        [
+          "geprüft",
+          "werden",
+          "genauer"
+        ]
+      ],
+      [
+        "Elige la subordinada con el grupo verbal estándar.",
+        "Orden de haben y los infinitivos tras dass con modalidad.",
+        "..., dass sie hat zu Hause bleiben wollen.",
+        [
+          "..., dass sie zu Hause geblieben wollen hat.",
+          "..., dass sie hat zu Hause bleiben gewollt.",
+          "..., dass sie hat zu Hause geblieben wollen."
+        ]
+      ]
+    ],
+    "c2-19": [
+      [
+        "Der Fahrer hat das Hindernis ___. (ha rodeado el obstáculo)",
+        "Participio de umfahren inseparable, con significado de rodear.",
+        "umfahren",
+        [
+          "umgefahren",
+          "geumfahren",
+          "umzufahren"
+        ]
+      ],
+      [
+        "Der Fahrer hat das Schild ___. (lo ha derribado con el vehículo)",
+        "Participio de umfahren separable.",
+        "umgefahren",
+        [
+          "umfahren",
+          "geumfahren",
+          "umzufahren"
+        ]
+      ],
+      [
+        "Der Fährmann setzt die Gäste ans andere Ufer ___.",
+        "Übersetzen separable con sentido de transportar al otro lado.",
+        "über",
+        [
+          "unter",
+          "um",
+          "durch"
+        ]
+      ],
+      [
+        "Die Dolmetscherin hat den Text ___. (traducido)",
+        "Participio de übersetzen inseparable con sentido de traducir.",
+        "übersetzt",
+        [
+          "übergesetzt",
+          "geübersetzt",
+          "überzusetzen"
+        ]
+      ],
+      [
+        "Die Polizei durchsucht die Wohnung.",
+        "¿Cuál es la forma de participio de durchsuchen inseparable?",
+        "durchsucht",
+        [
+          "durchgesucht",
+          "gedurchsucht",
+          "durchzusuchen"
+        ]
+      ],
+      [
+        "Die Feuerwehr hat den Brand ___. (evitado que se propague, con eindämmen)",
+        "Participio de eindämmen separable.",
+        "eingedämmt",
+        [
+          "eindämmt",
+          "geeindämmt",
+          "einzudämmen"
+        ]
+      ],
+      [
+        "Der Zug fährt ohne Halt durch.",
+        "¿Qué forma infinitiva corresponde a fährt ... durch?",
+        "durchfahren (separable)",
+        [
+          "durchfahren (inseparable)",
+          "durchzufahren",
+          "gefahren durch"
+        ]
+      ],
+      [
+        "Wir müssen den Plan noch einmal überdenken.",
+        "¿Qué forma de participio corresponde a überdenken?",
+        "überdacht",
+        [
+          "übergedacht",
+          "geüberdacht",
+          "überzudenken"
+        ]
+      ]
+    ],
+    "c2-22": [
+      [
+        "___ wird hier sonntags getanzt.",
+        "Es formal en primera posición de pasiva impersonal.",
+        "Es",
+        [
+          "Er",
+          "Sie",
+          "Man"
+        ]
+      ],
+      [
+        "Hier wird sonntags getanzt.",
+        "¿Por qué no aparece es?",
+        "El Vorfeld ya está ocupado por Hier.",
+        [
+          "La pasiva exige siempre sujeto agente.",
+          "Tanzt es un sustantivo.",
+          "Se trata de activa con sujeto plural."
+        ]
+      ],
+      [
+        "Den Verletzten ___ sofort geholfen.",
+        "Pasiva impersonal de helfen: auxiliar singular.",
+        "wird",
+        [
+          "werden",
+          "seid",
+          "sind"
+        ]
+      ],
+      [
+        "Gestern wurde lange diskutiert.",
+        "¿Qué función tiene Gestern?",
+        "Adjunto temporal en Vorfeld.",
+        [
+          "Sujeto nominativo.",
+          "Agente de la pasiva.",
+          "Objeto directo."
+        ]
+      ],
+      [
+        "Dem Patienten wurde geholfen.",
+        "¿Qué caso conserva dem Patienten?",
+        "Dativ",
+        [
+          "Nominativ",
+          "Akkusativ",
+          "Genitiv"
+        ]
+      ],
+      [
+        "In diesem Raum darf nicht geraucht werden.",
+        "¿Qué construcción aparece?",
+        "Pasiva impersonal con modal.",
+        [
+          "Pasiva de estado con sein.",
+          "Activa reflexiva.",
+          "Konjunktiv I."
+        ]
+      ],
+      [
+        "Es wurde den Gästen gedankt.",
+        "¿Qué grupo es dativo plural?",
+        "den Gästen",
+        [
+          "Es",
+          "wurde",
+          "gedankt"
+        ]
+      ],
+      [
+        "Im Saal ___ bis Mitternacht gefeiert.",
+        "Pasiva impersonal en Präteritum con feiern.",
+        "wurde",
+        [
+          "wurden",
+          "waren",
+          "worden"
+        ]
+      ]
+    ],
+    "c2-29": [
+      [
+        "Die Gäste werden inzwischen angekommen ___.",
+        "Futur II de ankommen con auxiliar sein.",
+        "sein",
+        [
+          "sind",
+          "waren",
+          "gewesen"
+        ]
+      ],
+      [
+        "Bis zum Abend wird der Auftrag erledigt worden sein.",
+        "¿Qué construcción aparece?",
+        "Futur II de pasiva de proceso.",
+        [
+          "Futur I activo.",
+          "Präteritum de pasiva de estado.",
+          "Perfekt activo."
+        ]
+      ],
+      [
+        "Er antwortet nicht. Er wird eingeschlafen sein.",
+        "¿Qué lectura tiene Futur II en este contexto?",
+        "Deducción sobre un hecho probablemente pasado.",
+        [
+          "Promesa de dormir mañana.",
+          "Orden de despertar.",
+          "Certeza documentada."
+        ]
+      ],
+      [
+        "Bis Freitag werden wir alles erledigt haben.",
+        "¿Qué expresa bis Freitag?",
+        "Límite temporal para completar la acción.",
+        [
+          "Comienzo de una actividad pasada.",
+          "Causa de una deducción.",
+          "Agente de la acción."
+        ]
+      ],
+      [
+        "Sie wird die Nachricht wohl übersehen haben.",
+        "¿Qué palabra refuerza la interpretación de conjetura?",
+        "wohl",
+        [
+          "die",
+          "Nachricht",
+          "haben"
+        ]
+      ],
+      [
+        "Bis die Gäste kommen, wird Bruno den Tisch gedeckt haben.",
+        "¿Qué acción se presenta como anterior a la llegada?",
+        "Den Tisch decken.",
+        [
+          "Die Gäste begrüßen después.",
+          "Das Haus verlassen.",
+          "Die Gäste anrufen necesariamente."
+        ]
+      ],
+      [
+        "Die Ergebnisse werden bis dahin veröffentlicht worden ___.",
+        "Futur II de la pasiva de proceso: auxiliar final.",
+        "sein",
+        [
+          "haben",
+          "werden",
+          "sind"
+        ]
+      ]
+    ],
+    "modales": [
+      [
+        "Ich ___ heute arbeiten. (tener que)",
+        "Presente de müssen en primera persona singular.",
+        "muss",
+        [
+          "müssen",
+          "musst",
+          "müsst"
+        ]
+      ],
+      [
+        "Fina, ___ du schwimmen? (ser capaz de)",
+        "Presente de können en segunda persona singular.",
+        "kannst",
+        [
+          "kann",
+          "können",
+          "könnt"
+        ]
+      ],
+      [
+        "Wir ___ hier nicht parken. (no está permitido)",
+        "Presente de dürfen en primera persona plural.",
+        "dürfen",
+        [
+          "darf",
+          "darfst",
+          "dürft"
+        ]
+      ],
+      [
+        "Bruno soll den Arzt anrufen.",
+        "¿Qué verbo aparece como infinitivo al final?",
+        "anrufen",
+        [
+          "soll",
+          "Arzt",
+          "den"
+        ]
+      ],
+      [
+        "Mila möchte einen Tee.",
+        "¿Qué expresa möchte?",
+        "Un deseo cortés.",
+        [
+          "Un hecho pasado.",
+          "Una prohibición.",
+          "Una orden directa."
+        ]
+      ],
+      [
+        "Kinder, ihr ___ leise sein. (tener que)",
+        "Presente de müssen para ihr.",
+        "müsst",
+        [
+          "musst",
+          "muss",
+          "müssen"
+        ]
+      ],
+      [
+        "Otto will morgen kommen.",
+        "¿Qué forma expresa intención?",
+        "will",
+        [
+          "morgen",
+          "kommen",
+          "Otto"
+        ]
+      ],
+      [
+        "Fina kann gut ___. (tanzen)",
+        "Infinitivo sin zu tras el modal können.",
+        "tanzen",
+        [
+          "tanzt",
+          "zu tanzen",
+          "getanzt"
+        ]
+      ]
+    ],
+    "a2-preguntas-indirectas": [
+      [
+        "Weißt du, ___ der Laden öffnet? — Um neun Uhr.",
+        "Pregunta indirecta temporal con wann.",
+        "wann",
+        [
+          "wo",
+          "wer",
+          "weil"
+        ]
+      ],
+      [
+        "Kannst du mir sagen, ___ die Apotheke ist? — Neben dem Bahnhof.",
+        "Pregunta indirecta local con wo.",
+        "wo",
+        [
+          "wann",
+          "obwohl",
+          "wer"
+        ]
+      ],
+      [
+        "Ich weiß nicht, ___ der Bus heute fährt. — Ja, er fährt.",
+        "Interrogativa total indirecta con ob.",
+        "ob",
+        [
+          "wann",
+          "weil",
+          "damit"
+        ]
+      ],
+      [
+        "Otto fragt, wann der Zug ___. (abfahren)",
+        "Verbo separable al final de pregunta indirecta.",
+        "abfährt",
+        [
+          "fährt ab",
+          "abfahren",
+          "abzufahren"
+        ]
+      ],
+      [
+        "Mila möchte wissen, wie viel das Ticket kostet.",
+        "¿Qué verbo finito termina la pregunta indirecta?",
+        "kostet",
+        [
+          "möchte",
+          "wissen",
+          "viel"
+        ]
+      ],
+      [
+        "Er fragt: «Kommst du morgen?»",
+        "Elige la pregunta indirecta equivalente, conservando el destinatario du y la referencia morgen.",
+        "Er fragt, ob du morgen kommst.",
+        [
+          "Er fragt, kommst du morgen ob.",
+          "Er fragt, weil du morgen kommst.",
+          "Er fragt, ob kommst du morgen."
+        ]
+      ],
+      [
+        "Wir wissen nicht, wo Leni ___. (wohnen)",
+        "Verbo conjugado final en la interrogativa local.",
+        "wohnt",
+        [
+          "wohnen",
+          "wohnst",
+          "wohne"
+        ]
+      ],
+      [
+        "Ich frage mich, ob das Museum offen ist.",
+        "¿Qué clase de pregunta se introduce con ob?",
+        "Pregunta de sí o no.",
+        [
+          "Pregunta por una hora.",
+          "Pregunta por una persona.",
+          "Pregunta por un lugar."
+        ]
+      ]
+    ],
+    "b1-praep-verben": [
+      [
+        "Otto wartet ___ den Bus.",
+        "Régimen de warten: auf + acusativo.",
+        "auf",
+        [
+          "an",
+          "mit",
+          "zu"
+        ]
+      ],
+      [
+        "Fina nimmt ___ dem Kurs teil.",
+        "Régimen de teilnehmen: an + dativo.",
+        "an",
+        [
+          "auf",
+          "für",
+          "über"
+        ]
+      ],
+      [
+        "Bruno kümmert sich ___ die Kinder.",
+        "Régimen de sich kümmern: um + acusativo.",
+        "um",
+        [
+          "mit",
+          "an",
+          "bei"
+        ]
+      ],
+      [
+        "Mila bittet den Nachbarn ___ Hilfe.",
+        "Régimen de bitten: um + acusativo.",
+        "um",
+        [
+          "von",
+          "bei",
+          "aus"
+        ]
+      ],
+      [
+        "Wir erinnern uns an ___ Reise. (die Reise)",
+        "Régimen de sich erinnern an + acusativo femenino.",
+        "die",
+        [
+          "der",
+          "dem",
+          "den"
+        ]
+      ],
+      [
+        "Leni spricht mit ___ Kollegin. (die Kollegin)",
+        "Régimen de sprechen mit + dativo femenino.",
+        "der",
+        [
+          "die",
+          "den",
+          "dem"
+        ]
+      ],
+      [
+        "Der Erfolg hängt von den Vorbereitungen ab.",
+        "¿Qué preposición pertenece al régimen de abhängen?",
+        "von",
+        [
+          "den",
+          "ab",
+          "der"
+        ]
+      ],
+      [
+        "Otto interessiert sich für Musik.",
+        "¿Qué caso selecciona für?",
+        "Akkusativ",
+        [
+          "Dativ",
+          "Genitiv",
+          "Nominativ"
+        ]
+      ]
+    ],
+    "b2-zwar-aber": [
+      [
+        "Die Wohnung ist zwar klein, ___ sie liegt sehr zentral.",
+        "Conector adversativo que completa zwar.",
+        "aber",
+        [
+          "denn",
+          "weil",
+          "damit"
+        ]
+      ],
+      [
+        "Der erste Entwurf ist sehr ausführlich. Der zweite ___ ist knapp.",
+        "Adverbio que contrapone ambos borradores: elige hingegen.",
+        "hingegen",
+        [
+          "deshalb",
+          "zudem",
+          "folglich"
+        ]
+      ],
+      [
+        "Zwar sind die Kosten gestiegen, doch das Projekt bleibt sinnvoll.",
+        "¿Qué relación establece zwar ... doch?",
+        "Concesión y contraste.",
+        [
+          "Causa y consecuencia.",
+          "Finalidad.",
+          "Orden cronológico."
+        ]
+      ],
+      [
+        "Die Nachfrage ist hoch. Dennoch ___ die Firma den Preis nicht.",
+        "Verbo V2 tras dennoch: conjuga erhöhen.",
+        "erhöht",
+        [
+          "die Firma erhöht",
+          "erhöhen",
+          "erhöhte die Firma"
+        ]
+      ],
+      [
+        "Zwar fehlen einige Details, aber die Hauptaussage ist klar.",
+        "¿Qué admite el primer miembro?",
+        "Que faltan algunos detalles.",
+        [
+          "Que no hay afirmación principal.",
+          "Que los detalles son correctos.",
+          "Que la idea central es falsa."
+        ]
+      ],
+      [
+        "Der Plan ist zwar günstiger, aber weniger flexibel.",
+        "¿Qué adjetivo introduce la limitación del segundo miembro?",
+        "flexibel",
+        [
+          "günstiger",
+          "zwar",
+          "Plan"
+        ]
+      ],
+      [
+        "Der Vorschlag ist gut begründet. Jedoch ___ er nicht alle Probleme.",
+        "Verbo finito V2 tras jedoch (lösen).",
+        "löst",
+        [
+          "er löst",
+          "lösen",
+          "gelöst"
+        ]
+      ],
+      [
+        "Die einen bevorzugen den Bus, die anderen hingegen die Bahn.",
+        "¿Qué función cumple hingegen?",
+        "Contrastar dos preferencias.",
+        [
+          "Indicar su causa.",
+          "Introducir una finalidad.",
+          "Expresar una fecha."
+        ]
+      ]
+    ],
+    "c1-modalvermutung": [
+      [
+        "Die Tür ist verschlossen. Otto dürfte schon gegangen sein.",
+        "¿Qué expresa dürfte aquí?",
+        "Una conjetura probable.",
+        [
+          "Un permiso explícito para salir.",
+          "Una orden pasada.",
+          "Un hecho documentado."
+        ]
+      ],
+      [
+        "Die Zahlen könnten fehlerhaft sein.",
+        "¿Qué grado de compromiso expresa könnten?",
+        "Posibilidad, sin afirmarla como cierta.",
+        [
+          "Certeza absoluta.",
+          "Obligación legal.",
+          "Prohibición."
+        ]
+      ],
+      [
+        "Die Ursache ist offenbar noch unbekannt.",
+        "¿Qué aporta offenbar?",
+        "Una inferencia basada en indicios.",
+        [
+          "Una pregunta de sí o no.",
+          "Una orden.",
+          "Una duración exacta."
+        ]
+      ],
+      [
+        "Der Zug wird wohl verspätet sein.",
+        "¿Qué función cumple wohl?",
+        "Matizar una conjetura.",
+        [
+          "Expresar una causa.",
+          "Introducir un relativo.",
+          "Negar el verbo."
+        ]
+      ],
+      [
+        "Die Daten müssen unvollständig sein; mehrere Einträge fehlen.",
+        "¿Qué lectura tiene müssen en este contexto?",
+        "Deducción fuerte basada en indicios.",
+        [
+          "Obligación de hacer incompletos los datos.",
+          "Permiso para omitir entradas.",
+          "Promesa futura."
+        ]
+      ],
+      [
+        "Die Ursache dürfte in einem Messfehler liegen.",
+        "¿Cuál es la forma modal que expresa probabilidad?",
+        "dürfte",
+        [
+          "liegen",
+          "Ursache",
+          "Messfehler"
+        ]
+      ],
+      [
+        "Vermutlich hat die Leitung noch nicht entschieden.",
+        "¿Qué elemento explicita la falta de certeza?",
+        "Vermutlich",
+        [
+          "noch",
+          "Leitung",
+          "entschieden"
+        ]
+      ],
+      [
+        "Es könnte sich um einen Irrtum handeln.",
+        "¿Qué forma corresponde al indicativo presente de könnte en esta persona?",
+        "kann",
+        [
+          "können",
+          "konnte",
+          "könnt"
+        ]
+      ]
+    ],
+    "c2-12": [
+      [
+        "Nicht alle Anträge wurden genehmigt.",
+        "¿Qué afirma estrictamente la negación?",
+        "Al menos uno no fue aprobado.",
+        [
+          "Ninguno fue aprobado.",
+          "Todos fueron rechazados.",
+          "Todos fueron aprobados."
+        ]
+      ],
+      [
+        "Nur Fina hat den Bericht gelesen.",
+        "¿Sobre qué elemento recae el foco de nur?",
+        "Fina",
+        [
+          "den Bericht",
+          "gelesen",
+          "hat"
+        ]
+      ],
+      [
+        "Fina hat nur den Bericht gelesen, nicht die Anlagen.",
+        "¿Qué elemento se restringe?",
+        "El objeto de lectura.",
+        [
+          "La identidad de Fina.",
+          "La fecha.",
+          "El auxiliar."
+        ]
+      ],
+      [
+        "Sogar Bruno konnte die Aufgabe lösen.",
+        "¿Qué aporta sogar?",
+        "Incluye un caso presentado como inesperado.",
+        [
+          "Excluye a Bruno.",
+          "Niega toda solución.",
+          "Introduce una condición."
+        ]
+      ],
+      [
+        "Die Leitung hat den Termin nicht gestern abgesagt, sondern heute.",
+        "¿Qué elemento contrasta nicht ... sondern?",
+        "El momento de la cancelación.",
+        [
+          "La identidad de la dirección.",
+          "La existencia del plazo.",
+          "La acción de cancelar."
+        ]
+      ],
+      [
+        "Kaum jemand kannte die neue Vorschrift.",
+        "¿Qué cuantificación expresa kaum jemand?",
+        "Casi nadie.",
+        [
+          "Todo el mundo.",
+          "Exactamente dos personas.",
+          "Nadie necesariamente."
+        ]
+      ],
+      [
+        "Er hat keineswegs behauptet, die Zahlen seien falsch.",
+        "¿Qué se niega de forma enfática?",
+        "Que haya afirmado eso.",
+        [
+          "Que las cifras sean verdaderas necesariamente.",
+          "Que las cifras existan.",
+          "Que haya números en el texto."
+        ]
+      ],
+      [
+        "Nicht einmal Leni hat die Nachricht bemerkt.",
+        "¿Qué aporta nicht einmal?",
+        "Excluye incluso a un caso que se esperaba incluido.",
+        [
+          "Confirma que Leni fue la única.",
+          "Expresa una frecuencia exacta.",
+          "Señala un momento anterior."
+        ]
+      ]
+    ]
+  },
+  "omittedDuplicateCandidates": {
+    "ww59-indirectcommands": [
+      [
+        "Es ___ darauf hingewiesen, dass die Frist endet.",
+        "Fórmula de advertencia con Konjunktiv I de sein.",
+        "sei",
+        [
+          "seien",
+          "ist gewesen",
+          "sein"
+        ]
+      ]
+    ],
+    "a2-dass": [
+      [
+        "Ich bleibe zu Hause, weil ich krank ___.",
+        "Verbo sein al final de una causal.",
+        "bin",
+        [
+          "bist",
+          "ist",
+          "sein"
+        ]
+      ]
+    ],
+    "c2-29": [
+      [
+        "Bis morgen wird sie den Bericht geschrieben ___.",
+        "Futur II activo con auxiliar haben en infinitivo.",
+        "haben",
+        [
+          "hat",
+          "hatte",
+          "gehabt"
+        ]
+      ]
+    ]
+  }
+}

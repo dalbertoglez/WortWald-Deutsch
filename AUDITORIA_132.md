@@ -1,0 +1,80 @@
+# Continuidad WortWald Deutsch 132 — Comic VI
+
+- Base: ZIP completo 131, instalada por el usuario en GitHub. Próximos parches desde 131 hasta que indique nueva base; no generar parches desde 122.
+- 60 nuevas viñetas de B2, B2-01 (2–4) a B2-18 completos. Cinco láminas narrativas independientes de 12 cuadros, sin carteles promocionales. Las ilustraciones representan el contexto y los personajes; la continuidad exacta de objetos y detalles no está garantizada. Guiones alemanes intactos, texto independiente de imagen. Solo guiones principales, no todas las variantes.
+- 321/676 paneles, 148/251 guiones completos, 355 paneles pendientes. B2: 61/150, 89 pendientes. A1, A2, B1 completos. 1214 recursos multimedia.
+- Corrección del borrador anterior: sincronizados los identificadores de versión de pwa.js y motor; se conserva el registro acumulativo de 659 hashes de ilustraciones, así como el historial de continuidad y el README anteriores. 60 imágenes nuevas, todas distintas, 321 imágenes de guiones principales decodificadas.
+- Motor 131 idéntico excepto registro visual y versión. Datos didácticos, gramática, aleatorización, semillas, audio, Firebase, perfiles y progreso sin cambios. Mantener .git, configuración Firebase real y dominio/ruta.
+- Chromium aislado con scripts reales: 251 guiones comparados con inventario, 148 cómics con imágenes y diálogos comprobados; tres modos y cuatro tamaños, sin excepciones. Service worker simulado desde 131: 1228 recursos, 1162 reutilizados, 66 solicitudes, recuperación de imagen dañada. No se repite batería completa de semillas ni audio porque código intacto; despliegue, Firebase y móvil físico pendientes.
+- Próxima versión: continuar B2-19 en adelante con láminas 4×3, un único encargo múltiple y validación de escenas; mínimo 60 nuevas si es posible. Auditoría gramatical solo después de terminar viñetas: separar sein y haben, sein desde A1-01, práctica obligatoria de objetivos y varias notas vinculadas cuando proceda.
+
+## Cobertura
+- A1: 84/84
+- A2: 90/90
+- B1: 86/86
+- B2: 61/150
+- C1: 0/150
+- C2: 0/116
+
+
+## Nuevas asociaciones
+- comic:B2-01:1pkd6vd:2: Wir sollten die Ergebnisse des Versuchs abwarten. — ./media71/comic-B2-01-1pkd6vd-2.webp
+- comic:B2-01:1pkd6vd:3: Wir sollten die Lieferungen bündeln. — ./media71/comic-B2-01-1pkd6vd-3.webp
+- comic:B2-01:1pkd6vd:4: Die Vorteile für Kunden sind gegen den Mehraufwand abzuwägen. — ./media71/comic-B2-01-1pkd6vd-4.webp
+- comic:B2-02:1y4g3mt:1: Die Entnahme der Proben wird dokumentiert. — ./media71/comic-B2-02-1y4g3mt-1.webp
+- comic:B2-02:1y4g3mt:2: Die Ursache der Störung ist noch nicht geklärt. — ./media71/comic-B2-02-1y4g3mt-2.webp
+- comic:B2-02:1y4g3mt:3: Wann ist mit der Wiederaufnahme der Versorgung zu rechnen? — ./media71/comic-B2-02-1y4g3mt-3.webp
+- comic:B2-02:1y4g3mt:4: Die Unterbrechung betrifft nur diesen Straßenabschnitt. — ./media71/comic-B2-02-1y4g3mt-4.webp
+- comic:B2-03:ntgj8q:1: Die Maße müssen vor dem Einbau überprüft werden. — ./media71/comic-B2-03-ntgj8q-1.webp
+- comic:B2-03:ntgj8q:2: Wann darf das Zimmer wieder genutzt werden? — ./media71/comic-B2-03-ntgj8q-2.webp
+- comic:B2-03:ntgj8q:3: Die Ursache muss zunächst geklärt werden. — ./media71/comic-B2-03-ntgj8q-3.webp
+- comic:B2-03:ntgj8q:4: Könnten Sie Zusatzarbeiten gesondert aufführen? — ./media71/comic-B2-03-ntgj8q-4.webp
+- comic:B2-04:fzgchb:1: Das bereits getestete Modell steht hier. — ./media71/comic-B2-04-fzgchb-1.webp
+- comic:B2-04:fzgchb:2: Welche Teile lassen sich auswechseln? — ./media71/comic-B2-04-fzgchb-2.webp
+- comic:B2-04:fzgchb:3: Welche Verbesserung ist gegenüber dem früheren Modell vorgesehen? — ./media71/comic-B2-04-fzgchb-3.webp
+- comic:B2-05:176lkl7:1: Hätten wir mehr Zeit eingeplant, hätten wir vielleicht den Anschluss erreicht. — ./media71/comic-B2-05-176lkl7-1.webp
+- comic:B2-05:176lkl7:2: Welche Belege soll ich aufbewahren? — ./media71/comic-B2-05-176lkl7-2.webp
+- comic:B2-05:176lkl7:3: Welche Bedingungen gelten für meine Fahrkarte? — ./media71/comic-B2-05-176lkl7-3.webp
+- comic:B2-05:176lkl7:4: Hätte ich mehr Zeit eingeplant, wäre der Umstieg leichter gewesen. — ./media71/comic-B2-05-176lkl7-4.webp
+- comic:B2-06:1x2d7gg:1: Die Leiterin erklärt, der Abstand sei gering. — ./media71/comic-B2-06-1x2d7gg-1.webp
+- comic:B2-06:1x2d7gg:2: Die Wahl sei noch nicht entschieden, heißt es im Bericht. — ./media71/comic-B2-06-1x2d7gg-2.webp
+- comic:B2-06:1x2d7gg:3: Der Umfrage zufolge sei die Zustimmung gestiegen. — ./media71/comic-B2-06-1x2d7gg-3.webp
+- comic:B2-07:uobcqk:1: Das ist die Fabrik, in der heute Werkstätten sind. — ./media71/comic-B2-07-uobcqk-1.webp
+- comic:B2-07:uobcqk:2: Der Saal, für den sich Vereine anmelden können, bleibt erhalten. — ./media71/comic-B2-07-uobcqk-2.webp
+- comic:B2-07:uobcqk:3: Das ist der Saal, in dem früher Maschinen standen. — ./media71/comic-B2-07-uobcqk-3.webp
+- comic:B2-08:mkzfh3:1: Wir können doch einen Putzplan machen. — ./media71/comic-B2-08-mkzfh3-1.webp
+- comic:B2-08:mkzfh3:2: Dann verschieben wir den Einkauf eben auf morgen. — ./media71/comic-B2-08-mkzfh3-2.webp
+- comic:B2-08:mkzfh3:3: Dann tauschen wir doch den Termin. — ./media71/comic-B2-08-mkzfh3-3.webp
+- comic:B2-08:mkzfh3:4: Trag die Änderung bitte gleich ein. — ./media71/comic-B2-08-mkzfh3-4.webp
+- comic:B2-09:164bh64:1: Wir leisten Hilfe, ohne zusätzliche Risiken einzugehen. — ./media71/comic-B2-09-164bh64-1.webp
+- comic:B2-09:164bh64:2: Wer trägt die Verantwortung für die Koordination? — ./media71/comic-B2-09-164bh64-2.webp
+- comic:B2-09:164bh64:3: Wir sollten zunächst Kontakt zur Einsatzleitung aufnehmen. — ./media71/comic-B2-09-164bh64-3.webp
+- comic:B2-10:y3iz5l:1: Einerseits ist das Gerät praktisch, andererseits fehlt mir das Papier. — ./media71/comic-B2-10-y3iz5l-1.webp
+- comic:B2-10:y3iz5l:2: Sowohl Leser als auch Autoren haben berechtigte Interessen. — ./media71/comic-B2-10-y3iz5l-2.webp
+- comic:B2-10:y3iz5l:3: Einerseits ist das Buch sofort verfügbar, andererseits ist die Leihfrist begrenzt. — ./media71/comic-B2-10-y3iz5l-3.webp
+- comic:B2-11:hgtrmm:1: Könnten Sie mir die erforderlichen Unterlagen nennen? — ./media71/comic-B2-11-hgtrmm-1.webp
+- comic:B2-11:hgtrmm:2: An welche Stelle sollte ich mich wenden? — ./media71/comic-B2-11-hgtrmm-2.webp
+- comic:B2-11:hgtrmm:3: Könnten Sie mir mitteilen, welche Nachweise noch fehlen? — ./media71/comic-B2-11-hgtrmm-3.webp
+- comic:B2-12:1ywbsp2:1: Je häufiger wir sprechen, desto sicherer werden wir. — ./media71/comic-B2-12-1ywbsp2-1.webp
+- comic:B2-12:1ywbsp2:2: Wir würden gern die Ankunft im Voraus abstimmen. — ./media71/comic-B2-12-1ywbsp2-2.webp
+- comic:B2-12:1ywbsp2:3: Je mehr wir miteinander sprechen, desto leichter fällt uns die Verständigung. — ./media71/comic-B2-12-1ywbsp2-3.webp
+- comic:B2-13:1oei85q:1: Nicht nur die Kaltmiete, sondern auch die Nebenkosten sind wichtig. — ./media71/comic-B2-13-1oei85q-1.webp
+- comic:B2-13:1oei85q:2: Sind Heizkosten in diesem Betrag enthalten? — ./media71/comic-B2-13-1oei85q-2.webp
+- comic:B2-13:1oei85q:3: Einerseits gefällt mir die Lage, andererseits sind die Kosten hoch. — ./media71/comic-B2-13-1oei85q-3.webp
+- comic:B2-13:1oei85q:4: Könnten Sie mir die Nebenkosten schriftlich bestätigen? — ./media71/comic-B2-13-1oei85q-4.webp
+- comic:B2-14:t8so7v:1: Die Einführung der Methode wird begleitet. — ./media71/comic-B2-14-t8so7v-1.webp
+- comic:B2-14:t8so7v:2: Die Bewertung erfordert einen Vergleich der Ausgangsbedingungen. — ./media71/comic-B2-14-t8so7v-2.webp
+- comic:B2-14:t8so7v:3: Die Überarbeitung der Aufgaben erfolgt nach der Rückmeldung. — ./media71/comic-B2-14-t8so7v-3.webp
+- comic:B2-15:1tsu8ro:1: Die Beschäftigten müssen vor der Umstellung geschult werden. — ./media71/comic-B2-15-1tsu8ro-1.webp
+- comic:B2-15:1tsu8ro:2: Die Vorschläge werden in der Besprechung dokumentiert. — ./media71/comic-B2-15-1tsu8ro-2.webp
+- comic:B2-15:1tsu8ro:3: Die Beschäftigten müssen rechtzeitig informiert werden. — ./media71/comic-B2-15-1tsu8ro-3.webp
+- comic:B2-16:1ajbskh:1: Das mit Sensoren ausgestattete Förderband meldet eine Störung. — ./media71/comic-B2-16-1ajbskh-1.webp
+- comic:B2-16:1ajbskh:2: Das beschädigte Bauteil muss geprüft werden. — ./media71/comic-B2-16-1ajbskh-2.webp
+- comic:B2-16:1ajbskh:3: Die von Hand sortierten Teile werden automatisch transportiert. — ./media71/comic-B2-16-1ajbskh-3.webp
+- comic:B2-16:1ajbskh:4: Wir sollten die Abweichungen dokumentieren. — ./media71/comic-B2-16-1ajbskh-4.webp
+- comic:B2-17:ub7fpx:1: Hätten wir eine Halle reserviert, könnten wir das Konzert verlegen. — ./media71/comic-B2-17-ub7fpx-1.webp
+- comic:B2-17:ub7fpx:2: Die Eintrittskarten behalten ihre Gültigkeit. — ./media71/comic-B2-17-ub7fpx-2.webp
+- comic:B2-17:ub7fpx:3: Hätten wir früher ein Zelt bestellt, wäre die Vorbereitung leichter gewesen. — ./media71/comic-B2-17-ub7fpx-3.webp
+- comic:B2-18:8h5tja:1: Die Trainerin erklärt, das Team habe zu vorsichtig gespielt. — ./media71/comic-B2-18-8h5tja-1.webp
+- comic:B2-18:8h5tja:2: Der Wechsel sei bereits geplant gewesen. — ./media71/comic-B2-18-8h5tja-2.webp
+- comic:B2-18:8h5tja:3: Der Trainer sagte, die Mannschaft habe gut reagiert. — ./media71/comic-B2-18-8h5tja-3.webp

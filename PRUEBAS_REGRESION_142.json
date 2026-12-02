@@ -1,0 +1,3367 @@
+{
+  "release": "142",
+  "base": "141",
+  "scope": "Motor JavaScript real en Node VM, DOM/almacenamiento simulados y render desactivado solo en la prueba de entrada. No certifica navegación, service worker ni producción Firebase.",
+  "structural": {
+    "banks": {
+      "a2-zu": {
+        "before": 979,
+        "dominant": "Marca del infinitivo dependiente de vorhaben.",
+        "dominantBefore": 921,
+        "archived": 873,
+        "added": 8,
+        "after": 114,
+        "maxFamily": 48,
+        "families": 37
+      },
+      "b1-um-zu": {
+        "before": 925,
+        "dominant": "Partícula del infinitivo de finalidad.",
+        "dominantBefore": 877,
+        "archived": 829,
+        "added": 8,
+        "after": 104,
+        "maxFamily": 48,
+        "families": 25
+      },
+      "b1-lassen": {
+        "before": 916,
+        "dominant": "Infinitivo sin zu en construcción causativa",
+        "dominantBefore": 876,
+        "archived": 828,
+        "added": 8,
+        "after": 96,
+        "maxFamily": 48,
+        "families": 18
+      },
+      "ww19-b1-lassen-konstruktionen": {
+        "before": 922,
+        "dominant": "Infinitivo sin zu en construcción causativa",
+        "dominantBefore": 880,
+        "archived": 832,
+        "added": 8,
+        "after": 98,
+        "maxFamily": 48,
+        "families": 20
+      },
+      "ww58-dagen": {
+        "before": 924,
+        "dominant": "Correlato de auf ante interrogativa indirecta.",
+        "dominantBefore": 868,
+        "archived": 820,
+        "added": 8,
+        "after": 112,
+        "maxFamily": 48,
+        "families": 39
+      },
+      "ww58-valence": {
+        "before": 480,
+        "dominant": "Régimen de bedürfen: genitivo femenino.",
+        "dominantBefore": 432,
+        "archived": 384,
+        "added": 8,
+        "after": 104,
+        "maxFamily": 48,
+        "families": 29
+      },
+      "ww58-nachfeld": {
+        "before": 631,
+        "dominant": "Campo topológico de la infinitiva situada tras el cierre verbal.",
+        "dominantBefore": 591,
+        "archived": 543,
+        "added": 8,
+        "after": 96,
+        "maxFamily": 48,
+        "families": 19
+      },
+      "ww58-verbless": {
+        "before": 631,
+        "dominant": "Reducción de wenn es notwendig ist: adjetivo predicativo.",
+        "dominantBefore": 591,
+        "archived": 543,
+        "added": 8,
+        "after": 96,
+        "maxFamily": 48,
+        "families": 17
+      },
+      "ww58-comparative": {
+        "before": 636,
+        "dominant": "Correlato de je en principal.",
+        "dominantBefore": 591,
+        "archived": 543,
+        "added": 8,
+        "after": 101,
+        "maxFamily": 48,
+        "families": 22
+      },
+      "ww59-particleverbs": {
+        "before": 624,
+        "dominant": "Partizip II (con prefijo inseparable).",
+        "dominantBefore": 576,
+        "archived": 528,
+        "added": 8,
+        "after": 104,
+        "maxFamily": 48,
+        "families": 24
+      },
+      "ww59-subjectclauses": {
+        "before": 329,
+        "dominant": "Conjunción de subordinada sustantiva declarativa.",
+        "dominantBefore": 312,
+        "archived": 287,
+        "added": 8,
+        "after": 50,
+        "maxFamily": 25,
+        "families": 14
+      },
+      "ww59-indirectcommands": {
+        "before": 312,
+        "dominant": "Orden referida: Konjunktiv I de sollen (singular inequívoco).",
+        "dominantBefore": 288,
+        "archived": 256,
+        "added": 8,
+        "after": 64,
+        "maxFamily": 32,
+        "families": 10
+      },
+      "ww59-coordination": {
+        "before": 631,
+        "dominant": "Identifica los elementos compartidos por los dos grupos verbales.",
+        "dominantBefore": 607,
+        "archived": 575,
+        "added": 8,
+        "after": 64,
+        "maxFamily": 32,
+        "families": 10
+      },
+      "ww59-numerals": {
+        "before": 197,
+        "dominant": "Ordinal en dativo masculino.",
+        "dominantBefore": 190,
+        "archived": 175,
+        "added": 8,
+        "after": 30,
+        "maxFamily": 15,
+        "families": 16
+      },
+      "ww59-extraposition": {
+        "before": 601,
+        "dominant": "Pronombre resumidor en dislocación acusativa.",
+        "dominantBefore": 577,
+        "archived": 545,
+        "added": 8,
+        "after": 64,
+        "maxFamily": 32,
+        "families": 10
+      },
+      "ww59-unless": {
+        "before": 540,
+        "dominant": "Konjunktiv I de sein en la fórmula de excepción.",
+        "dominantBefore": 516,
+        "archived": 484,
+        "added": 8,
+        "after": 64,
+        "maxFamily": 32,
+        "families": 10
+      }
+    },
+    "chapters": [
+      "A1-01",
+      "A1-02",
+      "A1-03",
+      "A1-04",
+      "A1-05",
+      "A1-06",
+      "A1-07",
+      "A1-08",
+      "A1-09",
+      "A1-10",
+      "A1-11",
+      "A1-12",
+      "A1-13",
+      "A1-14",
+      "A1-15",
+      "A1-16",
+      "A1-17",
+      "A1-18",
+      "A1-19",
+      "A1-20",
+      "A1-21",
+      "A1-22",
+      "A1-23",
+      "A1-24",
+      "A1-25",
+      "A1-26",
+      "A1-27",
+      "A1-28",
+      "A1-29",
+      "A1-30",
+      "A1-31",
+      "A1-32",
+      "A1-33",
+      "A1-34",
+      "A1-35",
+      "A1-36",
+      "A1-37",
+      "A1-38",
+      "A1-39",
+      "A1-40",
+      "A1-41",
+      "A1-42",
+      "A2-01",
+      "A2-02",
+      "A2-03",
+      "A2-04",
+      "A2-05",
+      "A2-06",
+      "A2-07",
+      "A2-08",
+      "A2-09",
+      "A2-10",
+      "A2-11",
+      "A2-12",
+      "A2-13",
+      "A2-14",
+      "A2-15",
+      "A2-16",
+      "A2-17",
+      "A2-18",
+      "A2-19",
+      "A2-20",
+      "A2-21",
+      "A2-22",
+      "A2-23",
+      "A2-24",
+      "A2-25",
+      "A2-26",
+      "A2-27",
+      "A2-28",
+      "A2-29",
+      "A2-30",
+      "A2-31",
+      "A2-32",
+      "A2-33",
+      "A2-34",
+      "A2-35",
+      "A2-36",
+      "A2-37",
+      "A2-38",
+      "A2-39",
+      "A2-40",
+      "A2-41",
+      "A2-42",
+      "A2-43",
+      "A2-44",
+      "A2-45",
+      "B1-01",
+      "B1-02",
+      "B1-03",
+      "B1-04",
+      "B1-05",
+      "B1-06",
+      "B1-07",
+      "B1-08",
+      "B1-09",
+      "B1-10",
+      "B1-11",
+      "B1-12",
+      "B1-13",
+      "B1-14",
+      "B1-15",
+      "B1-16",
+      "B1-17",
+      "B1-18",
+      "B1-19",
+      "B1-20",
+      "B1-21",
+      "B1-22",
+      "B1-23",
+      "B1-24",
+      "B1-25",
+      "B1-26",
+      "B1-27",
+      "B1-28",
+      "B1-29",
+      "B1-30",
+      "B1-31",
+      "B1-32",
+      "B1-33",
+      "B1-34",
+      "B1-35",
+      "B1-36",
+      "B1-37",
+      "B1-38",
+      "B1-39",
+      "B1-40",
+      "B1-41",
+      "B1-42",
+      "B1-43",
+      "B2-01",
+      "B2-02",
+      "B2-03",
+      "B2-04",
+      "B2-05",
+      "B2-06",
+      "B2-07",
+      "B2-08",
+      "B2-09",
+      "B2-10",
+      "B2-11",
+      "B2-12",
+      "B2-13",
+      "B2-14",
+      "B2-15",
+      "B2-16",
+      "B2-17",
+      "B2-18",
+      "B2-19",
+      "B2-20",
+      "B2-21",
+      "B2-22",
+      "B2-23",
+      "B2-24",
+      "B2-25",
+      "B2-26",
+      "B2-27",
+      "B2-28",
+      "B2-29",
+      "B2-30",
+      "B2-31",
+      "B2-32",
+      "B2-33",
+      "B2-34",
+      "B2-35",
+      "B2-36",
+      "B2-37",
+      "B2-38",
+      "B2-39",
+      "B2-40",
+      "B2-41",
+      "B2-42",
+      "B2-43",
+      "B2-44",
+      "B2-45",
+      "B2-46",
+      "C1-01",
+      "C1-02",
+      "C1-03",
+      "C1-04",
+      "C1-05",
+      "C1-06",
+      "C1-07",
+      "C1-08",
+      "C1-09",
+      "C1-10",
+      "C1-11",
+      "C1-12",
+      "C1-13",
+      "C1-14",
+      "C1-15",
+      "C1-16",
+      "C1-17",
+      "C1-18",
+      "C1-19",
+      "C1-20",
+      "C1-21",
+      "C1-22",
+      "C1-23",
+      "C1-24",
+      "C1-25",
+      "C1-26",
+      "C1-27",
+      "C1-28",
+      "C1-29",
+      "C1-30",
+      "C1-31",
+      "C1-32",
+      "C1-33",
+      "C1-34",
+      "C1-35",
+      "C1-36",
+      "C1-37",
+      "C1-38",
+      "C1-39",
+      "C1-40",
+      "C1-41",
+      "C1-42",
+      "C1-43",
+      "C1-44",
+      "C1-45",
+      "C1-46",
+      "C2-01",
+      "C2-02",
+      "C2-03",
+      "C2-04",
+      "C2-05",
+      "C2-06",
+      "C2-07",
+      "C2-08",
+      "C2-09",
+      "C2-10",
+      "C2-11",
+      "C2-12",
+      "C2-13",
+      "C2-14",
+      "C2-15",
+      "C2-16",
+      "C2-17",
+      "C2-18",
+      "C2-19",
+      "C2-20",
+      "C2-21",
+      "C2-22",
+      "C2-23",
+      "C2-24",
+      "C2-25",
+      "C2-26",
+      "C2-27",
+      "C2-28",
+      "C2-29"
+    ],
+    "invalid": 0,
+    "duplicates": 0,
+    "rows": 31908,
+    "links": 372
+  },
+  "booklet": {
+    "count": 251,
+    "questions": 25100,
+    "levels": {
+      "A1": 42,
+      "A2": 45,
+      "B1": 43,
+      "B2": 46,
+      "C1": 46,
+      "C2": 29
+    },
+    "failures": [],
+    "chapters": [
+      {
+        "id": "A1-01",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-02",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-03",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-04",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-05",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-06",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-07",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-08",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-09",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-11",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-13",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-18",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-20",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-24",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-26",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-29",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-31",
+        "questions": 100,
+        "objectives": 5
+      },
+      {
+        "id": "A1-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-33",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-35",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-38",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-39",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-03",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-06",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-18",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A2-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-27",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-28",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-31",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-33",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-34",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-35",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-37",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A2-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-39",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A2-40",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-41",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-43",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-44",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-45",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-09",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-11",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-18",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-19",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B1-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-31",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-35",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-39",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-40",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-43",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-05",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-11",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-15",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-18",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-19",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-30",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-31",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-35",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-36",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-39",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-41",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-42",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-43",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B2-44",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-45",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-46",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-05",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-10",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "C1-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-18",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-20",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-22",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-25",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-26",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-29",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-30",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-31",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "C1-32",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-35",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-37",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-38",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-39",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-42",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-43",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-44",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-45",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-46",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-06",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-15",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-18",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-26",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-29",
+        "questions": 100,
+        "objectives": 2
+      }
+    ]
+  },
+  "bookletForcedEmptyBase": {
+    "count": 251,
+    "questions": 25100,
+    "levels": {
+      "A1": 42,
+      "A2": 45,
+      "B1": 43,
+      "B2": 46,
+      "C1": 46,
+      "C2": 29
+    },
+    "failures": [],
+    "chapters": [
+      {
+        "id": "A1-01",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-02",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-03",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-04",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-05",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-06",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-07",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-08",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A1-09",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-11",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-13",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-18",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-20",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-24",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-26",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-29",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-31",
+        "questions": 100,
+        "objectives": 5
+      },
+      {
+        "id": "A1-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-33",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-35",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-38",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-39",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A1-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-03",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-06",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-18",
+        "questions": 100,
+        "objectives": 4
+      },
+      {
+        "id": "A2-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-27",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-28",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-31",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-33",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-34",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-35",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-37",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A2-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-39",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "A2-40",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-41",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "A2-43",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-44",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "A2-45",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-09",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-11",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-18",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-19",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B1-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-30",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-31",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-35",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B1-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-39",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-40",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-42",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B1-43",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-05",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-11",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-15",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-16",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-18",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-19",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-26",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-29",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-30",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-31",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-32",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-35",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-36",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-37",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-38",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-39",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-41",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-42",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "B2-43",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "B2-44",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-45",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "B2-46",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-05",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-06",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-10",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "C1-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-14",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-15",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-17",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-18",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-20",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-21",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-22",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-25",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-26",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-29",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-30",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-31",
+        "questions": 100,
+        "objectives": 3
+      },
+      {
+        "id": "C1-32",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-33",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-34",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-35",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-36",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-37",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-38",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-39",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-40",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-41",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-42",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-43",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C1-44",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-45",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C1-46",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-01",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-02",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-03",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-04",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-05",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-06",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-07",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-08",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-09",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-10",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-11",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-12",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-13",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-14",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-15",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-16",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-17",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-18",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-19",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-20",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-21",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-22",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-23",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-24",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-25",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-26",
+        "questions": 100,
+        "objectives": 2
+      },
+      {
+        "id": "C2-27",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-28",
+        "questions": 100,
+        "objectives": 1
+      },
+      {
+        "id": "C2-29",
+        "questions": 100,
+        "objectives": 2
+      }
+    ]
+  },
+  "legacy": [
+    {
+      "id": "A1-01",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 4,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 1576
+    },
+    {
+      "id": "A1-14",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 652
+    },
+    {
+      "id": "A2-06",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 305
+    },
+    {
+      "id": "A2-18",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 4,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 250
+    },
+    {
+      "id": "B1-19",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 3,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 1065
+    },
+    {
+      "id": "B1-23",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 1,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 284
+    },
+    {
+      "id": "B2-19",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 889
+    },
+    {
+      "id": "B2-14",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 1140
+    },
+    {
+      "id": "C1-31",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 3,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 701
+    },
+    {
+      "id": "C1-22",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 820
+    },
+    {
+      "id": "C2-29",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 889
+    },
+    {
+      "id": "C2-05",
+      "booklet": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "objectives": 2,
+      "legacy": 100,
+      "foreign": 0,
+      "unique": true,
+      "adversarial": 100,
+      "preparedPreserved": true,
+      "ms": 1276
+    }
+  ],
+  "entryAndDiversity": {
+    "entry": [
+      {
+        "id": "A1-01",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "A1-14",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "A2-18",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "B1-19",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "B2-19",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "C1-31",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      },
+      {
+        "id": "C2-29",
+        "attempts": 3,
+        "unique": 3,
+        "resume": true,
+        "actualStartLesson": true
+      }
+    ],
+    "diversity": [
+      {
+        "id": "a2-zu",
+        "firstChapter": "A2-11",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "b1-um-zu",
+        "firstChapter": "B1-04",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "b1-lassen",
+        "firstChapter": "B1-13",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww19-b1-lassen-konstruktionen",
+        "firstChapter": "B1-23",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww58-dagen",
+        "firstChapter": "B1-09",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww58-valence",
+        "firstChapter": "B2-43",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww58-nachfeld",
+        "firstChapter": "C1-18",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww58-verbless",
+        "firstChapter": "C1-26",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww58-comparative",
+        "firstChapter": "C1-29",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-particleverbs",
+        "firstChapter": "C1-17",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-subjectclauses",
+        "firstChapter": "B2-14",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-indirectcommands",
+        "firstChapter": "C1-20",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-coordination",
+        "firstChapter": "C1-22",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-numerals",
+        "firstChapter": "A2-18",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-extraposition",
+        "firstChapter": "C2-05",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      },
+      {
+        "id": "ww59-unless",
+        "firstChapter": "B2-19",
+        "attempts": 5,
+        "familiesPerAttempt": 8
+      }
+    ],
+    "progress": [
+      "legacyPlanPreserved"
+    ],
+    "reserve": [
+      {
+        "id": "A1-01",
+        "questions": 100
+      },
+      {
+        "id": "A1-14",
+        "questions": 100
+      },
+      {
+        "id": "A2-18",
+        "questions": 100
+      },
+      {
+        "id": "B1-19",
+        "questions": 100
+      },
+      {
+        "id": "B2-19",
+        "questions": 100
+      },
+      {
+        "id": "C1-31",
+        "questions": 100
+      },
+      {
+        "id": "C2-29",
+        "questions": 100
+      }
+    ]
+  },
+  "media": {
+    "count": 1569,
+    "historicalArtHashesVerified": 1014,
+    "unchangedFrom141": true
+  },
+  "syntaxChecked": true,
+  "engineDeltaOnlyApprovedBlockAndRelease": true,
+  "notesAndCurriculumUnchanged": true,
+  "firebaseProfilesSessionsUnchanged": true,
+  "initialFixtureCorrection": "A1-14 estaba bloqueado legítimamente por controles pendientes en el perfil simulado; se completaron los controles requeridos en la prueba, no se cambió la regla de acceso.",
+  "initialReserveCorrection": "En A2-18 la primera reserva de lectura tenía 24 preguntas; se amplió con fuentes existentes y comprensión del relato propio. Se repitió la prueba de reserva en los 251 fascículos."
+}

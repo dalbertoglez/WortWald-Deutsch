@@ -1,0 +1,1318 @@
+{
+  "release": "142",
+  "scope": "128 filas editoriales incorporadas en los 16 bancos indicados",
+  "banks": {
+    "a2-zu": [
+      [
+        "Ich hoffe, morgen ___.",
+        "Colocación de zu con verbo inseparable verstehen: elige el infinitivo.",
+        "alles zu verstehen",
+        [
+          "alles verstehen",
+          "alles verstehen zu",
+          "alles verstanden"
+        ]
+      ],
+      [
+        "Wir haben beschlossen, früher ___.",
+        "Infinitivo dependiente separable de aufstehen.",
+        "aufzustehen",
+        [
+          "zu aufstehen",
+          "aufstehen zu",
+          "aufgestanden"
+        ]
+      ],
+      [
+        "Er muss den Schlüssel ___.",
+        "Infinitivo sin zu tras müssen.",
+        "suchen",
+        [
+          "zu suchen",
+          "gesucht",
+          "sucht"
+        ]
+      ],
+      [
+        "Ich bitte dich, das Fenster ___.",
+        "Infinitivo dependiente de bitten con sujeto implícito distinto.",
+        "zu öffnen",
+        [
+          "öffnen zu",
+          "geöffnet",
+          "öffnest"
+        ]
+      ],
+      [
+        "Es ist schön, dich wieder ___.",
+        "Infinitivo de wiedersehen en grupo dependiente.",
+        "wiederzusehen",
+        [
+          "zu wiedersehen",
+          "wiedersehen zu",
+          "wiedergesehen"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Puntuación del grupo de infinitivo ampliado según la norma de 2024.",
+        "Er versucht, jeden Tag zu lesen.",
+        [
+          "Er versucht jeden Tag, zu lesen.",
+          "Er, versucht jeden Tag zu lesen.",
+          "Er versucht, jeden Tag, zu lesen."
+        ]
+      ],
+      [
+        "Du brauchst nicht ___ warten.",
+        "Infinitivo con brauchen + negación: partícula requerida.",
+        "zu",
+        [
+          "um",
+          "für",
+          "mit"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Infinitivo tras verbo modal: construcción correcta.",
+        "Wir können heute bleiben.",
+        [
+          "Wir können heute zu bleiben.",
+          "Wir können heute geblieben.",
+          "Wir können heute bleibt."
+        ]
+      ]
+    ],
+    "b1-um-zu": [
+      [
+        "Ich schicke dir den Plan, ___ du den Weg findest.",
+        "Finalidad con sujeto distinto: conjunción finita.",
+        "damit",
+        [
+          "um",
+          "denn",
+          "trotzdem"
+        ]
+      ],
+      [
+        "Er fährt zum Bahnhof, um seine Schwester ___.",
+        "Finalidad con verbo separable abholen.",
+        "abzuholen",
+        [
+          "zu abholen",
+          "abholen zu",
+          "abgeholt"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Finalidad de una misma persona: forma infinitiva correcta.",
+        "Ich spare, um ein Rad zu kaufen.",
+        [
+          "Ich spare, um ich ein Rad kaufe.",
+          "Ich spare, um zu ein Rad kaufen.",
+          "Ich spare, damit ein Rad zu kaufen."
+        ]
+      ],
+      [
+        "Wir öffnen das Fenster, damit die Luft besser zirkulieren ___.",
+        "Finalidad con damit: modal conjugado final.",
+        "kann",
+        [
+          "können",
+          "kannst",
+          "könnt"
+        ]
+      ],
+      [
+        "Ich nehme den Bus, weil mein Rad kaputt ist.",
+        "Identifica la relación lógica de la subordinada.",
+        "Causa",
+        [
+          "Finalidad",
+          "Concesión",
+          "Condición"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Puntuación de una construcción final infinitiva.",
+        "Er liest viel, um seinen Wortschatz zu erweitern.",
+        [
+          "Er liest viel um, seinen Wortschatz zu erweitern.",
+          "Er liest viel um seinen Wortschatz zu erweitern.",
+          "Er liest, viel um seinen Wortschatz zu erweitern."
+        ]
+      ],
+      [
+        "Wir warten, um gemeinsam ___.",
+        "Finalidad con infinitivo separable losgehen.",
+        "loszugehen",
+        [
+          "zu losgehen",
+          "losgehen zu",
+          "losgegangen"
+        ]
+      ],
+      [
+        "Ich versuche, den Text zu verstehen.",
+        "Clasifica el grupo de infinitivo: complemento, no finalidad.",
+        "Complemento de versuchen",
+        [
+          "Subordinada causal",
+          "Finalidad con um",
+          "Concesión"
+        ]
+      ]
+    ],
+    "b1-lassen": [
+      [
+        "Fina ___ ihr Fahrrad reparieren.",
+        "Conjugación de lassen en tercera persona singular.",
+        "lässt",
+        [
+          "lasst",
+          "lasse",
+          "lassen"
+        ]
+      ],
+      [
+        "___ uns anfangen!",
+        "Propuesta compartida con lassen: imperativo singular.",
+        "Lass",
+        [
+          "Lässt",
+          "Ließ",
+          "Gelassen"
+        ]
+      ],
+      [
+        "Der Chef lässt ___ Mechaniker den Motor prüfen.",
+        "Agente de la acción encargada en acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Wir lassen das Fenster ___.",
+        "Lassen de encargo: infinitivo sin zu de reinigen.",
+        "reinigen",
+        [
+          "zu reinigen",
+          "gereinigt",
+          "reinigt"
+        ]
+      ],
+      [
+        "Ich lasse ihn ausreden.",
+        "Significado contextual de lassen: permiso.",
+        "Le dejo terminar de hablar.",
+        [
+          "Le prohíbo hablar.",
+          "Termino de hablar por él.",
+          "Le hago callar."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Encargo a terceros, no reparación propia.",
+        "Ich lasse mein Auto reparieren.",
+        [
+          "Ich lasse mein Auto zu reparieren.",
+          "Ich lasse mein Auto repariert.",
+          "Ich lasse mein Auto repariert zu."
+        ]
+      ],
+      [
+        "___ mich bitte erklären, was passiert ist!",
+        "Petición de permiso con imperativo de lassen.",
+        "Lass",
+        [
+          "Lässt",
+          "Lassen",
+          "Ließ"
+        ]
+      ],
+      [
+        "Wir ___ die Kinder im Garten spielen.",
+        "Lassen con sujeto plural en presente.",
+        "lassen",
+        [
+          "lässt",
+          "lasst",
+          "lasse"
+        ]
+      ]
+    ],
+    "ww19-b1-lassen-konstruktionen": [
+      [
+        "Das Problem ___ sich lösen.",
+        "Construcción de posibilidad con sich lassen.",
+        "lässt",
+        [
+          "lasst",
+          "lasse",
+          "lassen"
+        ]
+      ],
+      [
+        "Der Fehler lässt sich leicht finden.",
+        "Paráfrasis de posibilidad con pasiva modal.",
+        "Der Fehler kann leicht gefunden werden.",
+        [
+          "Der Fehler muss leicht gefunden werden.",
+          "Der Fehler ist bereits gefunden worden.",
+          "Der Fehler darf nicht gefunden werden."
+        ]
+      ],
+      [
+        "Ich habe den Mantel im Büro ___.",
+        "Participio de lassen sin infinitivo dependiente.",
+        "gelassen",
+        [
+          "lassen",
+          "lässt",
+          "ließ"
+        ]
+      ],
+      [
+        "Wir haben die Tür offen stehen ___.",
+        "Ersatzinfinitiv cuando hay infinitivo dependiente.",
+        "lassen",
+        [
+          "gelassen",
+          "lässt",
+          "ließ"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Perfekt de encargo con doble infinitivo.",
+        "Er hat den Motor prüfen lassen.",
+        [
+          "Er hat den Motor geprüft lassen.",
+          "Er hat den Motor prüfen gelassen.",
+          "Er hat den Motor zu prüfen gelassen."
+        ]
+      ],
+      [
+        "Die Unterlagen lassen sich ___.",
+        "Posibilidad con verbo separable: infinitivo unido sin zu.",
+        "ausdrucken",
+        [
+          "auszudrucken",
+          "ausgedruckt",
+          "druckt aus"
+        ]
+      ],
+      [
+        "Lass das bitte!",
+        "Interpreta lassen sin infinitivo en una petición.",
+        "Deja de hacer eso, por favor.",
+        [
+          "Hazlo enseguida.",
+          "Permíteme hacerlo.",
+          "Déjalo abierto."
+        ]
+      ],
+      [
+        "Ich habe den Schlüssel liegen ___.",
+        "Contraste con gelassen: infinitivo dependiente liegen.",
+        "lassen",
+        [
+          "gelassen",
+          "ließ",
+          "lässt"
+        ]
+      ]
+    ],
+    "ww58-dagen": [
+      [
+        "Womit schreibst du? — ___ einem Bleistift.",
+        "Respuesta con preposición ante un grupo nominal.",
+        "Mit",
+        [
+          "Von",
+          "Auf",
+          "Über"
+        ]
+      ],
+      [
+        "Das Ergebnis? Ich freue mich ___.",
+        "Correlato de freuen auf: expectativa futura.",
+        "darauf",
+        [
+          "daran",
+          "davon",
+          "dabei"
+        ]
+      ],
+      [
+        "___ wartest du? — Auf meine Schwester.",
+        "Interrogativo de persona con auf.",
+        "Auf wen",
+        [
+          "Worauf",
+          "Woran",
+          "Mit wem"
+        ]
+      ],
+      [
+        "Ich denke an den Termin. — Ich denke ___.",
+        "Sustitución de an por adverbio pronominal de cosa.",
+        "daran",
+        [
+          "darauf",
+          "damit",
+          "davon"
+        ]
+      ],
+      [
+        "___ besteht er? — Auf einer Antwort.",
+        "Interrogativo de cosa con bestehen auf.",
+        "Worauf",
+        [
+          "Woran",
+          "Womit",
+          "Wovon"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Correlato de bestehen ante dass.",
+        "Er besteht darauf, dass wir pünktlich kommen.",
+        [
+          "Er besteht daran, dass wir pünktlich kommen.",
+          "Er besteht damit, dass wir pünktlich kommen.",
+          "Er besteht davon, dass wir pünktlich kommen."
+        ]
+      ],
+      [
+        "Mit wem sprichst du? — Mit Paul. Ich spreche mit ___.",
+        "Referencia a persona masculina: pronombre tras mit.",
+        "ihm",
+        [
+          "ihn",
+          "er",
+          "seiner"
+        ]
+      ],
+      [
+        "Wir sprechen über das Ergebnis. ___ sprechen wir morgen weiter.",
+        "Adverbio pronominal en primer campo con über.",
+        "Darüber",
+        [
+          "Daran",
+          "Davon",
+          "Damit"
+        ]
+      ]
+    ],
+    "ww58-valence": [
+      [
+        "Ich helfe ___ neuen Kollegin.",
+        "Régimen de helfen: dativo femenino.",
+        "der",
+        [
+          "die",
+          "den",
+          "das"
+        ]
+      ],
+      [
+        "Ich unterstütze ___ neuen Kollegen.",
+        "Régimen de unterstützen: acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Das Vorhaben bedarf ___ sorgfältigen Prüfung.",
+        "Régimen formal de bedürfen: genitivo femenino.",
+        "einer",
+        [
+          "eine",
+          "einem",
+          "eines"
+        ]
+      ],
+      [
+        "Er erinnert mich ___ den Termin.",
+        "Régimen de jemanden an etwas erinnern.",
+        "an",
+        [
+          "auf",
+          "mit",
+          "von"
+        ]
+      ],
+      [
+        "Wir folgen ___ Wegweiser.",
+        "Régimen de folgen: dativo masculino.",
+        "dem",
+        [
+          "den",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Sie verfolgt ___ Plan.",
+        "Régimen de verfolgen: acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "des",
+          "der"
+        ]
+      ],
+      [
+        "Er wartet morgen auf den Bus.",
+        "Identifica el adjunto temporal libre.",
+        "morgen",
+        [
+          "auf den Bus",
+          "Er",
+          "wartet"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Dos verbos con distinto régimen: pronombres adecuados.",
+        "Ich helfe ihm und unterstütze ihn.",
+        [
+          "Ich helfe ihn und unterstütze ihm.",
+          "Ich helfe er und unterstütze er.",
+          "Ich helfe ihn und unterstütze ihn."
+        ]
+      ]
+    ],
+    "ww58-nachfeld": [
+      [
+        "Morgen hat er den Bericht gelesen.",
+        "Identifica el Vorfeld.",
+        "Morgen",
+        [
+          "hat",
+          "den Bericht",
+          "gelesen"
+        ]
+      ],
+      [
+        "Er hat gestern lange gearbeitet.",
+        "Identifica el Mittelfeld completo.",
+        "gestern lange",
+        [
+          "Er",
+          "hat",
+          "gearbeitet"
+        ]
+      ],
+      [
+        "Er wird den Antrag prüfen.",
+        "Identifica el extremo verbal derecho.",
+        "prüfen",
+        [
+          "Er",
+          "wird",
+          "den Antrag"
+        ]
+      ],
+      [
+        "Er hat versprochen, dass er anruft.",
+        "Identifica la subordinada situada en el Nachfeld.",
+        "dass er anruft",
+        [
+          "Er",
+          "hat",
+          "versprochen"
+        ]
+      ],
+      [
+        "Hat er den Brief gelesen?",
+        "Identifica el estado del Vorfeld en interrogativa total V1.",
+        "Vacío",
+        [
+          "Ocupado por er",
+          "Ocupado por hat",
+          "Ocupado por gelesen"
+        ]
+      ],
+      [
+        "Weil er den Brief gelesen hat, kennt er die Lage.",
+        "Identifica el elemento que ocupa el extremo izquierdo de la subordinada.",
+        "Weil",
+        [
+          "er",
+          "den Brief",
+          "hat"
+        ]
+      ],
+      [
+        "Er hat länger gewartet als erwartet.",
+        "Identifica la comparativa en el Nachfeld.",
+        "als erwartet",
+        [
+          "Er",
+          "hat",
+          "länger"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Principal V2 con subordinada en Nachfeld.",
+        "Morgen wird er erklären, warum er fehlt.",
+        [
+          "Morgen er wird erklären, warum er fehlt.",
+          "Morgen wird erklären er, warum er fehlt.",
+          "Morgen er erklären wird, warum er fehlt."
+        ]
+      ]
+    ],
+    "ww58-verbless": [
+      [
+        "Wie gestern ___, beginnt der Kurs um acht.",
+        "Reducción participial de vereinbaren.",
+        "vereinbart",
+        [
+          "vereinbaren",
+          "vereinbarte",
+          "vereinbarter"
+        ]
+      ],
+      [
+        "Falls ___, ändern wir den Plan.",
+        "Adjetivo predicativo en cláusula reducida.",
+        "erforderlich",
+        [
+          "erforderliche",
+          "erforderlichen",
+          "erforderlicher"
+        ]
+      ],
+      [
+        "Wenn nötig, rufen wir an.",
+        "Expansión de la condición reducida.",
+        "Wenn es nötig ist, rufen wir an.",
+        [
+          "Weil es nötig ist, rufen wir an.",
+          "Obwohl es nötig ist, rufen wir an.",
+          "Damit es nötig ist, rufen wir an."
+        ]
+      ],
+      [
+        "Wie bereits ___, fehlen wichtige Angaben.",
+        "Participio en fórmula de remisión: erwähnen.",
+        "erwähnt",
+        [
+          "erwähnen",
+          "erwähnte",
+          "erwähnter"
+        ]
+      ],
+      [
+        "Wenn möglich, kommen wir zu Fuß.",
+        "Identifica la relación lógica del grupo reducido.",
+        "Condición",
+        [
+          "Causa",
+          "Finalidad",
+          "Consecuencia"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Reducción con participio de erwarten.",
+        "Wie erwartet, war der Saal voll.",
+        [
+          "Wie erwartete, war der Saal voll.",
+          "Wie geerwartet, war der Saal voll.",
+          "Wie erwartetem, war der Saal voll."
+        ]
+      ],
+      [
+        "Falls gewünscht, schicken wir eine Kopie.",
+        "Expansión pasiva del grupo reducido.",
+        "Falls eine Kopie gewünscht wird, schicken wir eine Kopie.",
+        [
+          "Weil eine Kopie gewünscht wird, schicken wir eine Kopie.",
+          "Damit eine Kopie gewünscht wird, schicken wir eine Kopie.",
+          "Obwohl eine Kopie gewünscht wird, schicken wir eine Kopie."
+        ]
+      ],
+      [
+        "Wenn ___, beginnen wir früher.",
+        "Predicativo sin terminación atributiva.",
+        "möglich",
+        [
+          "mögliche",
+          "möglichen",
+          "möglicher"
+        ]
+      ]
+    ],
+    "ww58-comparative": [
+      [
+        "Das neue Modell ist ebenso teuer ___ das alte.",
+        "Comparación de igualdad.",
+        "wie",
+        [
+          "als",
+          "denn",
+          "desto"
+        ]
+      ],
+      [
+        "Die Aufgabe ist schwieriger ___ gedacht.",
+        "Comparación de desigualdad reducida.",
+        "als",
+        [
+          "wie",
+          "denn",
+          "ob"
+        ]
+      ],
+      [
+        "Je ___ wir beginnen, desto eher sind wir fertig.",
+        "Primer miembro proporcional: comparativo de früh.",
+        "früher",
+        [
+          "früh",
+          "früheste",
+          "frühen"
+        ]
+      ],
+      [
+        "Das ist ein wesentlich ___ Vorschlag als der alte.",
+        "Comparativo atributivo de gut con flexión mixta masculina.",
+        "besserer",
+        [
+          "besser",
+          "bessere",
+          "besseren"
+        ]
+      ],
+      [
+        "Die Kosten sind erheblich ___ als im Vorjahr.",
+        "Comparativo irregular de hoch.",
+        "höher",
+        [
+          "hoch",
+          "höchste",
+          "hohe"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Orden verbal en correlación proporcional.",
+        "Je mehr wir üben, desto sicherer werden wir.",
+        [
+          "Je mehr üben wir, desto sicherer wir werden.",
+          "Je wir mehr üben, desto werden wir sicherer.",
+          "Je mehr wir üben, desto wir sicherer werden."
+        ]
+      ],
+      [
+        "Er tut so, als ob er alles ___.",
+        "Comparación irreal con Konjunktiv II y verbo final.",
+        "wüsste",
+        [
+          "weiß zu",
+          "wissen",
+          "gewusst"
+        ]
+      ],
+      [
+        "Das Gerät arbeitet leiser, als wir erwartet ___.",
+        "Comparativa desarrollada: auxiliar final de erwarten en Plusquamperfekt.",
+        "hatten",
+        [
+          "hatte",
+          "hattet",
+          "gehabt"
+        ]
+      ]
+    ],
+    "ww59-particleverbs": [
+      [
+        "Er hat die Antwort ___.",
+        "Participio de beantworten sin ge-.",
+        "beantwortet",
+        [
+          "gebeantwortet",
+          "beantworten",
+          "beantwortete"
+        ]
+      ],
+      [
+        "Wir haben den Vertrag ___.",
+        "Participio de unterschreiben inseparable.",
+        "unterschrieben",
+        [
+          "untergeschrieben",
+          "unterschreiben",
+          "unterschrieb"
+        ]
+      ],
+      [
+        "Er hat den Satz ___.",
+        "Participio de übersetzen en sentido de traducir.",
+        "übersetzt",
+        [
+          "übergesetzt",
+          "übersetzen",
+          "übersetzte"
+        ]
+      ],
+      [
+        "Wir ___ morgen früh ab.",
+        "Verbo separable abfahren en presente plural.",
+        "fahren",
+        [
+          "abfahren",
+          "fährt",
+          "fuhr"
+        ]
+      ],
+      [
+        "Er hat die Frage ___.",
+        "Participio separable de aufwerfen.",
+        "aufgeworfen",
+        [
+          "geaufworfen",
+          "aufwerfen",
+          "aufwarf"
+        ]
+      ],
+      [
+        "Ich antworte ___ Kollegin.",
+        "Contraste de valencia: antworten con dativo.",
+        "der",
+        [
+          "die",
+          "den",
+          "das"
+        ]
+      ],
+      [
+        "Ich beantworte ___ Frage.",
+        "Contraste de valencia: beantworten con acusativo.",
+        "die",
+        [
+          "der",
+          "dem",
+          "des"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Participio de un verbo en -ieren sin ge-.",
+        "Wir haben die Daten analysiert.",
+        [
+          "Wir haben die Daten geanalysiert.",
+          "Wir haben die Daten analysieren.",
+          "Wir haben die Daten analysierte."
+        ]
+      ]
+    ],
+    "ww59-subjectclauses": [
+      [
+        "Dass der Zug ausfällt, ärgert uns.",
+        "Función de la subordinada inicial completa.",
+        "Sujeto",
+        [
+          "Objeto directo",
+          "Complemento causal",
+          "Atributo adjetival"
+        ]
+      ],
+      [
+        "Wir hoffen, dass der Zug pünktlich ankommt.",
+        "Función de la subordinada dependiente de hoffen.",
+        "Objeto de contenido",
+        [
+          "Sujeto",
+          "Complemento temporal",
+          "Complemento causal"
+        ]
+      ],
+      [
+        "Die Frage ist, ob der Termin passt.",
+        "Función predicativa de la interrogativa indirecta.",
+        "Predicativo",
+        [
+          "Sujeto",
+          "Complemento de lugar",
+          "Complemento causal"
+        ]
+      ],
+      [
+        "___ der Kurs stattfindet, ist noch offen.",
+        "Interrogativa total de sujeto.",
+        "Ob",
+        [
+          "Denn",
+          "Sondern",
+          "Aber"
+        ]
+      ],
+      [
+        "Es überrascht mich, dass der Bus zu spät kommt.",
+        "Función de es en esta construcción.",
+        "Correlato anticipador del sujeto oracional",
+        [
+          "Objeto directo de überraschen",
+          "Conjunción causal",
+          "Pronombre relativo"
+        ]
+      ],
+      [
+        "Wer die Aufgabe löst, bekommt einen Punkt.",
+        "Función de la relativa libre inicial.",
+        "Sujeto",
+        [
+          "Objeto directo",
+          "Complemento final",
+          "Predicativo"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Subordinada sustantiva con interrogativo y verbo final.",
+        "Ich weiß, wann der Zug abfährt.",
+        [
+          "Ich weiß, wann fährt der Zug ab.",
+          "Ich weiß wann der Zug fährt ab.",
+          "Ich weiß, wann abfährt der Zug."
+        ]
+      ],
+      [
+        "Wir bestehen ___, dass die Regeln eingehalten werden.",
+        "Correlato requerido por bestehen auf.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ]
+    ],
+    "ww59-indirectcommands": [
+      [
+        "Der Arzt sagt zu Paul: Ruh dich aus! → Der Arzt sagt, Paul ___ sich ausruhen.",
+        "Orden referida: Konjunktiv I singular de sollen.",
+        "solle",
+        [
+          "sollst",
+          "sollen",
+          "solltet"
+        ]
+      ],
+      [
+        "Man ___ zwei Eier und etwas Mehl.",
+        "Instrucción de receta: Konjunktiv I de nehmen.",
+        "nehme",
+        [
+          "nehmt",
+          "nehmen",
+          "nimmst"
+        ]
+      ],
+      [
+        "Es ___ darauf hingewiesen, dass die Frist endet.",
+        "Fórmula exhortativa impersonal: Konjunktiv I de sein.",
+        "sei",
+        [
+          "seien",
+          "seid",
+          "war"
+        ]
+      ],
+      [
+        "Die Leiterin sagte zu uns: Wartet hier! → Wir sollten dort warten.",
+        "Identifica la adaptación deíctica.",
+        "hier se convierte en dort",
+        [
+          "Wartet se mantiene literalmente",
+          "uns se convierte en sie singular",
+          "sollten indica pasado necesariamente"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Exhortación indirecta en Konjunktiv I singular.",
+        "Er sagte, ich solle leise sprechen.",
+        [
+          "Er sagte, ich solle leise spreche.",
+          "Er sagte, ich sollen leise sprechen.",
+          "Er sagte, ich sollet leise sprechen."
+        ]
+      ],
+      [
+        "Bitte nicht rauchen!",
+        "Tipo de instrucción de señalización.",
+        "Infinitivo",
+        [
+          "Imperativo de du",
+          "Konjunktiv II",
+          "Partizip II"
+        ]
+      ],
+      [
+        "Die Ärztin sagte: Nehmen Sie die Tablette!",
+        "Forma directa de tratamiento formal.",
+        "Imperativo de cortesía",
+        [
+          "Infinitivo independiente",
+          "Konjunktiv I de sollen",
+          "Subordinada final"
+        ]
+      ],
+      [
+        "Man ___ die Zutaten gut mischen.",
+        "Instrucción con modal en Konjunktiv I singular.",
+        "solle",
+        [
+          "sollst",
+          "sollen",
+          "solltet"
+        ]
+      ]
+    ],
+    "ww59-coordination": [
+      [
+        "Er hilft seiner Nachbarin und unterstützt ___.",
+        "Complementos con distinto régimen: acusativo femenino.",
+        "sie",
+        [
+          "ihr",
+          "ihm",
+          "ihnen"
+        ]
+      ],
+      [
+        "Er dankt dem Kollegen und lobt ___.",
+        "Complementos con distinto régimen: acusativo masculino.",
+        "ihn",
+        [
+          "ihm",
+          "er",
+          "dessen"
+        ]
+      ],
+      [
+        "Fina liest Bücher, Bruno Zeitungen.",
+        "Elemento verbal elidido en el segundo miembro.",
+        "liest",
+        [
+          "Bücher",
+          "Fina",
+          "Zeitungen"
+        ]
+      ],
+      [
+        "Wir haben gegessen und getrunken.",
+        "Elementos compartidos por los dos grupos verbales.",
+        "Sujeto y auxiliar",
+        [
+          "Objeto directo",
+          "Complemento causal",
+          "Pronombre relativo"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Coordinación de grupos preposicionales con régimen propio.",
+        "Mit dem Bus und ohne das Auto fahren wir zur Arbeit.",
+        [
+          "Mit den Bus und ohne dem Auto fahren wir zur Arbeit.",
+          "Mit dem Bus und ohne dem Auto fahren wir zur Arbeit.",
+          "Mit den Bus und ohne das Auto fahren wir zur Arbeit."
+        ]
+      ],
+      [
+        "Er ist freundlich und zuverlässig.",
+        "Tipo de constituyentes coordinados.",
+        "Adjetivos predicativos",
+        [
+          "Grupos nominales acusativos",
+          "Subordinadas finales",
+          "Verbos finitos"
+        ]
+      ],
+      [
+        "Sie hat den Brief geschrieben, aber nicht abgeschickt.",
+        "Conjunción que marca oposición.",
+        "aber",
+        [
+          "denn",
+          "oder",
+          "weil"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Elipsis de predicado recuperable en dos miembros.",
+        "Mila trinkt Tee, Bruno Kaffee.",
+        [
+          "Mila trinkt Tee, Bruno trinken Kaffee.",
+          "Mila trinkt Tee, Bruno trinke Kaffee.",
+          "Mila trinkt Tee, Bruno getrunken Kaffee."
+        ]
+      ]
+    ],
+    "ww59-numerals": [
+      [
+        "Heute ist der ___ Januar (1. Januar).",
+        "Ordinal en nominativo masculino: primero.",
+        "erste",
+        [
+          "ersten",
+          "erster",
+          "erstes"
+        ]
+      ],
+      [
+        "Wir fahren am ___ Juli (20. Juli).",
+        "Ordinal en dativo masculino a partir de veinte.",
+        "zwanzigsten",
+        [
+          "zwanzigste",
+          "zwanzigster",
+          "zwanzigstes"
+        ]
+      ],
+      [
+        "Sie wohnt im ___ Stock (3. Stock).",
+        "Ordinal irregular dritt- en dativo masculino.",
+        "dritten",
+        [
+          "dritte",
+          "dritter",
+          "drittes"
+        ]
+      ],
+      [
+        "Ein ___ der Gruppe fehlt (1/3).",
+        "Fracción nominalizada.",
+        "Drittel",
+        [
+          "Dritte",
+          "Dritten",
+          "Drittes"
+        ]
+      ],
+      [
+        "Das sind zwei ___ Menschen (2.000.000).",
+        "Million como sustantivo en plural.",
+        "Millionen",
+        [
+          "Million",
+          "Millioner",
+          "Millionens"
+        ]
+      ],
+      [
+        "Wir brauchen ___ Liter Wasser (2 l).",
+        "Cardinal invariable en medida.",
+        "zwei",
+        [
+          "zweite",
+          "zweien",
+          "zweites"
+        ]
+      ],
+      [
+        "Ich habe ___ Bruder (1 Bruder).",
+        "Ein como determinante cardinal en acusativo masculino.",
+        "einen",
+        [
+          "ein",
+          "eine",
+          "einem"
+        ]
+      ],
+      [
+        "Er hat ___ gewonnen (tres veces).",
+        "Numeral multiplicativo adverbial.",
+        "dreimal",
+        [
+          "dritten",
+          "Drittel",
+          "dreier"
+        ]
+      ]
+    ],
+    "ww59-extraposition": [
+      [
+        "Den Schlüssel, ___ habe ich gefunden.",
+        "Dislocación izquierda con pronombre resumidor acusativo masculino.",
+        "den",
+        [
+          "dem",
+          "der",
+          "dessen"
+        ]
+      ],
+      [
+        "Dem Kind, ___ habe ich geholfen.",
+        "Dislocación izquierda con pronombre resumidor dativo neutro.",
+        "dem",
+        [
+          "das",
+          "den",
+          "dessen"
+        ]
+      ],
+      [
+        "Ich habe ihn gesehen, den Nachbarn.",
+        "Tipo de dislocación del grupo nominal final.",
+        "Dislocación derecha",
+        [
+          "Vorfeld ordinario",
+          "Subordinada causal",
+          "Dislocación izquierda"
+        ]
+      ],
+      [
+        "Den Nachbarn kenne ich gut.",
+        "Tipo de construcción sin pronombre resumidor.",
+        "Vorfeld ordinario",
+        [
+          "Dislocación derecha",
+          "Subordinada final",
+          "Dislocación izquierda"
+        ]
+      ],
+      [
+        "Das Buch, ___ liegt noch hier.",
+        "Dislocación izquierda con pronombre resumidor nominativo neutro.",
+        "das",
+        [
+          "dem",
+          "den",
+          "dessen"
+        ]
+      ],
+      [
+        "Er hat länger gearbeitet, als wir gedacht hatten.",
+        "Elemento extrapuesto tras el marco verbal.",
+        "als wir gedacht hatten",
+        [
+          "Er",
+          "hat",
+          "länger"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Dislocación izquierda acusativa con puntuación y resumidor concordantes.",
+        "Die Tasche, die habe ich gekauft.",
+        [
+          "Die Tasche, der habe ich gekauft.",
+          "Die Tasche, dem habe ich gekauft.",
+          "Die Tasche, dessen habe ich gekauft."
+        ]
+      ],
+      [
+        "Er hat versprochen, uns morgen zu helfen.",
+        "Tipo de grupo en Nachfeld.",
+        "Infinitiva ampliada",
+        [
+          "Vorfeld nominal",
+          "Pronombre resumidor",
+          "Extremo verbal izquierdo"
+        ]
+      ]
+    ],
+    "ww59-unless": [
+      [
+        "Wir fahren, es sei denn, ___ der Zug ausfällt.",
+        "Excepción con subordinada finita introducida por dass.",
+        "dass",
+        [
+          "denn",
+          "sondern",
+          "deshalb"
+        ]
+      ],
+      [
+        "Wir fahren, außer wenn der Zug ___.",
+        "Orden final en subordinada exceptiva con verbo separable.",
+        "ausfällt",
+        [
+          "fällt aus",
+          "ausfallen",
+          "auszufallen"
+        ]
+      ],
+      [
+        "Beeil dich, andernfalls ___ du den Zug.",
+        "Adverbio conectivo en primer campo: verbo en segunda posición.",
+        "verpasst",
+        [
+          "du verpasst",
+          "verpassen",
+          "verpasst zu"
+        ]
+      ],
+      [
+        "Wir kommen, es sei denn, es regnet.",
+        "Identifica la estructura posterior a es sei denn.",
+        "Principal V2 sin conjunción",
+        [
+          "Subordinada con verbo final",
+          "Infinitiva final",
+          "Interrogativa total"
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Excepción con außer wenn y orden final.",
+        "Wir gehen, außer wenn es stark regnet.",
+        [
+          "Wir gehen, außer wenn regnet es stark.",
+          "Wir gehen, außer wenn es regnen stark.",
+          "Wir gehen, außer wenn stark es regnen."
+        ]
+      ],
+      [
+        "Nimm den Schirm mit, sonst wirst du nass.",
+        "Relación lógica de sonst.",
+        "Consecuencia si no se cumple la condición",
+        [
+          "Causa de llevar el paraguas",
+          "Finalidad de mojarse",
+          "Comparación de igualdad"
+        ]
+      ],
+      [
+        "Wir beginnen um acht, es sei denn, der Raum ist besetzt.",
+        "Significado de la fórmula de excepción.",
+        "Empezamos a las ocho salvo que la sala esté ocupada.",
+        [
+          "Empezamos a las ocho porque la sala está ocupada.",
+          "Empezamos a las ocho para ocupar la sala.",
+          "Empezamos a las ocho aunque esté ocupada necesariamente."
+        ]
+      ],
+      [
+        "Elige la oración que cumple la regla.",
+        "Fórmula fija de excepción sin concordar con el sujeto posterior.",
+        "Wir bleiben, es sei denn, die Gäste müssen gehen.",
+        [
+          "Wir bleiben, es seien denn, die Gäste müssen gehen.",
+          "Wir bleiben, es seid denn, die Gäste müssen gehen.",
+          "Wir bleiben, es sind denn, die Gäste müssen gehen."
+        ]
+      ]
+    ]
+  }
+}

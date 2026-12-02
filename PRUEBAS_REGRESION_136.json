@@ -1,0 +1,53 @@
+{
+  "version": "136",
+  "base": "135",
+  "patchBase": "131",
+  "newPanels": 44,
+  "mainPanelCount": 676,
+  "mainCovered": 676,
+  "fullyCoveredMain": 251,
+  "byLevel": {
+    "A1": [
+      84,
+      84
+    ],
+    "A2": [
+      90,
+      90
+    ],
+    "B1": [
+      86,
+      86
+    ],
+    "B2": [
+      150,
+      150
+    ],
+    "C1": [
+      150,
+      150
+    ],
+    "C2": [
+      116,
+      116
+    ]
+  },
+  "imagesDecoded": 676,
+  "uniqueComicHashes": 676,
+  "mediaCount": 1569,
+  "coreResources": 14,
+  "installationInventoryTotal": 1583,
+  "registrationLoopValidated": 44,
+  "nodeSyntaxValidated": true,
+  "protectedFilesUnchanged": true,
+  "priorMediaUnchanged": true,
+  "coreAndArtHashesValidated": true,
+  "firebaseConfigExcluded": true,
+  "browserTested": false,
+  "serviceWorkerRuntimeTested": false,
+  "physicalDevicesTested": false,
+  "patchNewComicFiles": 415,
+  "browserAttempted": true,
+  "browserBlocker": "Chromium net::ERR_BLOCKED_BY_ADMINISTRATOR, tanto en origen de prueba como localhost",
+  "zipOverlayVerified": true
+}

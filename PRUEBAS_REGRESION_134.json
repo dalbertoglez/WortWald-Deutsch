@@ -1,0 +1,52 @@
+{
+  "scope": "Verificación local de archivos, sin Firebase real ni móvil físico",
+  "version": "134",
+  "chapters": 251,
+  "mainPanelCount": 676,
+  "mainCovered": 560,
+  "fullyCoveredMain": 222,
+  "newPanels": 150,
+  "byLevel": {
+    "A1": [
+      84,
+      84
+    ],
+    "A2": [
+      90,
+      90
+    ],
+    "B1": [
+      86,
+      86
+    ],
+    "B2": [
+      150,
+      150
+    ],
+    "C1": [
+      150,
+      150
+    ],
+    "C2": [
+      0,
+      116
+    ]
+  },
+  "imagesDecoded": 560,
+  "uniqueComicHashes": 560,
+  "priorMediaUnchanged": true,
+  "coreAndArtHashesValidated": true,
+  "mediaCount": 1453,
+  "nodeSyntaxValidated": true,
+  "firebaseConfigExcluded": true,
+  "protectedFilesUnchanged": true,
+  "chromium": {
+    "tested": false,
+    "reason": "Navegación bloqueada por la configuración del entorno (ERR_BLOCKED_BY_ADMINISTRATOR)."
+  },
+  "registrationLoopValidated": 150,
+  "patchBase": "131",
+  "patchChangedFiles": 319,
+  "patchNewComicFiles": 299,
+  "patchNoDeletions": true
+}

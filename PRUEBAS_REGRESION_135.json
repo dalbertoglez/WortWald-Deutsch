@@ -1,0 +1,50 @@
+{
+  "version": "135",
+  "base": "134",
+  "patchBase": "131",
+  "newPanels": 72,
+  "mainPanelCount": 676,
+  "mainCovered": 632,
+  "fullyCoveredMain": 240,
+  "byLevel": {
+    "A1": [
+      84,
+      84
+    ],
+    "A2": [
+      90,
+      90
+    ],
+    "B1": [
+      86,
+      86
+    ],
+    "B2": [
+      150,
+      150
+    ],
+    "C1": [
+      150,
+      150
+    ],
+    "C2": [
+      72,
+      116
+    ]
+  },
+  "imagesDecoded": 632,
+  "uniqueComicHashes": 632,
+  "mediaCount": 1525,
+  "coreResources": 14,
+  "installationInventoryTotal": 1539,
+  "registrationLoopValidated": 72,
+  "nodeSyntaxValidated": true,
+  "protectedFilesUnchanged": true,
+  "priorMediaUnchanged": true,
+  "coreAndArtHashesValidated": true,
+  "firebaseConfigExcluded": true,
+  "browserTested": false,
+  "serviceWorkerRuntimeTested": false,
+  "physicalDevicesTested": false,
+  "patchNewComicFiles": 371
+}

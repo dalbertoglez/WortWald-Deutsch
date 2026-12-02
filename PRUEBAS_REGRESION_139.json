@@ -1,0 +1,3674 @@
+{
+  "version": "139",
+  "notes": 161,
+  "bankRows": 40825,
+  "chapters": 251,
+  "coverage": [
+    {
+      "cid": "A1-01",
+      "ids": [
+        "pronombres",
+        "sein",
+        "presente",
+        "orden"
+      ],
+      "counts": {
+        "pronombres": 4,
+        "sein": 6,
+        "presente": 4,
+        "orden": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-02",
+      "ids": [
+        "articulos",
+        "indefinidos",
+        "preguntas"
+      ],
+      "counts": {
+        "articulos": 4,
+        "indefinidos": 4,
+        "preguntas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-03",
+      "ids": [
+        "sein-haben",
+        "acusativo",
+        "posesivos"
+      ],
+      "counts": {
+        "sein-haben": 6,
+        "acusativo": 4,
+        "posesivos": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-04",
+      "ids": [
+        "preguntas",
+        "ww19-a1-wo-wohin"
+      ],
+      "counts": {
+        "preguntas": 4,
+        "ww19-a1-wo-wohin": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-05",
+      "ids": [
+        "sein-haben",
+        "acusativo",
+        "sein",
+        "plurales"
+      ],
+      "counts": {
+        "sein-haben": 4,
+        "acusativo": 4,
+        "sein": 4,
+        "plurales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-06",
+      "ids": [
+        "presente",
+        "ww58-irregular",
+        "separables"
+      ],
+      "counts": {
+        "presente": 4,
+        "ww58-irregular": 4,
+        "separables": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-07",
+      "ids": [
+        "horas",
+        "ww58-impersonal"
+      ],
+      "counts": {
+        "horas": 4,
+        "ww58-impersonal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-08",
+      "ids": [
+        "acusativo",
+        "indefinidos",
+        "a1-pronombres-acusativo",
+        "plurales"
+      ],
+      "counts": {
+        "acusativo": 4,
+        "indefinidos": 4,
+        "a1-pronombres-acusativo": 9,
+        "plurales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-09",
+      "ids": [
+        "indefinidos",
+        "modales"
+      ],
+      "counts": {
+        "indefinidos": 4,
+        "modales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-10",
+      "ids": [
+        "plurales"
+      ],
+      "counts": {
+        "plurales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-11",
+      "ids": [
+        "negacion",
+        "ww32-negacion-foco",
+        "ww58-impersonal"
+      ],
+      "counts": {
+        "negacion": 4,
+        "ww32-negacion-foco": 4,
+        "ww58-impersonal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-12",
+      "ids": [
+        "orden"
+      ],
+      "counts": {
+        "orden": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-13",
+      "ids": [
+        "dativo",
+        "preposiciones",
+        "ww58-contractions"
+      ],
+      "counts": {
+        "dativo": 4,
+        "preposiciones": 4,
+        "ww58-contractions": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-14",
+      "ids": [
+        "dativo",
+        "a1-pronombres-dativo"
+      ],
+      "counts": {
+        "dativo": 4,
+        "a1-pronombres-dativo": 9
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-15",
+      "ids": [
+        "modales",
+        "a1-pronombres-acusativo"
+      ],
+      "counts": {
+        "modales": 4,
+        "a1-pronombres-acusativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-16",
+      "ids": [
+        "separables"
+      ],
+      "counts": {
+        "separables": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-17",
+      "ids": [
+        "preposiciones",
+        "ww58-impersonal"
+      ],
+      "counts": {
+        "preposiciones": 4,
+        "ww58-impersonal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-18",
+      "ids": [
+        "imperativo",
+        "ww58-irregular",
+        "a1-pronombres-dativo"
+      ],
+      "counts": {
+        "imperativo": 4,
+        "ww58-irregular": 4,
+        "a1-pronombres-dativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-19",
+      "ids": [
+        "conectores"
+      ],
+      "counts": {
+        "conectores": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-20",
+      "ids": [
+        "preguntas",
+        "ww58-contractions"
+      ],
+      "counts": {
+        "preguntas": 4,
+        "ww58-contractions": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-21",
+      "ids": [
+        "perfekt",
+        "ww32-satzklammer"
+      ],
+      "counts": {
+        "perfekt": 4,
+        "ww32-satzklammer": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-22",
+      "ids": [
+        "modales"
+      ],
+      "counts": {
+        "modales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-23",
+      "ids": [
+        "perfekt"
+      ],
+      "counts": {
+        "perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-24",
+      "ids": [
+        "conectores",
+        "perfekt"
+      ],
+      "counts": {
+        "conectores": 4,
+        "perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-25",
+      "ids": [
+        "preguntas"
+      ],
+      "counts": {
+        "preguntas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-26",
+      "ids": [
+        "sein-haben",
+        "ww58-impersonal",
+        "articulos"
+      ],
+      "counts": {
+        "sein-haben": 4,
+        "ww58-impersonal": 4,
+        "articulos": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-27",
+      "ids": [
+        "presente"
+      ],
+      "counts": {
+        "presente": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-28",
+      "ids": [
+        "modales"
+      ],
+      "counts": {
+        "modales": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-29",
+      "ids": [
+        "dativo",
+        "a1-pronombres-dativo"
+      ],
+      "counts": {
+        "dativo": 4,
+        "a1-pronombres-dativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-30",
+      "ids": [
+        "separables",
+        "perfekt"
+      ],
+      "counts": {
+        "separables": 4,
+        "perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-31",
+      "ids": [
+        "pronombres",
+        "sein",
+        "dativo",
+        "a1-pronombres-acusativo",
+        "a1-pronombres-dativo"
+      ],
+      "counts": {
+        "pronombres": 4,
+        "sein": 4,
+        "dativo": 4,
+        "a1-pronombres-acusativo": 4,
+        "a1-pronombres-dativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-32",
+      "ids": [
+        "articulos"
+      ],
+      "counts": {
+        "articulos": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-33",
+      "ids": [
+        "ww19-a1-wo-wohin",
+        "ww58-contractions"
+      ],
+      "counts": {
+        "ww19-a1-wo-wohin": 4,
+        "ww58-contractions": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-34",
+      "ids": [
+        "ww19-a1-esgibt"
+      ],
+      "counts": {
+        "ww19-a1-esgibt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-35",
+      "ids": [
+        "negacion",
+        "posesivos",
+        "separables"
+      ],
+      "counts": {
+        "negacion": 4,
+        "posesivos": 4,
+        "separables": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-36",
+      "ids": [
+        "plurales",
+        "ww58-impersonal"
+      ],
+      "counts": {
+        "plurales": 4,
+        "ww58-impersonal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-37",
+      "ids": [
+        "sein-haben"
+      ],
+      "counts": {
+        "sein-haben": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-38",
+      "ids": [
+        "presente",
+        "sein"
+      ],
+      "counts": {
+        "presente": 4,
+        "sein": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-39",
+      "ids": [
+        "acusativo",
+        "a1-pronombres-acusativo"
+      ],
+      "counts": {
+        "acusativo": 4,
+        "a1-pronombres-acusativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-40",
+      "ids": [
+        "sein-haben",
+        "separables"
+      ],
+      "counts": {
+        "sein-haben": 4,
+        "separables": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-41",
+      "ids": [
+        "preposiciones"
+      ],
+      "counts": {
+        "preposiciones": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A1-42",
+      "ids": [
+        "acusativo"
+      ],
+      "counts": {
+        "acusativo": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-01",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-02",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-03",
+      "ids": [
+        "a2-praeteritum",
+        "a2-alswenn"
+      ],
+      "counts": {
+        "a2-praeteritum": 4,
+        "a2-alswenn": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-04",
+      "ids": [
+        "a2-praeteritum"
+      ],
+      "counts": {
+        "a2-praeteritum": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-05",
+      "ids": [
+        "a2-vergleich",
+        "ww59-posspron"
+      ],
+      "counts": {
+        "a2-vergleich": 4,
+        "ww59-posspron": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-06",
+      "ids": [
+        "a2-dass",
+        "ww32-satzklammer"
+      ],
+      "counts": {
+        "a2-dass": 4,
+        "ww32-satzklammer": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-07",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-08",
+      "ids": [
+        "a2-akkdat"
+      ],
+      "counts": {
+        "a2-akkdat": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-09",
+      "ids": [
+        "a2-relativ"
+      ],
+      "counts": {
+        "a2-relativ": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-10",
+      "ids": [
+        "a2-futur"
+      ],
+      "counts": {
+        "a2-futur": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-11",
+      "ids": [
+        "a2-zu"
+      ],
+      "counts": {
+        "a2-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-12",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-13",
+      "ids": [
+        "a2-konj"
+      ],
+      "counts": {
+        "a2-konj": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-14",
+      "ids": [
+        "a2-verprep"
+      ],
+      "counts": {
+        "a2-verprep": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-15",
+      "ids": [
+        "ww58-adj-nom",
+        "a2-adjend"
+      ],
+      "counts": {
+        "ww58-adj-nom": 4,
+        "a2-adjend": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-16",
+      "ids": [
+        "a2-formal",
+        "ww59-adverbtypes"
+      ],
+      "counts": {
+        "a2-formal": 4,
+        "ww59-adverbtypes": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-17",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-18",
+      "ids": [
+        "a2-akkdat",
+        "ww58-dat-plural",
+        "ww59-numerals",
+        "ww58-n-decl"
+      ],
+      "counts": {
+        "a2-akkdat": 4,
+        "ww58-dat-plural": 4,
+        "ww59-numerals": 4,
+        "ww58-n-decl": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-19",
+      "ids": [
+        "a2-relativ"
+      ],
+      "counts": {
+        "a2-relativ": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-20",
+      "ids": [
+        "a2-konj"
+      ],
+      "counts": {
+        "a2-konj": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-21",
+      "ids": [
+        "a2-dass"
+      ],
+      "counts": {
+        "a2-dass": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-22",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-23",
+      "ids": [
+        "a2-alswenn"
+      ],
+      "counts": {
+        "a2-alswenn": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-24",
+      "ids": [
+        "a2-zu"
+      ],
+      "counts": {
+        "a2-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-25",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-26",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-27",
+      "ids": [
+        "a2-zu",
+        "ww59-numerals"
+      ],
+      "counts": {
+        "a2-zu": 4,
+        "ww59-numerals": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-28",
+      "ids": [
+        "ww19-a2-termin-beratung",
+        "a2-preguntas-indirectas"
+      ],
+      "counts": {
+        "ww19-a2-termin-beratung": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-29",
+      "ids": [
+        "a2-obwohl"
+      ],
+      "counts": {
+        "a2-obwohl": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-30",
+      "ids": [
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "counts": {
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-31",
+      "ids": [
+        "a2-perfekt",
+        "ww58-indefinite"
+      ],
+      "counts": {
+        "a2-perfekt": 4,
+        "ww58-indefinite": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-32",
+      "ids": [
+        "ww19-a2-seit-vor"
+      ],
+      "counts": {
+        "ww19-a2-seit-vor": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-33",
+      "ids": [
+        "a2-perfekt",
+        "ww58-demonstrative"
+      ],
+      "counts": {
+        "a2-perfekt": 4,
+        "ww58-demonstrative": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-34",
+      "ids": [
+        "a2-obwohl",
+        "ww58-adj-nom"
+      ],
+      "counts": {
+        "a2-obwohl": 4,
+        "ww58-adj-nom": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-35",
+      "ids": [
+        "a2-perfekt"
+      ],
+      "counts": {
+        "a2-perfekt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-36",
+      "ids": [
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "counts": {
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-37",
+      "ids": [
+        "a2-obwohl",
+        "ww58-n-decl",
+        "a2-preguntas-indirectas"
+      ],
+      "counts": {
+        "a2-obwohl": 4,
+        "ww58-n-decl": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-38",
+      "ids": [
+        "ww58-adj-nom"
+      ],
+      "counts": {
+        "ww58-adj-nom": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-39",
+      "ids": [
+        "ww19-a2-seit-vor",
+        "a2-konj",
+        "a2-preguntas-indirectas"
+      ],
+      "counts": {
+        "ww19-a2-seit-vor": 4,
+        "a2-konj": 4,
+        "a2-preguntas-indirectas": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-40",
+      "ids": [
+        "a2-wechsel"
+      ],
+      "counts": {
+        "a2-wechsel": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-41",
+      "ids": [
+        "a2-alswenn",
+        "a2-wechsel"
+      ],
+      "counts": {
+        "a2-alswenn": 4,
+        "a2-wechsel": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-42",
+      "ids": [
+        "a2-reflexiv"
+      ],
+      "counts": {
+        "a2-reflexiv": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-43",
+      "ids": [
+        "a2-perfekt",
+        "a2-dass"
+      ],
+      "counts": {
+        "a2-perfekt": 4,
+        "a2-dass": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-44",
+      "ids": [
+        "a2-zu",
+        "a2-wechsel"
+      ],
+      "counts": {
+        "a2-zu": 4,
+        "a2-wechsel": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "A2-45",
+      "ids": [
+        "a2-futur",
+        "a2-obwohl"
+      ],
+      "counts": {
+        "a2-futur": 4,
+        "a2-obwohl": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-01",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-02",
+      "ids": [
+        "b1-indirekte-fragen"
+      ],
+      "counts": {
+        "b1-indirekte-fragen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-03",
+      "ids": [
+        "b1-praeteritum"
+      ],
+      "counts": {
+        "b1-praeteritum": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-04",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-05",
+      "ids": [
+        "ww58-plusquam",
+        "b1-temporals"
+      ],
+      "counts": {
+        "ww58-plusquam": 4,
+        "b1-temporals": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-06",
+      "ids": [
+        "b1-konj2"
+      ],
+      "counts": {
+        "b1-konj2": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-07",
+      "ids": [
+        "b1-relativpron"
+      ],
+      "counts": {
+        "b1-relativpron": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-08",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-09",
+      "ids": [
+        "b1-praep-verben",
+        "ww58-dagen"
+      ],
+      "counts": {
+        "b1-praep-verben": 4,
+        "ww58-dagen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-10",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-11",
+      "ids": [
+        "b1-adjektivendungen",
+        "ww59-strongmixed"
+      ],
+      "counts": {
+        "b1-adjektivendungen": 4,
+        "ww59-strongmixed": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-12",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-13",
+      "ids": [
+        "b1-lassen"
+      ],
+      "counts": {
+        "b1-lassen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-14",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-15",
+      "ids": [
+        "b1-weil-deshalb",
+        "ww59-reciprocal"
+      ],
+      "counts": {
+        "b1-weil-deshalb": 4,
+        "ww59-reciprocal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-16",
+      "ids": [
+        "b1-relativpron",
+        "ww59-articles-zero"
+      ],
+      "counts": {
+        "b1-relativpron": 4,
+        "ww59-articles-zero": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-17",
+      "ids": [
+        "b1-temporals"
+      ],
+      "counts": {
+        "b1-temporals": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-18",
+      "ids": [
+        "b1-indirekte-rede",
+        "ww59-diminutive"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4,
+        "ww59-diminutive": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-19",
+      "ids": [
+        "ww19-b1-genitiv",
+        "ww58-genprep",
+        "ww59-mixednoun"
+      ],
+      "counts": {
+        "ww19-b1-genitiv": 4,
+        "ww58-genprep": 4,
+        "ww59-mixednoun": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-20",
+      "ids": [
+        "b1-konj2"
+      ],
+      "counts": {
+        "b1-konj2": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-21",
+      "ids": [
+        "b1-indirekte-rede",
+        "ww32-negacion-foco"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4,
+        "ww32-negacion-foco": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-22",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-23",
+      "ids": [
+        "ww19-b1-lassen-konstruktionen"
+      ],
+      "counts": {
+        "ww19-b1-lassen-konstruktionen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-24",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-25",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-26",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-27",
+      "ids": [
+        "b1-weil-deshalb"
+      ],
+      "counts": {
+        "b1-weil-deshalb": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-28",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-29",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-30",
+      "ids": [
+        "b1-indirekte-fragen",
+        "ww58-correlation"
+      ],
+      "counts": {
+        "b1-indirekte-fragen": 4,
+        "ww58-correlation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-31",
+      "ids": [
+        "b1-praeteritum",
+        "ww58-plusquam"
+      ],
+      "counts": {
+        "b1-praeteritum": 4,
+        "ww58-plusquam": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-32",
+      "ids": [
+        "b1-trotzdem"
+      ],
+      "counts": {
+        "b1-trotzdem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-33",
+      "ids": [
+        "b1-adjektivendungen"
+      ],
+      "counts": {
+        "b1-adjektivendungen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-34",
+      "ids": [
+        "b1-um-zu"
+      ],
+      "counts": {
+        "b1-um-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-35",
+      "ids": [
+        "ww19-b1-berichten-behaupten",
+        "ww32-tekamolo",
+        "ww58-plusquam"
+      ],
+      "counts": {
+        "ww19-b1-berichten-behaupten": 4,
+        "ww32-tekamolo": 4,
+        "ww58-plusquam": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-36",
+      "ids": [
+        "b1-indirekte-fragen",
+        "b1-um-zu"
+      ],
+      "counts": {
+        "b1-indirekte-fragen": 4,
+        "b1-um-zu": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-37",
+      "ids": [
+        "b1-indirekte-fragen"
+      ],
+      "counts": {
+        "b1-indirekte-fragen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-38",
+      "ids": [
+        "b1-passiv-werden"
+      ],
+      "counts": {
+        "b1-passiv-werden": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-39",
+      "ids": [
+        "b1-temporals"
+      ],
+      "counts": {
+        "b1-temporals": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-40",
+      "ids": [
+        "b1-adjektivendungen"
+      ],
+      "counts": {
+        "b1-adjektivendungen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-41",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-42",
+      "ids": [
+        "ww59-reciprocal"
+      ],
+      "counts": {
+        "ww59-reciprocal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B1-43",
+      "ids": [
+        "b1-indirekte-rede"
+      ],
+      "counts": {
+        "b1-indirekte-rede": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-01",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-02",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-03",
+      "ids": [
+        "b2-passiv-modal"
+      ],
+      "counts": {
+        "b2-passiv-modal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-04",
+      "ids": [
+        "b2-partizipial"
+      ],
+      "counts": {
+        "b2-partizipial": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-05",
+      "ids": [
+        "b2-konj2-vergangen"
+      ],
+      "counts": {
+        "b2-konj2-vergangen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-06",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-07",
+      "ids": [
+        "b2-relativ-praep"
+      ],
+      "counts": {
+        "b2-relativ-praep": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-08",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-09",
+      "ids": [
+        "b2-funktionsverb"
+      ],
+      "counts": {
+        "b2-funktionsverb": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-10",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-11",
+      "ids": [
+        "b2-register",
+        "ww59-infbare"
+      ],
+      "counts": {
+        "b2-register": 4,
+        "ww59-infbare": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-12",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-13",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-14",
+      "ids": [
+        "b2-nominalisierung",
+        "ww59-subjectclauses"
+      ],
+      "counts": {
+        "b2-nominalisierung": 4,
+        "ww59-subjectclauses": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-15",
+      "ids": [
+        "b2-passiv-modal"
+      ],
+      "counts": {
+        "b2-passiv-modal": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-16",
+      "ids": [
+        "b2-partizipial",
+        "ww59-complementadj"
+      ],
+      "counts": {
+        "b2-partizipial": 4,
+        "ww59-complementadj": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-17",
+      "ids": [
+        "b2-konj2-vergangen",
+        "ww58-infperfect"
+      ],
+      "counts": {
+        "b2-konj2-vergangen": 4,
+        "ww58-infperfect": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-18",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-19",
+      "ids": [
+        "b2-relativ-praep",
+        "ww59-unless"
+      ],
+      "counts": {
+        "b2-relativ-praep": 4,
+        "ww59-unless": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-20",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-21",
+      "ids": [
+        "b2-funktionsverb"
+      ],
+      "counts": {
+        "b2-funktionsverb": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-22",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-23",
+      "ids": [
+        "b2-register"
+      ],
+      "counts": {
+        "b2-register": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-24",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-25",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-26",
+      "ids": [
+        "ww19-b2-einraeumung"
+      ],
+      "counts": {
+        "ww19-b2-einraeumung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-27",
+      "ids": [
+        "b2-konj1-einstieg"
+      ],
+      "counts": {
+        "b2-konj1-einstieg": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-28",
+      "ids": [
+        "b2-partizipial"
+      ],
+      "counts": {
+        "b2-partizipial": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-29",
+      "ids": [
+        "b2-je-desto"
+      ],
+      "counts": {
+        "b2-je-desto": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-30",
+      "ids": [
+        "b2-einerseits"
+      ],
+      "counts": {
+        "b2-einerseits": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-31",
+      "ids": [
+        "b2-modalpartikeln"
+      ],
+      "counts": {
+        "b2-modalpartikeln": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-32",
+      "ids": [
+        "ww19-b2-standpunkt"
+      ],
+      "counts": {
+        "ww19-b2-standpunkt": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-33",
+      "ids": [
+        "b2-nominalisierung"
+      ],
+      "counts": {
+        "b2-nominalisierung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-34",
+      "ids": [
+        "b2-konj2-vergangen"
+      ],
+      "counts": {
+        "b2-konj2-vergangen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-35",
+      "ids": [
+        "b2-relativ-praep",
+        "ww58-relgen"
+      ],
+      "counts": {
+        "b2-relativ-praep": 4,
+        "ww58-relgen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-36",
+      "ids": [
+        "ww19-b2-zustandspassiv"
+      ],
+      "counts": {
+        "ww19-b2-zustandspassiv": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-37",
+      "ids": [
+        "ww19-b2-modalverben-subjektiv"
+      ],
+      "counts": {
+        "ww19-b2-modalverben-subjektiv": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-38",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-39",
+      "ids": [
+        "b2-zwar-aber"
+      ],
+      "counts": {
+        "b2-zwar-aber": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-40",
+      "ids": [
+        "b2-register",
+        "ww58-es"
+      ],
+      "counts": {
+        "b2-register": 4,
+        "ww58-es": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-41",
+      "ids": [
+        "b2-modalpartikeln",
+        "b2-register"
+      ],
+      "counts": {
+        "b2-modalpartikeln": 4,
+        "b2-register": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-42",
+      "ids": [
+        "b2-modalpartikeln",
+        "ww59-unless"
+      ],
+      "counts": {
+        "b2-modalpartikeln": 4,
+        "ww59-unless": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-43",
+      "ids": [
+        "b2-register",
+        "ww58-valence",
+        "b1-indirekte-fragen"
+      ],
+      "counts": {
+        "b2-register": 4,
+        "ww58-valence": 4,
+        "b1-indirekte-fragen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-44",
+      "ids": [
+        "b2-relativ-praep"
+      ],
+      "counts": {
+        "b2-relativ-praep": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-45",
+      "ids": [
+        "ww58-plusquam"
+      ],
+      "counts": {
+        "ww58-plusquam": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "B2-46",
+      "ids": [
+        "b2-konj1-einstieg",
+        "b2-modalpartikeln"
+      ],
+      "counts": {
+        "b2-konj1-einstieg": 4,
+        "b2-modalpartikeln": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-01",
+      "ids": [
+        "c1-konj1-fein"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-02",
+      "ids": [
+        "c1-nominalstil"
+      ],
+      "counts": {
+        "c1-nominalstil": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-03",
+      "ids": [
+        "c1-sofern-soweit"
+      ],
+      "counts": {
+        "c1-sofern-soweit": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-04",
+      "ids": [
+        "c1-zumal-zudem"
+      ],
+      "counts": {
+        "c1-zumal-zudem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-05",
+      "ids": [
+        "c1-partizipialgruppen"
+      ],
+      "counts": {
+        "c1-partizipialgruppen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-06",
+      "ids": [
+        "c1-modalvermutung"
+      ],
+      "counts": {
+        "c1-modalvermutung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-07",
+      "ids": [
+        "c1-passiversatz"
+      ],
+      "counts": {
+        "c1-passiversatz": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-08",
+      "ids": [
+        "c1-redewendungen"
+      ],
+      "counts": {
+        "c1-redewendungen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-09",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-10",
+      "ids": [
+        "c1-implizit",
+        "c1-modalvermutung",
+        "c1-konj1-fein"
+      ],
+      "counts": {
+        "c1-implizit": 4,
+        "c1-modalvermutung": 4,
+        "c1-konj1-fein": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-11",
+      "ids": [
+        "c1-textkohaerenz"
+      ],
+      "counts": {
+        "c1-textkohaerenz": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-12",
+      "ids": [
+        "c1-mediation"
+      ],
+      "counts": {
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-13",
+      "ids": [
+        "c1-c1-abschluss"
+      ],
+      "counts": {
+        "c1-c1-abschluss": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-14",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-modalvermutung"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-modalvermutung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-15",
+      "ids": [
+        "c1-nominalstil",
+        "ww59-apposition"
+      ],
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww59-apposition": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-16",
+      "ids": [
+        "ww19-c1-insofern"
+      ],
+      "counts": {
+        "ww19-c1-insofern": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-17",
+      "ids": [
+        "c1-zumal-zudem",
+        "ww59-particleverbs"
+      ],
+      "counts": {
+        "c1-zumal-zudem": 4,
+        "ww59-particleverbs": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-18",
+      "ids": [
+        "c1-partizipialgruppen",
+        "ww58-nachfeld"
+      ],
+      "counts": {
+        "c1-partizipialgruppen": 4,
+        "ww58-nachfeld": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-19",
+      "ids": [
+        "c1-modalvermutung"
+      ],
+      "counts": {
+        "c1-modalvermutung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-20",
+      "ids": [
+        "c1-passiversatz",
+        "ww59-indirectcommands"
+      ],
+      "counts": {
+        "c1-passiversatz": 4,
+        "ww59-indirectcommands": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-21",
+      "ids": [
+        "c1-redewendungen"
+      ],
+      "counts": {
+        "c1-redewendungen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-22",
+      "ids": [
+        "c1-argumentieren",
+        "ww59-coordination"
+      ],
+      "counts": {
+        "c1-argumentieren": 4,
+        "ww59-coordination": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-23",
+      "ids": [
+        "ww19-c1-als-ob"
+      ],
+      "counts": {
+        "ww19-c1-als-ob": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-24",
+      "ids": [
+        "c1-mediation"
+      ],
+      "counts": {
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-25",
+      "ids": [
+        "c1-modalvermutung",
+        "c1-argumentieren"
+      ],
+      "counts": {
+        "c1-modalvermutung": 4,
+        "c1-argumentieren": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-26",
+      "ids": [
+        "c1-textkohaerenz",
+        "ww58-verbless"
+      ],
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "ww58-verbless": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-27",
+      "ids": [
+        "c1-zumal-zudem"
+      ],
+      "counts": {
+        "c1-zumal-zudem": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-28",
+      "ids": [
+        "c1-mediation"
+      ],
+      "counts": {
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-29",
+      "ids": [
+        "c1-nominalstil",
+        "ww58-comparative"
+      ],
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww58-comparative": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-30",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-31",
+      "ids": [
+        "c1-nominalstil",
+        "ww58-wordformation",
+        "c1-partizipialgruppen"
+      ],
+      "counts": {
+        "c1-nominalstil": 4,
+        "ww58-wordformation": 4,
+        "c1-partizipialgruppen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-32",
+      "ids": [
+        "c1-nominalstil",
+        "c1-modalvermutung"
+      ],
+      "counts": {
+        "c1-nominalstil": 4,
+        "c1-modalvermutung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-33",
+      "ids": [
+        "ww19-c1-register"
+      ],
+      "counts": {
+        "ww19-c1-register": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-34",
+      "ids": [
+        "c1-mediation"
+      ],
+      "counts": {
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-35",
+      "ids": [
+        "c1-argumentieren"
+      ],
+      "counts": {
+        "c1-argumentieren": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-36",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-redewendungen"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-redewendungen": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-37",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-nominalstil"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-nominalstil": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-38",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-argumentieren"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-argumentieren": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-39",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-sofern-soweit"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-sofern-soweit": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-40",
+      "ids": [
+        "c1-konj1-fein",
+        "c1-passiversatz"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "c1-passiversatz": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-41",
+      "ids": [
+        "ww19-c1-textverknuepfung"
+      ],
+      "counts": {
+        "ww19-c1-textverknuepfung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-42",
+      "ids": [
+        "c1-konj1-fein",
+        "ww19-c1-textverknuepfung"
+      ],
+      "counts": {
+        "c1-konj1-fein": 4,
+        "ww19-c1-textverknuepfung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-43",
+      "ids": [
+        "c1-sofern-soweit"
+      ],
+      "counts": {
+        "c1-sofern-soweit": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-44",
+      "ids": [
+        "c1-textkohaerenz",
+        "c1-sofern-soweit"
+      ],
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "c1-sofern-soweit": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-45",
+      "ids": [
+        "c1-textkohaerenz",
+        "c1-mediation"
+      ],
+      "counts": {
+        "c1-textkohaerenz": 4,
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C1-46",
+      "ids": [
+        "c1-textkohaerenz"
+      ],
+      "counts": {
+        "c1-textkohaerenz": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-01",
+      "ids": [
+        "c2-01"
+      ],
+      "counts": {
+        "c2-01": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-02",
+      "ids": [
+        "c2-02"
+      ],
+      "counts": {
+        "c2-02": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-03",
+      "ids": [
+        "c2-03"
+      ],
+      "counts": {
+        "c2-03": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-04",
+      "ids": [
+        "c2-04"
+      ],
+      "counts": {
+        "c2-04": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-05",
+      "ids": [
+        "c2-05",
+        "ww59-extraposition"
+      ],
+      "counts": {
+        "c2-05": 4,
+        "ww59-extraposition": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-06",
+      "ids": [
+        "c2-06",
+        "c1-mediation"
+      ],
+      "counts": {
+        "c2-06": 4,
+        "c1-mediation": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-07",
+      "ids": [
+        "c2-07"
+      ],
+      "counts": {
+        "c2-07": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-08",
+      "ids": [
+        "c2-08"
+      ],
+      "counts": {
+        "c2-08": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-09",
+      "ids": [
+        "c2-09"
+      ],
+      "counts": {
+        "c2-09": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-10",
+      "ids": [
+        "c2-10"
+      ],
+      "counts": {
+        "c2-10": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-11",
+      "ids": [
+        "c2-11"
+      ],
+      "counts": {
+        "c2-11": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-12",
+      "ids": [
+        "c2-12"
+      ],
+      "counts": {
+        "c2-12": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-13",
+      "ids": [
+        "c2-13"
+      ],
+      "counts": {
+        "c2-13": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-14",
+      "ids": [
+        "c2-14"
+      ],
+      "counts": {
+        "c2-14": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-15",
+      "ids": [
+        "c2-15"
+      ],
+      "counts": {
+        "c2-15": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-16",
+      "ids": [
+        "c2-16"
+      ],
+      "counts": {
+        "c2-16": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-17",
+      "ids": [
+        "c2-17"
+      ],
+      "counts": {
+        "c2-17": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-18",
+      "ids": [
+        "c2-18"
+      ],
+      "counts": {
+        "c2-18": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-19",
+      "ids": [
+        "c2-19"
+      ],
+      "counts": {
+        "c2-19": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-20",
+      "ids": [
+        "c2-20"
+      ],
+      "counts": {
+        "c2-20": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-21",
+      "ids": [
+        "c2-21",
+        "c1-modalvermutung"
+      ],
+      "counts": {
+        "c2-21": 4,
+        "c1-modalvermutung": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-22",
+      "ids": [
+        "c2-22"
+      ],
+      "counts": {
+        "c2-22": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-23",
+      "ids": [
+        "c2-23"
+      ],
+      "counts": {
+        "c2-23": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-24",
+      "ids": [
+        "c2-24"
+      ],
+      "counts": {
+        "c2-24": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-25",
+      "ids": [
+        "c2-25"
+      ],
+      "counts": {
+        "c2-25": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-26",
+      "ids": [
+        "c2-26",
+        "c2-12"
+      ],
+      "counts": {
+        "c2-26": 4,
+        "c2-12": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-27",
+      "ids": [
+        "c2-27"
+      ],
+      "counts": {
+        "c2-27": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-28",
+      "ids": [
+        "c2-28"
+      ],
+      "counts": {
+        "c2-28": 4
+      },
+      "length": 50
+    },
+    {
+      "cid": "C2-29",
+      "ids": [
+        "c2-29",
+        "c1-sofern-soweit"
+      ],
+      "counts": {
+        "c2-29": 4,
+        "c1-sofern-soweit": 4
+      },
+      "length": 50
+    }
+  ],
+  "cases": 400,
+  "diversity": [
+    {
+      "id": "a2-dass",
+      "total": 141,
+      "distinctFamilies": 136,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Mila sagt, ___ der Termin bestätigt ist. dass",
+            "Ich weiß, dass sie im Büro ___. arbeiten",
+            "Ich weiß, dass du Deutsch ___. lernst",
+            "Ich bleibe zu Hause, weil ich krank ___. bin",
+            "Ich weiß, dass sie Musik ___. hören",
+            "Ich weiß, dass ihr über das Wetter ___. redet",
+            "Ich glaube, dass er morgen ___. ankommt",
+            "Weil du müde ___, bleiben wir hier. bist"
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Anna sagt, ___ der Zug morgen fährt. dass",
+            "Ich weiß, dass wir gern ___. tanzen",
+            "Ich weiß, dass ihr auf den Bus ___. wartet",
+            "Ich weiß, ___ du recht hast. dass",
+            "Weil du müde ___, bleiben wir hier. bist",
+            "Ich weiß, dass sie ruhig ___. atmen",
+            "Ich weiß, dass du nach dem Weg ___. fragst",
+            "Ich weiß, dass wir auf den Bus ___. warten"
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Ich weiß, dass wir ruhig ___. atmen",
+            "Anna sagt, ___ der Zug morgen fährt. dass",
+            "Ich weiß, dass du nach dem Weg ___. fragst",
+            "Ich weiß, dass er Deutsch ___. lernt",
+            "Ich glaube, dass er morgen ___. ankommt",
+            "Ich weiß, dass er Brot ___. kauft",
+            "Ich weiß, dass sie nach dem Weg ___. fragen",
+            "Ich weiß, dass du eine Pause ___. machst"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Ich weiß, dass wir Klavier ___. spielen",
+            "Ich weiß, dass du Brot ___. kaufst",
+            "Ich weiß, dass ihr Brot ___. kauft",
+            "Ich weiß, ___ du recht hast. dass",
+            "Ich weiß, dass ihr Deutsch ___. lernt",
+            "Ich weiß, dass sie Klavier ___. spielen",
+            "Ich weiß, dass sie nach Wien ___. reisen",
+            "Ich glaube, dass er morgen ___. ankommt"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Ich weiß, dass wir Musik ___. hören",
+            "Ich weiß, dass ihr nach dem Weg ___. fragt",
+            "Ich glaube, dass er morgen ___. ankommt",
+            "Ich freue mich, dass du Zeit ___. hast",
+            "Ich weiß, dass sie auf den Bus ___. warten",
+            "Ich weiß, dass ihr mit dem Ergebnis ___. rechnet",
+            "Ich weiß, dass du über das Wetter ___. redest",
+            "Ich weiß, dass er eine Pause ___. macht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-zu",
+      "total": 979,
+      "distinctFamilies": 30,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Wir haben vor, das Dokument am Wochenende ___ prüfen. zu",
+            "Sie versucht, am Abend ___. zurückzukommen",
+            "Sie versucht, aufmerksam ___. zuzuhören",
+            "Du musst nicht so früh ___. aufstehen",
+            "Er hat vergessen, mich ___. anzurufen",
+            "Es ist wichtig, früh ___. aufzustehen",
+            "Sie versucht, um acht Uhr ___. abzufahren",
+            "Elige la oración que cumple la regla. Ich versuche, pünktlich zu kommen."
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Wir haben vor, das Programm am Freitag ___ prüfen. zu",
+            "Er hat vergessen, mich ___. anzurufen",
+            "Es ist wichtig, früh ___. aufzustehen",
+            "Sie versucht, seine Freunde ___. einzuladen",
+            "Er versucht, am Bahnhof ___. auszusteigen",
+            "Sie versucht, das Fenster ___. aufzumachen",
+            "Er versucht, sein Zimmer ___. aufzuräumen",
+            "Elige la oración que cumple la regla. Sie versucht, früh einzuschlafen."
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Wir haben vor, das Formular am Freitag ___ prüfen. zu",
+            "Er versucht, am Samstag ___. einzukaufen",
+            "Sie versucht, um acht Uhr ___. abzufahren",
+            "Fina versucht, ihre Freundin ___. anzurufen",
+            "Sie versucht, aufmerksam ___. zuzuhören",
+            "Er versucht, sein Zimmer ___. aufzuräumen",
+            "Sie versucht, am Bahnhof ___. auszusteigen",
+            "Sie versucht, früh ___. einzuschlafen"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Wir haben vor, die Einladung am Dienstag ___ prüfen. zu",
+            "Sie versucht, um sechs Uhr ___. wegzugehen",
+            "Es ist wichtig, die Tür ___. zu schließen",
+            "Sie versucht, sein Zimmer ___. aufzuräumen",
+            "Er versucht, aufmerksam ___. zuzuhören",
+            "Er hofft, bald ___. zurückzukommen",
+            "Elige la oración que cumple la regla. Sie hört auf, Kaffee zu trinken.",
+            "Sie versucht, das Fenster ___. aufzumachen"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Sie versucht, seine Freunde ___. einzuladen",
+            "Wir haben vor, den Antrag am Freitag ___ besprechen. zu",
+            "Elige la oración que cumple la regla. Es ist wichtig, die Tür zu schließen.",
+            "Wir haben vor, morgen früh ___. aufzustehen",
+            "Sie versucht, seine Mutter ___. anzurufen",
+            "Er versucht, die Tür ___. zuzumachen",
+            "Er hofft, bald ___. zurückzukommen",
+            "Sie versucht, am Bahnhof ___. auszusteigen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-um-zu",
+      "total": 925,
+      "distinctFamilies": 18,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Wir treffen uns am Donnerstag, um den Kommentar ___ besprechen. zu",
+            "Sie nimmt sich Zeit, ___ den Kommentar zu prüfen. um",
+            "Wir helfen ihm, damit er früher fertig ___. wird",
+            "Er spricht laut, damit alle ihn verstehen ___. können",
+            "Ich öffne die Tür, ___ die Gäste hereinkommen können. damit",
+            "Ich lerne neue Wörter, ___ ich mich besser ausdrücken kann. damit",
+            "Ich spare Geld, ___ ein Fahrrad zu kaufen. um",
+            "Elige la oración que cumple la regla. Ich helfe dir, damit du rechtzeitig fertig wirst."
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Wir treffen uns am Donnerstag, um das Konzept ___ besprechen. zu",
+            "Sie nimmt sich Zeit, ___ den Artikel zu prüfen. um",
+            "Ich lerne, um die Prüfung ___. zu bestehen",
+            "Elige la oración que cumple la regla. Sie öffnet das Fenster, um frische Luft hereinzulassen.",
+            "Elige la oración que cumple la regla. Ich spare Geld, um ein Fahrrad zu kaufen.",
+            "Elige la oración que cumple la regla. Wir helfen ihm, damit er früher fertig wird.",
+            "Elige la oración que cumple la regla. Er fährt früher los, um pünktlich anzukommen.",
+            "Elige la oración que cumple la regla. Sie spart, um ein Auto zu kaufen."
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Wir treffen uns morgen, um das Verfahren ___ ändern. zu",
+            "Elige la oración que cumple la regla. Sie nimmt sich Zeit, um den Kommentar zu prüfen.",
+            "Elige la oración que cumple la regla. Ich spare Geld, um ein Fahrrad zu kaufen.",
+            "Er spricht laut, damit alle ihn verstehen ___. können",
+            "Wir gehen zum Markt, um Gemüse ___. einzukaufen",
+            "Elige la oración que cumple la regla. Ich lerne, um die Prüfung zu bestehen.",
+            "Sie spart, um ein Auto ___. zu kaufen",
+            "Er fährt früher los, um pünktlich ___. anzukommen"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Elige la oración que cumple la regla. Sie nimmt sich Zeit, um den Kommentar zu prüfen.",
+            "Wir treffen uns am Mittwoch, um das Modell ___ ändern. zu",
+            "Elige la oración que cumple la regla. Er spricht laut, damit alle ihn verstehen können.",
+            "Ich spare Geld, ___ ein Fahrrad zu kaufen. um",
+            "Er fährt früher los, um pünktlich ___. anzukommen",
+            "Wir helfen ihm, damit er früher fertig ___. wird",
+            "Ich lerne, um die Prüfung ___. zu bestehen",
+            "Sie spart, um ein Auto ___. zu kaufen"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Ich spare Geld, ___ ein Fahrrad zu kaufen. um",
+            "Wir treffen uns heute, um die Nachricht ___ besprechen. zu",
+            "Elige la oración que cumple la regla. Sie nimmt sich Zeit, um den Vertrag zu prüfen.",
+            "Elige la oración que cumple la regla. Er fährt früher los, um pünktlich anzukommen.",
+            "Wir helfen ihm, damit er früher fertig ___. wird",
+            "Sie geht zur Bibliothek, damit ihr Sohn dort lernen ___. kann",
+            "Wir gehen zum Markt, um Gemüse ___. einzukaufen",
+            "Ich lerne, um die Prüfung ___. zu bestehen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ww58-dagen",
+      "total": 924,
+      "distinctFamilies": 31,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Es kommt ___ an, ob der Vertrag am Mittwoch besprochen wird. darauf",
+            "___ denkst du? woran",
+            "Den film? Heute spreche ich ___. darüber",
+            "Ich freue mich ___, dass du kommst. darauf",
+            "Die reise? Ich denke ___. daran",
+            "Das kind? Ich kümmere mich ___. darum",
+            "Fina erinnert sich an die Reise. Sie erinnert sich ___. daran",
+            "___ rechnest du? womit"
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Auf ___ wartest du? wen",
+            "Der änderung? Ich rechne ___. damit",
+            "Es kommt ___ an, ob das Gutachten am Dienstag besprochen wird. darauf",
+            "___ wartest du? worauf",
+            "___ sprichst du? worüber",
+            "Musik? Ich interessiere mich ___. dafür",
+            "Den termin? Ich erinnere mich ___. daran",
+            "Wir sprechen ___, wie es weitergeht. darüber"
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Es kommt ___ an, ob das Ergebnis am Freitag geändert wird. darauf",
+            "Elige la oración que cumple la regla. Wir sprechen darüber, wie es weitergeht.",
+            "Das kind? Heute kümmere ich mich ___. darum",
+            "Den termin? Heute erinnere ich mich ___. daran",
+            "___ hoffst du? worauf",
+            "Dem urlaub? Ich träume ___. davon",
+            "Den film? Ich spreche ___. darüber",
+            "Den zug? Heute warte ich ___. darauf"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Den termin? Ich erinnere mich ___. daran",
+            "Wir sprechen ___, wie es weitergeht. darüber",
+            "Ich freue mich ___, dass du kommst. darauf",
+            "Es kommt ___ an, ob der Auftrag ausführlich geändert wird. darauf",
+            "___ denkst du? woran",
+            "___ wartest du? Auf den Bus. Worauf",
+            "Das kind? Heute kümmere ich mich ___. darum",
+            "Der änderung? Ich rechne ___. damit"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Es kommt ___ an, ob das Angebot ausführlich besprochen wird. darauf",
+            "Wir sprechen über das Problem. Wir sprechen ___. darüber",
+            "___ kümmerst du dich? worum",
+            "Ich freue mich ___, dass du kommst. darauf",
+            "Die ferien? Ich freue mich ___. darauf",
+            "___ sprichst du? worüber",
+            "Wir warten auf den Bus. ___ wartet ihr? Worauf",
+            "___ denkst du? woran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ww59-numerals",
+      "total": 197,
+      "distinctFamilies": 8,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Wir treffen uns am ___ Mai (9. Mai). neunten",
+            "Das ist mein ___ Besuch (1. Besuch). erster",
+            "Das ist ___ so teuer wie früher (2-mal). doppelt",
+            "Ich habe ___ Schwester (1 Schwester). eine",
+            "Das sind ___ Bücher (2 Bücher). zwei",
+            "Sie hat ___ des Kuchens gegessen (1/3). ein Drittel",
+            "Heute ist der ___ Juni (3. Juni). dritte",
+            "Ich nehme den ___ Zug (2. Zug). zweiten"
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Der Termin ist am ___ Oktober (20. Oktober). zwanzigsten",
+            "Heute ist der ___ Juni (3. Juni). dritte",
+            "Das sind ___ Bücher (2 Bücher). zwei",
+            "Das ist ___ so teuer wie früher (2-mal). doppelt",
+            "Das ist mein ___ Besuch (1. Besuch). erster",
+            "Ich habe ___ Schwester (1 Schwester). eine",
+            "Sie hat ___ des Kuchens gegessen (1/3). ein Drittel",
+            "Ich nehme den ___ Zug (2. Zug). zweiten"
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Der Termin ist am ___ Januar (5. Januar). fünften",
+            "Ich nehme den ___ Zug (2. Zug). zweiten",
+            "Das ist mein ___ Besuch (1. Besuch). erster",
+            "Das sind ___ Bücher (2 Bücher). zwei",
+            "Das ist ___ so teuer wie früher (2-mal). doppelt",
+            "Ich habe ___ Schwester (1 Schwester). eine",
+            "Heute ist der ___ Juni (3. Juni). dritte",
+            "Sie hat ___ des Kuchens gegessen (1/3). ein Drittel"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Der Termin ist am ___ Mai (14. Mai). vierzehnten",
+            "Das ist ___ so teuer wie früher (2-mal). doppelt",
+            "Sie hat ___ des Kuchens gegessen (1/3). ein Drittel",
+            "Das sind ___ Bücher (2 Bücher). zwei",
+            "Das ist mein ___ Besuch (1. Besuch). erster",
+            "Ich habe ___ Schwester (1 Schwester). eine",
+            "Heute ist der ___ Juni (3. Juni). dritte",
+            "Ich nehme den ___ Zug (2. Zug). zweiten"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Wir treffen uns am ___ Mai (3. Mai). dritten",
+            "Sie hat ___ des Kuchens gegessen (1/3). ein Drittel",
+            "Ich habe ___ Schwester (1 Schwester). eine",
+            "Das sind ___ Bücher (2 Bücher). zwei",
+            "Das ist ___ so teuer wie früher (2-mal). doppelt",
+            "Das ist mein ___ Besuch (1. Besuch). erster",
+            "Heute ist der ___ Juni (3. Juni). dritte",
+            "Ich nehme den ___ Zug (2. Zug). zweiten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-perfekt",
+      "total": 978,
+      "distinctFamilies": 52,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Ihr ___ Brot gekauft. habt",
+            "Du ___ eine Suppe gekocht. hast",
+            "Ich ___ einen Tee bestellt. habe",
+            "Ich ___ den Brief geprüft. habe",
+            "Ihr seid gestern nach Köln ___. gefahren",
+            "Er hat den Antrag ___. beantragt",
+            "Er ___ einen Freund besucht. hat",
+            "Ihr ___ die Anfrage bearbeitet. habt"
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Er ___ die Anfrage bearbeitet. hat",
+            "Die Kinder ___ Tennis gespielt. haben",
+            "Die Kinder ___ aus Berlin gekommen. sind",
+            "Er ___ heute gearbeitet. hat",
+            "Du ___ den Kommentar geändert. hast",
+            "Wir ___ den Brief bearbeitet. haben",
+            "Wir ___ die Rechnung bezahlt. haben",
+            "Wir haben gestern den Ball ___. geworfen"
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Ihr ___ den Kommentar besprochen. habt",
+            "Du ___ die Regel besprochen. hast",
+            "Ich habe gestern den Ball ___. geworfen",
+            "Die Mitarbeitenden ___ das Protokoll besprochen. haben",
+            "Er ___ die Bestellung geändert. hat",
+            "Du ___ Deutsch gelernt. hast",
+            "Ihr habt gestern ein Buch ___. gelesen",
+            "Sie haben letzte Woche einen Apfel ___. gegessen"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Die Mitarbeitenden ___ den Bescheid geändert. haben",
+            "Ihr ___ den Kommentar geändert. habt",
+            "Die Kollegin ___ die Anmeldung geändert. hat",
+            "Ich ___ früh aufgestanden. bin",
+            "Die Kinder ___ Sport gemacht. haben",
+            "Ich ___ zu Hause geblieben. bin",
+            "Wir sind letzte Woche nach Köln ___. gefahren",
+            "Er ___ die Rechnung bezahlt. hat"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Ich habe gestern dem Kind ein Buch ___. gegeben",
+            "Er ___ das Kapitel geprüft. hat",
+            "Wir haben lange ___. diskutiert",
+            "Ich ___ den Artikel geändert. habe",
+            "Ich bin gestern nach Köln ___. gefahren",
+            "Ihr habt letzte Woche den Termin ___. vergessen",
+            "Die Kinder ___ einen Film gesehen. haben",
+            "Du ___ die Anfrage geändert. hast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "total": 922,
+      "distinctFamilies": 12,
+      "samples": [
+        {
+          "seed": 1,
+          "families": 8,
+          "rows": [
+            "Wir lassen den Auftrag am Wochenende ___. bearbeiten",
+            "Er lässt den Entschluss ___. prüfen",
+            "___ uns beginnen! Lass",
+            "Elige la oración que cumple la regla. Ich lasse mich nicht täuschen.",
+            "Die Tür lässt sich leicht ___. öffnen",
+            "Er ließ sie ___. gehen",
+            "Das Problem lässt sich ___. lösen",
+            "Elige la oración que cumple la regla. Wir haben den Wagen reparieren lassen."
+          ]
+        },
+        {
+          "seed": 2,
+          "families": 8,
+          "rows": [
+            "Wir lassen die Anmeldung am Freitag ___. prüfen",
+            "Fina hat ihre Haare schneiden ___. lassen",
+            "Elige la oración que cumple la regla. Er lässt den Entschluss prüfen.",
+            "Das Problem lässt sich ___. lösen",
+            "Er ließ sie ___. gehen",
+            "Elige la oración que cumple la regla. Lass uns beginnen!",
+            "Ich lasse mich nicht ___. täuschen",
+            "Die Tür lässt sich leicht ___. öffnen"
+          ]
+        },
+        {
+          "seed": 3,
+          "families": 8,
+          "rows": [
+            "Wir lassen das Ergebnis am Wochenende ___. prüfen",
+            "Elige la oración que cumple la regla. Er lässt den Vertrag prüfen.",
+            "Das Problem lässt sich ___. lösen",
+            "Wir haben den Wagen reparieren ___. lassen",
+            "___ uns beginnen! Lass",
+            "Die Tür lässt sich leicht ___. öffnen",
+            "Elige la oración que cumple la regla. Er ließ sie gehen.",
+            "Lass das bitte ___. sein"
+          ]
+        },
+        {
+          "seed": 100,
+          "families": 8,
+          "rows": [
+            "Wir lassen das Modell am Montag ___. besprechen",
+            "___ uns beginnen! Lass",
+            "Er lässt den Text ___. prüfen",
+            "Er ließ sie ___. gehen",
+            "Das Problem ließ sich gestern nicht ___. lösen",
+            "Ich lasse mich nicht ___. täuschen",
+            "Elige la oración que cumple la regla. Wir haben den Wagen reparieren lassen.",
+            "Bruno hat den Schlüssel zu Hause ___. gelassen"
+          ]
+        },
+        {
+          "seed": 999,
+          "families": 8,
+          "rows": [
+            "Wir lassen den Artikel am Wochenende ___. prüfen",
+            "Er lässt den Vertrag ___. prüfen",
+            "Das Problem lässt sich ___. lösen",
+            "Elige la oración que cumple la regla. Wir haben den Wagen reparieren lassen.",
+            "Ich lasse mich nicht ___. täuschen",
+            "Die Tür lässt sich leicht ___. öffnen",
+            "Elige la oración que cumple la regla. Lass uns beginnen!",
+            "Er ließ sie ___. gehen"
+          ]
+        }
+      ]
+    }
+  ],
+  "paradigms": [
+    {
+      "cid": "A1-01",
+      "id": "sein",
+      "seeds": 5
+    },
+    {
+      "cid": "A1-03",
+      "id": "sein-haben",
+      "seeds": 5
+    },
+    {
+      "cid": "A1-08",
+      "id": "a1-pronombres-acusativo",
+      "seeds": 5
+    },
+    {
+      "cid": "A1-14",
+      "id": "a1-pronombres-dativo",
+      "seeds": 5
+    }
+  ],
+  "exams": [
+    {
+      "id": "A2-06",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "ww32-satzklammer",
+        "a2-dass"
+      ]
+    },
+    {
+      "id": "C1-31",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "c1-nominalstil",
+        "c1-partizipialgruppen",
+        "ww58-wordformation"
+      ]
+    },
+    {
+      "id": "C2-29",
+      "total": 100,
+      "grammar": 25,
+      "objectives": [
+        "c1-sofern-soweit",
+        "c2-29"
+      ]
+    }
+  ],
+  "errors": [],
+  "bankShape": {
+    "invalid": 0,
+    "exactDuplicates": 0
+  },
+  "stories": [
+    "A1-11",
+    "A1-22"
+  ],
+  "scope": "Motor JavaScript real en Node VM con DOM y almacenamiento simulados. Escaneo completo de filas, 400 contrastes ortográficos en lección y examen, 251 bloques sintéticos y dos semillas por vinculación; 35 muestras de ocho preguntas en siete bancos; cuatro planes reales de etapa 4 con reanudación y renovación de semilla, tres exámenes completos. No es revisión semántica individual de 40.825 filas ni prueba de navegador/Firebase.",
+  "editorial": {
+    "bankBefore": 42407,
+    "bankAfter": 40825,
+    "changedBanks": [
+      "a2-dass",
+      "a2-futur",
+      "a2-obwohl",
+      "a2-perfekt",
+      "a2-zu",
+      "b1-indirekte-fragen",
+      "b1-um-zu",
+      "b2-nominalisierung",
+      "c1-c1-abschluss",
+      "c1-nominalstil",
+      "c2-15",
+      "c2-20",
+      "ww19-b1-lassen-konstruktionen",
+      "ww58-comparative",
+      "ww58-dagen",
+      "ww58-wordformation",
+      "ww59-numerals",
+      "ww59-subjectclauses"
+    ],
+    "caseRows": {
+      "b2-nominalisierung": 152,
+      "c1-nominalstil": 152,
+      "c1-c1-abschluss": 12,
+      "c2-15": 36,
+      "c2-20": 16,
+      "ww58-wordformation": 32
+    },
+    "fixed": {
+      "distractores inventados -ent": 32,
+      "referente explícito": 1,
+      "apariciones narrativas en wortwald-data.js": 5,
+      "apariciones narrativas en motor": 1
+    },
+    "added": {
+      "a2-dass": 10,
+      "a2-obwohl": 8,
+      "a2-zu": 10,
+      "b1-um-zu": 8,
+      "b1-indirekte-fragen": 7,
+      "a2-futur": 6,
+      "a2-perfekt": 8,
+      "ww58-dagen": 8,
+      "ww19-b1-lassen-konstruktionen": 6,
+      "ww59-numerals": 8,
+      "ww59-subjectclauses": 5,
+      "ww58-comparative": 5
+    },
+    "quarantined": {
+      "a2-dass": 839,
+      "a2-obwohl": 832
+    },
+    "dominantBefore": {
+      "b2-nominalisierung": [
+        "Sustantivo femenino derivado de übersetzen en -ung.",
+        6
+      ],
+      "ww19-b1-lassen-konstruktionen": [
+        "Infinitivo sin zu en construcción causativa; verbo prüfen.",
+        226
+      ],
+      "ww59-numerals": [
+        "Ordinal en dativo masculino.",
+        189
+      ],
+      "b1-um-zu": [
+        "Partícula del infinitivo de finalidad.",
+        877
+      ],
+      "a2-perfekt": [
+        "Auxiliar de Perfekt de bearbeiten.",
+        177
+      ],
+      "a2-dass": [
+        "Verbo finito singular de werden al final de subordinada, presente.",
+        839
+      ],
+      "a2-obwohl": [
+        "Conjunción subordinante concesiva.",
+        832
+      ],
+      "ww58-dagen": [
+        "Correlato de auf ante interrogativa indirecta.",
+        868
+      ],
+      "b1-indirekte-fragen": [
+        "Conjunción de interrogativa indirecta total.",
+        787
+      ],
+      "ww58-comparative": [
+        "Correlato de je en principal.",
+        591
+      ],
+      "c2-20": [
+        "Genitivo del artículo definido en registro escrito.",
+        24
+      ],
+      "c1-nominalstil": [
+        "Transformación al estilo nominal: sustantivo en -ung de übersetzen.",
+        6
+      ],
+      "a2-futur": [
+        "Auxiliar de Futur I, concordancia.",
+        771
+      ],
+      "a2-zu": [
+        "Marca del infinitivo dependiente de vorhaben.",
+        921
+      ],
+      "c1-c1-abschluss": [
+        "Pasiva con modal.",
+        24
+      ],
+      "ww58-wordformation": [
+        "Género del compuesto por su núcleo Tisch.",
+        12
+      ],
+      "c2-15": [
+        "Adjetivo sustantivado de beteiligt, masculino nominativo.",
+        8
+      ],
+      "ww59-subjectclauses": [
+        "Conjunción de subordinada sustantiva declarativa.",
+        312
+      ]
+    },
+    "dominantAfter": {
+      "b2-nominalisierung": [
+        "Sustantivo femenino derivado de übersetzen en -ung. Respeta la mayúscula inicial del sustantivo.",
+        6
+      ],
+      "ww19-b1-lassen-konstruktionen": [
+        "Infinitivo sin zu en construcción causativa; verbo prüfen.",
+        226
+      ],
+      "ww59-numerals": [
+        "Ordinal en dativo masculino.",
+        190
+      ],
+      "b1-um-zu": [
+        "Partícula del infinitivo de finalidad.",
+        877
+      ],
+      "a2-perfekt": [
+        "Auxiliar de Perfekt de bearbeiten.",
+        177
+      ],
+      "a2-dass": [
+        "Introduce una afirmación indirecta con dass.",
+        6
+      ],
+      "a2-obwohl": [
+        "Introduce una concesión subordinada con obwohl.",
+        12
+      ],
+      "ww58-dagen": [
+        "Correlato de auf ante interrogativa indirecta.",
+        868
+      ],
+      "b1-indirekte-fragen": [
+        "Conjunción de interrogativa indirecta total.",
+        787
+      ],
+      "ww58-comparative": [
+        "Correlato de je en principal.",
+        591
+      ],
+      "c2-20": [
+        "Genitivo del artículo definido en registro escrito.",
+        24
+      ],
+      "c1-nominalstil": [
+        "Transformación al estilo nominal: sustantivo en -ung de übersetzen. Respeta la mayúscula inicial del sustantivo.",
+        6
+      ],
+      "a2-futur": [
+        "Auxiliar de Futur I, concordancia.",
+        771
+      ],
+      "a2-zu": [
+        "Marca del infinitivo dependiente de vorhaben.",
+        921
+      ],
+      "c1-c1-abschluss": [
+        "Pasiva con modal.",
+        24
+      ],
+      "ww58-wordformation": [
+        "Género del compuesto por su núcleo Tisch.",
+        12
+      ],
+      "c2-15": [
+        "Adjetivo sustantivado de beteiligt, masculino nominativo.",
+        8
+      ],
+      "ww59-subjectclauses": [
+        "Conjunción de subordinada sustantiva declarativa.",
+        312
+      ]
+    }
+  },
+  "sampleReal": [
+    {
+      "id": "A2-06",
+      "parts": [
+        {
+          "length": 104,
+          "required": 8,
+          "counts": {
+            "a2-dass": 4,
+            "ww32-satzklammer": 4
+          },
+          "kinds": {
+            "ww10Lab": 11,
+            "ww10Detect": 5,
+            "ww10Transform": 5
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "B1-19",
+      "parts": [
+        {
+          "length": 118,
+          "required": 12,
+          "counts": {
+            "ww19-b1-genitiv": 4,
+            "ww58-genprep": 4,
+            "ww59-mixednoun": 4
+          },
+          "kinds": {
+            "ww10Lab": 16,
+            "ww10Detect": 3,
+            "ww10Transform": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "C1-31",
+      "parts": [
+        {
+          "length": 91,
+          "required": 12,
+          "counts": {
+            "c1-nominalstil": 4,
+            "ww58-wordformation": 4,
+            "c1-partizipialgruppen": 4
+          },
+          "kinds": {
+            "ww10Lab": 11,
+            "ww10Transform": 2,
+            "ww10Detect": 3
+          }
+        }
+      ],
+      "reseed": true
+    },
+    {
+      "id": "C2-29",
+      "parts": [
+        {
+          "length": 105,
+          "required": 8,
+          "counts": {
+            "c2-29": 4,
+            "c1-sofern-soweit": 4
+          },
+          "kinds": {
+            "ww10Lab": 10,
+            "ww10Detect": 3,
+            "ww10Transform": 4
+          }
+        }
+      ],
+      "reseed": true
+    }
+  ],
+  "narrativeDiff": [
+    {
+      "id": "A1-11",
+      "changed": [
+        "story"
+      ]
+    },
+    {
+      "id": "A1-22",
+      "changed": [
+        "story"
+      ]
+    }
+  ],
+  "integrity": {
+    "mediaUnchanged": 1569,
+    "protectedFilesUnchanged": true,
+    "syntaxChecked": [
+      "wortwald-engine.js",
+      "wortwald-data.js",
+      "pwa.js",
+      "sw.js"
+    ],
+    "coreHashes": 13,
+    "artHashes": 1014
+  }
+}

@@ -1,0 +1,2077 @@
+{
+  "release": "141",
+  "base": "140",
+  "scope": "Node VM con DOM y almacenamiento simulados; pruebas estructurales y muestreo de funciones reales, no navegación real",
+  "runtime": {
+    "exams": [
+      {
+        "level": "B2",
+        "run": 1,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 24,
+        "wrongLevel": 0,
+        "skills": {
+          "reading": 25,
+          "grammar": 25,
+          "audio": 25,
+          "vocab": 25
+        },
+        "ms": 7028
+      },
+      {
+        "level": "B2",
+        "run": 2,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 24,
+        "wrongLevel": 0,
+        "skills": {
+          "vocab": 25,
+          "audio": 25,
+          "grammar": 25,
+          "reading": 25
+        },
+        "ms": 6139
+      },
+      {
+        "level": "C1",
+        "run": 1,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 25,
+        "wrongLevel": 0,
+        "skills": {
+          "vocab": 25,
+          "audio": 25,
+          "reading": 25,
+          "grammar": 25
+        },
+        "ms": 6488
+      },
+      {
+        "level": "C1",
+        "run": 2,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 25,
+        "wrongLevel": 0,
+        "skills": {
+          "reading": 25,
+          "grammar": 25,
+          "vocab": 25,
+          "audio": 25
+        },
+        "ms": 6166
+      },
+      {
+        "level": "C2",
+        "run": 1,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 25,
+        "wrongLevel": 0,
+        "skills": {
+          "vocab": 25,
+          "audio": 25,
+          "grammar": 25,
+          "reading": 25
+        },
+        "ms": 6486
+      },
+      {
+        "level": "C2",
+        "run": 2,
+        "questions": 100,
+        "grammar": 25,
+        "objectives": 25,
+        "wrongLevel": 0,
+        "skills": {
+          "vocab": 25,
+          "reading": 25,
+          "grammar": 25,
+          "audio": 25
+        },
+        "ms": 6478
+      }
+    ],
+    "structural": {
+      "chapters": 251,
+      "notes": 161,
+      "links": 372,
+      "rows": 40825,
+      "empty": 0,
+      "invalidLinks": [],
+      "scopeGuardProbes": 4016,
+      "splitProbes": 753
+    },
+    "findings": [
+      {
+        "id": "challenge-bypass",
+        "input": 30,
+        "foreignAfter": 30,
+        "scope": "direct adversarial call; not proof ordinary generated challenge contains foreign activities"
+      }
+    ]
+  },
+  "banks": {
+    "banks": [
+      {
+        "id": "articulos",
+        "total": 544,
+        "valid": 544,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 291
+      },
+      {
+        "id": "indefinidos",
+        "total": 544,
+        "valid": 544,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 378
+      },
+      {
+        "id": "pronombres",
+        "total": 103,
+        "valid": 103,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 85
+      },
+      {
+        "id": "sein-haben",
+        "total": 115,
+        "valid": 115,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 38
+      },
+      {
+        "id": "presente",
+        "total": 759,
+        "valid": 759,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 139,
+        "maxFamily": 30
+      },
+      {
+        "id": "orden",
+        "total": 569,
+        "valid": 569,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 128,
+        "maxFamily": 180
+      },
+      {
+        "id": "preguntas",
+        "total": 64,
+        "valid": 64,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 16
+      },
+      {
+        "id": "negacion",
+        "total": 544,
+        "valid": 544,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 485
+      },
+      {
+        "id": "acusativo",
+        "total": 541,
+        "valid": 541,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 233
+      },
+      {
+        "id": "posesivos",
+        "total": 544,
+        "valid": 544,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 16,
+        "maxFamily": 349
+      },
+      {
+        "id": "dativo",
+        "total": 542,
+        "valid": 542,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 434
+      },
+      {
+        "id": "preposiciones",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 83
+      },
+      {
+        "id": "separables",
+        "total": 120,
+        "valid": 120,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 34,
+        "maxFamily": 9
+      },
+      {
+        "id": "modales",
+        "total": 563,
+        "valid": 563,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 15,
+        "maxFamily": 264
+      },
+      {
+        "id": "imperativo",
+        "total": 128,
+        "valid": 128,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 54,
+        "maxFamily": 4
+      },
+      {
+        "id": "perfekt",
+        "total": 543,
+        "valid": 543,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 45,
+        "maxFamily": 78
+      },
+      {
+        "id": "horas",
+        "total": 120,
+        "valid": 120,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 72
+      },
+      {
+        "id": "plurales",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 75,
+        "maxFamily": 6
+      },
+      {
+        "id": "conectores",
+        "total": 59,
+        "valid": 59,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 24
+      },
+      {
+        "id": "a2-perfekt",
+        "total": 978,
+        "valid": 978,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 52,
+        "maxFamily": 196
+      },
+      {
+        "id": "a2-wechsel",
+        "total": 172,
+        "valid": 172,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 60
+      },
+      {
+        "id": "a2-alswenn",
+        "total": 75,
+        "valid": 75,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 24
+      },
+      {
+        "id": "a2-praeteritum",
+        "total": 389,
+        "valid": 389,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 48
+      },
+      {
+        "id": "a2-vergleich",
+        "total": 190,
+        "valid": 190,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 62,
+        "maxFamily": 10
+      },
+      {
+        "id": "a2-dass",
+        "total": 141,
+        "valid": 141,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 136,
+        "maxFamily": 6
+      },
+      {
+        "id": "a2-reflexiv",
+        "total": 268,
+        "valid": 268,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 36
+      },
+      {
+        "id": "a2-akkdat",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 120
+      },
+      {
+        "id": "a2-relativ",
+        "total": 190,
+        "valid": 190,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 72
+      },
+      {
+        "id": "a2-futur",
+        "total": 976,
+        "valid": 976,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 771
+      },
+      {
+        "id": "a2-zu",
+        "total": 979,
+        "valid": 979,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 30,
+        "maxFamily": 921
+      },
+      {
+        "id": "a2-obwohl",
+        "total": 145,
+        "valid": 145,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 34,
+        "maxFamily": 12
+      },
+      {
+        "id": "a2-konj",
+        "total": 221,
+        "valid": 221,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 72
+      },
+      {
+        "id": "a2-verprep",
+        "total": 190,
+        "valid": 190,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 27,
+        "maxFamily": 24
+      },
+      {
+        "id": "a2-adjend",
+        "total": 1139,
+        "valid": 1139,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 70,
+        "maxFamily": 120
+      },
+      {
+        "id": "a2-formal",
+        "total": 190,
+        "valid": 190,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 29,
+        "maxFamily": 71
+      },
+      {
+        "id": "b1-weil-deshalb",
+        "total": 143,
+        "valid": 143,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 29,
+        "maxFamily": 15
+      },
+      {
+        "id": "b1-indirekte-fragen",
+        "total": 924,
+        "valid": 924,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 32,
+        "maxFamily": 787
+      },
+      {
+        "id": "b1-praeteritum",
+        "total": 244,
+        "valid": 244,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 144,
+        "maxFamily": 6
+      },
+      {
+        "id": "b1-um-zu",
+        "total": 925,
+        "valid": 925,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 18,
+        "maxFamily": 877
+      },
+      {
+        "id": "b1-temporals",
+        "total": 102,
+        "valid": 102,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 6,
+        "maxFamily": 70
+      },
+      {
+        "id": "b1-konj2",
+        "total": 316,
+        "valid": 316,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 72
+      },
+      {
+        "id": "b1-relativpron",
+        "total": 166,
+        "valid": 166,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 108
+      },
+      {
+        "id": "b1-passiv-werden",
+        "total": 916,
+        "valid": 916,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 6,
+        "maxFamily": 769
+      },
+      {
+        "id": "b1-praep-verben",
+        "total": 77,
+        "valid": 77,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 27,
+        "maxFamily": 6
+      },
+      {
+        "id": "b1-trotzdem",
+        "total": 160,
+        "valid": 160,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 29,
+        "maxFamily": 32
+      },
+      {
+        "id": "b1-adjektivendungen",
+        "total": 1138,
+        "valid": 1138,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 69,
+        "maxFamily": 120
+      },
+      {
+        "id": "b1-indirekte-rede",
+        "total": 64,
+        "valid": 64,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 21,
+        "maxFamily": 24
+      },
+      {
+        "id": "b1-lassen",
+        "total": 916,
+        "valid": 916,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 876
+      },
+      {
+        "id": "b2-zwar-aber",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-nominalisierung",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 152,
+        "families": 44,
+        "maxFamily": 6
+      },
+      {
+        "id": "b2-passiv-modal",
+        "total": 75,
+        "valid": 75,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 6,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-partizipial",
+        "total": 136,
+        "valid": 136,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-konj2-vergangen",
+        "total": 196,
+        "valid": 196,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 16,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-konj1-einstieg",
+        "total": 120,
+        "valid": 120,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-relativ-praep",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 25
+      },
+      {
+        "id": "b2-modalpartikeln",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "b2-funktionsverb",
+        "total": 179,
+        "valid": 179,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 21,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-einerseits",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 51
+      },
+      {
+        "id": "b2-register",
+        "total": 112,
+        "valid": 112,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 15,
+        "maxFamily": 24
+      },
+      {
+        "id": "b2-je-desto",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 26
+      },
+      {
+        "id": "c1-konj1-fein",
+        "total": 132,
+        "valid": 132,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-nominalstil",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 152,
+        "families": 44,
+        "maxFamily": 6
+      },
+      {
+        "id": "c1-sofern-soweit",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-zumal-zudem",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-partizipialgruppen",
+        "total": 136,
+        "valid": 136,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-modalvermutung",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-passiversatz",
+        "total": 139,
+        "valid": 139,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 23,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-redewendungen",
+        "total": 175,
+        "valid": 175,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 19,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-argumentieren",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-implizit",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 20,
+        "maxFamily": 24
+      },
+      {
+        "id": "c1-textkohaerenz",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c1-mediation",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c1-c1-abschluss",
+        "total": 74,
+        "valid": 74,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 12,
+        "families": 11,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-01",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-02",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-03",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-04",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-05",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-06",
+        "total": 138,
+        "valid": 138,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 19,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-07",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 49
+      },
+      {
+        "id": "c2-08",
+        "total": 144,
+        "valid": 144,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-09",
+        "total": 296,
+        "valid": 296,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 97,
+        "maxFamily": 40
+      },
+      {
+        "id": "c2-10",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-11",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-12",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-13",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-14",
+        "total": 99,
+        "valid": 99,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 18,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-15",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 36,
+        "families": 49,
+        "maxFamily": 8
+      },
+      {
+        "id": "c2-16",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 26
+      },
+      {
+        "id": "c2-17",
+        "total": 136,
+        "valid": 136,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-18",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 20,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-19",
+        "total": 96,
+        "valid": 96,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-20",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 16,
+        "families": 26,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-21",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 25
+      },
+      {
+        "id": "c2-22",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-23",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 28
+      },
+      {
+        "id": "c2-24",
+        "total": 86,
+        "valid": 86,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 30,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-25",
+        "total": 136,
+        "valid": 136,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-26",
+        "total": 152,
+        "valid": 152,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 28,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-27",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 47
+      },
+      {
+        "id": "c2-28",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 24
+      },
+      {
+        "id": "c2-29",
+        "total": 160,
+        "valid": 160,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 14,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-a1-wo-wohin",
+        "total": 80,
+        "valid": 80,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 18
+      },
+      {
+        "id": "ww19-a1-esgibt",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 123
+      },
+      {
+        "id": "ww19-a2-seit-vor",
+        "total": 136,
+        "valid": 136,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 20,
+        "maxFamily": 50
+      },
+      {
+        "id": "ww19-a2-termin-beratung",
+        "total": 154,
+        "valid": 154,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 112
+      },
+      {
+        "id": "ww19-b1-genitiv",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 120
+      },
+      {
+        "id": "ww19-b1-lassen-konstruktionen",
+        "total": 922,
+        "valid": 922,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 880
+      },
+      {
+        "id": "ww19-b1-berichten-behaupten",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 40
+      },
+      {
+        "id": "ww19-b2-einraeumung",
+        "total": 68,
+        "valid": 68,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 5,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-b2-standpunkt",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 29
+      },
+      {
+        "id": "ww19-b2-zustandspassiv",
+        "total": 66,
+        "valid": 66,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 5,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-b2-modalverben-subjektiv",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-c1-insofern",
+        "total": 65,
+        "valid": 65,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 53
+      },
+      {
+        "id": "ww19-c1-als-ob",
+        "total": 72,
+        "valid": 72,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 5,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-c1-register",
+        "total": 132,
+        "valid": 132,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww19-c1-textverknuepfung",
+        "total": 150,
+        "valid": 150,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 26,
+        "maxFamily": 24
+      },
+      {
+        "id": "ww32-tekamolo",
+        "total": 143,
+        "valid": 143,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 112
+      },
+      {
+        "id": "ww32-negacion-foco",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 153
+      },
+      {
+        "id": "ww32-satzklammer",
+        "total": 198,
+        "valid": 198,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 34,
+        "maxFamily": 9
+      },
+      {
+        "id": "ww58-irregular",
+        "total": 344,
+        "valid": 344,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 92,
+        "maxFamily": 4
+      },
+      {
+        "id": "ww58-impersonal",
+        "total": 112,
+        "valid": 112,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 100
+      },
+      {
+        "id": "ww58-contractions",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 50
+      },
+      {
+        "id": "ww58-demonstrative",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 121
+      },
+      {
+        "id": "ww58-indefinite",
+        "total": 108,
+        "valid": 108,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 60
+      },
+      {
+        "id": "ww58-n-decl",
+        "total": 117,
+        "valid": 117,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 31,
+        "maxFamily": 7
+      },
+      {
+        "id": "ww58-dat-plural",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 74,
+        "maxFamily": 7
+      },
+      {
+        "id": "ww58-adj-nom",
+        "total": 308,
+        "valid": 308,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 60
+      },
+      {
+        "id": "ww58-plusquam",
+        "total": 916,
+        "valid": 916,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 96,
+        "maxFamily": 326
+      },
+      {
+        "id": "ww58-correlation",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 60
+      },
+      {
+        "id": "ww58-genprep",
+        "total": 138,
+        "valid": 138,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 98
+      },
+      {
+        "id": "ww58-dagen",
+        "total": 924,
+        "valid": 924,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 31,
+        "maxFamily": 868
+      },
+      {
+        "id": "ww58-relgen",
+        "total": 488,
+        "valid": 488,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 432
+      },
+      {
+        "id": "ww58-infperfect",
+        "total": 540,
+        "valid": 540,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 13,
+        "maxFamily": 134
+      },
+      {
+        "id": "ww58-es",
+        "total": 96,
+        "valid": 96,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 48
+      },
+      {
+        "id": "ww58-valence",
+        "total": 480,
+        "valid": 480,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 21,
+        "maxFamily": 432
+      },
+      {
+        "id": "ww58-nachfeld",
+        "total": 631,
+        "valid": 631,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 591
+      },
+      {
+        "id": "ww58-verbless",
+        "total": 631,
+        "valid": 631,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 10,
+        "maxFamily": 591
+      },
+      {
+        "id": "ww58-comparative",
+        "total": 636,
+        "valid": 636,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 15,
+        "maxFamily": 591
+      },
+      {
+        "id": "ww58-wordformation",
+        "total": 168,
+        "valid": 168,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 32,
+        "families": 41,
+        "maxFamily": 12
+      },
+      {
+        "id": "ww59-posspron",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 39,
+        "maxFamily": 20
+      },
+      {
+        "id": "ww59-mixednoun",
+        "total": 198,
+        "valid": 198,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 33,
+        "maxFamily": 9
+      },
+      {
+        "id": "ww59-strongmixed",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 34,
+        "maxFamily": 9
+      },
+      {
+        "id": "ww59-infbare",
+        "total": 540,
+        "valid": 540,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 20,
+        "maxFamily": 138
+      },
+      {
+        "id": "ww59-reciprocal",
+        "total": 112,
+        "valid": 112,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 3,
+        "maxFamily": 64
+      },
+      {
+        "id": "ww59-apposition",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 2,
+        "maxFamily": 95
+      },
+      {
+        "id": "ww59-particleverbs",
+        "total": 624,
+        "valid": 624,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 16,
+        "maxFamily": 576
+      },
+      {
+        "id": "ww59-subjectclauses",
+        "total": 329,
+        "valid": 329,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 6,
+        "maxFamily": 312
+      },
+      {
+        "id": "ww59-adverbtypes",
+        "total": 189,
+        "valid": 189,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 3,
+        "maxFamily": 161
+      },
+      {
+        "id": "ww59-indirectcommands",
+        "total": 312,
+        "valid": 312,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 2,
+        "maxFamily": 288
+      },
+      {
+        "id": "ww59-articles-zero",
+        "total": 84,
+        "valid": 84,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 3,
+        "maxFamily": 51
+      },
+      {
+        "id": "ww59-complementadj",
+        "total": 328,
+        "valid": 328,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 7,
+        "maxFamily": 56
+      },
+      {
+        "id": "ww59-coordination",
+        "total": 631,
+        "valid": 631,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 2,
+        "maxFamily": 607
+      },
+      {
+        "id": "ww59-numerals",
+        "total": 197,
+        "valid": 197,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 8,
+        "maxFamily": 190
+      },
+      {
+        "id": "ww59-diminutive",
+        "total": 138,
+        "valid": 138,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 3,
+        "maxFamily": 90
+      },
+      {
+        "id": "ww59-extraposition",
+        "total": 601,
+        "valid": 601,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 2,
+        "maxFamily": 577
+      },
+      {
+        "id": "ww59-unless",
+        "total": 540,
+        "valid": 540,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 2,
+        "maxFamily": 516
+      },
+      {
+        "id": "sein",
+        "total": 117,
+        "valid": 117,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 9,
+        "maxFamily": 37
+      },
+      {
+        "id": "a2-preguntas-indirectas",
+        "total": 24,
+        "valid": 24,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 17,
+        "maxFamily": 8
+      },
+      {
+        "id": "a1-pronombres-dativo",
+        "total": 56,
+        "valid": 56,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 11,
+        "maxFamily": 6
+      },
+      {
+        "id": "a1-pronombres-acusativo",
+        "total": 57,
+        "valid": 57,
+        "invalid": 0,
+        "dup": 0,
+        "caseRows": 0,
+        "families": 12,
+        "maxFamily": 6
+      }
+    ],
+    "invalid": [],
+    "duplicates": [],
+    "notes": [
+      {
+        "chapter": "A1-01",
+        "note": "pronombres",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-01",
+        "note": "sein",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-01",
+        "note": "presente",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-01",
+        "note": "orden",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-03",
+        "note": "sein-haben",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-03",
+        "note": "acusativo",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-03",
+        "note": "posesivos",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-08",
+        "note": "acusativo",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-08",
+        "note": "indefinidos",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-08",
+        "note": "a1-pronombres-acusativo",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-08",
+        "note": "plurales",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-14",
+        "note": "dativo",
+        "distinctSamples": 5
+      },
+      {
+        "chapter": "A1-14",
+        "note": "a1-pronombres-dativo",
+        "distinctSamples": 5
+      }
+    ],
+    "seedSample": {
+      "total": 256,
+      "unique": 256
+    }
+  },
+  "freshProfile": {
+    "parts": [
+      {
+        "sub": 0,
+        "j": 0,
+        "len": 44
+      },
+      {
+        "sub": 0,
+        "j": 1,
+        "len": 43
+      },
+      {
+        "sub": 0,
+        "j": 2,
+        "len": 46
+      },
+      {
+        "sub": 0,
+        "j": 3,
+        "len": 45
+      },
+      {
+        "sub": 1,
+        "j": 0,
+        "len": 43
+      },
+      {
+        "sub": 1,
+        "j": 1,
+        "len": 42
+      },
+      {
+        "sub": 1,
+        "j": 2,
+        "len": 43
+      },
+      {
+        "sub": 1,
+        "j": 3,
+        "len": 42
+      },
+      {
+        "sub": 1,
+        "j": 4,
+        "len": 42
+      },
+      {
+        "sub": 1,
+        "j": 5,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 0,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 1,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 2,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 3,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 4,
+        "len": 42
+      },
+      {
+        "sub": 2,
+        "j": 5,
+        "len": 41
+      }
+    ],
+    "early": []
+  },
+  "challenge": [
+    {
+      "id": "A1-01",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 0,
+      "examples": []
+    },
+    {
+      "id": "A1-14",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 6,
+      "examples": [
+        {
+          "kind": "ww10Transform",
+          "cid": "A1-14",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du kommst aus München."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "A1-14",
+          "prompt": "Cambia el sujeto a «Er» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Er ist Fina."
+        },
+        {
+          "kind": "ww10Sound",
+          "cid": "A1-14",
+          "prompt": "¿Cuál de las dos palabras has escuchado?",
+          "answer": "mir"
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 6,
+      "examples": [
+        {
+          "kind": "ww10Transform",
+          "cid": "A2-06",
+          "prompt": "Cambia el sujeto a «Er» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Er ist Fina."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "A2-06",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du wohnst in Bremen."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "A2-06",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du wohnst in Berlin."
+        }
+      ]
+    },
+    {
+      "id": "B1-19",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 5,
+      "examples": [
+        {
+          "kind": "ww10Transform",
+          "cid": "B1-19",
+          "prompt": "Cambia el sujeto a «Er» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Er kommt aus Köln."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "B1-19",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du wohnst in Berlin."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "B1-19",
+          "prompt": "Cambia el sujeto a «Ich» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Ich bin Otto."
+        }
+      ]
+    },
+    {
+      "id": "B2-19",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 4,
+      "examples": [
+        {
+          "kind": "ww10Transform",
+          "cid": "B2-19",
+          "prompt": "Cambia el sujeto a «Sie» (ellos/ellas, plural) (ellos/ellas, plural) y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Sie wohnen in Berlin."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "B2-19",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du kommst aus München."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "B2-19",
+          "prompt": "Cambia el sujeto a «Ich» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Ich komme aus Bremen."
+        }
+      ]
+    },
+    {
+      "id": "C1-31",
+      "parts": 1,
+      "questions": 98,
+      "foreign": 0,
+      "outsideScope": 4,
+      "examples": [
+        {
+          "kind": "ww10Sound",
+          "cid": "C1-31",
+          "prompt": "¿Cuál de las dos palabras has escuchado?",
+          "answer": "kennen"
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "C1-31",
+          "prompt": "Cambia el sujeto a «Er» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Er ist Fina."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "C1-31",
+          "prompt": "Cambia el sujeto a «Ich» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Ich komme aus Bremen."
+        }
+      ]
+    },
+    {
+      "id": "C2-29",
+      "parts": 1,
+      "questions": 100,
+      "foreign": 0,
+      "outsideScope": 4,
+      "examples": [
+        {
+          "kind": "ww10Transform",
+          "cid": "C2-29",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du kommst aus München."
+        },
+        {
+          "kind": "ww10Transform",
+          "cid": "C2-29",
+          "prompt": "Cambia el sujeto a «Du» y adapta el verbo; conserva el resto de la frase.",
+          "answer": "Du wohnst in Berlin."
+        },
+        {
+          "kind": "ww10Sound",
+          "cid": "C2-29",
+          "prompt": "¿Cuál de las dos palabras has escuchado?",
+          "answer": "Kind"
+        }
+      ]
+    }
+  ],
+  "legacyPlanPreserved": true,
+  "media": {
+    "count": 1569,
+    "historicalArtHashesVerified": 1014,
+    "covers": 251,
+    "culture": 251,
+    "comic": 676,
+    "unchangedFrom140": true
+  },
+  "syntaxChecked": true,
+  "functionalEngineUnchanged": true,
+  "limitations": [
+    "No se ha completado una prueba real de navegador/service worker/Firebase en producción.",
+    "No se han generado todas las microlecciones ni auditado semánticamente las 40.825 preguntas.",
+    "Los hallazgos que requieren modificar motor o interfaz se dejan pendientes de autorización."
+  ]
+}

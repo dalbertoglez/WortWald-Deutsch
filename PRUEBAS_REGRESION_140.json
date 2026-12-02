@@ -1,0 +1,693 @@
+{
+  "release": "140",
+  "scope": "Node VM, almacenamiento simulado, sin navegador real",
+  "syntheticChapters": 251,
+  "splitLengthsTested": [
+    61,
+    100,
+    150
+  ],
+  "actualPlans": [
+    {
+      "id": "A1-01",
+      "sub": 0,
+      "raw": [
+        43,
+        43,
+        43,
+        42
+      ],
+      "parts": [
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 42,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 1,
+      "raw": [
+        40,
+        40
+      ],
+      "parts": [
+        {
+          "len": 40,
+          "foreign": 0
+        },
+        {
+          "len": 40,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 2,
+      "raw": [
+        31,
+        31,
+        32,
+        32
+      ],
+      "parts": [
+        {
+          "len": 31,
+          "foreign": 0
+        },
+        {
+          "len": 31,
+          "foreign": 0
+        },
+        {
+          "len": 32,
+          "foreign": 0
+        },
+        {
+          "len": 32,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 3,
+      "raw": [
+        43,
+        43,
+        43,
+        43,
+        43,
+        43,
+        43,
+        43
+      ],
+      "parts": [
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 43,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 4,
+      "raw": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        43,
+        44,
+        43
+      ],
+      "parts": [
+        {
+          "len": 61,
+          "foreign": 0
+        },
+        {
+          "len": 45,
+          "foreign": 0
+        },
+        {
+          "len": 49,
+          "foreign": 0
+        },
+        {
+          "len": 50,
+          "foreign": 0
+        },
+        {
+          "len": 51,
+          "foreign": 0
+        },
+        {
+          "len": 48,
+          "foreign": 0
+        },
+        {
+          "len": 51,
+          "foreign": 0
+        },
+        {
+          "len": 50,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 5,
+      "raw": [
+        32,
+        31,
+        34,
+        34
+      ],
+      "parts": [
+        {
+          "len": 32,
+          "foreign": 0
+        },
+        {
+          "len": 31,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 6,
+      "raw": [
+        40,
+        40,
+        40,
+        40,
+        41,
+        40
+      ],
+      "parts": [
+        {
+          "len": 40,
+          "foreign": 0
+        },
+        {
+          "len": 40,
+          "foreign": 0
+        },
+        {
+          "len": 40,
+          "foreign": 0
+        },
+        {
+          "len": 40,
+          "foreign": 0
+        },
+        {
+          "len": 41,
+          "foreign": 0
+        },
+        {
+          "len": 40,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-01",
+      "sub": 7,
+      "raw": [
+        34,
+        34,
+        33,
+        34,
+        34,
+        33,
+        34,
+        34,
+        33,
+        33,
+        34,
+        33,
+        33,
+        34,
+        33
+      ],
+      "parts": [
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "sub": 7,
+      "raw": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        34
+      ],
+      "parts": [
+        {
+          "len": 35,
+          "foreign": 29
+        },
+        {
+          "len": 35,
+          "foreign": 29
+        },
+        {
+          "len": 35,
+          "foreign": 32
+        },
+        {
+          "len": 35,
+          "foreign": 28
+        },
+        {
+          "len": 35,
+          "foreign": 34
+        },
+        {
+          "len": 35,
+          "foreign": 30
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 35,
+          "foreign": 33
+        },
+        {
+          "len": 35,
+          "foreign": 25
+        },
+        {
+          "len": 35,
+          "foreign": 30
+        },
+        {
+          "len": 35,
+          "foreign": 30
+        },
+        {
+          "len": 34,
+          "foreign": 28
+        }
+      ]
+    },
+    {
+      "id": "B1-19",
+      "sub": 4,
+      "raw": [
+        30,
+        30,
+        30
+      ],
+      "parts": [
+        {
+          "len": 41,
+          "foreign": 0
+        },
+        {
+          "len": 30,
+          "foreign": 0
+        },
+        {
+          "len": 30,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "B2-11",
+      "sub": 4,
+      "raw": [
+        42,
+        42
+      ],
+      "parts": [
+        {
+          "len": 46,
+          "foreign": 0
+        },
+        {
+          "len": 42,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "C1-31",
+      "sub": 4,
+      "raw": [
+        35,
+        34
+      ],
+      "parts": [
+        {
+          "len": 43,
+          "foreign": 0
+        },
+        {
+          "len": 34,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "C2-29",
+      "sub": 4,
+      "raw": [
+        43,
+        42
+      ],
+      "parts": [
+        {
+          "len": 45,
+          "foreign": 0
+        },
+        {
+          "len": 42,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "sub": 4,
+      "raw": [
+        32,
+        33,
+        32
+      ],
+      "parts": [
+        {
+          "len": 54,
+          "foreign": 0
+        },
+        {
+          "len": 33,
+          "foreign": 0
+        },
+        {
+          "len": 32,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-14",
+      "sub": 4,
+      "raw": [
+        43,
+        42
+      ],
+      "parts": [
+        {
+          "len": 53,
+          "foreign": 0
+        },
+        {
+          "len": 42,
+          "foreign": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "sub": 7,
+      "raw": [
+        35,
+        35,
+        34,
+        35,
+        35,
+        34,
+        35,
+        35,
+        35,
+        35,
+        35,
+        34
+      ],
+      "parts": [
+        {
+          "len": 35,
+          "foreign": 32
+        },
+        {
+          "len": 35,
+          "foreign": 27
+        },
+        {
+          "len": 34,
+          "foreign": 27
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 34,
+          "foreign": 30
+        },
+        {
+          "len": 35,
+          "foreign": 29
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 35,
+          "foreign": 31
+        },
+        {
+          "len": 34,
+          "foreign": 28
+        }
+      ]
+    }
+  ],
+  "freshProfileParts": [
+    {
+      "sub": 0,
+      "j": 0,
+      "len": 44
+    },
+    {
+      "sub": 0,
+      "j": 1,
+      "len": 44
+    },
+    {
+      "sub": 0,
+      "j": 2,
+      "len": 46
+    },
+    {
+      "sub": 0,
+      "j": 3,
+      "len": 46
+    },
+    {
+      "sub": 1,
+      "j": 0,
+      "len": 42
+    },
+    {
+      "sub": 1,
+      "j": 1,
+      "len": 41
+    },
+    {
+      "sub": 1,
+      "j": 2,
+      "len": 42
+    },
+    {
+      "sub": 1,
+      "j": 3,
+      "len": 41
+    },
+    {
+      "sub": 1,
+      "j": 4,
+      "len": 42
+    },
+    {
+      "sub": 1,
+      "j": 5,
+      "len": 41
+    },
+    {
+      "sub": 2,
+      "j": 0,
+      "len": 42
+    },
+    {
+      "sub": 2,
+      "j": 1,
+      "len": 42
+    },
+    {
+      "sub": 2,
+      "j": 2,
+      "len": 42
+    },
+    {
+      "sub": 2,
+      "j": 3,
+      "len": 42
+    },
+    {
+      "sub": 2,
+      "j": 4,
+      "len": 42
+    },
+    {
+      "sub": 2,
+      "j": 5,
+      "len": 42
+    }
+  ],
+  "levelExamsCompleted": [
+    {
+      "level": "A1",
+      "questions": 100,
+      "grammar": 25,
+      "objectives": 25
+    },
+    {
+      "level": "A2",
+      "questions": 100,
+      "grammar": 25,
+      "objectives": 25
+    },
+    {
+      "level": "B1",
+      "questions": 100,
+      "grammar": 25,
+      "objectives": 25
+    }
+  ],
+  "legacyPlanPreserved": true,
+  "mediaCount": 1569,
+  "notes": 161,
+  "activeGrammarRows": 40825,
+  "links": 372,
+  "limitations": "Generación por muestreo; no se ha probado cada combinación. Ensayo de exámenes de nivel interrumpido después de B1. No se ha ejecutado el service worker ni Firebase en producción."
+}
