@@ -1,0 +1,25 @@
+{
+  "roundTrip": {
+    "encoding": "gzip",
+    "chunks": 1,
+    "bytes": 400095
+  },
+  "invalidCount": true,
+  "encoding": true,
+  "emptyRevision": true,
+  "wrongHash": true,
+  "wrongRevision": true,
+  "missingChunk": true,
+  "corruption": true,
+  "firstSave": true,
+  "offlineQueue": true,
+  "conflictPreservedOffline": true,
+  "remoteRestore": true,
+  "localChoice": true,
+  "activeProtected": true,
+  "flushProfileIsolation": true,
+  "leaseReverify": true,
+  "leaseWatchRecovery": true,
+  "takeoverProtected": true,
+  "inactivityExpiry": true
+}

@@ -1,6 +1,6 @@
 /* WortWald 3 · Aprender jugando. Funciona sin servidor. */
 (()=>{'use strict';
-const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'153';
+const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'154';
 const ww117AuditInternal=Object.create(null);
 const WW_APP_TITLE='WortWald Deutsch '+WW_APP_RELEASE;
 const ww91Storage={getItem:k=>window.localStorage.getItem('wortwald-deutsch:'+k),setItem:(k,v)=>window.localStorage.setItem('wortwald-deutsch:'+k,v),removeItem:k=>window.localStorage.removeItem('wortwald-deutsch:'+k)};
@@ -3446,7 +3446,7 @@ routeView=function(){ww19PrevRouteView();let c=chapterById(state.chapter)||curre
  const main=document.querySelector('main.content');if(!main||main.querySelector('.ww19-chapter-intro'))return;
  const g=grammarOf(c),lead=c.introLead||'Practica alemán en una situación de '+c.theme.toLowerCase()+'.';
  const objectives=[`Utilizar el vocabulario de ${c.theme.toLowerCase()}.`, `Comprender la estructura «${g.title}» con ejemplos.`,`Escuchar, leer y producir expresiones adecuadas a ${c.level}.`,`Descubrir un aspecto cultural: ${c.cultureTitle||'Alemania'}.`];
- const hero=document.createElement('section');hero.className='ww19-chapter-intro';
+ const hero=document.createElement('section');hero.className='ww19-chapter-intro';hero.dataset.ww154Chapter=c.id;
  hero.innerHTML=`<div class="ww19-intro-heading"><img class="ww19-intro-art" src="${WW19_NEW_COVERS[c.id]||themeArt(c)}" alt="Ilustración del fascículo ${esc(c.title)}" loading="lazy"><span class="ww19-intro-icon">${esc(c.emoji||'📖')}</span><div><span class="eyebrow">${esc(c.level)} · FASCÍCULO ${esc(c.number)}</span><h2>${esc(c.title)}</h2><p>${esc(lead)}</p></div></div><details><summary>📌 Objetivos de este fascículo</summary><ul>${objectives.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`;
  main.prepend(hero);
 };
@@ -10352,7 +10352,7 @@ function ww84LexHTML(r){return `<details class="ww84-dictionary"><summary>Uso, f
 function ww84DecorateLex(sel){for(const el of document.querySelectorAll(sel)){const h=el.querySelector('h3'),r=ww84Lex.get(ww84Key(h?.textContent));if(r&&!el.querySelector('.ww84-dictionary'))(el.querySelector('.wordbook-core')||h.parentElement).insertAdjacentHTML('beforeend',ww84LexHTML(r));}}
 const ww84Library83=libraryView;libraryView=function(){const r=ww84Library83();if(state.section!=='grammar')ww84DecorateLex('.library-list .entry');return r;};
 const ww84Wordbook83=wordbookView;wordbookView=function(){const r=ww84Wordbook83();ww84DecorateLex('.wordbook-item');return r;};
-const ww84Culture83=cultureView;cultureView=function(){const r=ww84Culture83(),h=document.querySelector('.content');if(h)h.insertAdjacentHTML('afterbegin','<div class="ww84-buttons"><button class="btn btn-yellow" data-ww84-open="regions">Alemania, Austria, Suiza y otras regiones · variantes</button></div>');return r;};
+/* WW154: remove only the redundant regional shortcut from Cultura; regional entries remain available in their existing contexts. */
 let ww84Modal=null,ww84Session=null,ww84Focus=null;
 function ww84Close(){if(ww84Modal){ww84Modal.close();ww84Modal.remove();ww84Modal=null;}ww84Session=null;try{ww17ClearSound();ww84Focus?.focus();}catch{}ww84Focus=null;}
 function ww84Shell(title,body){if(!ww84Modal){ww84Focus=document.activeElement;ww84Modal=document.createElement('dialog');ww84Modal.className='ww84-modal';ww84Modal.setAttribute('aria-labelledby','ww84-title');ww84Modal.addEventListener('cancel',e=>{e.preventDefault();ww84Close();});document.body.appendChild(ww84Modal);ww84Modal.showModal();}ww84Modal.innerHTML=`<div class="ww84-modal-head"><h2 id="ww84-title" tabindex="-1">${esc(title)}</h2><button class="btn btn-outline" data-ww84-close="1" aria-label="Cerrar laboratorio">×</button></div><div class="ww84-body">${body}</div>`;ww84Modal.querySelector('#ww84-title')?.focus();ww84Modal.scrollTop=0;}
@@ -11976,6 +11976,31 @@ const ww153Eq152=ww11Equivalent;
 ww11Equivalent=function(q,v,e){if(q?.skill==='grammar'&&Array.isArray(q.choices)&&q.choices.includes(q.answer)&&String(e??q.answer)===String(q.answer))return String(v??'')===String(q.answer);return ww153Eq152(q,v,e);};
 ww137RowCache.clear();ww36Cache.clear();ww61Cache.clear();WW55_PL_CACHE.clear();
 
+/* WW154: objective text is derived from the effective curriculum and lexical scope, not the historical primary note. */
+ww31ChapterGoals=function(c){
+ const ids=ww126Lex(c).ids,rows=ids.map(i=>c.words[i]);
+ const examples=[...new Set([...rows.filter(w=>!w.ww30IntroducedEarlier),...rows].map(w=>w.de))].slice(0,5);
+ const notes=ww137Ids(c).map(id=>({id,title:ww137NotesById.get(id)?.title})).filter(n=>n.title);
+ const format=ns=>ns.map(n=>'«'+n.title+'»').join('; ');
+ const added=notes.filter(n=>WW137_FIRST[n.id]===c.id),assigned=notes.filter(n=>WW137_FIRST[n.id]!==c.id);
+ const grammar=[added.length?'Introducir '+format(added)+'.':'',assigned.length?'Aplicar '+format(assigned)+'.':''].filter(Boolean).join(' ');
+ const phrase=(c.listen||[]).find(x=>x.de&&x.es)?.de;
+ const cultural=String(c.cultureTitle||c.theme||'').trim();
+ return [
+  {icon:'📚',name:'Vocabulario',detail:`Reconocer y utilizar las ${ids.length} referencias léxicas asignadas al fascículo${examples.length?': por ejemplo, '+examples.join(', '):''}.`,what:'Comprenderlas al leer y escuchar; recuperarlas al escribir.'},
+  {icon:'💬',name:'Comunicación',detail:`Comprender el relato «${c.title}» y los textos y audios de ${c.theme.toLocaleLowerCase('es')}.`,what:'Responder a preguntas de comprensión y producir expresiones guiadas.'+(phrase?' Ejemplo: «'+phrase+'».':'')},
+  {icon:'📐',name:'Gramática',detail:grammar,what:'Practicar los objetivos asignados en Gramática y aplicarlos en el desafío. '+(c.id==='A1-01'?'Consolidación refuerza solo este fascículo.':'El repaso de fascículos anteriores se reserva a Consolidación.')},
+  {icon:'🏛️',name:'Cultura',detail:`Comprender la nota cultural «${cultural}».`,what:'Identificar sus hechos y situarlos en su contexto.'}
+ ];
+};
+ww31Objectives=function(){
+ if(state.view!=='route')return;
+ const hero=document.querySelector('.ww19-chapter-intro[data-ww154-chapter]'),block=hero?.querySelector('details');
+ const c=chapterById(hero?.dataset.ww154Chapter);if(!block||!c)return;
+ block.querySelectorAll('ul,.ww31-objective-grid').forEach(el=>el.remove());
+ const rows=ww31ChapterGoals(c),div=document.createElement('div');div.className='ww31-objective-grid';
+ div.innerHTML=rows.map(g=>`<article class="ww31-objective"><h4>${g.icon} ${esc(g.name)}</h4><p>${esc(g.detail)}</p><small>${esc(g.what)}</small></article>`).join('');block.appendChild(div);
+};
 /* WW92: Firebase identity is bound to a separate local learning profile. */
 const ww92Auth=window.WW92Auth.create({profiles:ww92Profiles,currentId:ww79Id,switchProfile:ww79Switch,refreshControls:ww92RefreshProfileControls,onState:ww117AuthState,beforeForcedLogout:async()=>{if(ww12DevMode)ww12ToggleDev();ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente; exporta tu progreso.');},beforeLogout:async()=>{if(ww12DevMode)throw Error('Sal del modo de pruebas antes de cerrar sesión.');ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente.');const ok=await Promise.race([ww95Cloud.flush(),new Promise(r=>setTimeout(()=>r(false),6000))]);if(!ok&&!confirm('La copia en la nube no se ha confirmado. El progreso está guardado en este dispositivo. ¿Cerrar sesión igualmente?'))throw Error('Cierre de sesión cancelado.');}});
 if(progress.active&&progress.active.at<progress.active.queue.length){state.view='lesson';}if(!progress.active&&progress.placement)state.view=progress.placement.mode==='ww59'?'ww59Exam':'placement';render();

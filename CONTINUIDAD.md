@@ -1,3 +1,12 @@
+# Continuidad 154 — mantenimiento
+
+- Base 153. Solicitud real tras publicar: retirar el atajo de variantes regionales de Cultura, actualizar «Objetivos de este fascículo», reparar falsos conflictos de guardado automático. Ver AUDITORIA_154.md y CHECKLIST_PUBLICACION_154.md.
+- Objetivos derivados de `ww137Ids(c)`, `WW137_FIRST`, `ww137NotesById` y `ww126Lex(c)`, misma cuadrícula. 251 fascículos, 161 fichas, 372 asignaciones, 42.531 preguntas sin reindexar, 1.569 recursos. No cambiar otros aspectos de interfaz sin autorización. Repaso histórico exclusivamente en Consolidación dentro de la ruta; A1-01 tres partes nuevas de 100; no renumerar planes iniciados.
+- Nube: comparación por contenido y JSON canónico estricto, registro local de escritura antes de transacción, reevaluación de conflicto y recuperación de confirmación perdida. Mantener revisión transaccional, sesión, UID, respaldo de copias, protecciones de almacenamiento. No resolver divergencias reales por fecha/XP. Formato de progreso y Firestore sin cambios. Pruebas simuladas superadas; el conflicto específico del usuario no puede determinarse sin las copias reales. Validar en instalación publicada.
+- Parche directo 153→154, acumulativo 144→154 y ZIP completo. Conservar configuración real y dominio/ruta. No borrar progreso. Mantener 153 como base de la fase principal; 154 es mantenimiento por incidencias, no nueva ampliación pedagógica.
+
+---
+
 # Continuidad 153 — requisitos vigentes
 
 - Candidata estable, base 152, 42.531 preguntas sin reindexar; 161 objetivos, 372 vínculos, 251 fascículos, 1.569 multimedia. Ver AUDITORIA_153.md, EDITORIAL_153.json y pruebas.

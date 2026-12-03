@@ -1,0 +1,49 @@
+{
+  "partialDeploymentError": "Archivo incompleto o de otra versión: index.html",
+  "partialDeploymentRejected": true,
+  "install154": {
+    "oldCachePreserved": true,
+    "networkFiles": 6,
+    "release": {
+      "version": "154",
+      "scope": "https://test.invalid/deutsch/"
+    }
+  },
+  "twoTabRefusal": "Cierra las otras pestañas o ventanas de WortWald Deutsch y vuelve a pulsar Actualizar.",
+  "activation": true,
+  "initialStatus": {
+    "type": "WWM_CACHE_RESULT",
+    "done": 1583,
+    "total": 1583,
+    "ok": true
+  },
+  "fullDownload": {
+    "type": "WWM_CACHE_RESULT",
+    "done": 1583,
+    "total": 1583,
+    "ok": true
+  },
+  "cacheIsolation": [
+    "wortwald-deutsch-154:https://test.invalid/deutsch/",
+    "wortwald-deutsch-155:https://test.invalid/deutsch/",
+    "wortwald-deutsch-149:https://test.invalid/otro/",
+    "unrelated"
+  ],
+  "corruptDetected": {
+    "type": "WWM_CACHE_RESULT",
+    "done": 1582,
+    "total": 1583,
+    "ok": false
+  },
+  "corruptServerRejected": "Archivo incompleto o de otra versión: media-kultur/kultur-A1-06.webp",
+  "repair": true,
+  "mixedReleaseRejected": true,
+  "manifestRecovered": true,
+  "manifestMixedReleaseRejected": true,
+  "offline": {
+    "navigation": true,
+    "media": true,
+    "all": 1583
+  },
+  "bypass": true
+}

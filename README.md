@@ -1,3 +1,9 @@
+# WortWald Deutsch 154 — mantenimiento
+
+Base 153. Se retira el atajo regional de Cultura, se actualizan los objetivos de todos los fascículos según currículo efectivo y se corrigen falsos conflictos de nube (contenido, marcador de escritura y reevaluación). Conflictos realmente distintos siguen protegidos. Interfaz restante, banco gramatical, ruta y progreso sin cambios. Parche 153→154, acumulativo 144→154 y PWA completa. Ver AUDITORIA_154.md y CHECKLIST_PUBLICACION_154.md. Pruebas simuladas superadas; validar el guardado real tras publicar.
+
+---
+
 # WortWald Deutsch 153 — Candidata estable
 
 Base 152. Auditoría final: 42.531 preguntas, 29 consignas precisadas, 13 variantes escritas, corrector de opciones gramaticales exacto, traducciones corregidas. Interfaz y requisitos curriculares intactos. Pruebas estructurales y simuladas superadas; publicación real pendiente. Ver AUDITORIA_153.md y CHECKLIST_PUBLICACION_153.md. PWA completa y parche acumulativo 144 → 153.
