@@ -1,0 +1,24 @@
+# WortWald Deutsch 144 — Correcciones de ruta y microlecciones
+
+Base 143. Parche directo desde 143 (no 131), según la última petición del usuario.
+
+## Cambios autorizados
+
+1. El bloque de gramática relacionada desaparece de la ruta principal. La Guía del fascículo conserva «Abrir gramática» y «Leer la postal cultural». Las notas complementarias completas se muestran dentro del dossier de gramática junto a la principal, usando el estilo existente. No se toca cultura, CSS, ni navegación general.
+2. Se anula la subdivisión adicional WW140 en las nuevas planificaciones, conservando su control de ámbito, cuotas gramaticales, etapas y bancos. Objetivo 100 actividades de cola, rango 50–150, máximo seis partes nuevas por etapa ordinaria. La división busca límites seguros de presentación y conversación. Si un total supera 900, se retiran únicamente actividades redundantes de la cola de ese intento, nunca del banco; si no cabe contenido imprescindible, se informa en vez de cortarlo silenciosamente. Se intenta mantener además al menos 50 elementos evaluables; los elementos de presentación y los juegos con varias parejas no equivalen uno a uno a preguntas evaluables. La cifra prevista se confirma al preparar. Las repeticiones de error y reparaciones en ejecución no son parte del tamaño inicial. Planes antiguos, incluso >6 partes, se conservan hasta finalizar; no renumerar el historial.
+3. Las casillas existentes tienen semántica accesible de botón, título, clic y teclado (Enter/espacio). Una parte desbloqueada se inicia o reanuda. Una verde se repite de forma independiente, con una nueva selección reconstruida del ámbito de la etapa y límites aproximados según tamaños históricos. No se reproducen necesariamente las preguntas originales ni se garantiza identidad literal de objetivos específicos de una parte histórica (no se almacenaban sus colas). El progreso original, nota, partes verdes e índice del plan permanecen intactos al finalizar o fallar. Los bloqueos de partes iniciales se mantienen. Si ya hay dos sesiones abiertas, se evita abrir una tercera para no sobreescribirlas. Las repeticiones mantienen el comportamiento ordinario de las estadísticas de respuestas; no se añade una nota de lección ni se avanza a la siguiente. La vuelta al fascículo usa los controles existentes. 
+
+## Verificación
+
+- 161 notas, 41.392 filas del banco, 372 vinculaciones, sin modificaciones.
+- 2.008 estimaciones de etapas ordinarias (251 × 8), todas dentro de 50–150 y máximo 6; no equivale a generar todos los planes.
+- 15 planes reales, 32 microlecciones preparadas, 3.189 actividades, rango 69–131; elementos evaluables 64–131. Todos cumplen el filtro de ámbito. Ocho etapas de A1-01, gramática de A1-14, A2-06, B1-19, B2-19, C1-31, C2-29 y Consolidación de A2-06. Primera parte gramatical A1-01 con 4 notas y 18 ejercicios obligatorios. 
+- Chromium real mediante inyección del HTML/CSS y scripts locales; ancho 1360 y 390. Guía A1-01 con las tres notas complementarias, cero bloque extra en ruta. Clic y teclado sobre partes 2, 3, 1, con calificación original simulada 93% intacta. Reanudación de parte pendiente tras repetir otra y fallarla: mismo cursor, contenido y orden, plan pendiente intacto; solo dos marcas de presentación del render se añaden al mostrar una pregunta. Se conserva un plan antiguo de siete partes de 40 elementos y se mantiene normalizable. No se ha recorrido manualmente cada pregunta ni probado Firebase o instalación PWA real. Las pruebas de planes se realizaron antes de ajustes finales exclusivos de repetición/acceso; las pruebas de navegación se repitieron después.
+- 1.569 recursos de inventario y los archivos previos de multimedia conservados byte a byte; 1.014 hashes de arte comprobados. Firebase, reglas, perfiles, sesión, datos y lexicón sin cambios. No se cambia el banco ni se elimina ninguna pregunta.
+
+## Próximos pasos recomendados (no autorizados por esta entrega)
+
+145: probar la 144 con los perfiles reales, móviles y distintos navegadores; revisar incidencias de reanudación, cambio de dispositivo, instalación offline y generación más amplia de planes. Valorar identificadores persistentes ligeros para reconstruir los objetivos exactos de una microlección futura si el usuario desea esta mejora; no modificar esquema de progreso sin autorización.
+146: ampliación editorial de A1/A2 con preguntas elaboradas, conservando las válidas existentes.
+147: ampliación B1/B2; 148: C1/C2; 149: refuerzo de objetivos poco representados, revisión lingüística y de distractores; posible reutilización de las 1.671 filas anticipadas solo en el nivel correcto y previa revisión.
+Posterior: auditoría de calidad de las 251 portadas, 251 imágenes culturales y 676 viñetas principales; resolución, continuidad y personajes. Consolidación de código y pruebas técnicas completas, sin rediseño ni cambio del motor no autorizado.

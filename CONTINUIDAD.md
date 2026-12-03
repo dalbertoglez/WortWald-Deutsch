@@ -1,3 +1,13 @@
+# Continuidad 144 — requisitos vigentes
+
+- Base de distribución confirmada por el usuario: 143; entregar actualización desde la última versión que indique, sin asumir 131.
+- Cambios aprobados y aplicados: gramática complementaria únicamente dentro de la guía existente; objetivo 100 actividades, rango 50–150 y máximo seis microlecciones por etapa nueva; casillas disponibles pulsables para iniciar/reanudar/repetir de forma independiente. No renumerar planes iniciados. Las partes históricas se reconstruyen aproximadamente, no se conserva su cola exacta. La calificación original y el plan pendiente no se alteran al practicar una parte verde. 
+- Repaso de otros fascículos exclusivamente en Consolidación dentro de la ruta; notas vinculadas son objetivos actuales. No tocar otras reglas de evaluación.
+- No eliminar preguntas válidas masivamente. Mantener el banco de 41.392 y ampliar con preguntas originales. No tocar interfaz ni motor sin autorización explícita; conservar Firebase, progreso, dominio/ruta, `.git` y configuración Firebase real excluida.
+- Próxima fase: pruebas reales de 144, después ampliación editorial A1/A2, B1/B2, C1/C2 y transversal; revisión visual y consolidación técnica. Ver `AUDITORIA_144.md` para alcance y límites de las pruebas.
+
+---
+
 # Continuidad WortWald Deutsch 143 — Ampliación editorial
 
 - Base 142; actualización acumulativa desde 131. 41.392 filas gramaticales activas: se conservan las 31.908 anteriores, se recuperan las 9.045 archivadas de la 142 y se añaden 439 preguntas originales (47 bancos; tres propuestas omitidas por coincidencia). 161 notas, 372 vinculaciones intactas.

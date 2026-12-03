@@ -1,0 +1,665 @@
+{
+  "release": "144",
+  "base": "143",
+  "scope": "Chromium real con HTML y scripts locales inyectados, almacenamiento simulado, sin navegación de red ni arranque Firebase/service worker. Los planes se probaron antes del ajuste exclusivamente de navegación/reconstrucción de repetición; las pruebas finales de interfaz y repetición se ejecutaron después. No es una prueba de despliegue.",
+  "stats": {
+    "notes": 161,
+    "rows": 41392,
+    "links": 372
+  },
+  "estimates": {
+    "n": 2008,
+    "invalid": []
+  },
+  "preparedPlans": [
+    {
+      "cid": "A1-01",
+      "sub": 0,
+      "raw": [
+        85,
+        85
+      ],
+      "parts": [
+        {
+          "count": 85,
+          "evaluated": 64,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 89,
+          "evaluated": 79,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 1,
+      "raw": [
+        85,
+        85
+      ],
+      "parts": [
+        {
+          "count": 85,
+          "evaluated": 73,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 93,
+          "evaluated": 85,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 2,
+      "raw": [
+        113,
+        113,
+        113
+      ],
+      "parts": [
+        {
+          "count": 113,
+          "evaluated": 97,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 113,
+          "evaluated": 92,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 113,
+          "evaluated": 113,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 3,
+      "raw": [
+        115,
+        115,
+        114
+      ],
+      "parts": [
+        {
+          "count": 115,
+          "evaluated": 114,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 115,
+          "evaluated": 115,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 114,
+          "evaluated": 114,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 4,
+      "raw": [
+        88,
+        87,
+        88,
+        87
+      ],
+      "parts": [
+        {
+          "count": 101,
+          "evaluated": 97,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 18,
+          "cards": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ]
+        },
+        {
+          "count": 89,
+          "evaluated": 89,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 8,
+          "cards": []
+        },
+        {
+          "count": 92,
+          "evaluated": 92,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 8,
+          "cards": []
+        },
+        {
+          "count": 92,
+          "evaluated": 91,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 8,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 5,
+      "raw": [
+        131
+      ],
+      "parts": [
+        {
+          "count": 131,
+          "evaluated": 131,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 6,
+      "raw": [
+        120,
+        120
+      ],
+      "parts": [
+        {
+          "count": 120,
+          "evaluated": 120,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 120,
+          "evaluated": 120,
+          "scope": true,
+          "objectives": [],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-01",
+      "sub": 7,
+      "raw": [
+        101,
+        101,
+        101,
+        101,
+        100
+      ],
+      "parts": [
+        {
+          "count": 101,
+          "evaluated": 101,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 101,
+          "evaluated": 101,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 101,
+          "evaluated": 101,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 101,
+          "evaluated": 101,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 100,
+          "evaluated": 100,
+          "scope": true,
+          "objectives": [
+            "pronombres",
+            "sein",
+            "presente",
+            "orden"
+          ],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "A1-14",
+      "sub": 4,
+      "raw": [
+        85
+      ],
+      "parts": [
+        {
+          "count": 85,
+          "evaluated": 82,
+          "scope": true,
+          "objectives": [
+            "dativo",
+            "a1-pronombres-dativo"
+          ],
+          "required": 13,
+          "cards": [
+            "dativo",
+            "a1-pronombres-dativo"
+          ]
+        }
+      ]
+    },
+    {
+      "cid": "A2-06",
+      "sub": 4,
+      "raw": [
+        81
+      ],
+      "parts": [
+        {
+          "count": 81,
+          "evaluated": 78,
+          "scope": true,
+          "objectives": [
+            "a2-dass",
+            "ww32-satzklammer"
+          ],
+          "required": 8,
+          "cards": [
+            "a2-dass",
+            "ww32-satzklammer"
+          ]
+        }
+      ]
+    },
+    {
+      "cid": "A2-06",
+      "sub": 7,
+      "raw": [
+        105,
+        104,
+        105,
+        104
+      ],
+      "parts": [
+        {
+          "count": 105,
+          "evaluated": 105,
+          "scope": true,
+          "objectives": [
+            "acusativo",
+            "plurales",
+            "sein-haben",
+            "ww32-satzklammer",
+            "ww58-irregular",
+            "presente",
+            "dativo",
+            "a2-wechsel",
+            "articulos",
+            "sein",
+            "a2-praeteritum",
+            "a2-dass",
+            "preposiciones",
+            "a1-pronombres-dativo",
+            "separables",
+            "ww59-posspron"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 104,
+          "evaluated": 104,
+          "scope": true,
+          "objectives": [
+            "plurales",
+            "ww32-satzklammer",
+            "separables",
+            "a2-wechsel",
+            "a2-dass",
+            "ww58-impersonal",
+            "a2-praeteritum",
+            "sein-haben",
+            "articulos",
+            "ww59-posspron",
+            "presente",
+            "modales",
+            "orden"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 105,
+          "evaluated": 105,
+          "scope": true,
+          "objectives": [
+            "orden",
+            "sein",
+            "acusativo",
+            "a1-pronombres-dativo",
+            "separables",
+            "ww59-posspron",
+            "presente",
+            "a2-perfekt",
+            "ww32-satzklammer",
+            "a2-praeteritum",
+            "ww58-impersonal",
+            "ww19-a1-esgibt",
+            "preposiciones"
+          ],
+          "required": 0,
+          "cards": []
+        },
+        {
+          "count": 104,
+          "evaluated": 104,
+          "scope": true,
+          "objectives": [
+            "modales",
+            "sein",
+            "a2-perfekt",
+            "ww19-a1-esgibt",
+            "a2-praeteritum",
+            "a2-wechsel",
+            "dativo",
+            "a1-pronombres-dativo",
+            "orden",
+            "acusativo",
+            "preposiciones",
+            "a2-dass",
+            "separables",
+            "ww32-satzklammer"
+          ],
+          "required": 0,
+          "cards": []
+        }
+      ]
+    },
+    {
+      "cid": "B1-19",
+      "sub": 4,
+      "raw": [
+        90
+      ],
+      "parts": [
+        {
+          "count": 90,
+          "evaluated": 86,
+          "scope": true,
+          "objectives": [
+            "ww19-b1-genitiv",
+            "ww58-genprep",
+            "ww59-mixednoun"
+          ],
+          "required": 12,
+          "cards": [
+            "ww19-b1-genitiv",
+            "ww58-genprep",
+            "ww59-mixednoun"
+          ]
+        }
+      ]
+    },
+    {
+      "cid": "B2-19",
+      "sub": 4,
+      "raw": [
+        76
+      ],
+      "parts": [
+        {
+          "count": 76,
+          "evaluated": 73,
+          "scope": true,
+          "objectives": [
+            "b2-relativ-praep",
+            "ww59-unless"
+          ],
+          "required": 8,
+          "cards": [
+            "b2-relativ-praep",
+            "ww59-unless"
+          ]
+        }
+      ]
+    },
+    {
+      "cid": "C1-31",
+      "sub": 4,
+      "raw": [
+        69
+      ],
+      "parts": [
+        {
+          "count": 69,
+          "evaluated": 66,
+          "scope": true,
+          "objectives": [
+            "c1-nominalstil",
+            "ww58-wordformation",
+            "c1-partizipialgruppen"
+          ],
+          "required": 12,
+          "cards": [
+            "c1-nominalstil",
+            "ww58-wordformation",
+            "c1-partizipialgruppen"
+          ]
+        }
+      ]
+    },
+    {
+      "cid": "C2-29",
+      "sub": 4,
+      "raw": [
+        86
+      ],
+      "parts": [
+        {
+          "count": 86,
+          "evaluated": 83,
+          "scope": true,
+          "objectives": [
+            "c2-29",
+            "c1-sofern-soweit"
+          ],
+          "required": 8,
+          "cards": [
+            "c2-29",
+            "c1-sofern-soweit"
+          ]
+        }
+      ]
+    }
+  ],
+  "preparedParts": 32,
+  "preparedQueueItems": 3189,
+  "rangeActivities": [
+    69,
+    131
+  ],
+  "rangeEvaluableQueueItems": [
+    64,
+    131
+  ],
+  "guide": [
+    {
+      "viewport": [
+        1360,
+        900
+      ],
+      "notes": [
+        "🦉 Sein: ser y estar en presente",
+        "🦉 Presente de verbos regulares",
+        "🦉 Orden de palabras: verbo en segundo lugar"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "notes": [
+        "🦉 Sein: ser y estar en presente",
+        "🦉 Presente de verbos regulares",
+        "🦉 Orden de palabras: verbo en segundo lugar"
+      ]
+    }
+  ],
+  "replay": [
+    {
+      "part": 1,
+      "length": 118,
+      "scope": true,
+      "score": {
+        "percent": 93,
+        "at": "2026-12-01"
+      }
+    },
+    {
+      "part": 2,
+      "length": 117,
+      "scope": true,
+      "score": {
+        "percent": 93,
+        "at": "2026-12-01"
+      }
+    },
+    {
+      "part": 0,
+      "length": 128,
+      "scope": true,
+      "score": {
+        "percent": 93,
+        "at": "2026-12-01"
+      }
+    }
+  ],
+  "partialReplay": {
+    "indexPreserved": true,
+    "questionContentAndOrderPreserved": true,
+    "allowedRenderFlags": [
+      "ww52Fixed",
+      "ww24RoleFixed"
+    ],
+    "failedReplayPreservesPaused": true,
+    "blockedFuture": true,
+    "exactResumeAt": 2
+  },
+  "legacy": {
+    "same": true,
+    "count": 7,
+    "normalized": true
+  },
+  "pageErrors": [],
+  "limitations": [
+    "Estimaciones de 2008 etapas no equivalen a su generación exhaustiva.",
+    "Las reconstrucciones históricas usan tamaños y límites aproximados del contenido, no preguntas originales persistidas.",
+    "Las repeticiones por errores y protecciones durante la ejecución pueden aumentar la cola.",
+    "No se han verificado el despliegue PWA, Firebase ni dispositivos físicos."
+  ],
+  "preservation": {
+    "mediaFilesUnchanged": 1569,
+    "artHashesChecked": 1014,
+    "engineOnlyAuthorizedDeltaAndRelease": true,
+    "authCloudProfilesSessionRulesDataUnchanged": true,
+    "bankNotesLinksUnchanged": true
+  }
+}

@@ -1,9 +1,10 @@
 {
-  "version": "143",
+  "version": "144",
   "media": "external",
   "resources": 1569,
   "edition": "deutsch",
   "reuseMediaFrom": [
+    "143",
     "142",
     "141",
     "140",
@@ -111,22 +112,23 @@
     "139": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655",
     "140": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655",
     "141": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655",
-    "142": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655"
+    "142": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655",
+    "143": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655"
   },
   "sha256": {
-    "index.html": "d43db5fc4317fddf77f1e1b783aa3ec1adbb7f0686ac9ddbd669806c426e87c4",
+    "index.html": "e366854b08e6a53158a68e2e57c4ced8f7afe1d7e83c1732bd9a9216096ebe9a",
     "manifest.webmanifest": "9677ff577e8b59a74a0a0dc9b041c84f9e66a491e53c43ecf049b9090b0a3f2d",
     "icons/icon-192.png": "249d3dc1eeccacee043f34d68fc9cb9740a922cb4b265e204c6adfd1c9312356",
     "icons/icon-512.png": "ef01bb58133cf8d4f38d82bfac0eb3e3a26747baa03ee6cfd4f90c84a6d0cbab",
     "media37.json": "a13efb09e9d5da1f6799f1b477f946593f38f0c6a437b6831a65c5be279c1655",
-    "pwa.js": "dbdc2e24b3b5e106b995d15b7da0066aad49e8a9b6dc60102ddbf2464423f355",
+    "pwa.js": "42c848126be6893730dca6be805922c94c7c93a1587a3a3b927fe00da5677c4d",
     "profiles.js": "98e6df863fa1bd533b22d9628607b6f7264666930983b3ebf3fa2d0250855764",
     "session.js": "c23ca74e51c640329cd138895ab4e101059dc9de7a21edfb2d5ca7912331a323",
     "auth.js": "fecb78cdae50be4061cc73cf454a187b9d0485dec7903263a815ea3786c9ae1f",
     "cloud.js": "5b875c9aea2c44ebf99e66cf7e613c265deb32d03ea421a32056924b1fe75388",
     "wortwald-data.js": "9fce278891d5dd537c7df3bd52d4494c5bbfe2fb77bde2b39f65787558dd50aa",
     "lexicon-examples.js": "ae65955fdeca46c474aae6369bcacb50a3c73070de4d6860bb49a4f5e0d7a8a3",
-    "wortwald-engine.js": "ed73dfdbf43cdb24b4ad14f8934699b31aa254823290a51a33d63bd2557f896b"
+    "wortwald-engine.js": "0c037e6b58c80c12ca03726804dea3dec2714cc53f6cefdc5df8695bce42b0a8"
   },
   "newArtSha256": {
     "media69/ww95-A1-17.webp": "0c2f65fe6fe87287ff8941bdd88ab2fdda9f4e88da1de14e36add73360019b3b",
@@ -1144,5 +1146,5 @@
     "./media71/comic-C2-29-1t00k0g-3.webp": "c27e64dadf4800ebffd7f7f11ff0435bac808f3239ff253ad1de94c8f9b28de4",
     "./media71/comic-C2-29-1t00k0g-4.webp": "ab72bd7be542bade1158f825e3eb1a6e6cee3dfabf3d10719fab2a1a0dfea29f"
   },
-  "title": "WortWald Deutsch 143"
+  "title": "WortWald Deutsch 144"
 }

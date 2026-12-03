@@ -1,3 +1,9 @@
+# WortWald Deutsch 144 — Ruta y microlecciones
+
+Guía de gramática integrada, planificación 50–150/100/6 y acceso por casillas; bancos e imágenes intactos. Actualización directa desde 143. Ver AUDITORIA_144.md y PRUEBAS_REGRESION_144.json. Conservar configuración Firebase real y .git.
+
+---
+
 # WortWald Deutsch 143 — Ampliación editorial
 
 41.392 preguntas gramaticales activas, 9.045 recuperadas y 439 nuevas. Consultar AUDITORIA_143.md y CONTINUIDAD.md. Conservar configuración Firebase real y .git.
