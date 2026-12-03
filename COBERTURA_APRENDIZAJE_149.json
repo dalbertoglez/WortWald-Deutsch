@@ -1,0 +1,47 @@
+{
+  "version": "149",
+  "base": "148",
+  "cumulativeBase": "144",
+  "activeRows": 42194,
+  "plansTested": 14,
+  "partsTested": 38,
+  "activitiesTested": 3878,
+  "grammarActivitiesTested": 846,
+  "repeatedGrammarRowsWithinPlan": 0,
+  "previousChapterActivitiesInConsolidation": 1639,
+  "scopeViolations": 0,
+  "extraScopeParts": 8,
+  "extraScopeViolations": 0,
+  "extraScopeErrors": [],
+  "bookletExamsTested": 6,
+  "bookletExamsPassed": 6,
+  "examGrammarSectionsTested": 251,
+  "examGrammarSectionsPassed": 251,
+  "rotationModelComparisons": 483,
+  "rotationModelTotals": {
+    "oldDup": 706,
+    "newDup": 0,
+    "oldCov": 4461,
+    "newCov": 5607
+  },
+  "persistence": {
+    "historyPreserved": true,
+    "index": 1,
+    "firstPartCleared": true,
+    "repeats": 0
+  },
+  "examEstimatedBudgetSeconds": [
+    4531,
+    5080
+  ],
+  "studentTimingMeasured": false,
+  "psychometricDifficultyMeasured": false,
+  "integrity": {
+    "unchangedMediaAndCoreFiles": 1581,
+    "artSha256Verified": 1014,
+    "coreSha256Verified": 13,
+    "historicalRowsRetained": 42149,
+    "expectedExactDuplicateRows149": 0,
+    "quarantinePreserved": 1671
+  }
+}

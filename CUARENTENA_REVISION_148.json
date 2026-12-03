@@ -1,0 +1,29 @@
+{
+  "version": "148",
+  "status": "Conservadas fuera del motor, no reactivadas",
+  "rows": 1671,
+  "banks": {
+    "a2-dass": {
+      "rows": 839,
+      "prompts": {
+        "Verbo finito singular de werden al final de subordinada, presente.": 839
+      },
+      "reason": "Pasiva de proceso anticipada (B1), no práctica de la conjunción.",
+      "recommendedReuse": "Solo como material de inspiración para B1, una vez que la pasiva de proceso se haya introducido, no como un lote automático. La plantilla única ya está suficientemente representada en el banco; priorizar nueva práctica contextual.",
+      "newActiveA2Rows": 6,
+      "newActiveA2ContainsPassive": false
+    },
+    "a2-obwohl": {
+      "rows": 832,
+      "prompts": {
+        "Conjunción subordinante concesiva.": 832
+      },
+      "reason": "Pasiva de proceso anticipada (B1) y plantilla masiva.",
+      "recommendedReuse": "Solo como material de inspiración para B1, una vez que la pasiva de proceso se haya introducido, no como un lote automático. La plantilla única ya está suficientemente representada en el banco; priorizar nueva práctica contextual.",
+      "newActiveA2Rows": 5,
+      "newActiveA2ContainsPassive": false
+    }
+  },
+  "newActiveB1PassiveRows": 6,
+  "note": "Se revisaron las dos familias mediante sus consignas y el patrón de fuente, no se certificó lingüísticamente cada fila histórica. Las nuevas actividades de dass/weil y obwohl/trotzdem usan estructuras A2 sin pasiva."
+}

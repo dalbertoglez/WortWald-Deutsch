@@ -1,0 +1,322 @@
+{
+  "estimateBefore": {
+    "3": 150,
+    "4": 101
+  },
+  "estimates": {
+    "3": 63,
+    "4": 188
+  },
+  "plans": [
+    {
+      "id": "A1-01",
+      "initial": 300,
+      "sizes": [
+        100,
+        100,
+        100
+      ],
+      "previous": 0,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "pronombres",
+        "sein",
+        "presente",
+        "orden"
+      ],
+      "assigned": [
+        "pronombres",
+        "sein",
+        "presente",
+        "orden"
+      ],
+      "objectives": [
+        "pronombres",
+        "sein",
+        "presente",
+        "orden"
+      ],
+      "types": 23,
+      "initialProtected": 31,
+      "optimization": null
+    },
+    {
+      "id": "A1-02",
+      "initial": 198,
+      "sizes": [
+        66,
+        66,
+        66
+      ],
+      "previous": 147,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "articulos",
+        "preguntas",
+        "indefinidos"
+      ],
+      "assigned": [
+        "articulos",
+        "indefinidos",
+        "preguntas"
+      ],
+      "objectives": [
+        "articulos",
+        "sein",
+        "presente",
+        "orden",
+        "pronombres",
+        "preguntas",
+        "indefinidos"
+      ],
+      "types": 25,
+      "initialProtected": 17,
+      "optimization": {
+        "before": 198,
+        "after": 198,
+        "beforeParts": 3,
+        "protected": 17,
+        "coverage": 129,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "A2-01",
+      "initial": 184,
+      "sizes": [
+        61,
+        62,
+        61
+      ],
+      "previous": 142,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "a2-perfekt"
+      ],
+      "assigned": [
+        "a2-perfekt"
+      ],
+      "objectives": [
+        "pronombres",
+        "a2-perfekt",
+        "orden",
+        "sein",
+        "presente"
+      ],
+      "types": 24,
+      "initialProtected": 18,
+      "optimization": {
+        "before": 184,
+        "after": 184,
+        "beforeParts": 3,
+        "protected": 18,
+        "coverage": 118,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "B1-01",
+      "initial": 175,
+      "sizes": [
+        58,
+        59,
+        58
+      ],
+      "previous": 138,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "b1-weil-deshalb"
+      ],
+      "assigned": [
+        "b1-weil-deshalb"
+      ],
+      "objectives": [
+        "pronombres",
+        "sein",
+        "b1-weil-deshalb",
+        "presente",
+        "orden"
+      ],
+      "types": 23,
+      "initialProtected": 16,
+      "optimization": {
+        "before": 175,
+        "after": 175,
+        "beforeParts": 3,
+        "protected": 16,
+        "coverage": 113,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "B2-01",
+      "initial": 218,
+      "sizes": [
+        73,
+        73,
+        72
+      ],
+      "previous": 160,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "b2-zwar-aber"
+      ],
+      "assigned": [
+        "b2-zwar-aber"
+      ],
+      "objectives": [
+        "pronombres",
+        "sein",
+        "b2-zwar-aber",
+        "orden",
+        "presente"
+      ],
+      "types": 24,
+      "initialProtected": 14,
+      "optimization": {
+        "before": 218,
+        "after": 218,
+        "beforeParts": 3,
+        "protected": 14,
+        "coverage": 132,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "C1-01",
+      "initial": 213,
+      "sizes": [
+        71,
+        71,
+        71
+      ],
+      "previous": 153,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "c1-konj1-fein"
+      ],
+      "assigned": [
+        "c1-konj1-fein"
+      ],
+      "objectives": [
+        "pronombres",
+        "c1-konj1-fein",
+        "presente",
+        "orden",
+        "sein"
+      ],
+      "types": 23,
+      "initialProtected": 10,
+      "optimization": {
+        "before": 213,
+        "after": 213,
+        "beforeParts": 3,
+        "protected": 10,
+        "coverage": 129,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "C2-01",
+      "initial": 221,
+      "sizes": [
+        74,
+        74,
+        73
+      ],
+      "previous": 159,
+      "invalid": 0,
+      "dups": 0,
+      "ownIds": [
+        "c2-01"
+      ],
+      "assigned": [
+        "c2-01"
+      ],
+      "objectives": [
+        "pronombres",
+        "c2-01",
+        "orden",
+        "sein",
+        "presente"
+      ],
+      "types": 24,
+      "initialProtected": 16,
+      "optimization": {
+        "before": 221,
+        "after": 221,
+        "beforeParts": 3,
+        "protected": 16,
+        "coverage": 140,
+        "removed": 0,
+        "missing": [],
+        "fallback": false
+      }
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "A1-01",
+      "before": 601,
+      "after": 400,
+      "missing": [],
+      "protectedMissing": 0,
+      "parts": [
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": "B2-01",
+      "before": 601,
+      "after": 400,
+      "missing": [],
+      "protectedMissing": 0,
+      "parts": [
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": "C2-01",
+      "before": 601,
+      "after": 400,
+      "missing": [],
+      "protectedMissing": 0,
+      "parts": [
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "bank": 42531,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "added": 64,
+  "modes": 256,
+  "eligibility": 372,
+  "preserve": true,
+  "errors": []
+}

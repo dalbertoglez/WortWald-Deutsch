@@ -1,0 +1,920 @@
+{
+  "version": "146",
+  "criterio": "Frecuencia literal de consignas; proxy de variedad, no equivalencia semántica. La ruta incluye vinculaciones de objetivos de otros niveles.",
+  "objetivos": [
+    {
+      "id": "b1-weil-deshalb",
+      "nivel": "B1",
+      "titulo": "Causa y consecuencia: weil, denn, deshalb",
+      "introduccion": "B1-01",
+      "fasciculos": [
+        "B1-01",
+        "B1-15",
+        "B1-24",
+        "B1-27"
+      ],
+      "antes": 143,
+      "despues": 143,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 29,
+      "consignaMasRepetida": "Adverbio de consecuencia que ocupa el Vorfeld.",
+      "frecuencia": 15,
+      "proporcion": 0.1049
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "nivel": "B1",
+      "titulo": "Preguntas indirectas avanzadas: orden verbal y registro",
+      "introduccion": "B1-02",
+      "fasciculos": [
+        "B1-02",
+        "B1-30",
+        "B1-36",
+        "B1-37",
+        "B2-43"
+      ],
+      "antes": 924,
+      "despues": 928,
+      "corregidas": 0,
+      "nuevas": 4,
+      "consignasDistintas": 36,
+      "consignaMasRepetida": "Conjunción de interrogativa indirecta total.",
+      "frecuencia": 787,
+      "proporcion": 0.8481
+    },
+    {
+      "id": "b1-praeteritum",
+      "nivel": "B1",
+      "titulo": "Präteritum y Perfekt al contar una historia",
+      "introduccion": "B1-03",
+      "fasciculos": [
+        "B1-03",
+        "B1-31"
+      ],
+      "antes": 244,
+      "despues": 244,
+      "corregidas": 21,
+      "nuevas": 0,
+      "consignasDistintas": 144,
+      "consignaMasRepetida": "Elige el auxiliar correcto de machen en Perfekt, conjugado para el sujeto.",
+      "frecuencia": 6,
+      "proporcion": 0.0246
+    },
+    {
+      "id": "b1-um-zu",
+      "nivel": "B1",
+      "titulo": "Finalidad con um … zu e infinitivo con zu",
+      "introduccion": "B1-04",
+      "fasciculos": [
+        "B1-04",
+        "B1-14",
+        "B1-29",
+        "B1-34",
+        "B1-36"
+      ],
+      "antes": 945,
+      "despues": 948,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 40,
+      "consignaMasRepetida": "Partícula del infinitivo de finalidad.",
+      "frecuencia": 877,
+      "proporcion": 0.9251
+    },
+    {
+      "id": "ww58-plusquam",
+      "nivel": "B1",
+      "titulo": "Plusquamperfekt: anterioridad en el pasado",
+      "introduccion": "B1-05",
+      "fasciculos": [
+        "B1-05",
+        "B1-31",
+        "B1-35",
+        "B2-45"
+      ],
+      "antes": 916,
+      "despues": 916,
+      "corregidas": 1,
+      "nuevas": 0,
+      "consignasDistintas": 96,
+      "consignaMasRepetida": "Auxiliar de Plusquamperfekt de prüfen.",
+      "frecuencia": 194,
+      "proporcion": 0.2118
+    },
+    {
+      "id": "b1-temporals",
+      "nivel": "B1",
+      "titulo": "Temporales: bevor, nachdem y während",
+      "introduccion": "B1-05",
+      "fasciculos": [
+        "B1-05",
+        "B1-17",
+        "B1-39"
+      ],
+      "antes": 102,
+      "despues": 104,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "Plusquamperfekt en subordinada de anterioridad, auxiliar haben.",
+      "frecuencia": 70,
+      "proporcion": 0.6731
+    },
+    {
+      "id": "b1-konj2",
+      "nivel": "B1",
+      "titulo": "Konjunktiv II: deseos y situaciones hipotéticas",
+      "introduccion": "B1-06",
+      "fasciculos": [
+        "B1-06",
+        "B1-20"
+      ],
+      "antes": 324,
+      "despues": 326,
+      "corregidas": 40,
+      "nuevas": 2,
+      "consignasDistintas": 20,
+      "consignaMasRepetida": "Expresa un deseo hipotético con würde + infinitivo.",
+      "frecuencia": 72,
+      "proporcion": 0.2209
+    },
+    {
+      "id": "b1-relativpron",
+      "nivel": "B1",
+      "titulo": "Relativas II: caso interno, antecedentes y preposiciones",
+      "introduccion": "B1-07",
+      "fasciculos": [
+        "B1-07",
+        "B1-16"
+      ],
+      "antes": 166,
+      "despues": 168,
+      "corregidas": 1,
+      "nuevas": 2,
+      "consignasDistintas": 12,
+      "consignaMasRepetida": "Pronombre relativo en acusativo.",
+      "frecuencia": 108,
+      "proporcion": 0.6429
+    },
+    {
+      "id": "b1-passiv-werden",
+      "nivel": "B1",
+      "titulo": "Pasiva de proceso: werden + Partizip II",
+      "introduccion": "B1-08",
+      "fasciculos": [
+        "B1-08",
+        "B1-28",
+        "B1-38"
+      ],
+      "antes": 924,
+      "despues": 927,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 16,
+      "consignaMasRepetida": "Presente de la pasiva de proceso.",
+      "frecuencia": 769,
+      "proporcion": 0.8296
+    },
+    {
+      "id": "b1-praep-verben",
+      "nivel": "B1",
+      "titulo": "Régimen verbal: preposición y caso seleccionados por el verbo",
+      "introduccion": "B1-09",
+      "fasciculos": [
+        "B1-09"
+      ],
+      "antes": 85,
+      "despues": 85,
+      "corregidas": 21,
+      "nuevas": 0,
+      "consignasDistintas": 35,
+      "consignaMasRepetida": "Adverbio pronominal para cosa con auf.",
+      "frecuencia": 6,
+      "proporcion": 0.0706
+    },
+    {
+      "id": "ww58-dagen",
+      "nivel": "B1",
+      "titulo": "Adverbios pronominales y correlatos da(r)-/wo(r)-",
+      "introduccion": "B1-09",
+      "fasciculos": [
+        "B1-09"
+      ],
+      "antes": 944,
+      "despues": 946,
+      "corregidas": 23,
+      "nuevas": 2,
+      "consignasDistintas": 53,
+      "consignaMasRepetida": "Correlato de auf ante interrogativa indirecta.",
+      "frecuencia": 868,
+      "proporcion": 0.9175
+    },
+    {
+      "id": "b1-trotzdem",
+      "nivel": "B1",
+      "titulo": "Contraste: obwohl, trotzdem y dennoch",
+      "introduccion": "B1-10",
+      "fasciculos": [
+        "B1-10",
+        "B1-22",
+        "B1-25",
+        "B1-32"
+      ],
+      "antes": 160,
+      "despues": 160,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 29,
+      "consignaMasRepetida": "Adverbio concesivo con verbo finito en segunda posición.",
+      "frecuencia": 32,
+      "proporcion": 0.2
+    },
+    {
+      "id": "b1-adjektivendungen",
+      "nivel": "B1",
+      "titulo": "Declinación del adjetivo: tres patrones",
+      "introduccion": "B1-11",
+      "fasciculos": [
+        "B1-11",
+        "B1-33",
+        "B1-40"
+      ],
+      "antes": 1138,
+      "despues": 1141,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 117,
+      "consignaMasRepetida": "Flexión mixta de neu, nominativo masculino.",
+      "frecuencia": 20,
+      "proporcion": 0.0175
+    },
+    {
+      "id": "ww59-strongmixed",
+      "nivel": "B1",
+      "titulo": "Verbos fuertes, débiles, mixtos y formas básicas",
+      "introduccion": "B1-11",
+      "fasciculos": [
+        "B1-11"
+      ],
+      "antes": 189,
+      "despues": 189,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 34,
+      "consignaMasRepetida": "Forma de Präteritum de trinken.",
+      "frecuencia": 9,
+      "proporcion": 0.0476
+    },
+    {
+      "id": "b1-indirekte-rede",
+      "nivel": "B1",
+      "titulo": "Transmitir información con dass y verbos de opinión",
+      "introduccion": "B1-12",
+      "fasciculos": [
+        "B1-12",
+        "B1-18",
+        "B1-21",
+        "B1-26",
+        "B1-41",
+        "B1-43"
+      ],
+      "antes": 64,
+      "despues": 64,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 21,
+      "consignaMasRepetida": "Perfekt de prüfen en subordinada.",
+      "frecuencia": 24,
+      "proporcion": 0.375
+    },
+    {
+      "id": "b1-lassen",
+      "nivel": "B1",
+      "titulo": "Lassen I: permitir y encargar una acción",
+      "introduccion": "B1-13",
+      "fasciculos": [
+        "B1-13"
+      ],
+      "antes": 936,
+      "despues": 938,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 35,
+      "consignaMasRepetida": "Infinitivo sin zu en construcción causativa; verbo ändern.",
+      "frecuencia": 222,
+      "proporcion": 0.2367
+    },
+    {
+      "id": "ww59-reciprocal",
+      "nivel": "B1",
+      "titulo": "Reciprocidad y reflexividad: einander, sich",
+      "introduccion": "B1-15",
+      "fasciculos": [
+        "B1-15",
+        "B1-42"
+      ],
+      "antes": 112,
+      "despues": 114,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 5,
+      "consignaMasRepetida": "Pronombre recíproco invariable (unos a otros), no reflexivo ambiguo.",
+      "frecuencia": 64,
+      "proporcion": 0.5614
+    },
+    {
+      "id": "ww59-articles-zero",
+      "nivel": "B1",
+      "titulo": "Artículo cero: materia, profesión y nombres propios",
+      "introduccion": "B1-16",
+      "fasciculos": [
+        "B1-16"
+      ],
+      "antes": 84,
+      "despues": 84,
+      "corregidas": 23,
+      "nuevas": 0,
+      "consignasDistintas": 3,
+      "consignaMasRepetida": "Profesión predicativa sin modificación.",
+      "frecuencia": 51,
+      "proporcion": 0.6071
+    },
+    {
+      "id": "ww59-diminutive",
+      "nivel": "B1",
+      "titulo": "Diminutivos, sufijos nominales y género",
+      "introduccion": "B1-18",
+      "fasciculos": [
+        "B1-18"
+      ],
+      "antes": 138,
+      "despues": 140,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 5,
+      "consignaMasRepetida": "Género neutro de diminutivo en -chen o -lein.",
+      "frecuencia": 90,
+      "proporcion": 0.6429
+    },
+    {
+      "id": "ww19-b1-genitiv",
+      "nivel": "B1",
+      "titulo": "El genitivo: pertenencia, nombres y expresiones",
+      "introduccion": "B1-19",
+      "fasciculos": [
+        "B1-19"
+      ],
+      "antes": 168,
+      "despues": 168,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "Artículo definido en genitivo singular.",
+      "frecuencia": 120,
+      "proporcion": 0.7143
+    },
+    {
+      "id": "ww58-genprep",
+      "nivel": "B1",
+      "titulo": "Preposiciones de genitivo: wegen, trotz, während, statt",
+      "introduccion": "B1-19",
+      "fasciculos": [
+        "B1-19"
+      ],
+      "antes": 138,
+      "despues": 138,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 9,
+      "consignaMasRepetida": "Genitivo del artículo definido según el sustantivo.",
+      "frecuencia": 98,
+      "proporcion": 0.7101
+    },
+    {
+      "id": "ww59-mixednoun",
+      "nivel": "B1",
+      "titulo": "Flexión nominal débil y mixta: genitivos especiales",
+      "introduccion": "B1-19",
+      "fasciculos": [
+        "B1-19"
+      ],
+      "antes": 198,
+      "despues": 200,
+      "corregidas": 76,
+      "nuevas": 2,
+      "consignasDistintas": 35,
+      "consignaMasRepetida": "Genitivo singular de Name.",
+      "frecuencia": 9,
+      "proporcion": 0.045
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "nivel": "B1",
+      "titulo": "Lassen II: posibilidad, abstención y Perfekt",
+      "introduccion": "B1-23",
+      "fasciculos": [
+        "B1-23"
+      ],
+      "antes": 942,
+      "despues": 942,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 33,
+      "consignaMasRepetida": "Infinitivo sin zu en construcción causativa; verbo prüfen.",
+      "frecuencia": 226,
+      "proporcion": 0.2399
+    },
+    {
+      "id": "ww58-correlation",
+      "nivel": "B1",
+      "titulo": "Conjunciones dobles: sowohl, weder, entweder, nicht nur",
+      "introduccion": "B1-30",
+      "fasciculos": [
+        "B1-30"
+      ],
+      "antes": 168,
+      "despues": 168,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 12,
+      "consignaMasRepetida": "Correlato negativo de weder.",
+      "frecuencia": 60,
+      "proporcion": 0.3571
+    },
+    {
+      "id": "ww19-b1-berichten-behaupten",
+      "nivel": "B1",
+      "titulo": "Verbos de comunicación con dass y zu",
+      "introduccion": "B1-35",
+      "fasciculos": [
+        "B1-35"
+      ],
+      "antes": 189,
+      "despues": 189,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 11,
+      "consignaMasRepetida": "Infinitivo perfecto del verbo transitivo ändern.",
+      "frecuencia": 40,
+      "proporcion": 0.2116
+    },
+    {
+      "id": "ww32-tekamolo",
+      "nivel": "B1",
+      "titulo": "TeKaMoLo: tiempo, causa, modo y lugar",
+      "introduccion": "B1-35",
+      "fasciculos": [
+        "B1-35"
+      ],
+      "antes": 143,
+      "despues": 143,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "TeKaMoLo: función causal, no orden obligatorio.",
+      "frecuencia": 112,
+      "proporcion": 0.7832
+    },
+    {
+      "id": "b2-zwar-aber",
+      "nivel": "B2",
+      "titulo": "Contrastar argumentos: zwar … aber, hingegen, jedoch",
+      "introduccion": "B2-01",
+      "fasciculos": [
+        "B2-01",
+        "B2-38",
+        "B2-39"
+      ],
+      "antes": 80,
+      "despues": 80,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 15,
+      "consignaMasRepetida": "Correlato coordinante de zwar.",
+      "frecuencia": 24,
+      "proporcion": 0.3
+    },
+    {
+      "id": "b2-nominalisierung",
+      "nivel": "B2",
+      "titulo": "Nominalización: expresar procesos como sustantivos",
+      "introduccion": "B2-02",
+      "fasciculos": [
+        "B2-02",
+        "B2-14",
+        "B2-25",
+        "B2-33"
+      ],
+      "antes": 168,
+      "despues": 170,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 46,
+      "consignaMasRepetida": "Sustantivo femenino derivado de übersetzen en -ung. Respeta la mayúscula inicial del sustantivo.",
+      "frecuencia": 6,
+      "proporcion": 0.0353
+    },
+    {
+      "id": "b2-passiv-modal",
+      "nivel": "B2",
+      "titulo": "Pasiva con verbos modales y tiempos",
+      "introduccion": "B2-03",
+      "fasciculos": [
+        "B2-03",
+        "B2-15"
+      ],
+      "antes": 75,
+      "despues": 75,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 6,
+      "consignaMasRepetida": "Pasiva de proceso con modal.",
+      "frecuencia": 24,
+      "proporcion": 0.32
+    },
+    {
+      "id": "b2-partizipial",
+      "nivel": "B2",
+      "titulo": "Participios como adjetivos",
+      "introduccion": "B2-04",
+      "fasciculos": [
+        "B2-04",
+        "B2-16",
+        "B2-28"
+      ],
+      "antes": 136,
+      "despues": 137,
+      "corregidas": 0,
+      "nuevas": 1,
+      "consignasDistintas": 14,
+      "consignaMasRepetida": "Participio II atributivo masculino de prüfen.",
+      "frecuencia": 24,
+      "proporcion": 0.1752
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "nivel": "B2",
+      "titulo": "Irrealidad en el pasado: Konjunktiv II compuesto",
+      "introduccion": "B2-05",
+      "fasciculos": [
+        "B2-05",
+        "B2-17",
+        "B2-34"
+      ],
+      "antes": 204,
+      "despues": 206,
+      "corregidas": 1,
+      "nuevas": 2,
+      "consignasDistintas": 26,
+      "consignaMasRepetida": "Irrealidad pasada: auxiliar haben en Konjunktiv II.",
+      "frecuencia": 25,
+      "proporcion": 0.1214
+    },
+    {
+      "id": "b2-konj1-einstieg",
+      "nivel": "B2",
+      "titulo": "Konjunktiv I en el estilo indirecto",
+      "introduccion": "B2-06",
+      "fasciculos": [
+        "B2-06",
+        "B2-18",
+        "B2-27",
+        "B2-46"
+      ],
+      "antes": 128,
+      "despues": 131,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 25,
+      "consignaMasRepetida": "Konjunktiv I de sein, tercera singular.",
+      "frecuencia": 24,
+      "proporcion": 0.1832
+    },
+    {
+      "id": "b2-relativ-praep",
+      "nivel": "B2",
+      "titulo": "Relativas con preposición y pronombres relativos",
+      "introduccion": "B2-07",
+      "fasciculos": [
+        "B2-07",
+        "B2-19",
+        "B2-35",
+        "B2-44"
+      ],
+      "antes": 65,
+      "despues": 65,
+      "corregidas": 3,
+      "nuevas": 0,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "Relativo dativo tras nach.",
+      "frecuencia": 25,
+      "proporcion": 0.3846
+    },
+    {
+      "id": "b2-modalpartikeln",
+      "nivel": "B2",
+      "titulo": "Partículas modales: doch, ja, mal, eben",
+      "introduccion": "B2-08",
+      "fasciculos": [
+        "B2-08",
+        "B2-20",
+        "B2-31",
+        "B2-41",
+        "B2-42",
+        "B2-46"
+      ],
+      "antes": 65,
+      "despues": 66,
+      "corregidas": 0,
+      "nuevas": 1,
+      "consignasDistintas": 11,
+      "consignaMasRepetida": "Partícula modal que marca información compartida.",
+      "frecuencia": 25,
+      "proporcion": 0.3788
+    },
+    {
+      "id": "b2-funktionsverb",
+      "nivel": "B2",
+      "titulo": "Verbos funcionales y colocaciones nominales",
+      "introduccion": "B2-09",
+      "fasciculos": [
+        "B2-09",
+        "B2-21"
+      ],
+      "antes": 179,
+      "despues": 179,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 21,
+      "consignaMasRepetida": "Participio de ziehen en in Betracht ziehen.",
+      "frecuencia": 24,
+      "proporcion": 0.1341
+    },
+    {
+      "id": "b2-einerseits",
+      "nivel": "B2",
+      "titulo": "Conectores adverbiales correlativos",
+      "introduccion": "B2-10",
+      "fasciculos": [
+        "B2-10",
+        "B2-13",
+        "B2-22",
+        "B2-30"
+      ],
+      "antes": 65,
+      "despues": 65,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "Correlato adverbial de einerseits.",
+      "frecuencia": 51,
+      "proporcion": 0.7846
+    },
+    {
+      "id": "b2-register",
+      "nivel": "B2",
+      "titulo": "Tratamiento formal, Konjunktiv II y complementos",
+      "introduccion": "B2-11",
+      "fasciculos": [
+        "B2-11",
+        "B2-23",
+        "B2-40",
+        "B2-41",
+        "B2-43"
+      ],
+      "antes": 112,
+      "despues": 112,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 15,
+      "consignaMasRepetida": "Pronombre de primera persona singular, dativo.",
+      "frecuencia": 24,
+      "proporcion": 0.2143
+    },
+    {
+      "id": "ww59-infbare",
+      "nivel": "B2",
+      "titulo": "Infinitivo sin zu: percepción, movimiento y aprendizaje",
+      "introduccion": "B2-11",
+      "fasciculos": [
+        "B2-11"
+      ],
+      "antes": 540,
+      "despues": 543,
+      "corregidas": 32,
+      "nuevas": 3,
+      "consignasDistintas": 23,
+      "consignaMasRepetida": "Infinitivo sin zu tras sehen; verbo prüfen.",
+      "frecuencia": 138,
+      "proporcion": 0.2541
+    },
+    {
+      "id": "b2-je-desto",
+      "nivel": "B2",
+      "titulo": "Correlaciones: je … desto / umso",
+      "introduccion": "B2-12",
+      "fasciculos": [
+        "B2-12",
+        "B2-24",
+        "B2-29"
+      ],
+      "antes": 73,
+      "despues": 73,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 16,
+      "consignaMasRepetida": "Correlato de je en principal.",
+      "frecuencia": 26,
+      "proporcion": 0.3562
+    },
+    {
+      "id": "ww59-subjectclauses",
+      "nivel": "B2",
+      "titulo": "Subordinadas sujeto, objeto y predicativo",
+      "introduccion": "B2-14",
+      "fasciculos": [
+        "B2-14"
+      ],
+      "antes": 349,
+      "despues": 351,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 28,
+      "consignaMasRepetida": "Conjunción de subordinada sustantiva declarativa.",
+      "frecuencia": 312,
+      "proporcion": 0.8889
+    },
+    {
+      "id": "ww59-complementadj",
+      "nivel": "B2",
+      "titulo": "Régimen de adjetivos y complementos predicativos",
+      "introduccion": "B2-16",
+      "fasciculos": [
+        "B2-16"
+      ],
+      "antes": 328,
+      "despues": 330,
+      "corregidas": 0,
+      "nuevas": 2,
+      "consignasDistintas": 9,
+      "consignaMasRepetida": "Preposición regida por el adjetivo interessiert.",
+      "frecuencia": 56,
+      "proporcion": 0.1697
+    },
+    {
+      "id": "ww58-infperfect",
+      "nivel": "B2",
+      "titulo": "Infinitivo perfecto y anterioridad de una infinitiva",
+      "introduccion": "B2-17",
+      "fasciculos": [
+        "B2-17"
+      ],
+      "antes": 540,
+      "despues": 543,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 16,
+      "consignaMasRepetida": "Infinitivo perfecto: auxiliar de ändern.",
+      "frecuencia": 134,
+      "proporcion": 0.2468
+    },
+    {
+      "id": "ww59-unless",
+      "nivel": "B2",
+      "titulo": "Condiciones exceptivas: es sei denn, außer wenn, andernfalls",
+      "introduccion": "B2-19",
+      "fasciculos": [
+        "B2-19",
+        "B2-42"
+      ],
+      "antes": 560,
+      "despues": 560,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 22,
+      "consignaMasRepetida": "Konjunktiv I de sein en la fórmula de excepción.",
+      "frecuencia": 516,
+      "proporcion": 0.9214
+    },
+    {
+      "id": "ww19-b2-einraeumung",
+      "nivel": "B2",
+      "titulo": "Conceder una objeción sin perder la tesis",
+      "introduccion": "B2-26",
+      "fasciculos": [
+        "B2-26"
+      ],
+      "antes": 68,
+      "despues": 68,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 5,
+      "consignaMasRepetida": "Correlato coordinante de zwar.",
+      "frecuencia": 24,
+      "proporcion": 0.3529
+    },
+    {
+      "id": "ww19-b2-standpunkt",
+      "nivel": "B2",
+      "titulo": "Construcciones para expresar una postura: halten für, sprechen gegen/für",
+      "introduccion": "B2-32",
+      "fasciculos": [
+        "B2-32"
+      ],
+      "antes": 65,
+      "despues": 65,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 8,
+      "consignaMasRepetida": "Régimen de halten für.",
+      "frecuencia": 29,
+      "proporcion": 0.4462
+    },
+    {
+      "id": "ww58-relgen",
+      "nivel": "B2",
+      "titulo": "Relativos en genitivo: dessen y deren",
+      "introduccion": "B2-35",
+      "fasciculos": [
+        "B2-35"
+      ],
+      "antes": 488,
+      "despues": 488,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 13,
+      "consignaMasRepetida": "Relativo posesivo en genitivo según antecedente.",
+      "frecuencia": 432,
+      "proporcion": 0.8852
+    },
+    {
+      "id": "ww19-b2-zustandspassiv",
+      "nivel": "B2",
+      "titulo": "Vorgangspassiv y Zustandspassiv",
+      "introduccion": "B2-36",
+      "fasciculos": [
+        "B2-36"
+      ],
+      "antes": 66,
+      "despues": 67,
+      "corregidas": 0,
+      "nuevas": 1,
+      "consignasDistintas": 6,
+      "consignaMasRepetida": "Pasiva de estado en presente.",
+      "frecuencia": 24,
+      "proporcion": 0.3582
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "nivel": "B2",
+      "titulo": "Verbos modales para hipótesis y rumores",
+      "introduccion": "B2-37",
+      "fasciculos": [
+        "B2-37"
+      ],
+      "antes": 72,
+      "despues": 72,
+      "corregidas": 0,
+      "nuevas": 0,
+      "consignasDistintas": 7,
+      "consignaMasRepetida": "Infinitivo perfecto de pasiva tras modal epistémico.",
+      "frecuencia": 24,
+      "proporcion": 0.3333
+    },
+    {
+      "id": "ww58-es",
+      "nivel": "B2",
+      "titulo": "Usos de es: referencia, sujeto formal y correlato",
+      "introduccion": "B2-40",
+      "fasciculos": [
+        "B2-40"
+      ],
+      "antes": 96,
+      "despues": 98,
+      "corregidas": 48,
+      "nuevas": 2,
+      "consignasDistintas": 11,
+      "consignaMasRepetida": "Pasiva impersonal sin sujeto nominativo: presente de werden.",
+      "frecuencia": 48,
+      "proporcion": 0.4898
+    },
+    {
+      "id": "ww58-valence",
+      "nivel": "B2",
+      "titulo": "Valencia verbal: acusativo, dativo y genitivo",
+      "introduccion": "B2-43",
+      "fasciculos": [
+        "B2-43"
+      ],
+      "antes": 500,
+      "despues": 503,
+      "corregidas": 0,
+      "nuevas": 3,
+      "consignasDistintas": 44,
+      "consignaMasRepetida": "Régimen de bedürfen: genitivo femenino.",
+      "frecuencia": 432,
+      "proporcion": 0.8588
+    }
+  ]
+}

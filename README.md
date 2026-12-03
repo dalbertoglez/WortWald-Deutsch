@@ -1,3 +1,57 @@
+# WortWald Deutsch 153 — Candidata estable
+
+Base 152. Auditoría final: 42.531 preguntas, 29 consignas precisadas, 13 variantes escritas, corrector de opciones gramaticales exacto, traducciones corregidas. Interfaz y requisitos curriculares intactos. Pruebas estructurales y simuladas superadas; publicación real pendiente. Ver AUDITORIA_153.md y CHECKLIST_PUBLICACION_153.md. PWA completa y parche acumulativo 144 → 153.
+
+---
+
+# WortWald Deutsch 152 — Consolidación y variedad gramatical
+
+Base 151. Reducción conservadora de las consolidaciones nuevas largas: objetivo 400 actividades, tres o cuatro partes cuando sea viable, sin descartar referencias identificadas ni actividades protegidas. A1-01 conserva tres partes de 100; planes ya iniciados intactos. 64 preguntas nuevas en cuatro objetivos, dos correcciones sin reindexar; 42.531 activas. Interfaz intacta y repaso histórico exclusivamente en Consolidación dentro de la ruta. Ver `AUDITORIA_152.md`, `EDITORIAL_152.json`, `VARIEDAD_152.json`, pruebas y `CHECKLIST_PUBLICACION_152.md`. PWA completa y parche acumulativo 144 → 152. Conservar configuración Firebase real y exportaciones; verificar publicación real.
+
+---
+
+# WortWald Deutsch 151 — Cobertura gramatical por subcompetencias
+
+Base 150. Se añaden 273 preguntas en 11 objetivos, se corrigen 14 filas en sus índices originales y se precisa una ficha. Total 42.467 preguntas, 161 objetivos, 372 vinculaciones y 251 fascículos. Ocho nuevos objetivos tienen clasificación explícita; 18 en total, 143 pendientes de clasificación explícita. Todos los grupos de los 18 bancos clasificados tienen al menos cinco filas. Se conserva el selector, la interfaz y las protecciones de la 150. Repaso histórico exclusivamente en Consolidación dentro de la ruta; no se reactivan las preguntas en cuarentena. Ver `AUDITORIA_151.md`, `EDITORIAL_151.json`, `VARIEDAD_151.json`, `GRAMATICA_151.json` y pruebas. PWA completa y parche acumulativo 144 → 151. Conservar configuración Firebase real y exportaciones; verificar publicación real.
+
+---
+
+# WortWald Deutsch 150 — Estabilización técnica
+
+Base 149. Se mantiene la interfaz (39 bloques CSS y scripts HTML internos idénticos). Verificación de todos los archivos offline, protección de cachés de otras versiones y de perfiles, guardado conservador y recuperación de sesión Google simulada. Se mantiene el banco de 42.194 preguntas y el repaso histórico exclusivamente en Consolidación dentro de la ruta. Ver `AUDITORIA_150.md`, `CHECKLIST_PUBLICACION_150.md` y pruebas JSON. Actualización acumulativa 144 → 150; conservar configuración Firebase real y exportaciones. No se certifica el despliegue real.
+
+---
+
+# WortWald Deutsch 149 — Aprendizaje y evaluación
+
+42.194 preguntas activas; 45 nuevas, tres bancos reclasificados por subcompetencias. Rotación entre partes nuevas, recuperación de errores exclusivamente en Consolidación dentro de la ruta, variantes escritas acotadas. Ver AUDITORIA_149.md, EDITORIAL_149.json, VARIEDAD_149.json, GRAMATICA_149.json, COBERTURA_APRENDIZAJE_149.json y pruebas. PWA completa y parche acumulativo 144 → 149. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 148 — Diversificación gramatical A1–C2
+
+407 preguntas nuevas y 108 intervenidas; 42.149 preguntas activas, 42 objetivos enriquecidos, 7 objetivos con subcompetencias explícitas y mínimo cinco filas por subcompetencia. Ver AUDITORIA_148.md, CORRECCIONES_148.json, VARIEDAD_148.json, CUARENTENA_REVISION_148.json, GRAMATICA_148.json y PRUEBAS_REGRESION_148.json. Actualización acumulativa 144 → 148. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 147 — C1–C2 y variedad A1–C2
+
+737 filas intervenidas y 277 nuevas; 41.742 preguntas activas. Selección equilibrada por familias. Ver AUDITORIA_147.md, CORRECCIONES_147.json, VARIEDAD_147.json, GRAMATICA_147.json y PRUEBAS_REGRESION_147.json. Actualización acumulativa 144 → 147. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 146 — Revisión B1–B2
+
+290 filas corregidas y 54 nuevas; 41.465 preguntas activas. Se conserva la 145. Ver AUDITORIA_146.md, CORRECCIONES_146.json, COBERTURA_B1_B2_146.json y PRUEBAS_REGRESION_146.json. PWA completa y actualización acumulativa 144 → 146. Conservar configuración Firebase real y .git.
+
+---
+
+# WortWald Deutsch 145 — Revisión A1–A2
+
+853 filas corregidas y 19 nuevas; 41.411 preguntas activas. Consolidación A1-01 en tres microlecciones nuevas, preferencia 3–4 en las demás. Ver AUDITORIA_145.md, CORRECCIONES_145.json y PRUEBAS_REGRESION_145.json. Actualización directa desde 144. Conservar configuración Firebase real y .git.
+
+---
+
 # WortWald Deutsch 144 — Ruta y microlecciones
 
 Guía de gramática integrada, planificación 50–150/100/6 y acceso por casillas; bancos e imágenes intactos. Actualización directa desde 143. Ver AUDITORIA_144.md y PRUEBAS_REGRESION_144.json. Conservar configuración Firebase real y .git.

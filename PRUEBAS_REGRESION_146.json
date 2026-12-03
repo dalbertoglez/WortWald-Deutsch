@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "A1": 8412,
+    "A2": 8290,
+    "B1": 10513,
+    "B2": 5047,
+    "C1": 5706,
+    "C2": 3497
+  },
+  "invalidRows": [],
+  "links": {
+    "A1": 87,
+    "A2": 68,
+    "B1": 57,
+    "B2": 58,
+    "C1": 68,
+    "C2": 34
+  },
+  "emptyLinks": [],
+  "invalidLinks": [],
+  "estimates": {
+    "3": 150,
+    "4": 101
+  },
+  "badEstimates": [],
+  "first": [
+    100,
+    100,
+    100
+  ],
+  "version": "146",
+  "base": "145",
+  "scope": "Chromium local, scripts inyectados sin arranque Firebase ni service worker; validador real del motor, bancos y vinculaciones elegibles, estimaciones de consolidación; no certificación lingüística exhaustiva.",
+  "comparison145": {
+    "exactAll161Banks": true,
+    "nonB1B2Unchanged": true,
+    "rowChangesAsLogged": 290,
+    "appendedRows": 54,
+    "removedRows": 0,
+    "chapterGrammarUnchanged": true
+  },
+  "integrity": {
+    "unchangedMediaAndCoreFiles": 1580,
+    "artSha256Verified": 1014,
+    "coreSha256Verified": 13
+  }
+}

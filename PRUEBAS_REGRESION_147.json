@@ -1,0 +1,134 @@
+{
+  "counts": {
+    "A1": 8430,
+    "A2": 8336,
+    "B1": 10531,
+    "B2": 5077,
+    "C1": 5781,
+    "C2": 3587
+  },
+  "invalidRows": [],
+  "links": {
+    "A1": 87,
+    "A2": 68,
+    "B1": 57,
+    "B2": 58,
+    "C1": 68,
+    "C2": 34
+  },
+  "emptyLinks": [],
+  "invalidLinks": [],
+  "selected": 1288,
+  "badSelection": [],
+  "examEligible": 161,
+  "objectivesSampled": 161,
+  "sampleConsolidation": {
+    "A1-01": [
+      100,
+      100,
+      100
+    ],
+    "A2-01": [
+      129,
+      129,
+      129
+    ],
+    "B1-01": [
+      105,
+      105,
+      104
+    ],
+    "B2-01": [
+      131,
+      131,
+      131,
+      131
+    ],
+    "C1-01": [
+      150,
+      150,
+      150,
+      150
+    ],
+    "C2-01": [
+      140,
+      140,
+      140
+    ]
+  },
+  "version": "147",
+  "base": "146",
+  "scope": "Chromium local sin arranque Firebase ni service worker. Validación estructural y muestreo de selección; no certificación lingüística exhaustiva.",
+  "comparison146": {
+    "exactAll161Banks": true,
+    "chapterGrammarUnchanged": true,
+    "rowChangesAsLogged": 737,
+    "appendedRows": 277,
+    "removedRows": 0
+  },
+  "newRowQuestionConstructionCases": 1108,
+  "newRowsExamEligible": 239,
+  "selectionTrialsPerBank": 200,
+  "selectionSamples": [
+    {
+      "id": "a2-zu",
+      "title": "Infinitivo con zu",
+      "rows": 1002,
+      "families": 52,
+      "dominant": "Marca del infinitivo dependiente de vorhaben.",
+      "trials": 200,
+      "oldFirstDominant": 152,
+      "newFirstDominant": 0
+    },
+    {
+      "id": "b1-um-zu",
+      "title": "Finalidad con um … zu e infinitivo con zu",
+      "rows": 951,
+      "families": 43,
+      "dominant": "Partícula del infinitivo de finalidad.",
+      "trials": 200,
+      "oldFirstDominant": 153,
+      "newFirstDominant": 2
+    },
+    {
+      "id": "ww58-dagen",
+      "title": "Adverbios pronominales y correlatos da(r)-/wo(r)-",
+      "rows": 949,
+      "families": 56,
+      "dominant": "Correlato de auf ante interrogativa indirecta.",
+      "trials": 200,
+      "oldFirstDominant": 154,
+      "newFirstDominant": 3
+    },
+    {
+      "id": "ww58-nachfeld",
+      "title": "Campos topológicos: Vorfeld, Mittelfeld y Nachfeld",
+      "rows": 654,
+      "families": 34,
+      "dominant": "Campo topológico de la infinitiva situada tras el cierre verbal.",
+      "trials": 200,
+      "oldFirstDominant": 154,
+      "newFirstDominant": 7
+    },
+    {
+      "id": "ww59-coordination",
+      "title": "Coordinación de constituyentes, comparaciones y Zeugma",
+      "rows": 654,
+      "families": 25,
+      "dominant": "Identifica los elementos compartidos por los dos grupos verbales.",
+      "trials": 200,
+      "oldFirstDominant": 157,
+      "newFirstDominant": 5
+    }
+  ],
+  "limitations": [
+    "La primera ejecución integral de estimaciones para los 251 fascículos excedió el tiempo de prueba; se comprobaron seis estimaciones representativas y no se modificó el código de cálculo.",
+    "No se recorrió la interfaz ni se verificaron las respuestas de todas las filas en una sesión real.",
+    "No se verificó la actualización offline ni Firebase real ni migración de progreso real."
+  ],
+  "integrity": {
+    "unchangedMediaAndCoreFiles": 1580,
+    "artSha256Verified": 1014,
+    "coreSha256Verified": 13
+  }
+}

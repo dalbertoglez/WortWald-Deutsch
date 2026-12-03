@@ -1,0 +1,1035 @@
+{
+  "added": {
+    "ww58-dagen": [
+      [
+        "Die Ärztin? Ich habe mit ___ gesprochen.",
+        "Sustituye a la persona por el pronombre personal en dativo.",
+        "ihr",
+        [
+          "ihn",
+          "sie",
+          "damit"
+        ]
+      ],
+      [
+        "Der neue Kollege? Wir warten auf ___.",
+        "Sustituye a la persona por el pronombre personal en acusativo.",
+        "ihn",
+        [
+          "ihm",
+          "er",
+          "darauf"
+        ]
+      ],
+      [
+        "Meine Eltern? Ich denke oft an ___.",
+        "Completa con el pronombre personal de plural en acusativo.",
+        "sie",
+        [
+          "ihnen",
+          "ihre",
+          "daran"
+        ]
+      ],
+      [
+        "___ hast du dich bedankt? Bei meinem Kollegen.",
+        "Elige la pregunta por la persona con bei.",
+        "Bei wem",
+        [
+          "Wobei",
+          "Bei wen",
+          "Bei wer"
+        ]
+      ],
+      [
+        "Wir zweifeln an der Behauptung.",
+        "Sustituye el complemento de zweifeln an por un adverbio pronominal.",
+        "Wir zweifeln daran.",
+        [
+          "Wir zweifeln darauf.",
+          "Wir zweifeln darüber.",
+          "Wir zweifeln damit."
+        ]
+      ],
+      [
+        "Ich verzichte auf den Nachtisch.",
+        "Sustituye auf den Nachtisch por un adverbio pronominal.",
+        "Ich verzichte darauf.",
+        [
+          "Ich verzichte davon.",
+          "Ich verzichte daran.",
+          "Ich verzichte dabei."
+        ]
+      ],
+      [
+        "Sie leidet unter dem Lärm.",
+        "Sustituye unter dem Lärm por un adverbio pronominal.",
+        "Sie leidet darunter.",
+        [
+          "Sie leidet darüber.",
+          "Sie leidet daran.",
+          "Sie leidet daraus."
+        ]
+      ],
+      [
+        "Wir rechnen mit einer Verzögerung.",
+        "Sustituye mit einer Verzögerung por un adverbio pronominal.",
+        "Wir rechnen damit.",
+        [
+          "Wir rechnen davon.",
+          "Wir rechnen dafür.",
+          "Wir rechnen darauf."
+        ]
+      ],
+      [
+        "Es hängt ___ ab, ob der Zug pünktlich ist.",
+        "Completa el correlato de abhängen von.",
+        "davon",
+        [
+          "darauf",
+          "daran",
+          "darüber"
+        ]
+      ],
+      [
+        "Die Leiterin besteht ___, dass alle informiert werden.",
+        "Completa el correlato de bestehen auf.",
+        "darauf",
+        [
+          "davon",
+          "dabei",
+          "dagegen"
+        ]
+      ],
+      [
+        "Wir sind ___ überzeugt, dass der Vorschlag funktioniert.",
+        "Completa el correlato de überzeugt sein von.",
+        "davon",
+        [
+          "damit",
+          "dafür",
+          "dazu"
+        ]
+      ],
+      [
+        "Der Erfolg beruht ___, dass alle zusammenarbeiten.",
+        "Completa el correlato de beruhen auf.",
+        "darauf",
+        [
+          "daran",
+          "davor",
+          "davon"
+        ]
+      ],
+      [
+        "Womit hast du die Dose geöffnet?",
+        "¿A qué tipo de referente apunta Womit en esta pregunta?",
+        "Un instrumento o medio.",
+        [
+          "Una persona necesariamente.",
+          "Un lugar de destino.",
+          "Un momento pasado."
+        ]
+      ],
+      [
+        "Woran liegt es, dass die Tür klemmt?",
+        "¿Por qué aparece r entre wo y an?",
+        "An empieza por vocal.",
+        [
+          "An exige genitivo.",
+          "Wo está en plural.",
+          "La frase es negativa."
+        ]
+      ],
+      [
+        "Wofür sammelst du Geld?",
+        "¿Qué preposición contiene el adverbio interrogativo?",
+        "für",
+        [
+          "vor",
+          "von",
+          "über"
+        ]
+      ],
+      [
+        "Daran habe ich nicht gedacht.",
+        "¿Qué posición ocupa Daran en la oración principal?",
+        "El Vorfeld, antes del verbo finito.",
+        [
+          "El cierre verbal derecho.",
+          "El Nachfeld.",
+          "El sujeto nominativo."
+        ]
+      ]
+    ],
+    "ww58-verbless": [
+      [
+        "Falls es erforderlich ist, reichen wir Unterlagen nach.",
+        "Elige la reducción condicional sin verbo finito.",
+        "Falls erforderlich, reichen wir Unterlagen nach.",
+        [
+          "Falls ist erforderlich, reichen wir Unterlagen nach.",
+          "Falls erforderliche, reichen wir Unterlagen nach.",
+          "Obwohl erforderlich, reichen wir Unterlagen nach."
+        ]
+      ],
+      [
+        "Wenn es möglich ist, treffen wir uns am Dienstag.",
+        "Reduce la condición conservando su significado.",
+        "Wenn möglich, treffen wir uns am Dienstag.",
+        [
+          "Wenn mögliche, treffen wir uns am Dienstag.",
+          "Weil möglich, treffen wir uns am Dienstag.",
+          "Wenn möglich ist, wir treffen uns am Dienstag."
+        ]
+      ],
+      [
+        "Falls es nötig ist, bleibt der Schalter geöffnet.",
+        "Elige la forma elíptica condicional.",
+        "Falls nötig, bleibt der Schalter geöffnet.",
+        [
+          "Falls nötige, bleibt der Schalter geöffnet.",
+          "Damit nötig, bleibt der Schalter geöffnet.",
+          "Falls nötig, der Schalter bleibt geöffnet."
+        ]
+      ],
+      [
+        "Wenn es erwünscht ist, senden wir eine Kopie.",
+        "Reduce el grupo con wenn sin cambiar la condición.",
+        "Wenn erwünscht, senden wir eine Kopie.",
+        [
+          "Wenn erwünschte, senden wir eine Kopie.",
+          "Obwohl erwünscht, senden wir eine Kopie.",
+          "Wenn erwünscht, wir senden eine Kopie."
+        ]
+      ],
+      [
+        "Obwohl verletzt, beendete die Sportlerin den Wettkampf.",
+        "¿A quién se atribuye verletzt?",
+        "A die Sportlerin.",
+        [
+          "A den Wettkampf.",
+          "Al entrenador necesariamente.",
+          "A ninguna persona."
+        ]
+      ],
+      [
+        "Obwohl verärgert, beantwortete der Kunde die Frage höflich.",
+        "¿Quién está verärgert?",
+        "Der Kunde.",
+        [
+          "Die Frage.",
+          "El interlocutor necesariamente.",
+          "El verbo beantworten."
+        ]
+      ],
+      [
+        "Obwohl unsicher, stimmte der Zeuge der Aussage zu.",
+        "¿Qué relación expresa obwohl?",
+        "Concesión.",
+        [
+          "Finalidad.",
+          "Causa directa.",
+          "Consecuencia."
+        ]
+      ],
+      [
+        "Obwohl sehr teuer, wurde das Gerät gekauft.",
+        "¿Qué referente tiene teuer?",
+        "Das Gerät.",
+        [
+          "El comprador necesariamente.",
+          "El verbo wurde.",
+          "El tiempo del pasado."
+        ]
+      ],
+      [
+        "Wie gestern ___, beginnt die Sitzung später.",
+        "Completa la fórmula elíptica con el participio de ankündigen.",
+        "angekündigt",
+        [
+          "ankündigen",
+          "ankündigte",
+          "geankündigt"
+        ]
+      ],
+      [
+        "Wie im Bericht ___, fehlen noch zwei Angaben.",
+        "Escribe el participio de erläutern en la fórmula reducida.",
+        "erläutert",
+        [
+          "geerläutert",
+          "erläutern",
+          "erläuterte"
+        ]
+      ],
+      [
+        "Wie bereits ___, gilt die Regel auch hier.",
+        "Escribe el participio de feststellen.",
+        "festgestellt",
+        [
+          "feststellen",
+          "gefeststellt",
+          "feststellte"
+        ]
+      ],
+      [
+        "Wie vorab ___, entfällt der Termin.",
+        "Completa con Partizip II de mitteilen.",
+        "mitgeteilt",
+        [
+          "mitteilen",
+          "gemitteilt",
+          "mitteilte"
+        ]
+      ],
+      [
+        "Falls verfügbar, reservieren wir einen größeren Raum.",
+        "¿Qué expansión explicita que se trata de la disponibilidad de una sala más grande?",
+        "falls ein größerer Raum verfügbar ist",
+        [
+          "falls wir verfügbar haben",
+          "falls der Termin abgesagt wird",
+          "falls der größere Raum besetzt ist"
+        ]
+      ],
+      [
+        "Wenn nötig, besprechen wir die Sache erneut.",
+        "¿Qué forma de sein se sobreentiende en wenn es nötig …?",
+        "ist",
+        [
+          "sind",
+          "seid",
+          "gewesen"
+        ]
+      ],
+      [
+        "Wie besprochen, beginnt die Führung am Eingang.",
+        "¿Qué función tiene wie besprochen?",
+        "Remite a algo acordado o tratado.",
+        [
+          "Expresa una condición de imposibilidad.",
+          "Introduce un objeto directo.",
+          "Es una pregunta de sí/no."
+        ]
+      ],
+      [
+        "Obwohl enttäuscht, gratulierte er der Siegerin.",
+        "¿Cuál es la expansión que conserva la concesión y el sujeto?",
+        "Obwohl er enttäuscht war, gratulierte er der Siegerin.",
+        [
+          "Weil er enttäuscht war, gratulierte er der Siegerin.",
+          "Obwohl die Siegerin enttäuscht war, gratulierte er ihr.",
+          "Obwohl er war enttäuscht, gratulierte er der Siegerin."
+        ]
+      ]
+    ],
+    "ww58-nachfeld": [
+      [
+        "Den letzten Bericht hat die Redaktion gestern veröffentlicht.",
+        "¿Qué constituyente ocupa el Vorfeld?",
+        "Den letzten Bericht",
+        [
+          "hat",
+          "die Redaktion",
+          "veröffentlicht"
+        ]
+      ],
+      [
+        "Nach dem Gespräch wird die Kommission abstimmen.",
+        "Identifica el verbo finito de la principal V2.",
+        "wird",
+        [
+          "abstimmen",
+          "Nach",
+          "Kommission"
+        ]
+      ],
+      [
+        "Dass die Frist so kurz ist, überrascht mich.",
+        "¿Qué constituyente ocupa el Vorfeld de la principal?",
+        "Dass die Frist so kurz ist",
+        [
+          "überrascht",
+          "mich",
+          "die Frist"
+        ]
+      ],
+      [
+        "Heute Morgen hat der Zug den Bahnhof pünktlich verlassen.",
+        "¿Qué grupo ocupa el Vorfeld de la principal?",
+        "Heute Morgen",
+        [
+          "Heute Morgen hat",
+          "der Zug",
+          "den Bahnhof pünktlich"
+        ]
+      ],
+      [
+        "Der Techniker hat das Gerät am Montag überprüft.",
+        "Identifica el Mittelfeld completo.",
+        "das Gerät am Montag",
+        [
+          "Der Techniker",
+          "hat",
+          "überprüft"
+        ]
+      ],
+      [
+        "Die Ärztin wird den Patienten morgen anrufen.",
+        "¿Qué forma ocupa el extremo derecho del marco verbal?",
+        "anrufen",
+        [
+          "wird",
+          "morgen",
+          "den Patienten"
+        ]
+      ],
+      [
+        "Das Licht geht im ganzen Gebäude aus.",
+        "Identifica la partícula que cierra el marco verbal.",
+        "aus",
+        [
+          "geht",
+          "Licht",
+          "im"
+        ]
+      ],
+      [
+        "Wir müssen die Unterlagen bis morgen abgeben.",
+        "¿Qué forma ocupa el extremo izquierdo del marco verbal?",
+        "müssen",
+        [
+          "abgeben",
+          "bis",
+          "Unterlagen"
+        ]
+      ],
+      [
+        "Sie hat zugesagt, dass sie morgen kommt.",
+        "¿En qué campo de la principal está dass sie morgen kommt?",
+        "Nachfeld",
+        [
+          "Vorfeld",
+          "Mittelfeld",
+          "Linke Satzklammer"
+        ]
+      ],
+      [
+        "Der Weg ist länger gewesen, als wir gedacht hatten.",
+        "Identifica la comparativa situada después del cierre verbal derecho.",
+        "als wir gedacht hatten",
+        [
+          "Der Weg",
+          "ist",
+          "länger"
+        ]
+      ],
+      [
+        "Wir haben geplant, die Arbeit aufzuteilen.",
+        "¿Qué tipo de constituyente ocupa el Nachfeld?",
+        "Grupo de infinitivo con zu.",
+        [
+          "Pronombre nominativo.",
+          "Verbo finito de la principal.",
+          "Artículo determinado."
+        ]
+      ],
+      [
+        "Er hat mehr ausgegeben, als er wollte.",
+        "Identifica el constituyente que aparece tras ausgegeben.",
+        "als er wollte",
+        [
+          "mehr",
+          "hat",
+          "Er"
+        ]
+      ],
+      [
+        "Hat die Gruppe den Vorschlag angenommen?",
+        "¿Qué ocupa el Vorfeld en esta interrogativa total V1?",
+        "Ningún constituyente.",
+        [
+          "Hat",
+          "die Gruppe",
+          "den Vorschlag"
+        ]
+      ],
+      [
+        "Ich frage mich, ob er das gewusst hat.",
+        "¿Qué ocupa el extremo izquierdo del marco de la subordinada?",
+        "ob",
+        [
+          "er",
+          "gewusst",
+          "hat"
+        ]
+      ],
+      [
+        "Wir wissen, dass die Sitzung abgesagt worden ist.",
+        "Identifica el grupo verbal del cierre derecho de la subordinada.",
+        "abgesagt worden ist",
+        [
+          "dass",
+          "die Sitzung",
+          "Wir wissen"
+        ]
+      ],
+      [
+        "Kommt bitte rechtzeitig an!",
+        "¿Qué ocupa el extremo derecho del marco verbal de esta exhortativa V1?",
+        "an",
+        [
+          "Kommt",
+          "bitte",
+          "rechtzeitig"
+        ]
+      ]
+    ],
+    "ww58-comparative": [
+      [
+        "Die neue Ausgabe ist nicht so umfangreich ___ die alte.",
+        "Completa la comparación de igualdad negada.",
+        "wie",
+        [
+          "als",
+          "desto",
+          "dass"
+        ]
+      ],
+      [
+        "Der Ersatzakku hält ebenso lange ___ der Originalakku.",
+        "Completa la comparación de igualdad.",
+        "wie",
+        [
+          "als",
+          "ob",
+          "denn"
+        ]
+      ],
+      [
+        "Diese Strecke ist halb so lang ___ die andere.",
+        "Completa la comparación con factor multiplicativo.",
+        "wie",
+        [
+          "als",
+          "desto",
+          "wenn"
+        ]
+      ],
+      [
+        "Die beiden Räume sind genauso hell ___ der Flur.",
+        "Completa la comparación de igualdad.",
+        "wie",
+        [
+          "als",
+          "desto",
+          "dass"
+        ]
+      ],
+      [
+        "Die Lieferung kam zwei Tage früher ___ angekündigt.",
+        "Completa la comparación de desigualdad reducida.",
+        "als",
+        [
+          "wie",
+          "dass",
+          "desto"
+        ]
+      ],
+      [
+        "Der Wasserstand ist niedriger ___ im vergangenen Jahr.",
+        "Usa el nexo estándar tras el comparativo.",
+        "als",
+        [
+          "wie",
+          "denn",
+          "ob"
+        ]
+      ],
+      [
+        "Der Artikel ist ausführlicher, ___ ich erwartet hatte.",
+        "Completa la subordinada comparativa de desigualdad.",
+        "als",
+        [
+          "wie",
+          "dass",
+          "ob"
+        ]
+      ],
+      [
+        "Die Nachfrage war deutlich ___ als im Winter.",
+        "Escribe el comparativo de hoch.",
+        "höher",
+        [
+          "hoch",
+          "hoher",
+          "höchste"
+        ]
+      ],
+      [
+        "Mit wachsender Erfahrung sinkt die Fehlerzahl.",
+        "Reformula como una correlación de grados con je … desto.",
+        "Je mehr Erfahrung man hat, desto weniger Fehler macht man.",
+        [
+          "Je mehr Erfahrung hat man, desto weniger Fehler macht man.",
+          "Je mehr Erfahrung man hat, desto weniger Fehler man macht.",
+          "Je mehr Erfahrung man hat, desto mehr Fehler macht man."
+        ]
+      ],
+      [
+        "Wenn es kälter wird, steigt der Energieverbrauch.",
+        "Expresa la correlación mediante je … umso.",
+        "Je kälter es wird, umso höher ist der Energieverbrauch.",
+        [
+          "Je kälter wird es, umso höher ist der Energieverbrauch.",
+          "Je kälter es wird, umso höher der Energieverbrauch ist.",
+          "Je kälter es wird, umso niedriger ist der Energieverbrauch."
+        ]
+      ],
+      [
+        "Bei größerer Entfernung wird das Signal schwächer.",
+        "Elige la oración proporcional de significado equivalente.",
+        "Je größer die Entfernung ist, desto schwächer wird das Signal.",
+        [
+          "Je größer ist die Entfernung, desto schwächer wird das Signal.",
+          "Je größer die Entfernung ist, desto stärker wird das Signal.",
+          "Je größer die Entfernung ist, desto schwächer das Signal wird."
+        ]
+      ],
+      [
+        "Mit jeder Wiederholung wächst die Sicherheit.",
+        "Reformula con je … desto.",
+        "Je öfter man übt, desto sicherer wird man.",
+        [
+          "Je öfter übt man, desto sicherer wird man.",
+          "Je öfter man übt, desto unsicherer wird man.",
+          "Je öfter man übt, desto sicherer man wird."
+        ]
+      ],
+      [
+        "Der neue Tunnel ist um 300 Meter länger.",
+        "¿Qué indica um 300 Meter?",
+        "La diferencia de longitud.",
+        [
+          "La longitud total.",
+          "El doble de longitud.",
+          "La duración de la obra."
+        ]
+      ],
+      [
+        "Die neue Anlage verbraucht halb so viel Strom wie die alte.",
+        "¿Qué relación de consumo se expresa?",
+        "Consume la mitad.",
+        [
+          "Consume el doble.",
+          "Consume lo mismo.",
+          "Consume dos kilovatios menos necesariamente."
+        ]
+      ],
+      [
+        "Die zweite Messung war dreimal so genau wie die erste.",
+        "¿Qué factor expresa dreimal so … wie?",
+        "Un factor de tres.",
+        [
+          "Una diferencia de tres unidades necesariamente.",
+          "Una igualdad absoluta.",
+          "Un tercio."
+        ]
+      ],
+      [
+        "Wir benötigen eine wesentlich zuverlässigere Verbindung.",
+        "¿Qué función desempeña wesentlich aquí?",
+        "Intensifica el grado del comparativo.",
+        [
+          "Expresa un momento del día.",
+          "Marca el caso genitivo.",
+          "Introduce una subordinada."
+        ]
+      ]
+    ]
+  },
+  "metadata": {
+    "ww58-dagen": [
+      {
+        "subcompetencia": "referente-personal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "referente-personal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "referente-personal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "referente-personal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "referente-no-personal",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "referente-no-personal",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "referente-no-personal",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "referente-no-personal",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "correlato-subordinada",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "correlato-subordinada",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "correlato-subordinada",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "correlato-subordinada",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "wo-r-y-formacion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "wo-r-y-formacion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "wo-r-y-formacion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "wo-r-y-formacion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      }
+    ],
+    "ww58-verbless": [
+      {
+        "subcompetencia": "condicion-reducida",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "condicion-reducida",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "condicion-reducida",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "condicion-reducida",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "concesion-referente",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "concesion-referente",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "concesion-referente",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "concesion-referente",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "formula-participial",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "formula-participial",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "formula-participial",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "formula-participial",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "expansion-y-funcion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "expansion-y-funcion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "expansion-y-funcion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "expansion-y-funcion",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      }
+    ],
+    "ww58-nachfeld": [
+      {
+        "subcompetencia": "vorfeld-v2",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "vorfeld-v2",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "vorfeld-v2",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "vorfeld-v2",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "mittelfeld-klammer",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "mittelfeld-klammer",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "mittelfeld-klammer",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "mittelfeld-klammer",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "nachfeld-tipos",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "nachfeld-tipos",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "nachfeld-tipos",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "nachfeld-tipos",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "v1-y-subordinada",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "v1-y-subordinada",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "v1-y-subordinada",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "v1-y-subordinada",
+        "tipo": "análisis y detección",
+        "produccionControlada": false
+      }
+    ],
+    "ww58-comparative": [
+      {
+        "subcompetencia": "comparacion-igualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-igualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-igualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-igualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-desigualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-desigualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-desigualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "comparacion-desigualdad",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "proporcionalidad",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "proporcionalidad",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "proporcionalidad",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "proporcionalidad",
+        "tipo": "reformulación guiada",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "grado-medida",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "grado-medida",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "grado-medida",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "grado-medida",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "id": "ww58-dagen",
+      "i": 14,
+      "old": [
+        "Eine antwort? Ich hoffe ___.",
+        "Adverbio pronominal para cosa con auf.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ],
+      "row": [
+        "Eine Antwort? Ich hoffe ___.",
+        "Adverbio pronominal para cosa con auf.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ],
+      "reason": "Mayúscula de sustantivo Antwort."
+    },
+    {
+      "id": "ww58-dagen",
+      "i": 16,
+      "old": [
+        "Eine antwort? Heute hoffe ich ___.",
+        "Adverbio pronominal para cosa con auf.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ],
+      "row": [
+        "Eine Antwort? Heute hoffe ich ___.",
+        "Adverbio pronominal para cosa con auf.",
+        "darauf",
+        [
+          "daran",
+          "damit",
+          "davon"
+        ]
+      ],
+      "reason": "Mayúscula de sustantivo Antwort."
+    }
+  ],
+  "classification": "Etiquetas de subcompetencia para las filas nuevas; no se declara reclasificación completa de bancos."
+}

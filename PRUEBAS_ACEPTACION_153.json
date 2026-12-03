@@ -1,0 +1,554 @@
+{
+  "release": "153",
+  "plans": 49,
+  "parts": 89,
+  "activities": 8388,
+  "booklets": 7,
+  "chapterResults": [
+    {
+      "id": "A1-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            98,
+            95,
+            94,
+            95,
+            95
+          ],
+          "count": 477,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            80
+          ],
+          "count": 80,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            126
+          ],
+          "count": 126,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            116,
+            114,
+            114
+          ],
+          "count": 344,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            102,
+            93,
+            89,
+            89
+          ],
+          "count": 373,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            131
+          ],
+          "count": 131,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            121,
+            121
+          ],
+          "count": 242,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "audio": 25,
+          "vocab": 25,
+          "grammar": 25,
+          "reading": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "A1-02",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            99,
+            97,
+            97,
+            96
+          ],
+          "count": 389,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            128
+          ],
+          "count": 128,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            50
+          ],
+          "count": 50,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            88
+          ],
+          "count": 88,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            82
+          ],
+          "count": 82,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            114
+          ],
+          "count": 114,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            89,
+            88
+          ],
+          "count": 177,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "vocab": 25,
+          "audio": 25,
+          "grammar": 25,
+          "reading": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "A2-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            109,
+            110,
+            109
+          ],
+          "count": 328,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            68
+          ],
+          "count": 68,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            50
+          ],
+          "count": 50,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            70
+          ],
+          "count": 70,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            74
+          ],
+          "count": 74,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            119
+          ],
+          "count": 119,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            89,
+            89
+          ],
+          "count": 178,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "reading": 25,
+          "vocab": 25,
+          "grammar": 25,
+          "audio": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "B1-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            85,
+            85,
+            84
+          ],
+          "count": 254,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            55
+          ],
+          "count": 55,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            50
+          ],
+          "count": 50,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            56
+          ],
+          "count": 56,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            76
+          ],
+          "count": 76,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            97
+          ],
+          "count": 97,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            126
+          ],
+          "count": 126,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "reading": 25,
+          "audio": 25,
+          "grammar": 25,
+          "vocab": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "B2-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            90,
+            87,
+            86
+          ],
+          "count": 263,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            79,
+            79
+          ],
+          "count": 158,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            57
+          ],
+          "count": 57,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            87,
+            87
+          ],
+          "count": 174,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            90
+          ],
+          "count": 90,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            88,
+            88,
+            88
+          ],
+          "count": 264,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            107,
+            107,
+            106
+          ],
+          "count": 320,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "grammar": 25,
+          "vocab": 25,
+          "audio": 25,
+          "reading": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "C1-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            90,
+            89,
+            88
+          ],
+          "count": 267,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            92,
+            92
+          ],
+          "count": 184,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            53
+          ],
+          "count": 53,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            100,
+            100
+          ],
+          "count": 200,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            85
+          ],
+          "count": 85,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            106,
+            106,
+            105
+          ],
+          "count": 317,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            116,
+            116,
+            115
+          ],
+          "count": 347,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "audio": 25,
+          "grammar": 25,
+          "reading": 25,
+          "vocab": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "C2-01",
+      "stages": [
+        {
+          "sub": 0,
+          "sizes": [
+            90,
+            89,
+            88
+          ],
+          "count": 267,
+          "bad": 0
+        },
+        {
+          "sub": 1,
+          "sizes": [
+            112
+          ],
+          "count": 112,
+          "bad": 0
+        },
+        {
+          "sub": 2,
+          "sizes": [
+            53
+          ],
+          "count": 53,
+          "bad": 0
+        },
+        {
+          "sub": 3,
+          "sizes": [
+            132
+          ],
+          "count": 132,
+          "bad": 0
+        },
+        {
+          "sub": 4,
+          "sizes": [
+            86
+          ],
+          "count": 86,
+          "bad": 0
+        },
+        {
+          "sub": 5,
+          "sizes": [
+            117,
+            117
+          ],
+          "count": 234,
+          "bad": 0
+        },
+        {
+          "sub": 6,
+          "sizes": [
+            108,
+            108,
+            107
+          ],
+          "count": 323,
+          "bad": 0
+        }
+      ],
+      "booklet": {
+        "total": 100,
+        "counts": {
+          "audio": 25,
+          "vocab": 25,
+          "grammar": 25,
+          "reading": 25
+        },
+        "invalid": 0,
+        "missing": []
+      }
+    }
+  ],
+  "errors": []
+}

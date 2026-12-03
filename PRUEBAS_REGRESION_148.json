@@ -1,0 +1,147 @@
+{
+  "countsByLevel": {
+    "A1": 8445,
+    "A2": 8395,
+    "B1": 10677,
+    "B2": 5180,
+    "C1": 5849,
+    "C2": 3603
+  },
+  "invalidRows": [],
+  "links": {
+    "A1": 87,
+    "A2": 68,
+    "B1": 57,
+    "B2": 58,
+    "C1": 68,
+    "C2": 34
+  },
+  "invalidLinks": [],
+  "emptyLinks": [],
+  "selected": 1288,
+  "badSelection": [],
+  "eligibleExam": 161,
+  "objectivesSampled": 161,
+  "errors": [],
+  "types": {
+    "completado contextual": 124,
+    "interpretación y contraste": 104,
+    "reformulación guiada": 106,
+    "análisis y detección": 73
+  },
+  "modes": {
+    "ww10Lab (elección)": 1480,
+    "ww10Lab (entrada)": 52,
+    "ww10Detect (entrada)": 48,
+    "ww10Transform (entrada)": 48
+  },
+  "cases": 1628,
+  "eligibleNewExam": 394,
+  "eligibleNewPractice": 407,
+  "prioritySamples": [
+    {
+      "id": "ww59-articles-zero",
+      "owner": "B1-16",
+      "families": 8,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "ww59-reciprocal",
+      "owner": "B1-15",
+      "families": 8,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "ww59-diminutive",
+      "owner": "B1-18",
+      "families": 8,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "ww59-apposition",
+      "owner": "C1-15",
+      "families": 9,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "owner": "A2-16",
+      "families": 9,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "b2-passiv-modal",
+      "owner": "B2-03",
+      "families": 9,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "owner": "B2-37",
+      "families": 9,
+      "total": 40,
+      "passes": 40,
+      "repeatErrors": []
+    }
+  ],
+  "pageErrors": [],
+  "version": "148",
+  "base": "147",
+  "sampleConsolidation": {
+    "A1-01": [
+      100,
+      100,
+      100
+    ],
+    "A2-01": [
+      129,
+      129,
+      129
+    ],
+    "B1-01": [
+      105,
+      105,
+      104
+    ],
+    "B2-01": [
+      131,
+      131,
+      131,
+      131
+    ],
+    "C1-01": [
+      150,
+      150,
+      150,
+      150
+    ],
+    "C2-01": [
+      140,
+      140,
+      140
+    ]
+  },
+  "integrity": {
+    "unchangedMediaAndCoreFiles": 1581,
+    "artSha256Verified": 1014,
+    "coreSha256Verified": 13,
+    "exactHistoricalBankComparison": true,
+    "exactDuplicateRows147": 16,
+    "exactDuplicateRows148": 0,
+    "notesCompared": 161,
+    "chaptersCompared": 251,
+    "quarantinePreserved": 1671
+  }
+}

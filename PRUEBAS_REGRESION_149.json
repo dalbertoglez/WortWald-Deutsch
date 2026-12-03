@@ -1,0 +1,1139 @@
+{
+  "root": "/mnt/data/ww149",
+  "plans": [
+    {
+      "cid": "A1-01",
+      "sub": 4,
+      "originalSizes": [
+        88,
+        87,
+        88,
+        87
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 103,
+          "graded": 99,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 22,
+          "history": 18,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 93,
+          "graded": 93,
+          "grammar": 8,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 8,
+          "history": 8,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 88,
+          "graded": 88,
+          "grammar": 8,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 8,
+          "history": 8,
+          "idempotent": true
+        },
+        {
+          "j": 3,
+          "size": 90,
+          "graded": 89,
+          "grammar": 8,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 8,
+          "history": 8,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "pronombres": 10,
+        "sein": 12,
+        "presente": 10,
+        "orden": 10
+      },
+      "families": {
+        "pronombres": 10,
+        "sein": 9,
+        "presente": 10,
+        "orden": 9
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 1.65
+    },
+    {
+      "cid": "A1-01",
+      "sub": 7,
+      "originalSizes": [
+        100,
+        100,
+        100
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 100,
+          "graded": 100,
+          "grammar": 4,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 4,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 100,
+          "graded": 100,
+          "grammar": 7,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 7,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 100,
+          "graded": 100,
+          "grammar": 13,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 13,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "pronombres": 7,
+        "sein": 6,
+        "presente": 6,
+        "orden": 5
+      },
+      "families": {
+        "pronombres": 7,
+        "sein": 6,
+        "presente": 6,
+        "orden": 5
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 1.28
+    },
+    {
+      "cid": "A1-02",
+      "sub": 4,
+      "originalSizes": [
+        84
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 84,
+          "graded": 80,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 15,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "articulos": 6,
+        "indefinidos": 6,
+        "preguntas": 6
+      },
+      "families": {
+        "articulos": 6,
+        "indefinidos": 6,
+        "preguntas": 6
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 6.08
+    },
+    {
+      "cid": "A1-02",
+      "sub": 7,
+      "originalSizes": [
+        66,
+        66,
+        66
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 66,
+          "graded": 66,
+          "grammar": 9,
+          "previous": 5,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 9,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 66,
+          "graded": 66,
+          "grammar": 10,
+          "previous": 23,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 10,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 66,
+          "graded": 66,
+          "grammar": 33,
+          "previous": 45,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 33,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 73,
+      "objectiveCounts": {
+        "articulos": 7,
+        "sein": 12,
+        "preguntas": 5,
+        "indefinidos": 5,
+        "pronombres": 9,
+        "presente": 5,
+        "orden": 9
+      },
+      "families": {
+        "articulos": 7,
+        "sein": 12,
+        "preguntas": 5,
+        "indefinidos": 5,
+        "pronombres": 9,
+        "presente": 5,
+        "orden": 9
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 0.57
+    },
+    {
+      "cid": "A2-01",
+      "sub": 4,
+      "originalSizes": [
+        74
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 74,
+          "graded": 72,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 5,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "a2-perfekt": 18
+      },
+      "families": {
+        "a2-perfekt": 18
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 0.85
+    },
+    {
+      "cid": "A2-01",
+      "sub": 7,
+      "originalSizes": [
+        130,
+        130,
+        130
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 130,
+          "graded": 130,
+          "grammar": 28,
+          "previous": 76,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 28,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 130,
+          "graded": 130,
+          "grammar": 36,
+          "previous": 86,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 36,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 130,
+          "graded": 130,
+          "grammar": 28,
+          "previous": 82,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 28,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 244,
+      "objectiveCounts": {
+        "a2-perfekt": 14,
+        "ww58-impersonal": 9,
+        "presente": 9,
+        "preposiciones": 5,
+        "pronombres": 2,
+        "a1-pronombres-acusativo": 5,
+        "a1-pronombres-dativo": 1,
+        "ww58-contractions": 3,
+        "modales": 7,
+        "sein": 2,
+        "articulos": 1,
+        "separables": 4,
+        "acusativo": 12,
+        "sein-haben": 7,
+        "dativo": 3,
+        "posesivos": 4,
+        "ww32-negacion-foco": 2,
+        "negacion": 1,
+        "orden": 1
+      },
+      "families": {
+        "a2-perfekt": 14,
+        "ww58-impersonal": 9,
+        "presente": 9,
+        "preposiciones": 5,
+        "pronombres": 2,
+        "a1-pronombres-acusativo": 5,
+        "a1-pronombres-dativo": 1,
+        "ww58-contractions": 3,
+        "modales": 7,
+        "sein": 2,
+        "articulos": 1,
+        "separables": 4,
+        "acusativo": 12,
+        "sein-haben": 7,
+        "dativo": 3,
+        "posesivos": 4,
+        "ww32-negacion-foco": 2,
+        "negacion": 1,
+        "orden": 1
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 13.76
+    },
+    {
+      "cid": "B1-01",
+      "sub": 4,
+      "originalSizes": [
+        76
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 76,
+          "graded": 74,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 5,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "b1-weil-deshalb": 18
+      },
+      "families": {
+        "b1-weil-deshalb": 18
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 1.64
+    },
+    {
+      "cid": "B1-01",
+      "sub": 7,
+      "originalSizes": [
+        106,
+        106,
+        105
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 106,
+          "graded": 106,
+          "grammar": 21,
+          "previous": 69,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 21,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 106,
+          "graded": 106,
+          "grammar": 25,
+          "previous": 65,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 25,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 105,
+          "graded": 105,
+          "grammar": 29,
+          "previous": 70,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 29,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 204,
+      "objectiveCounts": {
+        "a2-relativ": 4,
+        "a2-perfekt": 5,
+        "b1-weil-deshalb": 13,
+        "a2-reflexiv": 10,
+        "a2-obwohl": 3,
+        "a2-wechsel": 8,
+        "ww58-n-decl": 2,
+        "a2-verprep": 3,
+        "preposiciones": 4,
+        "a2-futur": 3,
+        "plurales": 2,
+        "a2-zu": 5,
+        "a2-dass": 5,
+        "ww19-a1-wo-wohin": 2,
+        "ww58-impersonal": 1,
+        "ww58-contractions": 2,
+        "a2-konj": 2,
+        "ww19-a2-seit-vor": 1
+      },
+      "families": {
+        "a2-relativ": 4,
+        "a2-perfekt": 5,
+        "b1-weil-deshalb": 13,
+        "a2-reflexiv": 10,
+        "a2-obwohl": 3,
+        "a2-wechsel": 8,
+        "ww58-n-decl": 2,
+        "a2-verprep": 3,
+        "preposiciones": 4,
+        "a2-futur": 3,
+        "plurales": 2,
+        "a2-zu": 5,
+        "a2-dass": 5,
+        "ww19-a1-wo-wohin": 2,
+        "ww58-impersonal": 1,
+        "ww58-contractions": 2,
+        "a2-konj": 2,
+        "ww19-a2-seit-vor": 1
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 13.99
+    },
+    {
+      "cid": "B2-01",
+      "sub": 4,
+      "originalSizes": [
+        93
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 93,
+          "graded": 91,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 5,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "b2-zwar-aber": 18
+      },
+      "families": {
+        "b2-zwar-aber": 15
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 3.5
+    },
+    {
+      "cid": "B2-01",
+      "sub": 7,
+      "originalSizes": [
+        100,
+        100,
+        100,
+        100,
+        101,
+        100
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 100,
+          "graded": 100,
+          "grammar": 29,
+          "previous": 67,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 29,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 100,
+          "graded": 100,
+          "grammar": 19,
+          "previous": 56,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 19,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 100,
+          "graded": 100,
+          "grammar": 31,
+          "previous": 69,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 31,
+          "idempotent": true
+        },
+        {
+          "j": 3,
+          "size": 100,
+          "graded": 100,
+          "grammar": 20,
+          "previous": 61,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 20,
+          "idempotent": true
+        },
+        {
+          "j": 4,
+          "size": 101,
+          "graded": 101,
+          "grammar": 25,
+          "previous": 56,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 25,
+          "idempotent": true
+        },
+        {
+          "j": 5,
+          "size": 100,
+          "graded": 100,
+          "grammar": 32,
+          "previous": 64,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 32,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 373,
+      "objectiveCounts": {
+        "a2-konj": 8,
+        "b1-temporals": 8,
+        "a2-obwohl": 16,
+        "ww59-reciprocal": 8,
+        "b2-zwar-aber": 20,
+        "a2-zu": 10,
+        "b1-passiv-werden": 8,
+        "b1-indirekte-rede": 16,
+        "a2-preguntas-indirectas": 11,
+        "modales": 2,
+        "a1-pronombres-acusativo": 4,
+        "b1-trotzdem": 7,
+        "b1-adjektivendungen": 8,
+        "plurales": 7,
+        "ww58-adj-nom": 2,
+        "b1-weil-deshalb": 8,
+        "ww19-a2-termin-beratung": 4,
+        "a2-wechsel": 4,
+        "a2-futur": 3,
+        "ww59-numerals": 2
+      },
+      "families": {
+        "a2-konj": 8,
+        "b1-temporals": 8,
+        "a2-obwohl": 16,
+        "ww59-reciprocal": 8,
+        "b2-zwar-aber": 15,
+        "a2-zu": 9,
+        "b1-passiv-werden": 8,
+        "b1-indirekte-rede": 16,
+        "a2-preguntas-indirectas": 11,
+        "modales": 2,
+        "a1-pronombres-acusativo": 4,
+        "b1-trotzdem": 7,
+        "b1-adjektivendungen": 8,
+        "plurales": 7,
+        "ww58-adj-nom": 2,
+        "b1-weil-deshalb": 8,
+        "ww19-a2-termin-beratung": 4,
+        "a2-wechsel": 4,
+        "a2-futur": 3,
+        "ww59-numerals": 2
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 11.2
+    },
+    {
+      "cid": "C1-01",
+      "sub": 4,
+      "originalSizes": [
+        86
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 86,
+          "graded": 84,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 5,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "c1-konj1-fein": 18
+      },
+      "families": {
+        "c1-konj1-fein": 17
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 3.34
+    },
+    {
+      "cid": "C1-01",
+      "sub": 7,
+      "originalSizes": [
+        149,
+        149,
+        149,
+        149
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 149,
+          "graded": 149,
+          "grammar": 40,
+          "previous": 88,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 40,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 149,
+          "graded": 149,
+          "grammar": 30,
+          "previous": 94,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 30,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 149,
+          "graded": 149,
+          "grammar": 39,
+          "previous": 96,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 39,
+          "idempotent": true
+        },
+        {
+          "j": 3,
+          "size": 149,
+          "graded": 149,
+          "grammar": 37,
+          "previous": 94,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 37,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 372,
+      "objectiveCounts": {
+        "b2-einerseits": 8,
+        "ww19-a1-esgibt": 6,
+        "c1-konj1-fein": 18,
+        "a2-perfekt": 8,
+        "b1-indirekte-fragen": 4,
+        "b2-modalpartikeln": 14,
+        "b2-relativ-praep": 8,
+        "a2-preguntas-indirectas": 3,
+        "b2-konj2-vergangen": 6,
+        "b2-konj1-einstieg": 1,
+        "horas": 5,
+        "ww58-es": 3,
+        "ww58-plusquam": 8,
+        "ww59-unless": 5,
+        "separables": 3,
+        "perfekt": 7,
+        "orden": 7,
+        "ww58-impersonal": 1,
+        "a2-konj": 5,
+        "ww58-valence": 2,
+        "b2-register": 9,
+        "b1-um-zu": 6,
+        "preguntas": 4,
+        "ww32-satzklammer": 4,
+        "ww19-a1-wo-wohin": 1
+      },
+      "families": {
+        "b2-einerseits": 8,
+        "ww19-a1-esgibt": 6,
+        "c1-konj1-fein": 17,
+        "a2-perfekt": 8,
+        "b1-indirekte-fragen": 4,
+        "b2-modalpartikeln": 14,
+        "b2-relativ-praep": 8,
+        "a2-preguntas-indirectas": 3,
+        "b2-konj2-vergangen": 6,
+        "b2-konj1-einstieg": 1,
+        "horas": 5,
+        "ww58-es": 3,
+        "ww58-plusquam": 8,
+        "ww59-unless": 5,
+        "separables": 3,
+        "perfekt": 7,
+        "orden": 7,
+        "ww58-impersonal": 1,
+        "a2-konj": 5,
+        "ww58-valence": 2,
+        "b2-register": 9,
+        "b1-um-zu": 6,
+        "preguntas": 4,
+        "ww32-satzklammer": 4,
+        "ww19-a1-wo-wohin": 1
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 14.85
+    },
+    {
+      "cid": "C2-01",
+      "sub": 4,
+      "originalSizes": [
+        88
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 88,
+          "graded": 86,
+          "grammar": 18,
+          "previous": 0,
+          "bad": [],
+          "repeated": 0,
+          "required": 5,
+          "history": 18,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 0,
+      "objectiveCounts": {
+        "c2-01": 18
+      },
+      "families": {
+        "c2-01": 13
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 1.33
+    },
+    {
+      "cid": "C2-01",
+      "sub": 7,
+      "originalSizes": [
+        100,
+        100,
+        100,
+        100,
+        101,
+        100
+      ],
+      "parts": [
+        {
+          "j": 0,
+          "size": 100,
+          "graded": 100,
+          "grammar": 28,
+          "previous": 59,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 28,
+          "idempotent": true
+        },
+        {
+          "j": 1,
+          "size": 100,
+          "graded": 100,
+          "grammar": 34,
+          "previous": 64,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 34,
+          "idempotent": true
+        },
+        {
+          "j": 2,
+          "size": 100,
+          "graded": 100,
+          "grammar": 18,
+          "previous": 61,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 18,
+          "idempotent": true
+        },
+        {
+          "j": 3,
+          "size": 100,
+          "graded": 100,
+          "grammar": 20,
+          "previous": 64,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 20,
+          "idempotent": true
+        },
+        {
+          "j": 4,
+          "size": 101,
+          "graded": 101,
+          "grammar": 31,
+          "previous": 61,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 31,
+          "idempotent": true
+        },
+        {
+          "j": 5,
+          "size": 100,
+          "graded": 100,
+          "grammar": 20,
+          "previous": 64,
+          "bad": [],
+          "repeated": 0,
+          "required": 0,
+          "history": 20,
+          "idempotent": true
+        }
+      ],
+      "dup": 0,
+      "prior": 373,
+      "objectiveCounts": {
+        "c1-sofern-soweit": 10,
+        "a2-reflexiv": 8,
+        "c2-01": 19,
+        "sein-haben": 11,
+        "acusativo": 3,
+        "b1-um-zu": 7,
+        "c1-mediation": 5,
+        "a2-perfekt": 7,
+        "ww19-c1-textverknuepfung": 9,
+        "c1-passiversatz": 5,
+        "a2-dass": 5,
+        "c1-textkohaerenz": 14,
+        "ww59-indirectcommands": 3,
+        "separables": 5,
+        "preguntas": 7,
+        "b2-modalpartikeln": 8,
+        "b1-passiv-werden": 7,
+        "b2-partizipial": 8,
+        "c1-konj1-fein": 6,
+        "posesivos": 2,
+        "ww32-satzklammer": 2
+      },
+      "families": {
+        "c1-sofern-soweit": 10,
+        "a2-reflexiv": 8,
+        "c2-01": 13,
+        "sein-haben": 11,
+        "acusativo": 3,
+        "b1-um-zu": 7,
+        "c1-mediation": 5,
+        "a2-perfekt": 7,
+        "ww19-c1-textverknuepfung": 9,
+        "c1-passiversatz": 5,
+        "a2-dass": 5,
+        "c1-textkohaerenz": 13,
+        "ww59-indirectcommands": 3,
+        "separables": 5,
+        "preguntas": 7,
+        "b2-modalpartikeln": 8,
+        "b1-passiv-werden": 7,
+        "b2-partizipial": 8,
+        "c1-konj1-fein": 6,
+        "posesivos": 2,
+        "ww32-satzklammer": 2
+      },
+      "missingObjectives": [],
+      "rotation": true,
+      "testSeconds": 13.39
+    }
+  ],
+  "exams": [
+    {
+      "cid": "A1-01",
+      "size": 100,
+      "skills": {
+        "audio": 25,
+        "grammar": 25,
+        "reading": 25,
+        "vocab": 25
+      },
+      "modes": {
+        "choice": 84,
+        "typed": 16
+      },
+      "objectives": {
+        "orden": 6,
+        "pronombres": 7,
+        "sein": 6,
+        "presente": 6
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 4682,
+      "gradedCorrect": 100
+    },
+    {
+      "cid": "A2-01",
+      "size": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "audio": 25,
+        "reading": 25
+      },
+      "modes": {
+        "typed": 23,
+        "choice": 77
+      },
+      "objectives": {
+        "a2-perfekt": 25
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 4695,
+      "gradedCorrect": 100
+    },
+    {
+      "cid": "B2-01",
+      "size": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "modes": {
+        "typed": 24,
+        "choice": 76
+      },
+      "objectives": {
+        "b2-zwar-aber": 25
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 4625,
+      "gradedCorrect": 100
+    },
+    {
+      "cid": "C2-01",
+      "size": 100,
+      "skills": {
+        "vocab": 25,
+        "reading": 25,
+        "grammar": 25,
+        "audio": 25
+      },
+      "modes": {
+        "choice": 81,
+        "typed": 19
+      },
+      "objectives": {
+        "c2-01": 25
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 5080,
+      "gradedCorrect": 100
+    }
+  ],
+  "errors": [],
+  "inventory": {
+    "byLevel": {
+      "A1": 8448,
+      "A2": 8411,
+      "B1": 10703,
+      "B2": 5180,
+      "C1": 5849,
+      "C2": 3603
+    },
+    "objectives": 161,
+    "chapters": 251,
+    "links": 372,
+    "bad": [],
+    "empty": []
+  },
+  "variants": [
+    {
+      "answer": "Hol",
+      "variant": "Hole",
+      "canonical": true,
+      "accepted": true,
+      "rejected": true,
+      "choiceVariantRejected": true,
+      "examTyped": false
+    },
+    {
+      "answer": "Mach",
+      "variant": "Mache",
+      "canonical": true,
+      "accepted": true,
+      "rejected": true,
+      "choiceVariantRejected": true,
+      "examTyped": false
+    },
+    {
+      "answer": "Lern",
+      "variant": "Lerne",
+      "canonical": true,
+      "accepted": true,
+      "rejected": true,
+      "choiceVariantRejected": true,
+      "examTyped": false
+    }
+  ],
+  "recovery": {
+    "eligible": 1,
+    "recovered": true,
+    "owner": "A1-01",
+    "baseUid": "error-key",
+    "sameAnswer": true,
+    "samePrompt": true,
+    "scope7": true,
+    "scope4": true,
+    "excludedOutsideConsolidation": true,
+    "logUnchanged": true
+  }
+}

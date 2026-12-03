@@ -1,0 +1,26 @@
+# WortWald Deutsch 147 — C1–C2 y diversidad A1–C2
+
+Base 146. PWA completa y actualización acumulativa 144 → 147. Se conservan las 145 y 146. No se suprimen preguntas, notas, rutas, recursos ni perfiles. Se ajusta solamente la selección de familias de preguntas nuevas, sin alterar cuotas, reglas de calificación, alcance curricular, recuperación acumulativa ni los planes guardados.
+
+## Revisión editorial
+
+- 55 objetivos C1–C2 (25 C1 y 30 C2): 9.203 → 9.368 filas. 737 filas intervenidas en 11 bancos, 12 notas ajustadas, 165 nuevas preguntas C1–C2 (tres por objetivo). La intervención más numerosa (591) corrige una consigna topológica que preguntaba por función cuando la respuesta era un campo. Además: 104 mayúsculas de sustantivos, 6 referentes singulares, 2 terminaciones del adjetivo tras kein plural, 2 contextos de sich freuen, 16 consignas de homónimos, 13 consignas traducidas al español y 3 contextos de nominalización.
+- 112 preguntas adicionales en A1–B2, priorizando objetivos con poca diversidad o un volumen pequeño. Total 277 nuevas: 91 de reformulación, 89 de interpretación, 89 de análisis/detección y 8 de completado contextual; 84 bancos reciben nuevas filas. La ficha de preguntas indirectas A2 pasa de 32 a 60 filas. Total global: 41.742 filas, 161 notas, 372 vinculaciones y 251 fascículos. Ninguna fila eliminada.
+- Las nuevas tareas de reformulación son selección de una frase equivalente; las de interpretación y análisis son elección razonada, no producción libre evaluada. Los modos existentes de escritura, detección y transformación se conservan. Se registra cada nueva fila y su tipo en CORRECCIONES_147.json.
+- Se contrastaron puntualmente las reglas del estilo indirecto, orden Oberfeld con Ersatzinfinitiv y comparativas irreales con el Instituto Leibniz de Lengua Alemana (grammis): https://grammis.ids-mannheim.de/terminologie/2106 ; https://grammis.ids-mannheim.de/systematische-grammatik/1001 ; https://grammis.ids-mannheim.de/fragen/6829 . No supone certificación MCER ni revisión individual exhaustiva del banco histórico.
+
+## Selección y variedad
+
+El selector 146 barajaba filas y tomaba la primera de la familia menos usada, lo que favorecía las familias más numerosas en el primer sorteo. WW147 baraja primero las familias distintas y elige una de las menos practicadas; dentro de ella mantiene el barajado de filas y las exclusiones existentes. Se conservan los paradigmas obligatorios de sein, haben y pronombres, los filtros por fascículo, las semillas y la prevención de repeticiones dentro de la práctica. No se cambian planes ya generados o guardados.
+
+VARIEDAD_147.json contiene las 161 fichas, recuento de filas y familias según el clasificador actual, concentración y cinco comparaciones de 200 semillas. El indicador de familia se basa principalmente en la consigna, por lo que no equivale a una clasificación didáctica completa. La comparación de primeras extracciones se realiza sobre el mismo banco 147 para aislar el selector. No se garantiza igualdad exacta ni ausencia de repeticiones entre sesiones independientes.
+
+## Pruebas y próximos pasos
+
+- Las 41.742 filas superan el validador real del motor; las 372 vinculaciones tienen filas elegibles. Se muestrearon 8 filas de cada uno de los 161 objetivos (1.288), sin duplicados en el conjunto ni errores de pertenencia. Las 277 nuevas filas se instanciaron en los cuatro modos disponibles (1.108 casos, no 1.108 tipos distintos), sin errores de construcción; 239 cumplen el filtro estricto actual de examen. Se conservan las preguntas no elegibles para examen en prácticas cuando corresponda.
+- Las seis estimaciones de consolidación representativas resultaron de tres o cuatro partes, incluida A1-01 [100,100,100]. La prueba integral de las estimaciones de 251 fascículos excedió el tiempo de ejecución; no se alteró el cálculo ni la persistencia de los planes. Comparación exacta del banco entero con 146 y cambios registrados. Sin pruebas de Firebase real, offline, migración de progreso real ni dispositivos físicos.
+- 148: continuar revisión transversal por subcompetencias, priorizar bancos con menos de 8 familias según el indicador (artículo cero, reciprocidad, diminutivos, aposición, adverbios, pasiva modal y modales subjetivos). Aumentar primero variedad semántica y contextual, no llenar el banco con duplicados. Propuesta de objetivo editorial, no umbral oficial: al menos 60 filas y 8 familias realmente diferenciadas por objetivo, con excepciones justificadas para objetivos estrechos; 100–150 cuando el objetivo cubra varias reglas. Revisar variantes admitidas, distractores, traducciones y cuarentena A2. Los 60 son un mínimo cuantitativo ya alcanzado, no garantía de suficiencia pedagógica.
+- 149: auditar la selección real de prácticas/exámenes y exposición de cada subcompetencia a lo largo de varias sesiones, así como repaso, recuperación de errores y duración; valorar producción guiada con variantes válidas, sin alterar evaluación sin permiso.
+- 150: estabilidad PWA, actualizaciones desde 144, caché offline, Firebase real, importación/exportación, móvil/tableta/ordenador y revisión visual.
+
+Conservar configuración Firebase real y .git al actualizar. Exportar el progreso previamente.

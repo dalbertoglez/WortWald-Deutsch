@@ -1,0 +1,153 @@
+{
+  "mode": "Chromium DOM, sin navegación HTTP ni service worker real",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "title": "WortWald Deutsch 150",
+      "visibleNav": [],
+      "route": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "title": "WortWald Deutsch 150",
+      "visibleNav": [
+        {
+          "label": "🗺️Ruta",
+          "width": 177,
+          "height": 55
+        },
+        {
+          "label": "🎯Repaso a medida",
+          "width": 177,
+          "height": 70
+        },
+        {
+          "label": "📚Vocabulario",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "📖Mi diccionario",
+          "width": 177,
+          "height": 70
+        },
+        {
+          "label": "🦉Gramática",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "⭐Adjetivos",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "⚡Verbos",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "💬Comunicación",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "Cultura",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "📊Progreso",
+          "width": 177,
+          "height": 53
+        },
+        {
+          "label": "📝Prueba de nivel",
+          "width": 177,
+          "height": 70
+        },
+        {
+          "label": "⚙️Configuración",
+          "width": 177,
+          "height": 53
+        }
+      ],
+      "route": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "title": "WortWald Deutsch 150",
+      "visibleNav": [
+        {
+          "label": "🗺️Ruta",
+          "width": 227,
+          "height": 43
+        },
+        {
+          "label": "🎯Repaso a medida",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "📚Vocabulario",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "📖Mi diccionario",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "🦉Gramática",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "⭐Adjetivos",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "⚡Verbos",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "💬Comunicación",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "Cultura",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "📊Progreso",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "📝Prueba de nivel",
+          "width": 227,
+          "height": 41
+        },
+        {
+          "label": "⚙️Configuración",
+          "width": 227,
+          "height": 41
+        }
+      ],
+      "route": true
+    }
+  ],
+  "errors": [],
+  "renderSeconds": 26.47
+}

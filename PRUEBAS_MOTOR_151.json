@@ -1,0 +1,583 @@
+{
+  "total": 42467,
+  "objectives": 161,
+  "chapters": 251,
+  "invalid": 0,
+  "duplicateRows": 0,
+  "eligibility": 372,
+  "samples": 1488,
+  "rows": 273,
+  "modes": 1092,
+  "groupTests": [
+    {
+      "id": "negacion",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "negacion",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "negacion",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "negacion",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "negacion",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "a2-zu",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "a2-zu",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "a2-zu",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "a2-zu",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "a2-zu",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "seed": 1,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "seed": 2,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "seed": 3,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "seed": 4,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "seed": 5,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "b1-um-zu",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-um-zu",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-um-zu",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-um-zu",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-um-zu",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-lassen",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-lassen",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-lassen",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-lassen",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b1-lassen",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b2-passiv-modal",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b2-passiv-modal",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b2-passiv-modal",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b2-passiv-modal",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "b2-passiv-modal",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww58-impersonal",
+      "seed": 1,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww58-impersonal",
+      "seed": 2,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww58-impersonal",
+      "seed": 3,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww58-impersonal",
+      "seed": 4,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww58-impersonal",
+      "seed": 5,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww58-relgen",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww58-relgen",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww58-relgen",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww58-relgen",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww58-relgen",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-reciprocal",
+      "seed": 1,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-reciprocal",
+      "seed": 2,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-reciprocal",
+      "seed": 3,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-reciprocal",
+      "seed": 4,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-reciprocal",
+      "seed": 5,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-apposition",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-apposition",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-apposition",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-apposition",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-apposition",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-articles-zero",
+      "seed": 1,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-articles-zero",
+      "seed": 2,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-articles-zero",
+      "seed": 3,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-articles-zero",
+      "seed": 4,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-articles-zero",
+      "seed": 5,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-coordination",
+      "seed": 1,
+      "eligibleFamilies": 10,
+      "coverage": 10
+    },
+    {
+      "id": "ww59-coordination",
+      "seed": 2,
+      "eligibleFamilies": 10,
+      "coverage": 10
+    },
+    {
+      "id": "ww59-coordination",
+      "seed": 3,
+      "eligibleFamilies": 10,
+      "coverage": 10
+    },
+    {
+      "id": "ww59-coordination",
+      "seed": 4,
+      "eligibleFamilies": 10,
+      "coverage": 10
+    },
+    {
+      "id": "ww59-coordination",
+      "seed": 5,
+      "eligibleFamilies": 10,
+      "coverage": 10
+    },
+    {
+      "id": "ww59-diminutive",
+      "seed": 1,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-diminutive",
+      "seed": 2,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-diminutive",
+      "seed": 3,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-diminutive",
+      "seed": 4,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-diminutive",
+      "seed": 5,
+      "eligibleFamilies": 8,
+      "coverage": 8
+    },
+    {
+      "id": "ww59-extraposition",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-extraposition",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-extraposition",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-extraposition",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-extraposition",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-unless",
+      "seed": 1,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-unless",
+      "seed": 2,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-unless",
+      "seed": 3,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-unless",
+      "seed": 4,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    },
+    {
+      "id": "ww59-unless",
+      "seed": 5,
+      "eligibleFamilies": 9,
+      "coverage": 9
+    }
+  ],
+  "scopeChecks": 300,
+  "plan": {
+    "sizes": [
+      100,
+      100,
+      100
+    ],
+    "activities": 300,
+    "previous": 0
+  },
+  "errors": [],
+  "comparison150": {
+    "sameChapterBindings": true,
+    "unchangedHistoricalRows": 42180,
+    "correctedInPlace": 14,
+    "addedAtEnd": 273,
+    "changedNotes": [
+      "ww19-b1-lassen-konstruktionen"
+    ],
+    "htmlOnlyRelease": true,
+    "unchangedCloudAndData": true
+  },
+  "byNoteUnit": {
+    "A1": 8128,
+    "A2": 8611,
+    "B1": 10966,
+    "B2": 5237,
+    "C1": 5884,
+    "C2": 3641
+  }
+}

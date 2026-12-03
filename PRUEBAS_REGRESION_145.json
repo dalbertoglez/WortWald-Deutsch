@@ -1,0 +1,153 @@
+{
+  "release": "145",
+  "base": "144",
+  "scope": "Chromium con HTML y scripts locales inyectados; almacenamiento local simulado, sin Firebase ni service worker. Prueba de planes nuevos, selección estructural y conservación de planes antiguos. No es una certificación lingüística exhaustiva.",
+  "devMode": {
+    "sizes": [
+      100,
+      100,
+      100
+    ],
+    "raw": [
+      100,
+      100,
+      100
+    ],
+    "parts": [
+      {
+        "count": 101,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente"
+        ],
+        "kinds": [
+          "ww10Talk",
+          "dictation",
+          "ww15Radio",
+          "ww12Phone",
+          "freeTranslate",
+          "choice",
+          "type",
+          "listen",
+          "ww9Infer",
+          "ww34Spell",
+          "ww10OrderAudio",
+          "scene",
+          "ww10Lab",
+          "ww10Detect",
+          "ww12Song",
+          "ww9Critical",
+          "ww10Transform"
+        ]
+      },
+      {
+        "count": 101,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente",
+          "orden"
+        ],
+        "kinds": [
+          "dictation",
+          "choice",
+          "listen",
+          "freeTranslate",
+          "type",
+          "ww10Lab",
+          "scene",
+          "ww10Detect",
+          "ww10Transform"
+        ]
+      },
+      {
+        "count": 101,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente",
+          "orden"
+        ],
+        "kinds": [
+          "scene",
+          "ww10Lab",
+          "ww10Detect",
+          "dictation",
+          "type",
+          "ww12Comic",
+          "listen",
+          "ww10Transform",
+          "freeTranslate"
+        ]
+      }
+    ],
+    "links": 155,
+    "valid": 47555,
+    "invalid": [],
+    "notes": 161,
+    "rows": 41411
+  },
+  "simulatedCompletedStages": {
+    "estimate": [
+      100,
+      100,
+      100
+    ],
+    "parts": [
+      {
+        "count": 104,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente",
+          "orden"
+        ]
+      },
+      {
+        "count": 107,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente",
+          "orden"
+        ]
+      },
+      {
+        "count": 109,
+        "scope": true,
+        "local": true,
+        "objectives": [
+          "pronombres",
+          "sein",
+          "presente",
+          "orden"
+        ]
+      }
+    ],
+    "legacyPlan": true,
+    "history": true,
+    "total": 16702,
+    "invalidRows": [],
+    "consolidationEstimates": {
+      "3": 149,
+      "4": 101
+    },
+    "ordinaryInvalid": []
+  },
+  "integrity": {
+    "unchangedMediaAndCoreFiles": 1580,
+    "artSha256Verified": 1014,
+    "coreSha256Verified": 13
+  }
+}

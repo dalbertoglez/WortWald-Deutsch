@@ -1,0 +1,3860 @@
+{
+  "root": "/mnt/data/ww149",
+  "plans": [
+    {
+      "cid": "A1-02",
+      "sub": 0,
+      "parts": [
+        {
+          "j": 0,
+          "size": 138,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 1,
+      "parts": [
+        {
+          "j": 0,
+          "size": 126,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 2,
+      "parts": [
+        {
+          "j": 0,
+          "size": 50,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 3,
+      "parts": [
+        {
+          "j": 0,
+          "size": 88,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 5,
+      "parts": [
+        {
+          "j": 0,
+          "size": 114,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 6,
+      "parts": [
+        {
+          "j": 0,
+          "size": 89,
+          "prior": 0,
+          "outOfScope": 0
+        },
+        {
+          "j": 1,
+          "size": 88,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    },
+    {
+      "cid": "A1-02",
+      "sub": 8,
+      "parts": [
+        {
+          "j": 0,
+          "size": 100,
+          "prior": 0,
+          "outOfScope": 0
+        }
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "cid": "B1-01",
+      "size": 100,
+      "skills": {
+        "vocab": 25,
+        "grammar": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "modes": {
+        "choice": 84,
+        "typed": 16
+      },
+      "objectives": {
+        "b1-weil-deshalb": 25
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 4959,
+      "gradedCorrect": 100
+    },
+    {
+      "cid": "C1-01",
+      "size": 100,
+      "skills": {
+        "audio": 25,
+        "grammar": 25,
+        "reading": 25,
+        "vocab": 25
+      },
+      "modes": {
+        "choice": 74,
+        "typed": 26
+      },
+      "objectives": {
+        "c1-konj1-fein": 25
+      },
+      "bad": [],
+      "duplicates": 0,
+      "missing": [],
+      "seconds": 4531,
+      "gradedCorrect": 100
+    }
+  ],
+  "errors": [],
+  "rotationComparison": [
+    {
+      "id": "pronombres",
+      "eligible": 114,
+      "families": 19,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "sein",
+      "eligible": 125,
+      "families": 17,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "presente",
+      "eligible": 135,
+      "families": 24,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "orden",
+      "eligible": 31,
+      "families": 9,
+      "oldDup": 13,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "articulos",
+      "eligible": 544,
+      "families": 13,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "indefinidos",
+      "eligible": 516,
+      "families": 8,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 22,
+      "newCov": 24
+    },
+    {
+      "id": "preguntas",
+      "eligible": 79,
+      "families": 26,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "sein-haben",
+      "eligible": 123,
+      "families": 17,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "acusativo",
+      "eligible": 549,
+      "families": 15,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "posesivos",
+      "eligible": 544,
+      "families": 16,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-a1-wo-wohin",
+      "eligible": 86,
+      "families": 14,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "plurales",
+      "eligible": 189,
+      "families": 75,
+      "oldDup": 0,
+      "newDup": 0,
+      "oldCov": 36,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-irregular",
+      "eligible": 344,
+      "families": 92,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "separables",
+      "eligible": 120,
+      "families": 34,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "horas",
+      "eligible": 120,
+      "families": 11,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "ww58-impersonal",
+      "eligible": 119,
+      "families": 14,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a1-pronombres-acusativo",
+      "eligible": 66,
+      "families": 12,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "modales",
+      "eligible": 571,
+      "families": 23,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "negacion",
+      "eligible": 552,
+      "families": 17,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "ww32-negacion-foco",
+      "eligible": 192,
+      "families": 11,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "dativo",
+      "eligible": 553,
+      "families": 20,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "preposiciones",
+      "eligible": 189,
+      "families": 14,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-contractions",
+      "eligible": 189,
+      "families": 12,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "a1-pronombres-dativo",
+      "eligible": 65,
+      "families": 11,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "imperativo",
+      "eligible": 131,
+      "families": 58,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "conectores",
+      "eligible": 62,
+      "families": 15,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "perfekt",
+      "eligible": 543,
+      "families": 45,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "ww32-satzklammer",
+      "eligible": 197,
+      "families": 33,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-a1-esgibt",
+      "eligible": 189,
+      "families": 10,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 26,
+      "newCov": 30
+    },
+    {
+      "id": "a2-perfekt",
+      "eligible": 978,
+      "families": 52,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "a2-wechsel",
+      "eligible": 180,
+      "families": 17,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "a2-praeteritum",
+      "eligible": 389,
+      "families": 13,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a2-alswenn",
+      "eligible": 80,
+      "families": 14,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a2-vergleich",
+      "eligible": 190,
+      "families": 62,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-posspron",
+      "eligible": 189,
+      "families": 39,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "a2-dass",
+      "eligible": 154,
+      "families": 149,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "a2-reflexiv",
+      "eligible": 268,
+      "families": 12,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "a2-akkdat",
+      "eligible": 171,
+      "families": 15,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a2-relativ",
+      "eligible": 198,
+      "families": 18,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "a2-futur",
+      "eligible": 979,
+      "families": 15,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a2-zu",
+      "eligible": 1024,
+      "families": 9,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "a2-obwohl",
+      "eligible": 158,
+      "families": 47,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "a2-konj",
+      "eligible": 221,
+      "families": 9,
+      "oldDup": 10,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "a2-verprep",
+      "eligible": 190,
+      "families": 27,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-adj-nom",
+      "eligible": 308,
+      "families": 13,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "a2-adjend",
+      "eligible": 1139,
+      "families": 70,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "a2-formal",
+      "eligible": 190,
+      "families": 29,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-adverbtypes",
+      "eligible": 224,
+      "families": 9,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "ww58-dat-plural",
+      "eligible": 189,
+      "families": 74,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-numerals",
+      "eligible": 225,
+      "families": 35,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-n-decl",
+      "eligible": 117,
+      "families": 31,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-a2-termin-beratung",
+      "eligible": 157,
+      "families": 12,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "a2-preguntas-indirectas",
+      "eligible": 60,
+      "families": 53,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-indefinite",
+      "eligible": 108,
+      "families": 11,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "ww19-a2-seit-vor",
+      "eligible": 136,
+      "families": 20,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-demonstrative",
+      "eligible": 189,
+      "families": 11,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "b1-weil-deshalb",
+      "eligible": 143,
+      "families": 29,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "b1-indirekte-fragen",
+      "eligible": 949,
+      "families": 8,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 22,
+      "newCov": 24
+    },
+    {
+      "id": "b1-praeteritum",
+      "eligible": 244,
+      "families": 144,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "b1-um-zu",
+      "eligible": 969,
+      "families": 9,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "ww58-plusquam",
+      "eligible": 916,
+      "families": 96,
+      "oldDup": 0,
+      "newDup": 0,
+      "oldCov": 35,
+      "newCov": 36
+    },
+    {
+      "id": "b1-temporals",
+      "eligible": 109,
+      "families": 13,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "b1-konj2",
+      "eligible": 326,
+      "families": 20,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "b1-relativpron",
+      "eligible": 168,
+      "families": 12,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "b1-passiv-werden",
+      "eligible": 936,
+      "families": 24,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "b1-praep-verben",
+      "eligible": 85,
+      "families": 35,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-dagen",
+      "eligible": 955,
+      "families": 62,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "b1-trotzdem",
+      "eligible": 160,
+      "families": 29,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "b1-adjektivendungen",
+      "eligible": 1141,
+      "families": 72,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-strongmixed",
+      "eligible": 189,
+      "families": 34,
+      "oldDup": 0,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "b1-indirekte-rede",
+      "eligible": 67,
+      "families": 24,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "b1-lassen",
+      "eligible": 943,
+      "families": 37,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-reciprocal",
+      "eligible": 148,
+      "families": 8,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 22,
+      "newCov": 24
+    },
+    {
+      "id": "ww59-articles-zero",
+      "eligible": 118,
+      "families": 8,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 22,
+      "newCov": 24
+    },
+    {
+      "id": "ww59-diminutive",
+      "eligible": 173,
+      "families": 8,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 22,
+      "newCov": 24
+    },
+    {
+      "id": "ww19-b1-genitiv",
+      "eligible": 173,
+      "families": 13,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-genprep",
+      "eligible": 141,
+      "families": 12,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-mixednoun",
+      "eligible": 200,
+      "families": 42,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b1-lassen-konstruktionen",
+      "eligible": 947,
+      "families": 34,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-correlation",
+      "eligible": 168,
+      "families": 12,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b1-berichten-behaupten",
+      "eligible": 189,
+      "families": 11,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "ww32-tekamolo",
+      "eligible": 146,
+      "families": 11,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "b2-zwar-aber",
+      "eligible": 80,
+      "families": 15,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "b2-nominalisierung",
+      "eligible": 170,
+      "families": 46,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "b2-passiv-modal",
+      "eligible": 115,
+      "families": 9,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "b2-partizipial",
+      "eligible": 137,
+      "families": 14,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "eligible": 206,
+      "families": 26,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "b2-konj1-einstieg",
+      "eligible": 131,
+      "families": 25,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "b2-relativ-praep",
+      "eligible": 68,
+      "families": 11,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "b2-modalpartikeln",
+      "eligible": 69,
+      "families": 14,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "b2-funktionsverb",
+      "eligible": 179,
+      "families": 21,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "b2-einerseits",
+      "eligible": 68,
+      "families": 11,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "b2-register",
+      "eligible": 112,
+      "families": 15,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-infbare",
+      "eligible": 543,
+      "families": 23,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "b2-je-desto",
+      "eligible": 73,
+      "families": 16,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-subjectclauses",
+      "eligible": 359,
+      "families": 36,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-complementadj",
+      "eligible": 335,
+      "families": 14,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-infperfect",
+      "eligible": 543,
+      "families": 16,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-unless",
+      "eligible": 567,
+      "families": 29,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b2-einraeumung",
+      "eligible": 75,
+      "families": 12,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b2-standpunkt",
+      "eligible": 68,
+      "families": 11,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "ww58-relgen",
+      "eligible": 496,
+      "families": 21,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b2-zustandspassiv",
+      "eligible": 75,
+      "families": 14,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-b2-modalverben-subjektiv",
+      "eligible": 102,
+      "families": 9,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "ww58-es",
+      "eligible": 98,
+      "families": 11,
+      "oldDup": 9,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "ww58-valence",
+      "eligible": 511,
+      "families": 52,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "c1-konj1-fein",
+      "eligible": 135,
+      "families": 17,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c1-nominalstil",
+      "eligible": 171,
+      "families": 47,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "c1-sofern-soweit",
+      "eligible": 83,
+      "families": 18,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c1-zumal-zudem",
+      "eligible": 75,
+      "families": 11,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "c1-partizipialgruppen",
+      "eligible": 147,
+      "families": 24,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c1-modalvermutung",
+      "eligible": 83,
+      "families": 19,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c1-passiversatz",
+      "eligible": 150,
+      "families": 34,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "c1-redewendungen",
+      "eligible": 178,
+      "families": 22,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c1-argumentieren",
+      "eligible": 75,
+      "families": 10,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 26,
+      "newCov": 30
+    },
+    {
+      "id": "c1-implizit",
+      "eligible": 75,
+      "families": 23,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c1-textkohaerenz",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c1-mediation",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c1-c1-abschluss",
+      "eligible": 77,
+      "families": 14,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-apposition",
+      "eligible": 230,
+      "families": 9,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 21,
+      "newCov": 27
+    },
+    {
+      "id": "ww19-c1-insofern",
+      "eligible": 68,
+      "families": 10,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 26,
+      "newCov": 30
+    },
+    {
+      "id": "ww59-particleverbs",
+      "eligible": 651,
+      "families": 43,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-nachfeld",
+      "eligible": 659,
+      "families": 38,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-indirectcommands",
+      "eligible": 337,
+      "families": 27,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-coordination",
+      "eligible": 659,
+      "families": 30,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-c1-als-ob",
+      "eligible": 79,
+      "families": 12,
+      "oldDup": 9,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-verbless",
+      "eligible": 658,
+      "families": 36,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-comparative",
+      "eligible": 664,
+      "families": 40,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "ww58-wordformation",
+      "eligible": 171,
+      "families": 44,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-c1-register",
+      "eligible": 135,
+      "families": 14,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww19-c1-textverknuepfung",
+      "eligible": 153,
+      "families": 29,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c2-01",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-02",
+      "eligible": 68,
+      "families": 12,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-03",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-04",
+      "eligible": 68,
+      "families": 12,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-05",
+      "eligible": 68,
+      "families": 14,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "ww59-extraposition",
+      "eligible": 629,
+      "families": 30,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 32,
+      "newCov": 36
+    },
+    {
+      "id": "c2-06",
+      "eligible": 141,
+      "families": 22,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c2-07",
+      "eligible": 68,
+      "families": 12,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-08",
+      "eligible": 147,
+      "families": 17,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c2-09",
+      "eligible": 299,
+      "families": 100,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 34,
+      "newCov": 36
+    },
+    {
+      "id": "c2-10",
+      "eligible": 75,
+      "families": 14,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-11",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-12",
+      "eligible": 76,
+      "families": 21,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "c2-13",
+      "eligible": 68,
+      "families": 12,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-14",
+      "eligible": 102,
+      "families": 21,
+      "oldDup": 1,
+      "newDup": 0,
+      "oldCov": 31,
+      "newCov": 36
+    },
+    {
+      "id": "c2-15",
+      "eligible": 192,
+      "families": 52,
+      "oldDup": 2,
+      "newDup": 0,
+      "oldCov": 33,
+      "newCov": 36
+    },
+    {
+      "id": "c2-16",
+      "eligible": 80,
+      "families": 24,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c2-17",
+      "eligible": 139,
+      "families": 16,
+      "oldDup": 8,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-18",
+      "eligible": 75,
+      "families": 23,
+      "oldDup": 3,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c2-19",
+      "eligible": 110,
+      "families": 26,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "c2-20",
+      "eligible": 75,
+      "families": 29,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    },
+    {
+      "id": "c2-21",
+      "eligible": 72,
+      "families": 15,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-22",
+      "eligible": 83,
+      "families": 20,
+      "oldDup": 7,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c2-23",
+      "eligible": 68,
+      "families": 11,
+      "oldDup": 10,
+      "newDup": 0,
+      "oldCov": 23,
+      "newCov": 33
+    },
+    {
+      "id": "c2-24",
+      "eligible": 89,
+      "families": 33,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 30,
+      "newCov": 36
+    },
+    {
+      "id": "c2-25",
+      "eligible": 139,
+      "families": 16,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 24,
+      "newCov": 36
+    },
+    {
+      "id": "c2-26",
+      "eligible": 155,
+      "families": 31,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c2-27",
+      "eligible": 68,
+      "families": 13,
+      "oldDup": 4,
+      "newDup": 0,
+      "oldCov": 27,
+      "newCov": 36
+    },
+    {
+      "id": "c2-28",
+      "eligible": 75,
+      "families": 17,
+      "oldDup": 6,
+      "newDup": 0,
+      "oldCov": 28,
+      "newCov": 36
+    },
+    {
+      "id": "c2-29",
+      "eligible": 170,
+      "families": 24,
+      "oldDup": 5,
+      "newDup": 0,
+      "oldCov": 29,
+      "newCov": 36
+    }
+  ],
+  "examGrammarAll": [
+    {
+      "cid": "A1-01",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-02",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-03",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-04",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-05",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-06",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-07",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-08",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-09",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-10",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-11",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-12",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-13",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-14",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-15",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-16",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-17",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-18",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-19",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-20",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-21",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-22",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-23",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-24",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-25",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-26",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-27",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-28",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-29",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-30",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-31",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-32",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-33",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-34",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-35",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-36",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-37",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-38",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-39",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-40",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-41",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A1-42",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-01",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-02",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-03",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-04",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-05",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-06",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-07",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-08",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-09",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-10",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-11",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-12",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-13",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-14",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-15",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-16",
+      "items": 25,
+      "typed": 0,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-17",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-18",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-19",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-20",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-21",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-22",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-23",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-24",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-25",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-26",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-27",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-28",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-29",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-30",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-31",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-32",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-33",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-34",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-35",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-36",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-37",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-38",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-39",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-40",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-41",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-42",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-43",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-44",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "A2-45",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-01",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-02",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-03",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-04",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-05",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-06",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-07",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-08",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-09",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-10",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-11",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-12",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-13",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-14",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-15",
+      "items": 25,
+      "typed": 1,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-16",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-17",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-18",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-19",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-20",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-21",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-22",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-23",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-24",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-25",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-26",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-27",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-28",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-29",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-30",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-31",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-32",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-33",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-34",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-35",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-36",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-37",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-38",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-39",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-40",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-41",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-42",
+      "items": 25,
+      "typed": 1,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B1-43",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-01",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-02",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-03",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-04",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-05",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-06",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-07",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-08",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-09",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-10",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-11",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-12",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-13",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-14",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-15",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-16",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-17",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-18",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-19",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-20",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-21",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-22",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-23",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-24",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-25",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-26",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-27",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-28",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-29",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-30",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-31",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-32",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-33",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-34",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-35",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-36",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-37",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-38",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-39",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-40",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-41",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-42",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-43",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-44",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-45",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "B2-46",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-01",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-02",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-03",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-04",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-05",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-06",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-07",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-08",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-09",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-10",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-11",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-12",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-13",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-14",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-15",
+      "items": 25,
+      "typed": 1,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-16",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-17",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-18",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-19",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-20",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-21",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-22",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-23",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-24",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-25",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-26",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-27",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-28",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-29",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-30",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-31",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-32",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-33",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-34",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-35",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-36",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-37",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-38",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-39",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-40",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-41",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-42",
+      "items": 25,
+      "typed": 11,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-43",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-44",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-45",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C1-46",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-01",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-02",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-03",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-04",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-05",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-06",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-07",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-08",
+      "items": 25,
+      "typed": 10,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-09",
+      "items": 25,
+      "typed": 12,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-10",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-11",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-12",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-13",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-14",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-15",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-16",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-17",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-18",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-19",
+      "items": 25,
+      "typed": 8,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-20",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-21",
+      "items": 25,
+      "typed": 3,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-22",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-23",
+      "items": 25,
+      "typed": 5,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-24",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-25",
+      "items": 25,
+      "typed": 7,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-26",
+      "items": 25,
+      "typed": 2,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-27",
+      "items": 25,
+      "typed": 6,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-28",
+      "items": 25,
+      "typed": 9,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    },
+    {
+      "cid": "C2-29",
+      "items": 25,
+      "typed": 4,
+      "missing": [],
+      "invalid": 0,
+      "duplicates": 0,
+      "wrongCanonical": 0
+    }
+  ],
+  "persistence": {
+    "historyPreserved": true,
+    "index": 1,
+    "firstPartCleared": true,
+    "repeats": 0
+  }
+}

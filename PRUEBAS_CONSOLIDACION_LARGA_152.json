@@ -1,0 +1,71 @@
+{
+  "result": [
+    {
+      "id": "B2-01",
+      "prior": [
+        "B1-36",
+        "B1-37",
+        "B1-38",
+        "B1-39",
+        "B1-40",
+        "B1-41",
+        "B1-42",
+        "B1-43"
+      ],
+      "sizes": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "past": 322,
+      "invalid": 0,
+      "dups": 0,
+      "missing": [],
+      "opt": {
+        "before": 599,
+        "after": 400,
+        "beforeParts": 4,
+        "protected": 57,
+        "coverage": 257,
+        "removed": 199,
+        "missing": [],
+        "fallback": false
+      }
+    },
+    {
+      "id": "C2-01",
+      "prior": [
+        "C1-39",
+        "C1-40",
+        "C1-41",
+        "C1-42",
+        "C1-43",
+        "C1-44",
+        "C1-45",
+        "C1-46"
+      ],
+      "sizes": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "past": 321,
+      "invalid": 0,
+      "dups": 0,
+      "missing": [],
+      "opt": {
+        "before": 600,
+        "after": 400,
+        "beforeParts": 4,
+        "protected": 57,
+        "coverage": 275,
+        "removed": 200,
+        "missing": [],
+        "fallback": false
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,3 +1,82 @@
+# Continuidad 153 — requisitos vigentes
+
+- Candidata estable, base 152, 42.531 preguntas sin reindexar; 161 objetivos, 372 vínculos, 251 fascículos, 1.569 multimedia. Ver AUDITORIA_153.md, EDITORIAL_153.json y pruebas.
+- Interfaz intacta salvo versión; solicitar autorización para cualquier cambio visual. Repaso previo solo en Consolidación dentro de ruta; A1-01 tres partes de 100 en planes nuevos, otros preferentemente 3–4, no renumerar planes iniciados.
+- Mantener calificaciones, perfiles, Firebase real, umbrales y protecciones de almacenamiento. Corrector de selección gramatical cerrado exacto; variantes escritas solo explícitas. No reactivar cuarentena A2. Recalcular hashes CORE y manifiesto en cada publicación.
+- Cierre de desarrollo principal condicionado a aceptación real: CHECKLIST_PUBLICACION_153.md. No programar versiones por rutina; mantenimiento por incidencias reales y enriquecimiento puntual. Revisión lingüística individual, clasificación de 143 objetivos y piloto no completados.
+
+---
+
+# Continuidad 152 — requisitos vigentes
+
+- Base 151, 42.531 preguntas activas (64 nuevas, 2 corregidas sin reindexar), 161 objetivos, 372 vinculaciones, 251 fascículos, 1.569 multimedia. Se mantienen 18 objetivos completamente clasificados y 143 pendientes de clasificación completa, cuatro de estos últimos parcialmente etiquetados en las filas nuevas. No confundir cobertura identificada con revisión lingüística individual. Ver AUDITORIA_152.md y EDITORIAL_152.json.
+- Consolidaciones nuevas: A1-01 tres partes de 100; para las demás, preferir tres o cuatro, reducir colas superiores a 450 hacia 400 sin perder las claves de cobertura identificadas ni actividades protegidas. Proteger práctica propia escasa, priorizar redundancia y mantener repaso histórico únicamente en Consolidación dentro de la ruta. Retorno al plan anterior si no cabe la partición; estimaciones no son tamaños garantizados. No renumerar planes iniciados. No reactivar cuarentena A2.
+- Mantener interfaz intacta salvo autorización expresa, exámenes, calificación, reglas de dominio, perfiles, Firebase real y protecciones de almacenamiento 150. Se conservan identificadores de filas y colas guardadas. Recalcular hashes CORE/manifiesto en cada publicación y comprobar parche acumulativo desde 144.
+- 153: auditoría lingüística transversal, alternativas de respuesta y candidata estable condicionada a validación real de publicación, actualización, perfiles, Firebase, offline, dispositivos y piloto. Continuar posteriormente el enriquecimiento específico de los objetivos pendientes en mantenimiento. Consultar CHECKLIST_PUBLICACION_152.md.
+
+---
+
+# Continuidad 151 — requisitos vigentes
+
+- Base 150, 42.467 preguntas activas (273 nuevas, 14 corregidas sin reindexar), 161 objetivos, 372 vinculaciones, 251 fascículos, 1.569 multimedia. 18 objetivos con clasificación explícita por reglas pedagógicas específicas; 143 heurísticos pendientes. Mínimo 5 filas por grupo en los 18 clasificados, mínimo 60 filas y 8 familias según motor en todos. No confundir familias con subcompetencias semánticas validadas ni revisión lingüística individual. Ver VARIEDAD_151.json, EDITORIAL_151.json, GRAMATICA_151.json y AUDITORIA_151.md. No crecer por volumen sin criterio.
+- Mantener interfaz intacta; cualquier modificación visual debe comunicarse y autorizarse antes. Mantener repaso de fascículos previos exclusivamente en Consolidación dentro de la ruta (objetivos vinculados expresamente cuentan como actuales). Tres partes nuevas A1-01; preferir tres o cuatro en otras consolidaciones. No renumerar planes iniciados. No reactivar cuarentena A2. Mantener exámenes, calificación, reglas de dominio, perfiles, Firebase real y protecciones de almacenamiento 150.
+- Las referencias de fila `ww149RowIndex` se conservan; las filas nuevas se añaden al final y las 14 correcciones preservan índices. No se reconstruyen colas guardadas. Si una pregunta histórica corregida no coincide con su registro de error original, se aplica el guardado conservador de 149 (no se restaura como si fuera idéntica).
+- 152: optimizar consolidaciones excesivamente largas con comprobaciones del alcance y cobertura (sin recortar contenidos obligatorios, mantener planes iniciados) y priorizar los objetivos de mayor concentración pendientes en VARIEDAD_151.json. 153: evaluación lingüística transversal, alternativas legítimas y piloto real; pruebas de publicación, offline, Firebase y dispositivos siguen pendientes. No declarar certificación de producción/MCER sin evidencia. Se puede publicar una candidata estable sin exigir clasificación completa de los 143 objetivos restantes, pero registrar el alcance y hacer mantenimiento posterior.
+- Cada nueva publicación recalcula los SHA-256 de CORE y manifiesto, preservando el inventario multimedia, y comprueba el parche acumulativo desde la 144. Consultar protocolo de publicación 151.
+
+---
+
+# Continuidad 150 — requisitos vigentes
+
+- Base 149, PWA completa y acumulativo desde 144. 42.194 preguntas activas, 161 fichas, 372 vínculos, 251 fascículos, 1.569 multimedia. Se mantienen los planes existentes y la rotación de 149. A1-01 nuevo: tres partes; repaso histórico exclusivamente en Consolidación dentro de la ruta. No reactivar cuarentena A2.
+- Instrucción expresa: **no modificar la interfaz**. Si se propone una modificación de diseño, controles, disposición o presentación, comunicarla y obtener autorización antes de aplicarla. La 150 conserva todos los estilos, plantillas e imágenes; solo cambia el identificador de versión y los diagnósticos de mantenimiento.
+- Caché: `version.json` contiene huellas SHA-256 de todos los recursos, `sw.js` fija la huella del manifiesto. Al modificar cualquier archivo CORE o multimedia en una futura versión, recalcular las huellas, la huella fija de `version.json` y el número de versión en los archivos correspondientes. No borrar cachés futuras o de otro ámbito. No alterar formato v14, claves de perfiles, Firebase real ni reglas sin justificación y pruebas.
+- Guardado: fallo de lectura inicial bloquea escritura; copias dañadas aisladas por perfil y no sobrescritas; conflicto de nube se conserva offline. Sesión única y tres horas de inactividad se mantienen. Consultar `AUDITORIA_150.md`, `CHECKLIST_PUBLICACION_150.md` y pruebas. Validación con Chromium DOM y simulaciones; pruebas reales de publicación, Firebase y dispositivos pendientes.
+- 151: seguir clasificación de 151 objetivos aún heurísticos, reforzar subcompetencias insuficientes, medir tiempos y dificultad con voluntarios y valorar optimización de consolidaciones extensas manteniendo el alcance curricular. No hacer cambios visuales sin autorización.
+
+---
+
+# Continuidad 149 — requisitos vigentes
+
+- Base 148; distribución acumulativa desde 144. 45 preguntas nuevas, 42.194 activas, 161 fichas, 372 vinculaciones, 251 fascículos. Diez objetivos con clasificación explícita; 151 todavía heurísticos. No reactivar cuarentena A2 ni eliminar contenido histórico.
+- Regla estricta reiterada por el usuario: dentro de la ruta, repaso de fascículos previos exclusivamente en Consolidación; las notas vinculadas son objetivos del fascículo actual. Mantener A1-01 en tres microlecciones y preferir 3–4 en las demás consolidaciones cuando el volumen lo permita. No modificar exámenes independientes ni repaso a medida en su alcance.
+- Planes nuevos de Gramática y Consolidación: rotación interpartes con referencias compactas, sin reindexar ni cambiar planes existentes. Recuperación histórica hasta tres plazas gramaticales no obligatorias solo en Consolidación, fila canónica exacta, conservar baseUid y registro. Variantes escritas solo explícitas y acotadas; no modificar la equivalencia general, cuotas, umbrales, notas, vidas, reloj, rutas, perfiles ni Firebase.
+- 150: estabilización offline, Firebase real, migración desde 144, sincronización entre dispositivos, rendimiento y visual; después ampliar los 151 objetivos pendientes de clasificación, cubrir grupos insuficientes y estudiar dificultad y tiempos reales. Consultar AUDITORIA_149.md y pruebas para alcance real.
+
+---
+
+# Continuidad 148 — requisitos vigentes
+
+- Base 147; parche acumulativo desde 144. 407 preguntas nuevas en 42 objetivos, 108 filas intervenidas, ocho fichas mejoradas, 42.149 filas activas. Se reemplazan 16 duplicados exactos, sin reducir el volumen. Siete objetivos prioritarios usan subcompetencias explícitas como familias de selección: 8–9 por objetivo, mínimo 5 filas por grupo; 154 objetivos conservan el indicador heurístico. Se mantiene la cuarentena A2 de 1.671 filas. No es revisión lingüística individual exhaustiva.
+- Mantener 145: A1-01 tres microlecciones nuevas, preferencia 3–4 en las demás consolidaciones, repaso anterior exclusivamente en Consolidación. Mantener Firebase, progreso, .git, rutas, recursos, calificación y planes iniciados.
+- 149: auditoría de selección real y exámenes, tiempos y recuperación de errores, ampliar clasificación por subcompetencias a los 154 objetivos restantes; 150 estabilidad PWA y dispositivos. Ver AUDITORIA_148.md para alcance y límites.
+
+---
+
+# Continuidad 147 — requisitos vigentes
+
+- Base 146; parche acumulativo desde 144. C1–C2 revisados por familias y fichas; diversidad A1–C2, 277 nuevas y 737 intervenidas, 41.742 filas activas. No es revisión lingüística individual exhaustiva. Selector equilibrado entre familias, preservando restricciones, semillas, calificación y planes guardados.
+- Mantener 145: A1-01 tres microlecciones nuevas; preferencia 3–4 en las demás consolidaciones, repaso anterior exclusivamente en Consolidación. Mantener Firebase, progreso, .git, rutas y recursos. No reactivar cuarentena A2 sin revisión.
+- Próximas propuestas: 148 revisión transversal por subcompetencias y familias menos diversas; 149 selección real y exámenes; 150 estabilidad PWA y dispositivos. Ver AUDITORIA_147.md para alcance y límites.
+
+---
+
+# Continuidad 146 — requisitos vigentes
+
+- Base directa 145; usuario solicita parche acumulativo desde 144. Auditoría B1–B2: 50 objetivos, 15.560 filas, 290 corregidas y 54 añadidas; 41.465 filas activas. Revisión estructural y editorial dirigida, no certificación lingüística exhaustiva. No eliminar bancos masivamente ni reactivar cuarentena A2.
+- Mantener la 145: A1-01 tres microlecciones en planes nuevos, demás consolidaciones preferentemente tres o cuatro; conservar tamaños históricos, notas, progreso, semilla y repaso anterior exclusivamente en Consolidación. Mantener interfaz, Firebase, .git, configuración real, recursos, rutas y reglas.
+- Próxima propuesta: 147 C1–C2; 148 revisión transversal de preguntas y variantes; 149 pruebas de selección/exámenes/consolidación; 150 estabilidad PWA, dispositivos físicos y sincronización. Ver AUDITORIA_146.md para alcance real.
+
+---
+
+# Continuidad 145 — requisitos vigentes
+
+- Base confirmada por el usuario: 144; nueva entrega 145. Revisar A1–A2: correcciones editoriales dirigidas y auditoría estructural de 16.702 filas; no certificar revisión lingüística individual exhaustiva. 41.411 filas activas, 161 notas, 372 vinculaciones. No se eliminan filas ni se reactiva la cuarentena.
+- Consolidación inicial A1-01: tres microlecciones nuevas (~100 actividades cada una); no hay fascículos anteriores. En las otras consolidaciones, preferir tres o cuatro si la cola lo permite. Mantener planes iniciados, tamaños históricos, notas, progreso y repaso anterior exclusivamente en Consolidación.
+- Conservar interfaz, Firebase, .git, configuración real, recursos y reglas de la 144. No tocar otros ámbitos sin autorización. Consultar AUDITORIA_145.md para alcance real. Pendiente revisión lingüística individual de las filas históricas y pruebas reales de despliegue.
+
+---
+
 # Continuidad 144 — requisitos vigentes
 
 - Base de distribución confirmada por el usuario: 143; entregar actualización desde la última versión que indique, sin asumir 131.

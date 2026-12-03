@@ -1,0 +1,1060 @@
+{
+  "corrections": [
+    {
+      "id": "c1-passiversatz",
+      "i": 19,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de prüfen.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 20,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de lesen.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 21,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de unterschreiben.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 22,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de bearbeiten.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 23,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de kopieren.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 24,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de speichern.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 25,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de verschicken.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 26,
+      "old": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "row": [
+        "Der Vertrag ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de archivieren.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 27,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de prüfen.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 28,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de lesen.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 29,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de unterschreiben.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 30,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de bearbeiten.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 31,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de kopieren.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 32,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de speichern.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 33,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de verschicken.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 34,
+      "old": [
+        "Der Bericht ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "row": [
+        "Der Bericht ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de archivieren.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 35,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de prüfen.",
+        "zu prüfen",
+        [
+          "geprüft",
+          "werden geprüft",
+          "zu geprüft"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 36,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de lesen.",
+        "zu lesen",
+        [
+          "gelesen",
+          "werden gelesen",
+          "zu gelesen"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 37,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de unterschreiben.",
+        "zu unterschreiben",
+        [
+          "unterschrieben",
+          "werden unterschrieben",
+          "zu unterschrieben"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 38,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de bearbeiten.",
+        "zu bearbeiten",
+        [
+          "bearbeitet",
+          "werden bearbeitet",
+          "zu bearbeitet"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 39,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de kopieren.",
+        "zu kopieren",
+        [
+          "kopiert",
+          "werden kopiert",
+          "zu kopiert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 40,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de speichern.",
+        "zu speichern",
+        [
+          "gespeichert",
+          "werden gespeichert",
+          "zu gespeichert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 41,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de verschicken.",
+        "zu verschicken",
+        [
+          "verschickt",
+          "werden verschickt",
+          "zu verschickt"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "c1-passiversatz",
+      "i": 42,
+      "old": [
+        "Das Formular ist bis Freitag ___.",
+        "Pasiva de obligación con sein + zu.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "row": [
+        "Das Formular ist bis Freitag ___.",
+        "Expresa la obligación con sein + zu e infinitivo de archivieren.",
+        "zu archivieren",
+        [
+          "archiviert",
+          "werden archiviert",
+          "zu archiviert"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "ww58-verbless",
+      "i": 4,
+      "old": [
+        "Wenn ___, rufen Sie uns an.",
+        "Subordinada elíptica fija.",
+        "nötig",
+        [
+          "nötige",
+          "nötigen",
+          "nötigem"
+        ]
+      ],
+      "row": [
+        "Wenn ___, rufen Sie uns an.",
+        "Completa la cláusula reducida con el adjetivo nötig sin flexión atributiva.",
+        "nötig",
+        [
+          "nötige",
+          "nötigen",
+          "nötigem"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "ww58-verbless",
+      "i": 5,
+      "old": [
+        "Obwohl ___, arbeitet er weiter.",
+        "Adjetivo predicativo en cláusula reducida.",
+        "müde",
+        [
+          "müden",
+          "müder",
+          "müdes"
+        ]
+      ],
+      "row": [
+        "Obwohl ___, arbeitet er weiter.",
+        "Completa la cláusula reducida con el adjetivo müde sin flexión atributiva.",
+        "müde",
+        [
+          "müden",
+          "müder",
+          "müdes"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "ww58-verbless",
+      "i": 6,
+      "old": [
+        "Falls ___, schicken wir Ersatz.",
+        "Elipsis con adjetivo predicativo.",
+        "möglich",
+        [
+          "mögliche",
+          "möglichen",
+          "möglichem"
+        ]
+      ],
+      "row": [
+        "Falls ___, schicken wir Ersatz.",
+        "Completa la cláusula reducida con el adjetivo möglich sin flexión atributiva.",
+        "möglich",
+        [
+          "mögliche",
+          "möglichen",
+          "möglichem"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "ww58-verbless",
+      "i": 7,
+      "old": [
+        "Wie ___, bleibt das Büro geschlossen.",
+        "Participio en expresión elíptica.",
+        "vereinbart",
+        [
+          "vereinbaren",
+          "vereinbarte",
+          "vereinbartes"
+        ]
+      ],
+      "row": [
+        "Wie ___, bleibt das Büro geschlossen.",
+        "Completa la fórmula reducida con el Partizip II de vereinbaren.",
+        "vereinbart",
+        [
+          "vereinbaren",
+          "vereinbarte",
+          "vereinbartes"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    },
+    {
+      "id": "ww58-verbless",
+      "i": 89,
+      "old": [
+        "Falls ___, ändern wir den Plan.",
+        "Adjetivo predicativo en cláusula reducida.",
+        "erforderlich",
+        [
+          "erforderliche",
+          "erforderlichen",
+          "erforderlicher"
+        ]
+      ],
+      "row": [
+        "Falls ___, ändern wir den Plan.",
+        "Completa la cláusula reducida con el adjetivo erforderlich sin flexión atributiva.",
+        "erforderlich",
+        [
+          "erforderliche",
+          "erforderlichen",
+          "erforderlicher"
+        ]
+      ],
+      "reason": "Precisión de la consigna para que la producción tenga una respuesta determinada."
+    }
+  ],
+  "variants": [
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 0,
+      "row": [
+        "Wenn du geblieben ___, hätten wir gesprochen.",
+        "Konjunktiv II pasado, segunda persona singular de sein.",
+        "wärst",
+        [
+          "wäre",
+          "wären",
+          "wärt"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 29,
+      "row": [
+        "Du ___ gestern nach Hause gegangen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 31,
+      "row": [
+        "Ihr ___ gestern nach Hause gegangen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 33,
+      "row": [
+        "Du ___ gestern aus Berlin gekommen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 35,
+      "row": [
+        "Ihr ___ gestern aus Berlin gekommen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 37,
+      "row": [
+        "Du ___ gestern nach Hamburg gefahren.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 39,
+      "row": [
+        "Ihr ___ gestern nach Hamburg gefahren.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 41,
+      "row": [
+        "Du ___ gestern zu Hause geblieben.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 43,
+      "row": [
+        "Ihr ___ gestern zu Hause geblieben.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 45,
+      "row": [
+        "Du ___ gestern früh aufgestanden.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 47,
+      "row": [
+        "Ihr ___ gestern früh aufgestanden.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 49,
+      "row": [
+        "Du ___ gestern am Bahnhof angekommen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärst",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wärest"
+      ]
+    },
+    {
+      "id": "b2-konj2-vergangen",
+      "i": 51,
+      "row": [
+        "Ihr ___ gestern am Bahnhof angekommen.",
+        "Irrealidad pasada: auxiliar sein en Konjunktiv II.",
+        "wärt",
+        [
+          "hätte",
+          "hättest",
+          "hätten"
+        ]
+      ],
+      "accepted": [
+        "wäret"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "b2-konj2-vergangen",
+      "fields": {
+        "paragraphs": [
+          "El auxiliar coincide con el que emplearía normalmente el verbo en Perfekt. La oración con wenn contiene el verbo conjugado al final; el efecto o consecuencia aparece en la principal. Con du se admiten wärst y wärest; con ihr, wärt y wäret.",
+          "El pasado irreal utiliza hätte o wäre más participio, con la misma selección de auxiliar que Perfekt. Con modal y otro infinitivo se emplea doble infinitivo: hätte kommen können.",
+          "En una condición mixta, la causa puede ser pasada y la consecuencia presente: Wenn ich früher gelernt hätte, wäre ich jetzt besser vorbereitet. No confundas habría hecho con hubiera hecho: el alemán puede usar la misma forma en ambas cláusulas.",
+          "Consolidación B2: identifica la relación lógica, construye una frase propia y transforma el ejemplo sin alterar su significado.",
+          "En subordinadas con doble infinitivo, el auxiliar conjugado normalmente precede al grupo infinitivo: wenn er hätte kommen können. No se aplica mecánicamente la regla de verbo finito final en esta construcción."
+        ],
+        "examples": [
+          [
+            "Wenn ich gelernt hätte, hätte ich bestanden.",
+            "Si hubiera estudiado, habría aprobado."
+          ],
+          [
+            "Wären wir früher losgefahren, hätten wir Zeit gehabt.",
+            "Si hubiéramos salido antes, habríamos tenido tiempo."
+          ],
+          [
+            "Hätten wir früher begonnen, wären wir fertig.",
+            "Si hubiéramos empezado antes, ya estaríamos listos."
+          ],
+          [
+            "Ich wäre gern mitgekommen.",
+            "Me habría gustado acompañaros."
+          ],
+          [
+            "Ohne Hilfe hätte es länger gedauert.",
+            "Sin ayuda habría tardado más."
+          ],
+          [
+            "Hätten wir den früheren Zug genommen, hätten wir den Anschluss erreicht.",
+            "Si hubiéramos tomado el tren anterior, habríamos enlazado con el siguiente."
+          ],
+          [
+            "Hätten wir einen Ersatzraum gebucht, wäre die Aufführung nicht ausgefallen.",
+            "Si hubiéramos reservado una sala alternativa, no se habría cancelado la actuación."
+          ],
+          [
+            "Hätten wir die jährlichen Kosten berücksichtigt, hätten wir anders geplant.",
+            "Si hubiéramos considerado los costes anuales, habríamos planificado de otra manera."
+          ]
+        ]
+      }
+    }
+  ],
+  "listening": [
+    {
+      "cid": "B1-31",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    },
+    {
+      "cid": "B1-32",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    },
+    {
+      "cid": "B1-33",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    },
+    {
+      "cid": "B1-34",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    },
+    {
+      "cid": "B1-35",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    },
+    {
+      "cid": "B1-36",
+      "i": 1,
+      "old": {
+        "de": "Wir sprechen über die wichtigsten Zusammenhänge.",
+        "es": "Hablamos sobre este tema."
+      },
+      "es": "Hablamos de las relaciones más importantes entre los distintos aspectos."
+    }
+  ],
+  "sources": [
+    "https://www.duden.de/sprachwissen/sprachratgeber/Bildung-des-Imperativs",
+    "https://deutschegrammatik20.de/konjunktiv/konjunktiv-ii-aktiv-hilfsverb-sein-alle-formen/"
+  ]
+}

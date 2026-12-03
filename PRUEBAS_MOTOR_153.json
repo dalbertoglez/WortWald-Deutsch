@@ -1,0 +1,1786 @@
+{
+  "rows": 42531,
+  "byLevel": {
+    "A1": 8518,
+    "A2": 8413,
+    "B1": 10790,
+    "B2": 5237,
+    "C1": 5932,
+    "C2": 3641
+  },
+  "objectives": 161,
+  "chapters": 251,
+  "invalid": 0,
+  "duplicates": 0,
+  "wrongChoicesTested": 127574,
+  "wrongAccepted": 0,
+  "collisionRows": 438,
+  "links": 372,
+  "samples": 1488,
+  "examBlocks": 251,
+  "examQuestions": 6275,
+  "correctionModes": 116,
+  "variantModes": 39,
+  "listenPairs": 676,
+  "lexicalRefs": 14571,
+  "chapterResults": [
+    {
+      "id": "A1-01",
+      "assigned": 4,
+      "eligible": 4,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-02",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-03",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-04",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-05",
+      "assigned": 4,
+      "eligible": 4,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-06",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-07",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-08",
+      "assigned": 4,
+      "eligible": 4,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-09",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-10",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-11",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-13",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-14",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-15",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-16",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-17",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-18",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-19",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-20",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-21",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-22",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-24",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-25",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-26",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-27",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-28",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-29",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-30",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-31",
+      "assigned": 5,
+      "eligible": 5,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-32",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-33",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-34",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-35",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-36",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-37",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-38",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-39",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-40",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-41",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A1-42",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-01",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-02",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-03",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-04",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-05",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-06",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-07",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-08",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-09",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-10",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-11",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-13",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-14",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-15",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-16",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-17",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-18",
+      "assigned": 4,
+      "eligible": 4,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-19",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-20",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-21",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-22",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-24",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-25",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-26",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-27",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-28",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-29",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-30",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-31",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-32",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-33",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-34",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-35",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-36",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-37",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-38",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-39",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-40",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-41",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-42",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-43",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-44",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "A2-45",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-01",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-02",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-03",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-04",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-05",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-06",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-07",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-08",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-09",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-10",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-11",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-13",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-14",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-15",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-16",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-17",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-18",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-19",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-20",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-21",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-22",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-24",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-25",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-26",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-27",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-28",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-29",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-30",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-31",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-32",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-33",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-34",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-35",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-36",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-37",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-38",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-39",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-40",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-41",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-42",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B1-43",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-01",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-02",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-03",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-04",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-05",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-06",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-07",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-08",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-09",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-10",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-11",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-13",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-14",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-15",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-16",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-17",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-18",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-19",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-20",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-21",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-22",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-24",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-25",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-26",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-27",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-28",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-29",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-30",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-31",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-32",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-33",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-34",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-35",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-36",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-37",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-38",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-39",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-40",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-41",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-42",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-43",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-44",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-45",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "B2-46",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-01",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-02",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-03",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-04",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-05",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-06",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-07",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-08",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-09",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-10",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-11",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-13",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-14",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-15",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-16",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-17",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-18",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-19",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-20",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-21",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-22",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-24",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-25",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-26",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-27",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-28",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-29",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-30",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-31",
+      "assigned": 3,
+      "eligible": 3,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-32",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-33",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-34",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-35",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-36",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-37",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-38",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-39",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-40",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-41",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-42",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-43",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-44",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-45",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C1-46",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-01",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-02",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-03",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-04",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-05",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-06",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-07",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-08",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-09",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-10",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-11",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-12",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-13",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-14",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-15",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-16",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-17",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-18",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-19",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-20",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-21",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-22",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-23",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-24",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-25",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-26",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-27",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-28",
+      "assigned": 1,
+      "eligible": 1,
+      "exam": 25,
+      "missing": []
+    },
+    {
+      "id": "C2-29",
+      "assigned": 2,
+      "eligible": 2,
+      "exam": 25,
+      "missing": []
+    }
+  ],
+  "errors": []
+}

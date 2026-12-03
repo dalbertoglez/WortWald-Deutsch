@@ -1,0 +1,741 @@
+{
+  "added": {
+    "a2-zu": [
+      [
+        "Ich muss noch ___. (bezahlen)",
+        "Completa el infinitivo sin zu tras el modal.",
+        "bezahlen",
+        [
+          "zu bezahlen",
+          "bezahlt",
+          "bezahle"
+        ]
+      ],
+      [
+        "Wir dürfen hier ___. (warten)",
+        "Completa el infinitivo sin zu tras el modal.",
+        "warten",
+        [
+          "zu warten",
+          "gewartet",
+          "wartet"
+        ]
+      ],
+      [
+        "Nora kann gut ___. (schwimmen)",
+        "Completa el infinitivo sin zu tras el modal.",
+        "schwimmen",
+        [
+          "zu schwimmen",
+          "geschwommen",
+          "schwimmt"
+        ]
+      ],
+      [
+        "Mila bittet Leo, leise zu sprechen.",
+        "¿Quién realiza la acción del infinitivo?",
+        "Leo",
+        [
+          "Mila",
+          "Ambos necesariamente",
+          "Nadie"
+        ]
+      ],
+      [
+        "Paul verspricht Eva, pünktlich zu kommen.",
+        "¿Quién realiza la acción del infinitivo?",
+        "Paul",
+        [
+          "Eva",
+          "Ambos necesariamente",
+          "Nadie"
+        ]
+      ],
+      [
+        "Die Lehrerin erlaubt den Kindern, draußen zu spielen.",
+        "¿Quién realiza la acción del infinitivo?",
+        "Los niños",
+        [
+          "La profesora",
+          "Los padres",
+          "Nadie"
+        ]
+      ],
+      [
+        "Lea hofft, morgen anzukommen.",
+        "¿Quién realiza la acción del infinitivo?",
+        "Lea",
+        [
+          "Otra persona",
+          "Todos los vecinos",
+          "Nadie"
+        ]
+      ],
+      [
+        "Er hat den Wunsch in Berlin zu studieren.",
+        "¿Dónde se coloca la coma que separa el grupo de infinitivo ampliado?",
+        "Después de Wunsch",
+        [
+          "Después de Berlin",
+          "Antes de hat",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Sie versucht die Aufgabe zu lösen.",
+        "¿Dónde se coloca la coma que separa el grupo de infinitivo ampliado?",
+        "Después de versucht",
+        [
+          "Antes de versucht",
+          "Después de Aufgabe",
+          "Antes de Sie"
+        ]
+      ],
+      [
+        "Wir haben vergessen den Schlüssel mitzunehmen.",
+        "¿Dónde se coloca la coma que separa el grupo de infinitivo ampliado?",
+        "Después de vergessen",
+        [
+          "Después de Schlüssel",
+          "Antes de haben",
+          "Antes de Wir"
+        ]
+      ],
+      [
+        "Ich verspreche, nicht zu rauchen.",
+        "Elige la traducción que conserva el alcance de nicht.",
+        "Prometo no fumar.",
+        [
+          "No prometo fumar.",
+          "Prometo fumar.",
+          "Prohíbo fumar."
+        ]
+      ],
+      [
+        "Lea hofft, den Bus nicht zu verpassen.",
+        "Elige la traducción que conserva el alcance de nicht.",
+        "Lea espera no perder el autobús.",
+        [
+          "Lea no espera perder el autobús.",
+          "Lea espera perder el autobús.",
+          "Lea ya perdió el autobús."
+        ]
+      ],
+      [
+        "Er versucht, nicht zu lachen.",
+        "Elige la traducción que conserva el alcance de nicht.",
+        "Intenta no reírse.",
+        [
+          "No intenta reírse.",
+          "Intenta reírse.",
+          "Se ríe siempre."
+        ]
+      ],
+      [
+        "Ich habe keine Zeit, heute ___. (kochen)",
+        "Completa el infinitivo dependiente con zu.",
+        "zu kochen",
+        [
+          "kochen",
+          "gekocht",
+          "koche"
+        ]
+      ],
+      [
+        "Sie bittet mich, die Tür ___. (schließen)",
+        "Completa el infinitivo dependiente con zu.",
+        "zu schließen",
+        [
+          "schließen",
+          "geschlossen",
+          "schließt"
+        ]
+      ],
+      [
+        "Er hat Angst, einen Fehler ___. (machen)",
+        "Completa el infinitivo dependiente con zu.",
+        "zu machen",
+        [
+          "machen",
+          "gemacht",
+          "macht"
+        ]
+      ]
+    ],
+    "b1-um-zu": [
+      [
+        "Nora geht früher los, um den Zug nicht zu verpassen.",
+        "Identifica la finalidad negativa.",
+        "Para no perder el tren.",
+        [
+          "Porque perdió el tren.",
+          "Aunque perdió el tren.",
+          "Después de perder el tren."
+        ]
+      ],
+      [
+        "Mila flüstert, um das Baby nicht zu wecken.",
+        "Identifica la finalidad negativa.",
+        "Para no despertar al bebé.",
+        [
+          "Porque despertó al bebé.",
+          "Para despertar al bebé.",
+          "Sin que exista un propósito."
+        ]
+      ],
+      [
+        "Er schließt die Tür, um die Musik nicht zu hören.",
+        "Identifica la finalidad negativa.",
+        "Para no oír la música.",
+        [
+          "Porque ya oyó la música.",
+          "Para oír la música.",
+          "Aunque no hay música."
+        ]
+      ],
+      [
+        "Um den Bus zu erreichen läuft Leo schneller.",
+        "¿Dónde se coloca la coma entre principal y construcción final?",
+        "Después de erreichen",
+        [
+          "Antes de erreichen",
+          "Después de Leo",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Eva lernt jeden Tag um die Prüfung zu bestehen.",
+        "¿Dónde se coloca la coma entre principal y construcción final?",
+        "Antes de um",
+        [
+          "Después de Prüfung",
+          "Antes de lernt",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Um Geld zu sparen fährt Nora mit dem Rad.",
+        "¿Dónde se coloca la coma entre principal y construcción final?",
+        "Después de sparen",
+        [
+          "Después de Nora",
+          "Antes de Geld",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Wir öffnen das Fenster damit frische Luft hereinkommt.",
+        "¿Dónde se coloca la coma entre principal y construcción final?",
+        "Antes de damit",
+        [
+          "Después de Luft",
+          "Antes de öffnen",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Leo spart Geld, um ein Fahrrad kaufen zu können.",
+        "¿Quién realiza la acción expresada por el grupo final?",
+        "Leo",
+        [
+          "El vendedor",
+          "El Fahrrad",
+          "Nadie"
+        ]
+      ],
+      [
+        "Nora lernt Deutsch, um in Wien zu studieren.",
+        "¿Quién realiza la acción expresada por el grupo final?",
+        "Nora",
+        [
+          "Otra persona",
+          "La ciudad",
+          "Nadie"
+        ]
+      ],
+      [
+        "Mila liest den Text zweimal, um ihn besser zu verstehen.",
+        "¿Quién realiza la acción expresada por el grupo final?",
+        "Mila",
+        [
+          "El texto",
+          "Otra persona",
+          "Nadie"
+        ]
+      ],
+      [
+        "Er nimmt ein Wörterbuch mit, um alles verstehen ___. (können)",
+        "Completa el grupo final: zu precede al infinitivo modal.",
+        "zu können",
+        [
+          "können zu",
+          "zu kann",
+          "konnte"
+        ]
+      ],
+      [
+        "Sie spart, um weniger arbeiten ___. (müssen)",
+        "Completa el grupo final: zu precede al infinitivo modal.",
+        "zu müssen",
+        [
+          "müssen zu",
+          "muss zu",
+          "musste"
+        ]
+      ],
+      [
+        "Wir üben, um flüssiger sprechen ___. (können)",
+        "Completa el grupo final: zu precede al infinitivo modal.",
+        "zu können",
+        [
+          "können zu",
+          "können",
+          "gekonnt"
+        ]
+      ]
+    ],
+    "b1-indirekte-fragen": [
+      [
+        "Ich weiß nicht wann der Film beginnt.",
+        "¿Dónde se coloca la coma que introduce la interrogativa indirecta?",
+        "Después de nicht",
+        [
+          "Después de Film",
+          "Antes de weiß",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Weißt du ob der Laden offen ist?",
+        "¿Dónde se coloca la coma que introduce la interrogativa indirecta?",
+        "Después de du",
+        [
+          "Después de Laden",
+          "Antes de du",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Er fragt wo der Bahnhof liegt.",
+        "¿Dónde se coloca la coma que introduce la interrogativa indirecta?",
+        "Después de fragt",
+        [
+          "Después de Bahnhof",
+          "Antes de fragt",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "Können Sie mir sagen wie spät es ist?",
+        "¿Dónde se coloca la coma que introduce la interrogativa indirecta?",
+        "Después de sagen",
+        [
+          "Después de spät",
+          "Antes de sagen",
+          "No lleva coma"
+        ]
+      ],
+      [
+        "En una oficina: pregunta cortés por la hora de cierre.",
+        "Elige la pregunta indirecta cortés y gramatical.",
+        "Könnten Sie mir sagen, wann das Büro schließt?",
+        [
+          "Könnten Sie mir sagen, wann schließt das Büro?",
+          "Könnten Sie mir sagen, ob wann das Büro schließt?",
+          "Könnten Sie mir sagen, wann das Büro schließen?"
+        ]
+      ],
+      [
+        "En una estación: pregunta cortés por el andén.",
+        "Elige la pregunta indirecta cortés y gramatical.",
+        "Wissen Sie, von welchem Gleis der Zug abfährt?",
+        [
+          "Wissen Sie, von welchem Gleis fährt der Zug ab?",
+          "Wissen Sie, ob welchem Gleis der Zug abfährt?",
+          "Wissen Sie, von welchem Gleis der Zug abfahren?"
+        ]
+      ],
+      [
+        "En una tienda: pregunta cortés por el precio.",
+        "Elige la pregunta indirecta cortés y gramatical.",
+        "Könnten Sie mir sagen, wie viel das kostet?",
+        [
+          "Könnten Sie mir sagen, wie viel kostet das?",
+          "Könnten Sie mir sagen, wie viel das kosten?",
+          "Könnten Sie mir sagen, wie viel ob das kostet?"
+        ]
+      ],
+      [
+        "Ich frage mich, ob er schon ___. (ankommen, Perfekt)",
+        "Completa el grupo verbal al final de la interrogativa indirecta.",
+        "angekommen ist",
+        [
+          "ist angekommen",
+          "angekommen hat",
+          "ankommt ist"
+        ]
+      ],
+      [
+        "Weißt du, wann wir gehen ___? (müssen)",
+        "Completa el grupo verbal al final de la interrogativa indirecta.",
+        "müssen",
+        [
+          "muss",
+          "müssen gehen",
+          "gemusst"
+        ]
+      ],
+      [
+        "Sie fragt, ob wir den Text gelesen ___. (Perfekt)",
+        "Completa el grupo verbal al final de la interrogativa indirecta.",
+        "haben",
+        [
+          "hat",
+          "sind",
+          "werden"
+        ]
+      ],
+      [
+        "Ich weiß nicht, ___ der Bus abfährt. – Um acht.",
+        "Elige el interrogativo según la información solicitada.",
+        "wann",
+        [
+          "wo",
+          "ob",
+          "wer"
+        ]
+      ],
+      [
+        "Kannst du mir sagen, ___ der Schlüssel liegt? – Auf dem Tisch.",
+        "Elige el interrogativo según la información solicitada.",
+        "wo",
+        [
+          "wann",
+          "ob",
+          "weshalb"
+        ]
+      ],
+      [
+        "Er fragt, ___ das Ticket kostet. – Zehn Euro.",
+        "Elige el interrogativo según la información solicitada.",
+        "wie viel",
+        [
+          "wann",
+          "wo",
+          "wer"
+        ]
+      ]
+    ],
+    "imperativo": [
+      [
+        "___ bitte die Tasche! (holen, du)",
+        "Imperativo de du: escribe la forma con o sin -e.",
+        "Hol",
+        [
+          "Holt",
+          "Holen",
+          "Holst"
+        ]
+      ],
+      [
+        "___ bitte das Fenster! (machen, du)",
+        "Imperativo de du: escribe la forma con o sin -e.",
+        "Mach",
+        [
+          "Macht",
+          "Machen",
+          "Machst"
+        ]
+      ],
+      [
+        "___ bitte den Text! (lernen, du)",
+        "Imperativo de du: escribe la forma con o sin -e.",
+        "Lern",
+        [
+          "Lernt",
+          "Lernen",
+          "Lernst"
+        ]
+      ]
+    ]
+  },
+  "metadata": {
+    "a2-zu": [
+      {
+        "subcompetencia": "modal-sin-zu",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "modal-sin-zu",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "modal-sin-zu",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "dependencia-lexica",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "dependencia-lexica",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "dependencia-lexica",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      }
+    ],
+    "b1-um-zu": [
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "negacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "sujeto-implicito",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "infinitivo-modal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "infinitivo-modal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "infinitivo-modal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      }
+    ],
+    "b1-indirekte-fragen": [
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "puntuacion",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "registro",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "registro",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "registro",
+        "tipo": "interpretación y contraste",
+        "produccionControlada": false
+      },
+      {
+        "subcompetencia": "grupo-verbal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "grupo-verbal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "grupo-verbal",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "interrogativos-w",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "interrogativos-w",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      },
+      {
+        "subcompetencia": "interrogativos-w",
+        "tipo": "completado contextual",
+        "produccionControlada": true
+      }
+    ],
+    "imperativo": [
+      {
+        "subcompetencia": "imperativo-du-variantes",
+        "tipo": "completado contextual",
+        "produccionControlada": true,
+        "accepted": [
+          "Hole"
+        ]
+      },
+      {
+        "subcompetencia": "imperativo-du-variantes",
+        "tipo": "completado contextual",
+        "produccionControlada": true,
+        "accepted": [
+          "Mache"
+        ]
+      },
+      {
+        "subcompetencia": "imperativo-du-variantes",
+        "tipo": "completado contextual",
+        "produccionControlada": true,
+        "accepted": [
+          "Lerne"
+        ]
+      }
+    ]
+  },
+  "groups": {
+    "a2-zu": {
+      "zu-intercalado": 49,
+      "zu-antepuesto": 14,
+      "modal-sin-zu": 13,
+      "marca-zu": 921,
+      "puntuacion": 6,
+      "sujeto-implicito": 7,
+      "negacion": 5,
+      "dependencia-lexica": 6,
+      "reformulacion-funcion": 3
+    },
+    "b1-um-zu": {
+      "um-objetivo": 31,
+      "verbo-finito": 11,
+      "infinitivo-final": 893,
+      "damit-sujetos": 7,
+      "interpretacion": 7,
+      "puntuacion": 5,
+      "sujeto-implicito": 6,
+      "negacion": 4,
+      "infinitivo-modal": 5
+    },
+    "b1-indirekte-fragen": {
+      "separables": 5,
+      "interrogativos-w": 7,
+      "ob-total": 796,
+      "verbo-final": 121,
+      "grupo-verbal": 7,
+      "reformulacion": 3,
+      "registro": 5,
+      "puntuacion": 5
+    }
+  },
+  "classification": "Tres bancos: clasificación editorial por consigna/forma, no validación individual de todas las filas; las filas nuevas se etiquetan explícitamente."
+}

@@ -1,0 +1,89 @@
+{
+  "checks": {
+    "seed_source": {
+      "144": "cola real sintética de 144, ww16Migrated=true",
+      "149": "cola real sintética de 149, ww16Migrated=true"
+    },
+    "migration_144": {
+      "bootSeconds": 21.57,
+      "xp": 321,
+      "answered": 8,
+      "right": 7,
+      "at": 2,
+      "sameQueue": true,
+      "sameSizes": true,
+      "sameHistory": true,
+      "profileKey": "wortwald-edicion-v14",
+      "guestXp": 321
+    },
+    "migration_149": {
+      "bootSeconds": 16.04,
+      "xp": 321,
+      "answered": 8,
+      "right": 7,
+      "at": 2,
+      "sameQueue": true,
+      "sameSizes": true,
+      "sameHistory": true,
+      "profileKey": "wortwald-edicion-v14:profile:manual-test-150",
+      "guestXp": 987
+    },
+    "inventory": {
+      "questionsSampled": 960,
+      "selectorMs": 58.4,
+      "rows": 42194,
+      "objectives": 161,
+      "chapters": 251,
+      "bad": 0
+    },
+    "import": {
+      "xp": 654,
+      "guest": 987,
+      "at": 2,
+      "diskXp": 654
+    },
+    "damaged_copies": [
+      [
+        "wortwald-deutsch:wortwald-deutsch-v45-datos-danados:profile:manual-test-150",
+        "bad1"
+      ],
+      [
+        "wortwald-deutsch:wortwald-deutsch-v45-datos-danados:profile:manual-test-150:1796306625508:0",
+        "bad2"
+      ]
+    ],
+    "storage_read_failure": {
+      "blocked": true,
+      "save": false,
+      "diskXP": 321
+    },
+    "fresh_A1_01": {
+      "sizes": [
+        100,
+        100,
+        100
+      ],
+      "rotation": true,
+      "scope": true,
+      "previous": 0,
+      "history": {
+        "0": [
+          [
+            "pronombres",
+            2
+          ],
+          [
+            "sein",
+            117
+          ],
+          [
+            "presente",
+            754
+          ]
+        ]
+      }
+    },
+    "page_errors": []
+  },
+  "errors": []
+}
