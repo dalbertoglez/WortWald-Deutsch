@@ -1,3 +1,12 @@
+# Continuidad 156 — requisitos vigentes
+
+- Base 155. La progresión se controla en los 251 fascículos de A1 a C2. Formas y unidades expresivas presentadas; no inferir que todos los componentes de una expresión están aprendidos. Los fascículos previos sirven de prerrequisito contextual cuando se han presentado, pero no se convierten en objetivos de práctica fuera de Consolidación. No usar futuros como conocimientos previos.
+- `ww156Context`, `ww156Check`, `ww156Grammar` y `ww156ChallengeVocab` complementan los controles de 126–155. Reconducir producción prematura a recuperación guiada, preservando la referencia léxica; transformación gramatical al hueco de la misma fila si su contexto no se ha enseñado. Mantener objetivos, identificadores, variantes, condiciones obligatorias y evaluación; no alterar respuestas contestadas ni renumerar partes. Preservar comprensión receptiva y diálogos.
+- Desafíos propios: 25 por destreza, vocabulario de las tarjetas del fascículo; preferir referencias efectivamente presentadas, compatibilidad con perfiles antiguos mediante referencias asignadas si faltan evidencias. B1-24 incluye siete contextos bilingües para completar el bloque. No cambiar exámenes independientes.
+- 42.531 preguntas gramaticales, 161 objetivos, 372 vinculaciones, 251 fascículos, 1.569 recursos, 11.015 referencias léxicas activas. No cambiar interfaz, tiempo acumulado, combo, Firebase, planes ni calificaciones; número de versión solo en actualización. La consolidación nueva inicial conserva tres partes; repaso histórico exclusivamente allí. Ver AUDITORIA_156.md y pruebas, distinguir muestreo de revisión lingüística exhaustiva. Publicación real y Firebase pendientes; conservar copias y configuración.
+
+---
+
 # Continuidad 155 — requisitos vigentes
 
 - Base 154. 42.531 preguntas gramaticales, 161 objetivos, 372 vinculaciones, 251 fascículos, 1.569 recursos. Mantener la interfaz salvo cambios autorizados: acumulado de tiempo y combo en Progreso, ocultar versión fuera de actualización. No eliminar identificadores técnicos de versión ni hashes.

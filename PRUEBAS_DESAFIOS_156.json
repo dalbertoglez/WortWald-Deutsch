@@ -1,0 +1,1344 @@
+{
+  "release": "156",
+  "chapters": 251,
+  "min": 18,
+  "questions": 21979,
+  "pools": [
+    {
+      "id": "A1-01",
+      "eligible": 151,
+      "invalid": 0
+    },
+    {
+      "id": "A1-02",
+      "eligible": 108,
+      "invalid": 0
+    },
+    {
+      "id": "A1-03",
+      "eligible": 130,
+      "invalid": 0
+    },
+    {
+      "id": "A1-04",
+      "eligible": 140,
+      "invalid": 0
+    },
+    {
+      "id": "A1-05",
+      "eligible": 144,
+      "invalid": 0
+    },
+    {
+      "id": "A1-06",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "A1-07",
+      "eligible": 218,
+      "invalid": 0
+    },
+    {
+      "id": "A1-08",
+      "eligible": 136,
+      "invalid": 0
+    },
+    {
+      "id": "A1-09",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "A1-10",
+      "eligible": 72,
+      "invalid": 0
+    },
+    {
+      "id": "A1-11",
+      "eligible": 136,
+      "invalid": 0
+    },
+    {
+      "id": "A1-12",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "A1-13",
+      "eligible": 134,
+      "invalid": 0
+    },
+    {
+      "id": "A1-14",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "A1-15",
+      "eligible": 108,
+      "invalid": 0
+    },
+    {
+      "id": "A1-16",
+      "eligible": 108,
+      "invalid": 0
+    },
+    {
+      "id": "A1-17",
+      "eligible": 170,
+      "invalid": 0
+    },
+    {
+      "id": "A1-18",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "A1-19",
+      "eligible": 136,
+      "invalid": 0
+    },
+    {
+      "id": "A1-20",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "A1-21",
+      "eligible": 64,
+      "invalid": 0
+    },
+    {
+      "id": "A1-22",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "A1-23",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "A1-24",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "A1-25",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A1-26",
+      "eligible": 54,
+      "invalid": 0
+    },
+    {
+      "id": "A1-27",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "A1-28",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "A1-29",
+      "eligible": 54,
+      "invalid": 0
+    },
+    {
+      "id": "A1-30",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "A1-31",
+      "eligible": 58,
+      "invalid": 0
+    },
+    {
+      "id": "A1-32",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "A1-33",
+      "eligible": 66,
+      "invalid": 0
+    },
+    {
+      "id": "A1-34",
+      "eligible": 98,
+      "invalid": 0
+    },
+    {
+      "id": "A1-35",
+      "eligible": 124,
+      "invalid": 0
+    },
+    {
+      "id": "A1-36",
+      "eligible": 64,
+      "invalid": 0
+    },
+    {
+      "id": "A1-37",
+      "eligible": 68,
+      "invalid": 0
+    },
+    {
+      "id": "A1-38",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A1-39",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A1-40",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A1-41",
+      "eligible": 52,
+      "invalid": 0
+    },
+    {
+      "id": "A1-42",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A2-01",
+      "eligible": 58,
+      "invalid": 0
+    },
+    {
+      "id": "A2-02",
+      "eligible": 58,
+      "invalid": 0
+    },
+    {
+      "id": "A2-03",
+      "eligible": 56,
+      "invalid": 0
+    },
+    {
+      "id": "A2-04",
+      "eligible": 38,
+      "invalid": 0
+    },
+    {
+      "id": "A2-05",
+      "eligible": 72,
+      "invalid": 0
+    },
+    {
+      "id": "A2-06",
+      "eligible": 60,
+      "invalid": 0
+    },
+    {
+      "id": "A2-07",
+      "eligible": 112,
+      "invalid": 0
+    },
+    {
+      "id": "A2-08",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "A2-09",
+      "eligible": 56,
+      "invalid": 0
+    },
+    {
+      "id": "A2-10",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A2-11",
+      "eligible": 40,
+      "invalid": 0
+    },
+    {
+      "id": "A2-12",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A2-13",
+      "eligible": 52,
+      "invalid": 0
+    },
+    {
+      "id": "A2-14",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "A2-15",
+      "eligible": 70,
+      "invalid": 0
+    },
+    {
+      "id": "A2-16",
+      "eligible": 70,
+      "invalid": 0
+    },
+    {
+      "id": "A2-17",
+      "eligible": 188,
+      "invalid": 0
+    },
+    {
+      "id": "A2-18",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A2-19",
+      "eligible": 164,
+      "invalid": 0
+    },
+    {
+      "id": "A2-20",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "A2-21",
+      "eligible": 58,
+      "invalid": 0
+    },
+    {
+      "id": "A2-22",
+      "eligible": 276,
+      "invalid": 0
+    },
+    {
+      "id": "A2-23",
+      "eligible": 116,
+      "invalid": 0
+    },
+    {
+      "id": "A2-24",
+      "eligible": 52,
+      "invalid": 0
+    },
+    {
+      "id": "A2-25",
+      "eligible": 160,
+      "invalid": 0
+    },
+    {
+      "id": "A2-26",
+      "eligible": 40,
+      "invalid": 0
+    },
+    {
+      "id": "A2-27",
+      "eligible": 170,
+      "invalid": 0
+    },
+    {
+      "id": "A2-28",
+      "eligible": 54,
+      "invalid": 0
+    },
+    {
+      "id": "A2-29",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "A2-30",
+      "eligible": 28,
+      "invalid": 0
+    },
+    {
+      "id": "A2-31",
+      "eligible": 112,
+      "invalid": 0
+    },
+    {
+      "id": "A2-32",
+      "eligible": 194,
+      "invalid": 0
+    },
+    {
+      "id": "A2-33",
+      "eligible": 204,
+      "invalid": 0
+    },
+    {
+      "id": "A2-34",
+      "eligible": 218,
+      "invalid": 0
+    },
+    {
+      "id": "A2-35",
+      "eligible": 232,
+      "invalid": 0
+    },
+    {
+      "id": "A2-36",
+      "eligible": 26,
+      "invalid": 0
+    },
+    {
+      "id": "A2-37",
+      "eligible": 40,
+      "invalid": 0
+    },
+    {
+      "id": "A2-38",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A2-39",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A2-40",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A2-41",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "A2-42",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A2-43",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "A2-44",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "A2-45",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "B1-01",
+      "eligible": 44,
+      "invalid": 0
+    },
+    {
+      "id": "B1-02",
+      "eligible": 42,
+      "invalid": 0
+    },
+    {
+      "id": "B1-03",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "B1-04",
+      "eligible": 36,
+      "invalid": 0
+    },
+    {
+      "id": "B1-05",
+      "eligible": 136,
+      "invalid": 0
+    },
+    {
+      "id": "B1-06",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "B1-07",
+      "eligible": 54,
+      "invalid": 0
+    },
+    {
+      "id": "B1-08",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "B1-09",
+      "eligible": 120,
+      "invalid": 0
+    },
+    {
+      "id": "B1-10",
+      "eligible": 152,
+      "invalid": 0
+    },
+    {
+      "id": "B1-11",
+      "eligible": 136,
+      "invalid": 0
+    },
+    {
+      "id": "B1-12",
+      "eligible": 120,
+      "invalid": 0
+    },
+    {
+      "id": "B1-13",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "B1-14",
+      "eligible": 150,
+      "invalid": 0
+    },
+    {
+      "id": "B1-15",
+      "eligible": 36,
+      "invalid": 0
+    },
+    {
+      "id": "B1-16",
+      "eligible": 38,
+      "invalid": 0
+    },
+    {
+      "id": "B1-17",
+      "eligible": 26,
+      "invalid": 0
+    },
+    {
+      "id": "B1-18",
+      "eligible": 116,
+      "invalid": 0
+    },
+    {
+      "id": "B1-19",
+      "eligible": 110,
+      "invalid": 0
+    },
+    {
+      "id": "B1-20",
+      "eligible": 38,
+      "invalid": 0
+    },
+    {
+      "id": "B1-21",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "B1-22",
+      "eligible": 126,
+      "invalid": 0
+    },
+    {
+      "id": "B1-23",
+      "eligible": 52,
+      "invalid": 0
+    },
+    {
+      "id": "B1-24",
+      "eligible": 18,
+      "invalid": 0
+    },
+    {
+      "id": "B1-25",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "B1-26",
+      "eligible": 32,
+      "invalid": 0
+    },
+    {
+      "id": "B1-27",
+      "eligible": 110,
+      "invalid": 0
+    },
+    {
+      "id": "B1-28",
+      "eligible": 60,
+      "invalid": 0
+    },
+    {
+      "id": "B1-29",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "B1-30",
+      "eligible": 98,
+      "invalid": 0
+    },
+    {
+      "id": "B1-31",
+      "eligible": 106,
+      "invalid": 0
+    },
+    {
+      "id": "B1-32",
+      "eligible": 152,
+      "invalid": 0
+    },
+    {
+      "id": "B1-33",
+      "eligible": 118,
+      "invalid": 0
+    },
+    {
+      "id": "B1-34",
+      "eligible": 116,
+      "invalid": 0
+    },
+    {
+      "id": "B1-35",
+      "eligible": 224,
+      "invalid": 0
+    },
+    {
+      "id": "B1-36",
+      "eligible": 66,
+      "invalid": 0
+    },
+    {
+      "id": "B1-37",
+      "eligible": 44,
+      "invalid": 0
+    },
+    {
+      "id": "B1-38",
+      "eligible": 50,
+      "invalid": 0
+    },
+    {
+      "id": "B1-39",
+      "eligible": 48,
+      "invalid": 0
+    },
+    {
+      "id": "B1-40",
+      "eligible": 52,
+      "invalid": 0
+    },
+    {
+      "id": "B1-41",
+      "eligible": 44,
+      "invalid": 0
+    },
+    {
+      "id": "B1-42",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "B1-43",
+      "eligible": 46,
+      "invalid": 0
+    },
+    {
+      "id": "B2-01",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "B2-02",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "B2-03",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "B2-04",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "B2-05",
+      "eligible": 90,
+      "invalid": 0
+    },
+    {
+      "id": "B2-06",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "B2-07",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "B2-08",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-09",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-10",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-11",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "B2-12",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "B2-13",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "B2-14",
+      "eligible": 108,
+      "invalid": 0
+    },
+    {
+      "id": "B2-15",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "B2-16",
+      "eligible": 98,
+      "invalid": 0
+    },
+    {
+      "id": "B2-17",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "B2-18",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-19",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "B2-20",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "B2-21",
+      "eligible": 98,
+      "invalid": 0
+    },
+    {
+      "id": "B2-22",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-23",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "B2-24",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "B2-25",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "B2-26",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-27",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-28",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "B2-29",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-30",
+      "eligible": 104,
+      "invalid": 0
+    },
+    {
+      "id": "B2-31",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "B2-32",
+      "eligible": 90,
+      "invalid": 0
+    },
+    {
+      "id": "B2-33",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-34",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "B2-35",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "B2-36",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "B2-37",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "B2-38",
+      "eligible": 72,
+      "invalid": 0
+    },
+    {
+      "id": "B2-39",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "B2-40",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "B2-41",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "B2-42",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "B2-43",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-44",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "B2-45",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "B2-46",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C1-01",
+      "eligible": 98,
+      "invalid": 0
+    },
+    {
+      "id": "C1-02",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "C1-03",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C1-04",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C1-05",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "C1-06",
+      "eligible": 106,
+      "invalid": 0
+    },
+    {
+      "id": "C1-07",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C1-08",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-09",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "C1-10",
+      "eligible": 118,
+      "invalid": 0
+    },
+    {
+      "id": "C1-11",
+      "eligible": 92,
+      "invalid": 0
+    },
+    {
+      "id": "C1-12",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "C1-13",
+      "eligible": 90,
+      "invalid": 0
+    },
+    {
+      "id": "C1-14",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "C1-15",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "C1-16",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "C1-17",
+      "eligible": 72,
+      "invalid": 0
+    },
+    {
+      "id": "C1-18",
+      "eligible": 68,
+      "invalid": 0
+    },
+    {
+      "id": "C1-19",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "C1-20",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "C1-21",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C1-22",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-23",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "C1-24",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "C1-25",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C1-26",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-27",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "C1-28",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "C1-29",
+      "eligible": 90,
+      "invalid": 0
+    },
+    {
+      "id": "C1-30",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-31",
+      "eligible": 70,
+      "invalid": 0
+    },
+    {
+      "id": "C1-32",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-33",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C1-34",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "C1-35",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "C1-36",
+      "eligible": 76,
+      "invalid": 0
+    },
+    {
+      "id": "C1-37",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-38",
+      "eligible": 90,
+      "invalid": 0
+    },
+    {
+      "id": "C1-39",
+      "eligible": 74,
+      "invalid": 0
+    },
+    {
+      "id": "C1-40",
+      "eligible": 66,
+      "invalid": 0
+    },
+    {
+      "id": "C1-41",
+      "eligible": 70,
+      "invalid": 0
+    },
+    {
+      "id": "C1-42",
+      "eligible": 82,
+      "invalid": 0
+    },
+    {
+      "id": "C1-43",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "C1-44",
+      "eligible": 88,
+      "invalid": 0
+    },
+    {
+      "id": "C1-45",
+      "eligible": 66,
+      "invalid": 0
+    },
+    {
+      "id": "C1-46",
+      "eligible": 78,
+      "invalid": 0
+    },
+    {
+      "id": "C2-01",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C2-02",
+      "eligible": 84,
+      "invalid": 0
+    },
+    {
+      "id": "C2-03",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "C2-04",
+      "eligible": 118,
+      "invalid": 0
+    },
+    {
+      "id": "C2-05",
+      "eligible": 108,
+      "invalid": 0
+    },
+    {
+      "id": "C2-06",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "C2-07",
+      "eligible": 104,
+      "invalid": 0
+    },
+    {
+      "id": "C2-08",
+      "eligible": 106,
+      "invalid": 0
+    },
+    {
+      "id": "C2-09",
+      "eligible": 104,
+      "invalid": 0
+    },
+    {
+      "id": "C2-10",
+      "eligible": 116,
+      "invalid": 0
+    },
+    {
+      "id": "C2-11",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C2-12",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C2-13",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C2-14",
+      "eligible": 102,
+      "invalid": 0
+    },
+    {
+      "id": "C2-15",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C2-16",
+      "eligible": 104,
+      "invalid": 0
+    },
+    {
+      "id": "C2-17",
+      "eligible": 86,
+      "invalid": 0
+    },
+    {
+      "id": "C2-18",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C2-19",
+      "eligible": 100,
+      "invalid": 0
+    },
+    {
+      "id": "C2-20",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C2-21",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C2-22",
+      "eligible": 118,
+      "invalid": 0
+    },
+    {
+      "id": "C2-23",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C2-24",
+      "eligible": 120,
+      "invalid": 0
+    },
+    {
+      "id": "C2-25",
+      "eligible": 80,
+      "invalid": 0
+    },
+    {
+      "id": "C2-26",
+      "eligible": 106,
+      "invalid": 0
+    },
+    {
+      "id": "C2-27",
+      "eligible": 94,
+      "invalid": 0
+    },
+    {
+      "id": "C2-28",
+      "eligible": 96,
+      "invalid": 0
+    },
+    {
+      "id": "C2-29",
+      "eligible": 86,
+      "invalid": 0
+    }
+  ],
+  "booklets": [
+    {
+      "id": "A1-01",
+      "skills": {
+        "reading": 25,
+        "vocab": 25,
+        "grammar": 25,
+        "audio": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    },
+    {
+      "id": "A2-01",
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "audio": 25,
+        "reading": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    },
+    {
+      "id": "B1-01",
+      "skills": {
+        "grammar": 25,
+        "reading": 25,
+        "vocab": 25,
+        "audio": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    },
+    {
+      "id": "B2-01",
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    },
+    {
+      "id": "C1-01",
+      "skills": {
+        "reading": 25,
+        "grammar": 25,
+        "audio": 25,
+        "vocab": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    },
+    {
+      "id": "C2-01",
+      "skills": {
+        "vocab": 25,
+        "reading": 25,
+        "audio": 25,
+        "grammar": 25
+      },
+      "fromCards": 25,
+      "invalid": 0
+    }
+  ],
+  "editorial": {
+    "checked": 180,
+    "guarded": 180,
+    "fixed": 180
+  },
+  "errors": [
+    [
+      "B1-24",
+      18,
+      0
+    ]
+  ],
+  "pageErrors": []
+}

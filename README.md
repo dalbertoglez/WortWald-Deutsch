@@ -1,3 +1,9 @@
+# WortWald Deutsch 156 — progresión curricular A1–C2
+
+Base 155. Dependencias de formas y expresiones presentadas, recuperación léxica guiada antes de exigir producción, adaptación de transformaciones gramaticales y vocabulario de desafíos basado en tarjetas curriculares. Se mantienen las 42.531 preguntas del banco, 251 fascículos, interfaz, tiempo acumulado, combo, progreso y repaso anterior exclusivamente en Consolidación. Ver AUDITORIA_156.md, PRUEBAS_156.json, PRUEBAS_DESAFIOS_156.json, PRUEBAS_B124_156.json y CHECKLIST_PUBLICACION_156.md. PWA completa, parche directo 155→156 y acumulativo 144→156. Validación real pendiente.
+
+---
+
 # WortWald Deutsch 155 — mantenimiento pedagógico y progreso
 
 Base 154. Tiempo activo acumulado por perfil y combo continuo entre microlecciones; versión visible únicamente en la sección de actualización de Configuración (identificadores técnicos intactos). Control de producción léxica según tarjetas presentadas y dificultad inicial, cuatro contextos de A1-01 simplificados. Se conserva el banco de 42.531 preguntas, ámbito curricular y protecciones de progreso. Ver AUDITORIA_155.md, CORRECCIONES_155.json, PRUEBAS_155.json y CHECKLIST_PUBLICACION_155.md. Parche directo 154→155, acumulativo 144→155 y PWA completa. Validación real pendiente.

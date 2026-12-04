@@ -1,0 +1,229 @@
+{
+  "release": "156",
+  "chapters": 251,
+  "lexical": 11015,
+  "links": 372,
+  "eligible": 372,
+  "converted": 1255,
+  "unknownSingle": 251,
+  "priorTests": 239,
+  "grammarProbes": 2787,
+  "grammarChanged": 2787,
+  "grammarInvalid": 0,
+  "bank": 42531,
+  "byLevel": {
+    "A1": {
+      "chapters": 42,
+      "lexical": 1996,
+      "probes": 210,
+      "guarded": 210,
+      "grammarLinks": 87,
+      "grammarChanged": 664
+    },
+    "A2": {
+      "chapters": 45,
+      "lexical": 1940,
+      "probes": 225,
+      "guarded": 225,
+      "grammarLinks": 68,
+      "grammarChanged": 462
+    },
+    "B1": {
+      "chapters": 43,
+      "lexical": 1731,
+      "probes": 215,
+      "guarded": 215,
+      "grammarLinks": 57,
+      "grammarChanged": 437
+    },
+    "B2": {
+      "chapters": 46,
+      "lexical": 1974,
+      "probes": 230,
+      "guarded": 230,
+      "grammarLinks": 58,
+      "grammarChanged": 456
+    },
+    "C1": {
+      "chapters": 46,
+      "lexical": 1916,
+      "probes": 230,
+      "guarded": 230,
+      "grammarLinks": 68,
+      "grammarChanged": 500
+    },
+    "C2": {
+      "chapters": 29,
+      "lexical": 1458,
+      "probes": 145,
+      "guarded": 145,
+      "grammarLinks": 34,
+      "grammarChanged": 268
+    }
+  },
+  "samplePlans": [
+    {
+      "id": "A1-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 124,
+      "guards": 7,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A1-01",
+      "sub": 4,
+      "parts": 4,
+      "n": 107,
+      "guards": 22,
+      "grammar": 2,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A1-01",
+      "sub": 6,
+      "parts": 2,
+      "n": 121,
+      "guards": 53,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A1-01",
+      "sub": 7,
+      "parts": 3,
+      "n": 100,
+      "guards": 19,
+      "grammar": 1,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A1-10",
+      "sub": 2,
+      "parts": 1,
+      "n": 60,
+      "guards": 0,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A1-10",
+      "sub": 4,
+      "parts": 1,
+      "n": 90,
+      "guards": 2,
+      "grammar": 3,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A2-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 50,
+      "guards": 2,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "A2-01",
+      "sub": 4,
+      "parts": 1,
+      "n": 74,
+      "guards": 2,
+      "grammar": 4,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "B1-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 50,
+      "guards": 2,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "B1-01",
+      "sub": 4,
+      "parts": 1,
+      "n": 76,
+      "guards": 2,
+      "grammar": 4,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "B2-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 54,
+      "guards": 0,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "B2-01",
+      "sub": 4,
+      "parts": 1,
+      "n": 92,
+      "guards": 4,
+      "grammar": 1,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "C1-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 56,
+      "guards": 0,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "C1-01",
+      "sub": 4,
+      "parts": 1,
+      "n": 88,
+      "guards": 5,
+      "grammar": 3,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "C2-01",
+      "sub": 2,
+      "parts": 1,
+      "n": 51,
+      "guards": 0,
+      "grammar": 0,
+      "unresolved": 0,
+      "scope": 0
+    },
+    {
+      "id": "C2-01",
+      "sub": 4,
+      "parts": 1,
+      "n": 88,
+      "guards": 4,
+      "grammar": 1,
+      "unresolved": 0,
+      "scope": 0
+    }
+  ],
+  "examples": [],
+  "errors": [],
+  "pageErrors": []
+}

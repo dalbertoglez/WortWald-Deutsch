@@ -1,6 +1,6 @@
 /* WortWald 3 · Aprender jugando. Funciona sin servidor. */
 (()=>{'use strict';
-const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'155';
+const WW_APP_RELEASE=window.WW94Update?.release||document.querySelector('meta[name="wortwald-release"]')?.content||'156';
 const ww117AuditInternal=Object.create(null);
 const WW_APP_TITLE='WortWald Deutsch';
 const ww91Storage={getItem:k=>window.localStorage.getItem('wortwald-deutsch:'+k),setItem:(k,v)=>window.localStorage.setItem('wortwald-deutsch:'+k,v),removeItem:k=>window.localStorage.removeItem('wortwald-deutsch:'+k)};
@@ -12058,6 +12058,82 @@ ww47Prepare=function(c,sub,p){const r=ww155Prepare154(c,sub,p),j=p.index;if(sub=
 const ww155Protect154=ww24ProtectQueue;
 ww24ProtectQueue=function(){const r=ww155Protect154();const a=progress.active,q=a?.queue?.[a.at];if(a?.kind!=='lesson'||a.sub===8||!q||a.feedback||a.revealed||a.chosen!=null||a.order?.length||a.matchLeft!=null||a.matched?.length)return r;
  const c=chapterById(q.cid||a.cid);if(!c||a.sub!==7&&c.id!==a.cid)return r;const known=ww155Known(c,a.sub,new Map()),fresh=ww155Replace(c,a.sub,q,known,a.at);if(fresh!==q&&ww140Scope(chapterById(a.cid),a.sub,fresh)){a.queue[a.at]=fresh;save();}return r;};
+
+/* WW156 — progressive retrieval across the whole curriculum.
+   Earlier cards may be linguistic prerequisites, never new exercise targets outside Consolidación.
+   A taught multiword expression is one unit, not evidence that every constituent is known. */
+const ww156PriorCache=new WeakMap(),ww156ContextCache=new WeakMap();
+function ww156AddLex(ctx,de){const ts=ww155Surface(de);if(!ts.length)return;ctx.chunks.add(ts.join(' '));if(ts.length===1)ctx.forms.add(ts[0]);else if(ts.length===2&&/^(der|die|das)$/.test(ts[0]))ts.forEach(t=>ctx.forms.add(t));}
+function ww156Context(c,known){const cached=ww156ContextCache.get(known);if(cached?.size===known.size)return cached.ctx;let base=ww156PriorCache.get(known);if(!base){base={forms:new Set(),chunks:new Set()};const end=ww137Order.get(c.id),seenChapters=new Set([...Object.keys(progress.ww24Introduced||{}),...Object.keys(progress.cards||{})].map(k=>k.split(':')[0]));for(const cid of seenChapters){const ch=chapterById(cid);if(!ch||ww137Order.get(ch.id)>=end)continue;for(const i of ww126KnownSet(ch))ww156AddLex(base,ch.words[i]?.de);}ww156PriorCache.set(known,base);}const ctx={forms:new Set(base.forms),chunks:new Set(base.chunks),own:new Set()};for(const i of known){const de=c.words[i]?.de;if(de){ww156AddLex(ctx,de);ctx.own.add(ww155Phrase(de));}}ww156ContextCache.set(known,{size:known.size,ctx});return ctx;}
+// Do not classify receptive reading, listening choices or complete conversational arcs as free translation.
+function ww156Recall(q){return !WW37_NONTEST.has(q.kind)&&!ww126Grammar(q)&&!q.arc&&!q.ww36Evidence&&(q.kind==='freeTranslate'||!['reading','dialogue'].includes(q.skill)&&['type','dictation','listenTyped','bank','gapType'].includes(q.kind));}
+function ww156Check(c,sub,q,known){if(!ww156Recall(q))return null;const ts=ww155Surface(q.answer),key=ts.join(' ');if(!key)return null;const ctx=ww156Context(c,known);
+ const refs=ww126Refs(q,c).filter(([ch])=>ch.id===c.id);if(refs.some(([,i])=>!known.has(i)))return {reason:'referencia no presentada',unknown:[key]};
+ if(ctx.own.has(key))return null;
+ // A previously studied expression may support a current expression; it is not itself a current target.
+ const unknown=[...new Set(ts.filter(t=>!ctx.forms.has(t)))];
+ const full=ts.length>1,initial=c.level==='A1'&&Number(c.id.slice(3))<=5;
+ // Dictation is guided, but its lexical content must still be appropriate; do not bypass the guard on long unknown passages.
+ if(unknown.length)return {reason:'formas no presentadas',unknown};
+ if(!full)return null;
+ // Before Grammar, a newly composed sentence is guided, even with known individual words.
+ if(sub<4||initial)return {reason:'composición antes de la estructura',unknown:[]};
+ // After Grammar, retain genuinely compositional work only when the chapter's Grammar was taught.
+ if(!completed(c.id,4)&&sub!==7)return {reason:'gramática aún no completada',unknown:[]};
+ return null;
+}
+const ww156Replace155=ww155Replace;
+ww155Check=ww156Check;
+ww155Replace=function(c,sub,q,known,serial){const reason=ww156Check(c,sub,q,known);if(!reason)return q;let fresh=ww156Replace155(c,sub,q,known,serial);
+ // If the previous fallback would ask for a different, unpresented form, use the actual taught target with audio support.
+ if(fresh!==q&&(sub===5&&fresh.kind!=='dictation'||ww156Check(c,sub,fresh,known))){const i=fresh.wordIdx;if(Number.isInteger(i)&&known.has(i)){const d=ww80Word(c,i,'dictation',[...known]);if(d&&ww140Scope(c,sub,d))fresh={...d,uid:fresh.uid,retry:q.retry||0,ww155Guided:true,ww156Guided:true,ww155OriginalKind:q.kind,ww155Reason:reason.reason};}}
+ if(fresh!==q)return {...fresh,ww156Guided:true};return q;
+};
+// A transformation of an entire sentence can accidentally test unfamiliar vocabulary instead of the assigned rule.
+// Retain the same row, target, required flag and answer grading, but show the original cloze where needed.
+function ww156Grammar(c,sub,q,known,serial){if(q.kind!=='ww10Transform'||![4,7].includes(sub))return q;const ref=ww149Ref(q);if(!ref)return q;const [id,i]=ref,row=WW54_GRAM[id][i];if(!row||row[0].split('___').length!==2||!ww137Ids(c).includes(id))return q;
+ const ctx=ww156Context(c,known),context=ww155Surface(row[0].replace('___','')),unknown=context.filter(t=>!ctx.forms.has(t));if(!unknown.length&&!(c.level==='A1'&&Number(c.id.slice(3))<=5))return q;
+ const fresh=ww137Question(c,id,row,(serial+1)*7919,q.uid,1,!!q.ww137Required);if(fresh.kind==='ww10Transform'||!ww140Scope(c,sub,fresh))return q;
+ return {...fresh,retry:q.retry||0,ww156GrammarGuided:true};
+}
+// Extend the final preparation pass, without changing part counts, arc order, or the source fascículo.
+const ww156Part155=ww155PreparePart;
+ww155PreparePart=function(c,sub,part){const first=ww156Part155(c,sub,part);if(![4,7].includes(sub))return first;const map=new Map();return first.map((q,j)=>{const owner=chapterById(q.cid||c.id);if(!owner||sub!==7&&owner.id!==c.id)return q;const known=ww155Known(owner,sub,map);if(q.kind==='flash'&&Number.isInteger(q.wordIdx))known.add(q.wordIdx);const next=ww156Grammar(owner,sub,q,known,j);return next===q||ww140Scope(c,sub,next)?next:q;});};
+const ww156Protect155=ww24ProtectQueue;
+ww24ProtectQueue=function(){const r=ww156Protect155(),a=progress.active,q=a?.queue?.[a.at];if(a?.kind!=='lesson'||![4,7].includes(a.sub)||!q||a.feedback||a.revealed||a.chosen!=null||a.order?.length||a.matchLeft!=null||a.matched?.length)return r;const c=chapterById(q.cid||a.cid);if(!c||a.sub!==7&&c.id!==a.cid)return r;const next=ww156Grammar(c,a.sub,q,ww155Known(c,a.sub,new Map()),a.at);if(next!==q&&ww140Scope(chapterById(a.cid),a.sub,next)){a.queue[a.at]=next;save();}return r;};
+
+/* The booklet challenge is not a placement examination: its lexical block must assess
+   actual assigned cards, not arbitrary contextual sentences from stories or audios. */
+function ww156ChallengeVocab(c,ids=ww126Lex(c).ids,seed=1){const words=ids.filter(i=>ww126Lex(c).allowed.has(i)).map(i=>({i,w:c.words[i]})),out=[],seen=new Set();for(const {i,w} of ww34ShuffleGroup(words,seed)){
+ for(const lang of ['es','de']){const other=lang==='es'?'de':'es',question=w[other],answer=w[lang];if(!question||!answer)continue;
+  // Avoid a cue that has multiple distinct answers in this chapter's assigned vocabulary.
+  const same=words.filter(x=>ww59Norm(x.w[other])===ww59Norm(question));if(new Set(same.map(x=>ww59Norm(x.w[lang]))).size>1)continue;
+  const values=[answer],candidates=ww34ShuffleGroup(words,seed+i*7919+(lang==='es'?0:13)).filter(x=>x.i!==i&&ww114Safe(w,x.w,lang)).sort((a,b)=>ww114Score(w,b.w)-ww114Score(w,a.w));
+  for(const x of candidates){const v=x.w[lang];if(values.some(a=>ww59Norm(a)===ww59Norm(v)||ww114Overlap(a,v,lang)))continue;values.push(v);if(values.length===4)break;}
+  if(values.length!==4)continue;const q=ww78Exam({kind:'vocab',cid:c.id,level:c.level,wordIdx:i,prompt:lang==='es'?'¿Qué significa «'+question+'»?':'Elige la expresión alemana equivalente a «'+question+'».',answer,choices:ww34ShuffleGroup(values,seed+i*17),ww156CurricularVocab:true},'vocab'),k=ww142Key(q);
+  if(ww142ExamValid(c,q)&&!seen.has(k)){seen.add(k);out.push(q);}
+ }}
+ // This short fascicle has too few distinct direct pairs for 25 questions.
+ // Context is supplied bilingually; only the already assigned lexical expression is tested.
+ if(c.id==='B1-24'&&out.length<25){const contexts=[
+ ['die Reklamation','Wurde ___ bearbeitet?','¿Se ha tramitado la reclamación?'],
+ ['die Lieferung','Wann kommt ___ an?','¿Cuándo llega la entrega?'],
+ ['die Beschädigung','Ist ___ sichtbar?','¿Es visible el desperfecto?'],
+ ['die Erstattung','Ist ___ schon erfolgt?','¿Ya se ha efectuado el reembolso?'],
+ ['die Frist','Wann endet ___?','¿Cuándo termina el plazo?'],
+ ['der Kundenservice','Ist ___ erreichbar?','¿Está disponible el servicio de atención al cliente?'],
+ ['die Bestellnummer','Wo steht ___?','¿Dónde figura el número de pedido?']];
+ for(const [de,source,es] of contexts){const base=out.find(q=>q.answer===de&&q.prompt.startsWith('Elige la expresión alemana equivalente'));if(!base)continue;const q={...base,prompt:'Completa el hueco con la expresión de vocabulario: '+source+' ('+es+')',ww156ContextualVocab:true};const k=ww142Key(q);if(ww142ExamValid(c,q)&&!seen.has(k)){seen.add(k);out.push(q);}}
+ }
+ return out;}
+const ww156Booklet155=ww142Booklet;
+ww142Booklet=function(c,base=null){const original=ww156Booklet155(c,base),seed=ww47Seed()||1,known=ww155Known(c,8,new Map());let pool=ww156ChallengeVocab(c,[...known],seed);
+ // Old profiles may lack individual presentation events. Only this compatibility path uses assigned cards.
+ if(pool.length<25)pool=ww156ChallengeVocab(c,ww126Lex(c).ids,seed);
+ if(pool.length<25)return original;const selected=ww34ShuffleGroup(pool,seed+154).slice(0,25);let j=0;const next=original.map(q=>q.skill==='vocab'?selected[j++]:q);
+ if(j!==25||next.length!==100||next.some(q=>!ww142ExamValid(c,q))||new Set(next.map(ww142Key)).size!==100)return original;
+ return ww73ScopeCheck(next,[c]);
+};
 
 /* WW92: Firebase identity is bound to a separate local learning profile. */
 const ww92Auth=window.WW92Auth.create({profiles:ww92Profiles,currentId:ww79Id,switchProfile:ww79Switch,refreshControls:ww92RefreshProfileControls,onState:ww117AuthState,beforeForcedLogout:async()=>{if(ww12DevMode)ww12ToggleDev();ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente; exporta tu progreso.');},beforeLogout:async()=>{if(ww12DevMode)throw Error('Sal del modo de pruebas antes de cerrar sesión.');ww52ClockTick();if(!save())throw Error('No se pudo guardar localmente.');const ok=await Promise.race([ww95Cloud.flush(),new Promise(r=>setTimeout(()=>r(false),6000))]);if(!ok&&!confirm('La copia en la nube no se ha confirmado. El progreso está guardado en este dispositivo. ¿Cerrar sesión igualmente?'))throw Error('Cierre de sesión cancelado.');}});

@@ -1,0 +1,126 @@
+{
+  "id": "B1-24",
+  "ids": [
+    "die Reklamation",
+    "die Lieferung",
+    "die Beschädigung",
+    "die Erstattung",
+    "die Frist",
+    "der Kundenservice",
+    "beanstanden",
+    "die Bestellnummer",
+    "die Mahnung"
+  ],
+  "pools": [
+    {
+      "seed": 1,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 2,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 3,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 4,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 5,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 6,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 7,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 8,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 9,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 10,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 11,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 12,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 13,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 14,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 15,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 16,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 17,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 18,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 19,
+      "count": 25,
+      "contextual": 7
+    },
+    {
+      "seed": 20,
+      "count": 25,
+      "contextual": 7
+    }
+  ],
+  "skills": {
+    "audio": 25,
+    "grammar": 25,
+    "reading": 25,
+    "vocab": 25
+  },
+  "fromCards": 25,
+  "contextual": 7,
+  "errors": [],
+  "pageErrors": []
+}
