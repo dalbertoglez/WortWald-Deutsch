@@ -1,0 +1,165 @@
+{
+  "editorialA101": [
+    {
+      "old": {
+        "cid": "A1-01",
+        "de": "so",
+        "es": "así; tan",
+        "cue": "así",
+        "pos": "adverb",
+        "forms": "",
+        "ex": "Das ist gut so.",
+        "trans": "Así está bien.",
+        "gap": "Das ist gut ___.",
+        "answer": "so",
+        "wrong": [
+          "dort",
+          "nie",
+          "gestern"
+        ],
+        "oldHead": true,
+        "oldActive": false
+      },
+      "new": {
+        "cid": "A1-01",
+        "de": "so",
+        "es": "así; tan",
+        "cue": "así",
+        "pos": "adverb",
+        "forms": "",
+        "ex": "So ist es gut.",
+        "trans": "Así está bien.",
+        "gap": "___ ist es gut.",
+        "answer": "So",
+        "wrong": [
+          "Dort",
+          "Nie",
+          "Gestern"
+        ],
+        "oldHead": true,
+        "oldActive": false
+      }
+    },
+    {
+      "old": {
+        "cid": "A1-01",
+        "de": "der Moment",
+        "es": "el momento",
+        "cue": "el momento",
+        "pos": "noun",
+        "forms": "",
+        "ex": "Einen Moment, bitte! Ich komme gleich.",
+        "trans": "",
+        "gap": "Einen ___, bitte! Ich komme gleich.",
+        "answer": "Moment",
+        "wrong": [
+          "Tag",
+          "Monat",
+          "Sommer"
+        ],
+        "oldHead": true,
+        "oldActive": false
+      },
+      "new": {
+        "cid": "A1-01",
+        "de": "der Moment",
+        "es": "el momento",
+        "cue": "el momento",
+        "pos": "noun",
+        "forms": "",
+        "ex": "Moment, bitte!",
+        "trans": "¡Un momento, por favor!",
+        "gap": "___, bitte!",
+        "answer": "Moment",
+        "wrong": [
+          "Tag",
+          "Monat",
+          "Sommer"
+        ],
+        "oldHead": true,
+        "oldActive": false
+      }
+    },
+    {
+      "old": {
+        "cid": "A1-01",
+        "de": "leider",
+        "es": "por desgracia, lamentablemente",
+        "cue": "por desgracia, lamentablemente",
+        "pos": "adverb",
+        "forms": "leider nicht; leider + V2",
+        "ex": "Leider kann ich heute nicht kommen, ich bin krank.",
+        "trans": "Por desgracia hoy no puedo venir, estoy enfermo.",
+        "gap": "___ kann ich heute nicht kommen, ich bin krank.",
+        "answer": "Leider",
+        "wrong": [
+          "Gerne",
+          "Morgen",
+          "Dort"
+        ],
+        "oldHead": false,
+        "oldActive": false
+      },
+      "new": {
+        "cid": "A1-01",
+        "de": "leider",
+        "es": "por desgracia, lamentablemente",
+        "cue": "por desgracia, lamentablemente",
+        "pos": "adverb",
+        "forms": "leider nicht; leider + V2",
+        "ex": "Leider nicht.",
+        "trans": "Por desgracia, no.",
+        "gap": "___ nicht.",
+        "answer": "Leider",
+        "wrong": [
+          "Natürlich",
+          "Morgen",
+          "Dort"
+        ],
+        "oldHead": false,
+        "oldActive": false
+      }
+    },
+    {
+      "old": {
+        "cid": "A1-01",
+        "de": "allein",
+        "es": "solo, sin compañía",
+        "cue": "solo, sin compañía",
+        "pos": "adverb",
+        "forms": "",
+        "ex": "Ich komme allein, meine Freunde bleiben zu Hause.",
+        "trans": "",
+        "gap": "Ich komme ___, meine Freunde bleiben zu Hause.",
+        "answer": "allein",
+        "wrong": [
+          "zusammen",
+          "zu zweit",
+          "mit allen"
+        ],
+        "oldHead": true,
+        "oldActive": true
+      },
+      "new": {
+        "cid": "A1-01",
+        "de": "allein",
+        "es": "solo, sin compañía",
+        "cue": "solo, sin compañía",
+        "pos": "adverb",
+        "forms": "",
+        "ex": "Ich bin allein.",
+        "trans": "Estoy solo/a.",
+        "gap": "Ich bin ___.",
+        "answer": "allein",
+        "wrong": [
+          "zusammen",
+          "zu zweit",
+          "mit allen"
+        ],
+        "oldHead": true,
+        "oldActive": true
+      }
+    }
+  ],
+  "policy": "lexical production requires previously introduced exact expression or independently introduced tokens; earlier A1 stricter; fallback in same owner, no grammar/comprehension or answered queue changes"
+}

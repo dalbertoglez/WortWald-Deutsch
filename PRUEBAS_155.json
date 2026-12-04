@@ -1,0 +1,118 @@
+{
+  "release": "155",
+  "editorial": {
+    "cid": "A1-01",
+    "de": "leider",
+    "es": "por desgracia, lamentablemente",
+    "cue": "por desgracia, lamentablemente",
+    "pos": "adverb",
+    "forms": "leider nicht; leider + V2",
+    "ex": "Leider nicht.",
+    "trans": "Por desgracia, no.",
+    "gap": "___ nicht.",
+    "answer": "Leider",
+    "wrong": [
+      "Zum Glück",
+      "Vielleicht",
+      "Normalerweise"
+    ],
+    "oldHead": false,
+    "oldActive": false,
+    "i": 75,
+    "id": "w9700323",
+    "esOpts": [
+      "por desgracia, lamentablemente",
+      "por suerte",
+      "con gusto",
+      "quizá"
+    ]
+  },
+  "oldTranslationReplacement": {
+    "kind": "type",
+    "answer": "leider"
+  },
+  "timing": {
+    "mid": 10000,
+    "after": 30000
+  },
+  "combo": {
+    "afterNewLesson": 3,
+    "afterWrong": 0
+  },
+  "legacy": {
+    "ms": 123000,
+    "combo": 8
+  },
+  "planTests": [
+    {
+      "cid": "A1-01",
+      "sub": 2,
+      "parts": 3,
+      "n": 84,
+      "guided": 0,
+      "invalid": 0
+    }
+  ],
+  "editorialAudit": {
+    "checked": 180,
+    "guarded": 180,
+    "fixed": 180
+  },
+  "probes": [
+    {
+      "lv": "A1",
+      "kind": "type",
+      "guarded": true
+    },
+    {
+      "lv": "A2",
+      "kind": "type",
+      "guarded": true
+    },
+    {
+      "lv": "B1",
+      "kind": "dictation",
+      "guarded": true
+    },
+    {
+      "lv": "B2",
+      "kind": "type",
+      "guarded": true
+    },
+    {
+      "lv": "C1",
+      "kind": "type",
+      "guarded": true
+    },
+    {
+      "lv": "C2",
+      "kind": "type",
+      "guarded": true
+    }
+  ],
+  "sampleGrammar": [
+    {
+      "id": "pronombres",
+      "eligible": 114
+    },
+    {
+      "id": "sein",
+      "eligible": 125
+    },
+    {
+      "id": "presente",
+      "eligible": 135
+    },
+    {
+      "id": "orden",
+      "eligible": 31
+    }
+  ],
+  "bank": 42531,
+  "saved": {
+    "time": 30000,
+    "combo": 0
+  },
+  "errors": [],
+  "pageErrors": []
+}

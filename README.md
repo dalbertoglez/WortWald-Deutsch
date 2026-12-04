@@ -1,3 +1,9 @@
+# WortWald Deutsch 155 — mantenimiento pedagógico y progreso
+
+Base 154. Tiempo activo acumulado por perfil y combo continuo entre microlecciones; versión visible únicamente en la sección de actualización de Configuración (identificadores técnicos intactos). Control de producción léxica según tarjetas presentadas y dificultad inicial, cuatro contextos de A1-01 simplificados. Se conserva el banco de 42.531 preguntas, ámbito curricular y protecciones de progreso. Ver AUDITORIA_155.md, CORRECCIONES_155.json, PRUEBAS_155.json y CHECKLIST_PUBLICACION_155.md. Parche directo 154→155, acumulativo 144→155 y PWA completa. Validación real pendiente.
+
+---
+
 # WortWald Deutsch 154 — mantenimiento
 
 Base 153. Se retira el atajo regional de Cultura, se actualizan los objetivos de todos los fascículos según currículo efectivo y se corrigen falsos conflictos de nube (contenido, marcador de escritura y reevaluación). Conflictos realmente distintos siguen protegidos. Interfaz restante, banco gramatical, ruta y progreso sin cambios. Parche 153→154, acumulativo 144→154 y PWA completa. Ver AUDITORIA_154.md y CHECKLIST_PUBLICACION_154.md. Pruebas simuladas superadas; validar el guardado real tras publicar.

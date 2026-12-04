@@ -1,6 +1,6 @@
-/* WortWald Deutsch 154 — scope-isolated, verified offline cache and non-destructive updates. */
-const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',RELEASE='154',CACHE=PREFIX+RELEASE+':'+ROOT.href;
-const MANIFEST_SHA256='e99b7f10a2c20d9ba0a185c5fab31f1e13f9da948b5060448550a381d6d41b7b';
+/* WortWald Deutsch 155 — scope-isolated, verified offline cache and non-destructive updates. */
+const ROOT=new URL(self.registration.scope),PREFIX='wortwald-deutsch-',RELEASE='155',CACHE=PREFIX+RELEASE+':'+ROOT.href;
+const MANIFEST_SHA256='7bc2312da0433b0e25789b04c20fd014e38d18b2bbc1b09c169cc74bbbbbd032';
 const CORE=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','media37.json','version.json','pwa.js','profiles.js','session.js','auth.js','cloud.js','wortwald-data.js','lexicon-examples.js','wortwald-engine.js'];
 const url=p=>new URL(p,ROOT).href,core=new Set(CORE.map(url));
 const path=u=>new URL(u).pathname.slice(ROOT.pathname.length);

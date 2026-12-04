@@ -1,3 +1,12 @@
+# Continuidad 155 — requisitos vigentes
+
+- Base 154. 42.531 preguntas gramaticales, 161 objetivos, 372 vinculaciones, 251 fascículos, 1.569 recursos. Mantener la interfaz salvo cambios autorizados: acumulado de tiempo y combo en Progreso, ocultar versión fuera de actualización. No eliminar identificadores técnicos de versión ni hashes.
+- `ww155TimeMs` y `ww155Combo` por perfil. Tiempo activo, no tiempo de navegación o aplicación oculta; incluye intentos fallidos y pruebas cronometradas activas. Migración limitada a tiempo recuperable de planes/sesiones guardados; no inventar histórico. Importaciones no suman tiempos potencialmente solapados; usan máximo. Combo continúa entre microlecciones, falla lo reinicia; parciales mantienen regla anterior. Exámenes independientes no incorporan combo nuevo.
+- Producción léxica: `ww155PreparePart` controla el vocabulario de las traducciones completas según tarjetas presentadas, con mayor restricción en los primeros cinco fascículos A1. Si faltan dependencias, sustituir por recuperación del objetivo léxico, dictado si traducción ambigua, o práctica guiada. Expresiones enseñadas como unidad pueden recuperarse como unidad. Mantener ámbito del fascículo y repaso anterior exclusivamente en Consolidación en la ruta. No reindexar banco ni renumerar planes, no cambiar respuestas ya contestadas; se pueden corregir actividades pendientes inadecuadas. No confundir control de superficie léxica con auditoría lingüística completa ni extenderlo automáticamente a exámenes independientes.
+- A1-01: se simplifican cuatro contextos (leider, allein, Moment, so). Conservar tres partes de 100 de Consolidación nueva; resto preferentemente 3–4. Mantener Firebase real, protecciones de 150–154, identificadores y copias. Ver AUDITORIA_155.md y pruebas; sincronización e instalación reales pendientes. Recalcular hashes CORE/manifiesto en publicación.
+
+---
+
 # Continuidad 154 — mantenimiento
 
 - Base 153. Solicitud real tras publicar: retirar el atajo de variantes regionales de Cultura, actualizar «Objetivos de este fascículo», reparar falsos conflictos de guardado automático. Ver AUDITORIA_154.md y CHECKLIST_PUBLICACION_154.md.

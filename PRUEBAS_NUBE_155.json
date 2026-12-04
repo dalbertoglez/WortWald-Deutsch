@@ -1,0 +1,14 @@
+{
+  "legacyMarkerSameContentNewRevision": true,
+  "legacyMissingMarkerEqualJSON": true,
+  "reorderedBaseAllowsNewProgress": true,
+  "lostAckWithLaterChangesAndRestart": true,
+  "failureBeforeCommitRetry": true,
+  "durableIntentFailureNoWrite": true,
+  "realConflictPreserved": true,
+  "manualRecheckClearsResolvedConflict": true,
+  "autosaveResumes": true,
+  "arrayOrderNotIgnored": true,
+  "remoteOnlyChangeRestore": true,
+  "lostAckThenDivergencePreserved": true
+}
